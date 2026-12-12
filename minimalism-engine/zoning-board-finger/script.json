@@ -1,0 +1,35 @@
+{
+  "title": "The Zoning Board Middle Finger",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "This man built a giant middle finger to spite his town.",
+      "caps": "This man built a *giant middle finger | to spite *his town."
+    },
+    {
+      "text": "In 2018, Westford Vermont's zoning board repeatedly rejected Ted Pelkey's permit to build a garage.",
+      "caps": "In *2018, Westford Vermont's | *zoning board | repeatedly *rejected | his permit to build a *garage."
+    },
+    {
+      "text": "Fed up, he spent four thousand dollars to carve a 700-pound wooden middle finger atop a 16-foot pole.",
+      "caps": "Fed up, he spent *four thousand dollars | to carve a *700-pound statue | atop a *16-foot pole."
+    },
+    {
+      "text": "Furious town officials tried to take it down, claiming it was an illegal roadside sign.",
+      "caps": "Furious town *officials | tried to take it *down, | claiming it was an *illegal sign."
+    },
+    {
+      "text": "Because it advertised no business, it was protected as free speech and public art, so it stayed up.",
+      "caps": "Because it *advertised no business, | it was protected as *free speech, | so it *stayed up."
+    },
+    {
+      "text": "And drivers still see it every day because",
+      "caps": "And drivers still *see it every day | because"
+    }
+  ]
+}

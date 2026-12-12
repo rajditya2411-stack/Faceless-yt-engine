@@ -1,0 +1,43 @@
+{
+ "duration": 38.203,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This engineer bought 12,150 pudding cups to fly free.",
+   "start": 0.16,
+   "end": 3.977
+  },
+  {
+   "i": 1,
+   "text": "In May 1999, civil engineer David Phillips spotted a Healthy Choice promo offering 1,000 air miles per ten barcodes.",
+   "start": 4.117,
+   "end": 11.98
+  },
+  {
+   "i": 2,
+   "text": "He raided ten California stores, spending $3,140 on 25-cent pudding cups and claiming he was prepping for Y2K.",
+   "start": 12.12,
+   "end": 20.485
+  },
+  {
+   "i": 3,
+   "text": "Unable to peel every label himself, he donated the pudding to the Salvation Army so volunteers cut the codes.",
+   "start": 20.625,
+   "end": 26.8
+  },
+  {
+   "i": 4,
+   "text": "He collected 1,253,000 frequent-flyer miles, lifetime Gold status, and an $815 tax write-off.",
+   "start": 26.94,
+   "end": 35.341
+  },
+  {
+   "i": 5,
+   "text": "Corporate marketers panicked about fine print after",
+   "start": 35.481,
+   "end": 37.823
+  }
+ ]
+}

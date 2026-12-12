@@ -1,0 +1,20 @@
+{
+  "kept": [
+    {
+      "video": "23",
+      "project": "minimalism-engine/fake-invoice-scam",
+      "candidate": "minimalism-engine/fake-invoice-scam/renders/gateway/render-zi0eh3f4"
+    },
+    {
+      "video": "24",
+      "project": "neubrutalism-engine/myspace-samy-worm",
+      "candidate": "neubrutalism-engine/myspace-samy-worm/renders/gateway/render-9j_azkqo"
+    },
+    {
+      "video": "25",
+      "project": "neubrutalism-engine/maple-syrup-heist",
+      "candidate": "neubrutalism-engine/maple-syrup-heist/renders/gateway/render-19wghwbi"
+    }
+  ],
+  "retiring": []
+}

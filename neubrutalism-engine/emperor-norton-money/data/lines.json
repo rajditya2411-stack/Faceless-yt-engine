@@ -1,0 +1,43 @@
+{
+ "duration": 28.285,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A bankrupt man declared himself Emperor and printed his own money.",
+   "start": 0.16,
+   "end": 3.49
+  },
+  {
+   "i": 1,
+   "text": "In eighteen fifty-nine, Joshua Norton sent a proclamation to a San Francisco newspaper. The paper printed it.",
+   "start": 3.63,
+   "end": 9.8
+  },
+  {
+   "i": 2,
+   "text": "Norton had no official power. But the city still played along, and newspapers published his decrees.",
+   "start": 9.94,
+   "end": 15.186
+  },
+  {
+   "i": 3,
+   "text": "When he needed cash, he issued his own notes. He signed them Norton the First, Emperor.",
+   "start": 15.326,
+   "end": 19.524
+  },
+  {
+   "i": 4,
+   "text": "Some San Francisco businesses accepted the notes. When Norton died in eighteen eighty, thousands turned out for his funeral.",
+   "start": 19.663,
+   "end": 26.372
+  },
+  {
+   "i": 5,
+   "text": "That is how, in San Francisco,",
+   "start": 26.512,
+   "end": 27.905
+  }
+ ]
+}

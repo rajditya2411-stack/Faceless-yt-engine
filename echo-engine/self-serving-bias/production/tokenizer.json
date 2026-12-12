@@ -1,0 +1,756 @@
+{
+  "title": "ECHO — Self-Serving Bias",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "works",
+      "skill",
+      "fails",
+      "timing",
+      "outcomes",
+      "effort",
+      "brain",
+      "files",
+      "completely",
+      "different",
+      "rules",
+      "plan",
+      "lands",
+      "highlight",
+      "late",
+      "night",
+      "message",
+      "call",
+      "plan",
+      "falls",
+      "apart",
+      "spotlight",
+      "swings",
+      "traffic",
+      "mood",
+      "bad",
+      "luck",
+      "mirror",
+      "Credit",
+      "isn't",
+      "scoreboard",
+      "truth",
+      "armor",
+      "ego"
+    ]
+  },
+  "beats": [
+    {
+      "text": "When it works, it was your skill. When it fails, it was their timing.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "works",
+          "stem": "work",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "skill",
+          "stem": "skill",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fails",
+          "stem": "fail",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            47
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "timing",
+          "stem": "tim",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 3.241,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Two outcomes from the exact same effort, yet your brain files them under completely different rules.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "outcomes",
+          "stem": "outcome",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "effort",
+          "stem": "effort",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "files",
+          "stem": "file",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            61
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "completely",
+          "stem": "completely",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            83
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "different",
+          "stem": "different",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rules",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.381,
+        "end": 8.782,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called Self-Serving Bias.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:called+bias",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            5,
+            29
+          ],
+          "score": 40,
+          "role": "choreography",
+          "timing": {
+            "start": 8.922,
+            "end": 10.256,
+            "precision": "line"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 8.922,
+        "end": 10.256,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "When a plan lands, you highlight every late night, every message you sent, and every call you made.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "plan",
+          "stem": "plan",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "lands",
+          "stem": "land",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "highlight",
+          "stem": "highlight",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "late",
+          "stem": "late",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "night",
+          "stem": "night",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "message",
+          "stem": "message",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "call",
+          "stem": "call",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            89
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "sent",
+          "action": "show a handoff",
+          "span": [
+            69,
+            73
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.396,
+        "end": 15.226,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "When the exact same plan falls apart, the spotlight swings to traffic, their mood, or bad luck.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "plan",
+          "stem": "plan",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "falls",
+          "stem": "fall",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "apart",
+          "stem": "apart",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spotlight",
+          "stem": "spotlight",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "swings",
+          "stem": "swing",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "traffic",
+          "stem": "traffic",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mood",
+          "stem": "mood",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bad",
+          "stem": "bad",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            89
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "luck",
+          "stem": "luck",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.366,
+        "end": 20.621,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror. Credit isn't a scoreboard of truth. It's armor for your ego.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Credit",
+          "stem": "credit",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            34
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "scoreboard",
+          "stem": "scoreboard",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            47
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "truth",
+          "stem": "truth",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            56
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "armor",
+          "stem": "armor",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ego",
+          "stem": "ego",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "scoreboard",
+          "concept": "scoreboard",
+          "category": "signal and hardware",
+          "span": [
+            37,
+            47
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "counter_and_rank",
+          "reason": "stem:scoreboard",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.761,
+        "end": 24.891,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 5,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+            "kind": "candidate",
+            "project": "endowment-effect",
+            "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+            "shot": null,
+            "seconds": 7.9799999999999995
+          },
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": null,
+            "seconds": 4.86
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": null,
+            "seconds": 1.84
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+            "kind": "candidate",
+            "project": "endowment-effect",
+            "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+            "shot": "S02_CornellSetup",
+            "seconds": 7.135
+          },
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": "S02_BoxStudy",
+            "seconds": 5.657
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": "S04_DistantAnchor",
+            "seconds": 9.219
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+              "kind": "candidate",
+              "project": "endowment-effect",
+              "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+              "shot": null,
+              "seconds": 7.9799999999999995
+            },
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": null,
+              "seconds": 4.86
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": null,
+              "seconds": 1.84
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 7.9799999999999995,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+              "kind": "candidate",
+              "project": "endowment-effect",
+              "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+              "shot": "S02_CornellSetup",
+              "seconds": 7.135
+            },
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": "S02_BoxStudy",
+              "seconds": 5.657
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": "S04_DistantAnchor",
+              "seconds": 9.219
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 7.135,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

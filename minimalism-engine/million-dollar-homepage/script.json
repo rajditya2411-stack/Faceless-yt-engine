@@ -1,0 +1,35 @@
+{
+  "title": "The Million Dollar Homepage",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "This broke student sold empty pixels for over one million dollars.",
+      "caps": "This *broke student | sold *empty pixels | for over *one million dollars."
+    },
+    {
+      "text": "Facing university tuition bills in 2005, twenty one year old Alex Tew needed fast cash.",
+      "caps": "Facing university *tuition bills | in *2005, twenty one year old | *Alex Tew needed *fast cash."
+    },
+    {
+      "text": "He launched a blank thousand by thousand pixel grid website and sold tiny ads for one dollar per pixel.",
+      "caps": "He launched a *blank | *thousand by thousand pixel grid *website | and sold tiny *ads | for *one dollar per pixel."
+    },
+    {
+      "text": "Companies rushed to buy a piece of internet history, turning his page into a viral billboard.",
+      "caps": "*Companies rushed to buy | a piece of *internet history, | turning his page into a *viral billboard."
+    },
+    {
+      "text": "In five months, he auctioned the final thousand pixels on eBay and walked away with over one million dollars.",
+      "caps": "In *five months, | he auctioned the *final thousand pixels | on *eBay and walked away | with over *one million dollars."
+    },
+    {
+      "text": "All it took was one blank webpage before",
+      "caps": "All it took was | *one blank webpage | before"
+    }
+  ]
+}

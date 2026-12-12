@@ -1,0 +1,1754 @@
+{
+  "version": "2.1.0",
+  "taxonomy_source": "Lucide (https://lucide.dev/icons/categories) + minimalism-engine + neubrutalism-engine",
+  "archetypes": [
+    {"id":"routed_evidence_chain","category":"motion","role":"choreography","stems":["flowchart","chain of events","staged flowchart","chain of custody"],"engines":{"shared":["routedEvidenceChain"]},"note":"Give each link its own cue. Route behind live nodes and around labels."},
+    {"id":"tracked_artifact_transfer","category":"motion","role":"choreography","stems":["same note","same ticket","paid with the note","artifact transfer"],"engines":{"shared":["trackedArtifactTransfer"]},"note":"Carry the same drawable through the route and update the destination on arrival."},
+    {"id":"evidence_axis_cut","category":"motion","role":"choreography","stems":["same axis","advance to next stage"],"engines":{"shared":["sharedAxisCut"]},"note":"Use when direction communicates continuation between two related compositions."},
+    {"id":"evidence_shutter","category":"motion","role":"choreography","stems":["reveal the proof","masked comparison","cover lifted"],"engines":{"shared":["evidenceShutter"]},"note":"Sweep a boundary across two related states while keeping the underlying evidence legible."},
+    {"id":"newspaper_front","category":"evidence","stems":["newspaper","front page","evening bulletin","press coverage"],"engines":{"shared":["newspaperFront"]}},
+    {"id":"signed_banknote","category":"evidence","stems":["banknote","banknotes","imperial note","signed note"],"engines":{"shared":["banknotePlate"]}},
+    {"id":"merchant_terminal","category":"evidence","stems":["merchant counter","payment accepted","cash register"],"engines":{"shared":["merchantTerminal"]}},
+    {"id":"imprint_press","category":"evidence","stems":["printing press","press impression","printed banknotes"],"engines":{"shared":["imprintPress"]}},
+    {"id":"filmstrip_evidence","category":"evidence","stems":["filmstrip","frame sequence","surveillance frames"],"engines":{"shared":["filmstripEvidence"]}},
+    {"id":"shipping_manifest","category":"evidence","stems":["shipping manifest","freight manifest","cargo manifest"],"engines":{"shared":["shippingManifest"]}},
+    {"id":"artifact_document","category":"evidence","stems":["ink stamp","claim form","certificate","court order","handwritten letter"],"engines":{"shared":["documentStampKit"]}},
+    {"id":"artifact_pass","category":"evidence","stems":["boarding pass","access pass","ticket stub","lottery slip"],"engines":{"shared":["ticketPassKit"]}},
+    {"id":"artifact_payment","category":"evidence","stems":["cash payout","refund notice","invoice","service refund"],"engines":{"shared":["paymentArtifact"]}},
+    {"id":"artifact_crt","category":"evidence","stems":["cathode ray tube","crt","vcr","physical control","retro television"],"engines":{"shared":["crtControlKit"]}},
+    {"id":"artifact_parcel","category":"evidence","stems":["cargo crate","shipping label","parcel depot","crate"],"engines":{"shared":["parcelCargoKit"]}},
+    {"id":"artifact_map","category":"evidence","stems":["map pin","border marker","border crossing","border shift"],"engines":{"shared":["mapMarkersKit"]}},
+    {"id":"artifact_vehicle","category":"evidence","stems":["delivery van","airplane","taxi"],"engines":{"shared":["vehicleSilhouette"]}},
+    {"id":"stage_venue","category":"evidence","stems":["airport lounge","broadcast studio","game show stage","stadium","airport"],"engines":{"shared":["venueStageKit"]}},
+    {"id":"evidence_macro","category":"evidence","stems":["object insert","macro shot","annotated close up","original ticket"],"engines":{"minimalism":["annotatedMacroPlate"],"neubrutalism":["physicalControlPanel"]}},
+    {"id":"evidence_pair","category":"evidence","stems":["before and after","evidence comparison","compared with"],"engines":{"minimalism":["evidenceComparison"],"neubrutalism":["statefulDeviceScreen"]}},
+    {"id":"evidence_timeline","category":"evidence","stems":["event timeline","sequence of events","broadcast scoreboard","final cross check"],"engines":{"minimalism":["focusedEventTimeline"],"neubrutalism":["broadcastScoreboard"]}},
+    {"id":"evidence_handoff","category":"evidence","stems":["customer handoff","handoff","order routing","new desk"],"engines":{"minimalism":["processHandoffDiagram"],"neubrutalism":["dispatchRouteConsole"]}},
+    {"id":"evidence_route","category":"evidence","stems":["route comparison","boundary comparison","detour","dispatch console","routed"],"engines":{"minimalism":["routeBoundaryComparison"],"neubrutalism":["dispatchRouteConsole"]}},
+    {"id":"evidence_ledger","category":"evidence","stems":["audit trail","audit binder","transaction log","refund","incident board"],"engines":{"minimalism":["changingEvidenceLedger"],"neubrutalism":["incidentStatusBoard"]}},
+    {"id":"evidence_arcade","category":"evidence","stems":["game board","grid of lights","arcade light grid","arcade cabinet"],"engines":{"minimalism":[],"neubrutalism":["arcadeLightGrid"]}},
+    {"id":"evidence_device","category":"evidence","stems":["owner dashboard","check in terminal","price management","same ticket"],"engines":{"minimalism":[],"neubrutalism":["statefulDeviceScreen"]}},
+    {"id":"motion_path","category":"motion","role":"choreography","stems":["handoff","linked system","transfer","routed","receives"],"engines":{"shared":["edgeAnchor","routeConnector"],"minimalism":["edgeAnchor","routeConnector","swissHairlineConnector"],"neubrutalism":["edgeAnchor","routeConnector","inkedSignalConnector"]},"note":"Route the connector between panel edges, then update the destination."},
+    {"id":"motion_reveal","category":"motion","role":"choreography","stems":["revealed","opened","recorded","recognize","original ticket"],"engines":{"shared":["cueReveal"],"minimalism":["cueReveal","maskedEditorialReveal"],"neubrutalism":["cueReveal","controlledStickerEntrance"]},"note":"Start the entrance on the spoken reveal cue."},
+    {"id":"motion_match","category":"motion","role":"choreography","stems":["handoff","same ticket","same record","new desk"],"engines":{"shared":["anchoredMatchCut"],"minimalism":["anchoredMatchCut","alignedEvidenceHandoff"],"neubrutalism":["anchoredMatchCut","layeredPanelHandoff"]},"note":"Carry the object through the layout change using its anchor."},
+    {
+      "id": "device_phone",
+      "category": "devices",
+      "stems": ["phone", "smartphone", "cellphone", "payphone", "handset", "dial tone", "phone receiver", "missed call"],
+      "pairs": [
+        ["blow", "receiver"],
+        ["free", "calls"],
+        ["99", "phones"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["editorialCard + phone vector / Lucide smartphone"],
+        "neubrutalism": ["phoneUnit (entity)", "brutalWindow"]
+      },
+      "note": "Reusable device graphic; pair with radarPing or frequency/route visual depending on beat."
+    },
+    {
+      "id": "device_computer",
+      "category": "devices",
+      "stems": ["laptop", "computer", "desktop", "server rack", "database", "command line", "code editor", "terminal window", "monitors"],
+      "pairs": [
+        ["broke", "system"],
+        ["phone", "system"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["editorialCard (terminal)", "pixelGridBrowser (entity)"],
+        "neubrutalism": ["brutalWindow", "microTagPill"]
+      },
+      "note": "Terminal / desktop window UI."
+    },
+    {
+      "id": "finance_money_kpi",
+      "category": "finance",
+      "stems": ["dollar", "bucks", "banknote", "tuition", "debt", "loan", "cash payout", "profit", "price", "fee", "revenue", "earnings", "salary", "refund", "prize money"],
+      "pairs": [
+        ["fast", "cash"],
+        ["walked", "dollars"]
+      ],
+      "metric_kinds": ["currency"],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["statCard", "trendPill", "grantCheck (entity)"],
+        "neubrutalism": ["statBadge", "bentoStat", "actionBannerStrip"]
+      },
+      "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip."
+    },
+    {
+      "id": "transfer_route",
+      "category": "navigation",
+      "stems": ["transfer route", "flight path", "delivery route", "detour", "travel route", "road network", "traffic jam", "traffic reroute", "border crossing", "border shift"],
+      "pairs": [
+        ["free", "calls", "worldwide"],
+        ["route", "worldwide"],
+        ["map", "route"],
+        ["fake", "traffic"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["drawIllustratedMap", "mapRouteWidget", "radarScan"],
+        "neubrutalism": ["drawIllustratedMap (cityGrid)", "radarPing"]
+      },
+      "note": "Use map/route visuals for spatial or global beats rather than radial nodeGraph."
+    },
+    {
+      "id": "audio_whistle_wave",
+      "category": "connectivity",
+      "stems": ["hertz", "hz", "dial tone", "tone frequency", "waveform", "oscilloscope", "whistle"],
+      "pairs": [
+        ["2600", "hertz"],
+        ["exact", "pitch"],
+        ["audio", "tone"],
+        ["blow", "whistle"]
+      ],
+      "metric_kinds": ["frequency_hz"],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["custom waveformScope / frequency card (Lucide audio-waveform / radio)"],
+        "neubrutalism": ["cerealWhistle (entity) + custom oscilloscope frequency scope"]
+      },
+      "note": "Audio/frequency beat — prefer animated sine wave / Hz gauge over checklistGrid!"
+    },
+    {
+      "id": "document_permit",
+      "category": "files",
+      "stems": ["permit", "document", "contract", "court order", "ordinance", "license", "certificate", "envelope", "letter", "zoning permit", "foreign aid request", "rule book", "rulebook", "instruction sheet"],
+      "pairs": [
+        ["zoning", "board"],
+        ["rejected", "permit"],
+        ["protected", "speech"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["zoningPermit (entity)", "moscowEnvelope (entity)", "editorialCard"],
+        "neubrutalism": ["ruleBook (entity)", "goldenPass (entity)", "brutalWindow"]
+      },
+      "note": "Document/legal/bureaucracy object insert."
+    },
+    {
+      "id": "ticket_pass",
+      "category": "shopping",
+      "stems": ["ticket", "boarding pass", "first class pass", "airport lounge", "flight reschedule", "lounge access", "buffet"],
+      "pairs": [
+        ["plane", "ticket"],
+        ["first-class", "pass"],
+        ["free", "meals"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["chinaEasternTicket (entity)", "vipLoungeBuffet (entity)"],
+        "neubrutalism": ["goldenPass (entity)"]
+      },
+      "note": "Physical ticket/pass/hospitality insert."
+    },
+    {
+      "id": "web_pixel_mosaic",
+      "category": "devices",
+      "stems": ["pixel", "webpage", "website", "domain", "homepage", "web banner", "pixel grid"],
+      "pairs": [
+        ["empty", "pixels"],
+        ["pixel", "grid"],
+        ["blank", "webpage"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["pixelGridBrowser (entity)"],
+        "neubrutalism": ["brutalWindow (custom browser grid)"]
+      },
+      "note": "Browser / digital canvas visual."
+    },
+    {
+      "id": "alert_rejection",
+      "category": "notifications",
+      "stems": ["alert", "warning", "denied", "rejected", "blocked", "banned", "revoked", "error message", "red flag"],
+      "pairs": [
+        ["tried", "down"],
+        ["illegal", "sign"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["notificationToast", "trendPill (roseBg)", "speechBubble"],
+        "neubrutalism": ["alertBubble", "microTagPill", "actionBannerStrip"]
+      },
+      "note": "High-contrast conflict/alert beat."
+    },
+    {
+      "id": "timeline_span",
+      "category": "time",
+      "stems": ["deadline", "timeline", "every day", "lifetime", "elapsed time", "date range", "time lapse"],
+      "pairs": [],
+      "metric_kinds": ["year", "duration"],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["swissHudHeader + activityFeedCard / timeline"],
+        "neubrutalism": ["hudHeader + stackedBannerList / progressBar"]
+      },
+      "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories."
+    },
+    {
+      "id": "comparison_split",
+      "category": "charts",
+      "stems": ["versus", "vs", "before and after", "side by side", "compared with", "compared to", "difference between"],
+      "pairs": [
+        ["network", "switch"],
+        ["exact", "pitch"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["swissSplitCompare"],
+        "neubrutalism": ["splitCompare"]
+      },
+      "note": "Before/After or A-vs-B comparison."
+    },
+    {
+      "id": "stat_growth_chart",
+      "category": "charts",
+      "stems": ["percentage", "growth rate", "trend line", "leaderboard", "rankings", "conversion rate", "decline rate", "market share"],
+      "pairs": [
+        ["rushed", "buy"],
+        ["viral", "billboard"]
+      ],
+      "metric_kinds": ["percentage"],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["lineChartCard", "hatchedBarCard", "arcGaugeCard", "barChart"],
+        "neubrutalism": ["miniTelemetry", "progressBar"]
+      },
+      "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity)."
+    },
+    {
+      "id": "activity_feed",
+      "category": "files",
+      "stems": ["activity feed", "receipt", "event log", "order history", "audit trail", "transaction log"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["activityFeedCard"],
+        "neubrutalism": ["stackedBannerList"]
+      },
+      "note": "Clean multi-row narrative summary."
+    },
+    {
+      "id": "checklist_progress",
+      "category": "time",
+      "stems": ["checklist", "check mark", "completed tasks", "consecutive attempts", "progress bar", "milestone tracker"],
+      "pairs": [
+        ["repeatedly", "rejected"],
+        ["every", "day"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["checklistGrid", "heatmapCard"],
+        "neubrutalism": ["checklistGrid", "progressBar"]
+      },
+      "note": "COOLDOWN-ELIGIBLE: Only use when beat truly describes discrete countable attempts/days/checks."
+    },
+    {
+      "id": "network_hub",
+      "category": "connectivity",
+      "stems": ["network map", "hub and spoke", "network nodes", "distributed network", "supply network"],
+      "pairs": [
+        ["companies", "rushed"],
+        ["telecom", "giants"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["nodeGraph"],
+        "neubrutalism": ["nodeGraph"]
+      },
+      "note": "COOLDOWN-ELIGIBLE: Reserve hub-and-spoke diagram strictly for literal multi-party networks."
+    },
+    {
+      "id": "system_wiring_connector",
+      "category": "charts",
+      "stems": ["system dependency", "data flow", "system integration", "approval pipeline", "wiring diagram"],
+      "pairs": [
+        ["tricked", "switches"],
+        ["relied", "secret"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["dimBackgroundLayer + bezierConnector"],
+        "neubrutalism": ["dimBackgroundLayer + bezierConnector"]
+      },
+      "note": "COOLDOWN-ELIGIBLE: Only use tilted cards + bezier noodles when state flips from chaos to resolved."
+    },
+    {
+      "id": "action_cta_band",
+      "category": "notifications",
+      "stems": ["subscribe", "call to action", "scan to order"],
+      "pairs": [
+        ["master", "key"],
+        ["became", "legendary"]
+      ],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["notificationToast", "swissTickerStrip"],
+        "neubrutalism": ["actionBannerStrip", "tickerStrip"]
+      },
+      "note": "High-impact punchline / resolution banner."
+    },
+    {
+      "id": "city_context",
+      "category": "world",
+      "stems": ["suburban street", "clock tower", "storefront", "warehouse", "road sign", "pedestrian bridge", "traffic cone"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["drawCityWorld", "drawStreetProp"],
+        "neubrutalism": ["drawCityWorld", "drawStreetProp"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "object_insert",
+      "category": "staging",
+      "stems": ["close up", "macro shot", "object insert", "control panel", "circuit board", "ink stamp", "push button"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["drawObjectInsertStage"],
+        "neubrutalism": ["drawObjectInsertStage"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "counter_and_rank",
+      "category": "charts",
+      "stems": ["scoreboard", "rank table", "prize pool", "ticket count", "order count"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["statCard", "activityFeedCard"],
+        "neubrutalism": ["bentoStat", "stackedBannerList"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "grid_state",
+      "category": "charts",
+      "stems": ["grid of lights", "seat map", "flip card", "heat map", "lottery slip matrix", "repeat pattern"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["heatmapCard", "checklistGrid"],
+        "neubrutalism": ["checklistGrid"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "signal_trace",
+      "category": "charts",
+      "stems": ["radar screen", "location ping", "gps signal", "signal coverage"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["radarScan", "mapRouteWidget"],
+        "neubrutalism": ["radarPing", "drawIllustratedMap"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "bounded_progress",
+      "category": "charts",
+      "stems": ["completion rate", "capacity limit", "used capacity", "percentage complete", "battery level"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "minimalism": ["arcGaugeCard", "progressBar"],
+        "neubrutalism": ["miniTelemetry", "progressBar"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "dashboard_surface",
+      "category": "devices",
+      "stems": ["owner dashboard", "operations dashboard", "price management", "payment flow", "customer handoff", "order routing"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["editorialCard", "activityFeedCard"],
+        "neubrutalism": ["brutalWindow", "stackedBannerList"]
+      },
+      "note": "Choose this component only when it clarifies the beat."
+    },
+    {
+      "id": "game_show_reference",
+      "category": "story_reference",
+      "stems": ["game show stage", "vcr", "videotape", "game board"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["pressYourLuckBoard", "vcrAnalyzer"],
+        "neubrutalism": ["retroBroadcastTV"]
+      },
+      "note": "Story-local examples. Adapt only the relevant visual idea."
+    },
+    {
+      "id": "physical_proof_reference",
+      "category": "story_reference",
+      "stems": ["border stone", "tractor", "crate", "red wagon", "lottery ticket", "auction gavel", "invisible sculpture"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["borderStone", "tractorSilhouette", "lotterySlipMatrix"],
+        "neubrutalism": ["redWagon", "lotteryTicket", "auctionGavel", "invisiblePedestal"]
+      },
+      "note": "Story-local examples. Adapt only the relevant visual idea."
+    },
+    {
+      "id": "audit_reference",
+      "category": "story_reference",
+      "stems": ["audit binder", "instruction sheet", "ticket printer", "refund notice"],
+      "pairs": [],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "minimalism": ["auditInspectionBinder", "zoningPermit"],
+        "neubrutalism": ["halftimeInstructionSheet", "ticketPrinter"]
+      },
+      "note": "Story-local examples. Adapt only the relevant visual idea."
+    },
+    {
+      "id": "echo_phone_evidence",
+      "category": "devices",
+      "stems": ["checked her phone", "checked his phone", "checked your phone", "text message", "message screen", "unread"],
+      "pairs": [["checked", "phone"], ["text", "reply"]],
+      "negative_phrases": ["phoned it in"],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["createPhoneProp", "fixedEvidence"]
+      },
+      "note": "Keep one evidence ID and fixed message text while interpretation changes."
+    },
+    {
+      "id": "echo_brain_replay",
+      "category": "psychology",
+      "stems": ["replaying", "brain kept", "kept replaying", "mental loop", "filtered"],
+      "pairs": [["brain", "replaying"], ["brain", "cue"]],
+      "negative_phrases": ["brainstormed"],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["createBrainProp", "recallFilter", "attentionWeighting"]
+      },
+      "note": "Label brainProp as a conceptual model when the scene could otherwise imply anatomy."
+    },
+    {
+      "id": "echo_delivered_timestamp",
+      "category": "time",
+      "stems": ["delivered at", "still no reply", "timestamp", "read receipt"],
+      "pairs": [["delivered", "reply"], ["delivered", "no"]],
+      "negative_phrases": ["delivered a speech"],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["evidenceLog", "createPhoneProp"]
+      },
+      "note": "Hold delivery timestamp fixed across elapsed-time beats."
+    },
+    {
+      "id": "echo_elapsed_wait",
+      "category": "time",
+      "stems": ["waited another", "kept waiting", "silence lasted", "minutes later"],
+      "pairs": [["waited", "minutes"], ["waiting", "reply"]],
+      "negative_phrases": [],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["elapsedTimeline", "createClockProp"]
+      },
+      "note": "Bare duration words alone do not imply a late reply; require waiting/reply context."
+    },
+    {
+      "id": "echo_sunk_cost_counter",
+      "category": "decision",
+      "stems": ["counting the months", "already spent", "sunk cost", "days waited", "net return"],
+      "pairs": [["counting", "months"], ["months", "spent"], ["already", "spent"]],
+      "negative_phrases": ["counted on each other"],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["splitFlapCounter", "fractureNumber", "auditTicket"]
+      },
+      "note": "Advance elapsed investment counter while keeping pattern-change counter fixed."
+    },
+    {
+      "id": "echo_interpretation_shift",
+      "category": "psychology",
+      "stems": ["interpretation", "assumption", "seemed distant", "seemed warm", "labeled"],
+      "pairs": [["read", "rejection"], ["brushing", "off"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["interpretationSplit", "assumptionSwap", "toneTagSwap", "impressionTiles"]
+      },
+      "note": "Swap the active read or tone tag while keeping fixed evidence intact."
+    },
+    {
+      "id": "echo_motion_route",
+      "category": "motion",
+      "role": "choreography",
+      "stems": ["influences", "shapes the read", "anchors", "leads to", "connects"],
+      "pairs": [["anchor", "read"], ["impression", "read"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["routedConnector", "drawSignalRoute"]
+      },
+      "note": "Route orthogonal signal stroke between impression source and interpretation target."
+    },
+    {
+      "id": "echo_motion_mask",
+      "category": "motion",
+      "role": "choreography",
+      "stems": ["label changes", "revealed", "it is called", "it's called", "reframed"],
+      "pairs": [["called", "bias"], ["called", "effect"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["drawMaskReveal", "phenomenonReveal", "redactionSweep", "widgetEntrance"]
+      },
+      "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters."
+    },
+    {
+      "id": "echo_motion_continuity",
+      "category": "motion",
+      "role": "choreography",
+      "stems": ["same message", "exact same text", "unchanged message", "see it differently"],
+      "engines": {"echo": ["sharedAxisShift", "shutterWipe"]},
+      "note": "Carry the same evidence ID through a hard match cut or an authored incoming shutter/push. Preserve position when comparing readings."
+    },
+    {
+      "id": "echo_motion_loop_exit",
+      "category": "motion",
+      "role": "choreography",
+      "stems": ["repetition", "another lap", "exit", "break the loop", "cycle"],
+      "pairs": [["loop", "exit"], ["cycle", "lap"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["loopExit", "mirrorStaircase"]
+      },
+      "note": "Show closed cycle repetition and an explicit signal exit vector."
+    },
+    {
+      "id": "echo_assembly_workbench",
+      "category": "physical",
+      "role": "mechanism",
+      "stems": ["built", "assemble", "flat-pack", "kit", "storage box", "shelf"],
+      "pairs": [["storage", "box"], ["flat", "pack"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["assemblyWorkbench"]
+      },
+      "note": "Optional lead: stage flat-pack pieces aligning into the finished silhouette on a workbench; do not copy another episode's widget stack."
+    },
+    {
+      "id": "echo_origami_fold",
+      "category": "physical",
+      "role": "mechanism",
+      "stems": ["fold", "folds", "crease", "origami", "crumpled paper"],
+      "pairs": [["crumpled", "paper"], ["folds", "paper"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["origamiFoldSpecimen"]
+      },
+      "note": "Optional lead: center the sheet and advance a crease mask into the folded specimen, then contrast Builder vs Outsider views on the same artifact."
+    },
+    {
+      "id": "echo_missing_join",
+      "category": "physical",
+      "role": "mechanism",
+      "stems": ["unfinished", "incomplete", "missing step", "vanishes to zero", "leave one step"],
+      "pairs": [["step", "unfinished"], ["vanishes", "zero"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["missingJointCutaway"]
+      },
+      "note": "Optional lead: compare completed vs interrupted builds in the same framing with the missing final joint legible before showing the outcome."
+    },
+    {
+      "id": "echo_paired_valuation",
+      "category": "comparison",
+      "role": "evidence",
+      "stems": ["paid more", "percent more", "five times", "valuation", "worth"],
+      "pairs": [["percent", "more"], ["five", "times"]],
+      "metric_kinds": ["percentage", "currency"],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["pairedValuationCompare"]
+      },
+      "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars."
+    },
+    {
+      "id": "echo_sheet01_flat_pack_chassis",
+      "category": "physical",
+      "role": "mechanism",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "physical-prop", "flat-pack", "hardware", "dowel"],
+      "stems": ["flat pack chassis", "cam-lock", "hex-08", "slat board", "borehole"],
+      "pairs": [["flat", "chassis"], ["exploded", "dowel"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["flatPackChassisProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Flat-pack board with boreholes, exploded dowels, cam-lock, HEX-08 socket, and span dimension."
+    },
+    {
+      "id": "echo_sheet01_storage_box_kinematics",
+      "category": "physical",
+      "role": "mechanism",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "physical-prop", "storage-box", "kinematics", "folding"],
+      "stems": ["storage box kinematics", "flat cut sheet", "wall formation"],
+      "pairs": [["storage", "kinematics"], ["box", "folding"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["storageBoxKinematicsProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Storage box folding kinematics from flat cut sheet to 45-degree walls to finished isometric unit."
+    },
+    {
+      "id": "echo_sheet01_paper_deformation",
+      "category": "physical",
+      "role": "mechanism",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "physical-prop", "paper", "deformation", "crease"],
+      "stems": ["paper deformation", "scored sheet", "crumpled facets"],
+      "pairs": [["pristine", "crumpled"], ["scored", "fold"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["paperDeformationProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): 4-stage paper deformation prop (pristine, scored, 90-degree fold, crumpled)."
+    },
+    {
+      "id": "echo_sheet01_hinge_mechanism",
+      "category": "physical",
+      "role": "mechanism",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "physical-prop", "hinge", "pivot", "rotation"],
+      "stems": ["hinge mechanism", "pivot pin", "travel arc"],
+      "pairs": [["hinge", "pivot"], ["hinge", "arc"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["hingeMechanismProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Stationary bed, brass pivot pin, and 0-to-115-degree rotation travel arc."
+    },
+    {
+      "id": "echo_sheet01_dovetail_interlock",
+      "category": "physical",
+      "role": "mechanism",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "physical-prop", "dovetail", "interlock", "joint"],
+      "stems": ["dovetail interlock", "dovetail joint", "flush seam"],
+      "pairs": [["dovetail", "seam"], ["dovetail", "stalled"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["dovetailInterlockProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Dovetail joint showing aligned gap, engaged flush seam, or stalled +4mm offset."
+    },
+    {
+      "id": "echo_sheet01_receipt_slip",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "ephemera", "receipt", "barcode"],
+      "stems": ["receipt slip", "perforated receipt", "barcode footer"],
+      "pairs": [["receipt", "barcode"], ["perforated", "slip"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["receiptSlipProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Perforated receipt slip ephemera with itemized lines and barcode footer."
+    },
+    {
+      "id": "echo_sheet01_price_tag",
+      "category": "finance",
+      "role": "evidence",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "ephemera", "price-tag", "retail"],
+      "stems": ["price tag", "stock tag", "apparel tag"],
+      "pairs": [["price", "stock"], ["item", "price"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["priceTagProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): High-contrast stock price tag with item code, bold price, and unit count."
+    },
+    {
+      "id": "echo_sheet01_document_dossier",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "ephemera", "dossier", "stamp"],
+      "stems": ["document dossier", "inspection dossier", "verified specimen"],
+      "pairs": [["dossier", "stamp"], ["inspection", "dossier"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["documentDossierProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Document inspection dossier sheet with rotated verification stamp."
+    },
+    {
+      "id": "echo_sheet01_evidence_tape",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "01",
+      "batch": 8,
+      "source": "echo-engine/core/props_sheet1.js",
+      "tags": ["sheet-01", "ephemera", "evidence-tape", "seal"],
+      "stems": ["evidence tape", "evidence seal", "hazard tape"],
+      "pairs": [["evidence", "seal"], ["hazard", "tape"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["evidenceTapeProp"]
+      },
+      "note": "Sheet 01 (echo-engine/core/props_sheet1.js): Slanted polyethylene Signal Orange evidence/hazard seal tape strip."
+    },
+    {
+      "id": "echo_sheet02_flatpack_workbench",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "workbench", "blueprint"],
+      "stems": ["flatpack workbench", "overhead workbench", "blueprint grid"],
+      "pairs": [["workbench", "dock"], ["peripheral", "panels"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["flatpackWorkbenchStage"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): Overhead 16:9 blueprint workbench staging peripheral panels closing onto BASE 00 dock."
+    },
+    {
+      "id": "echo_sheet02_crease_macro",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "crease", "macro"],
+      "stems": ["crease macro", "scoreline vector", "fold flap"],
+      "pairs": [["crease", "flap"], ["score", "substrate"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["creaseMacroStage"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): Macro crease anatomy with diagonal score-line vector and rotating 320GSM paper flap."
+    },
+    {
+      "id": "echo_sheet02_missing_step_comparative",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "comparative", "mortise", "tenon"],
+      "stems": ["missing step comparative", "mortise sleeve", "stalled tenon"],
+      "pairs": [["mortise", "tenon"], ["seated", "stalled"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["missingStepComparative"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): Side-by-side seated tenon (0.00mm) vs incomplete halted tenon (6.00mm gap)."
+    },
+    {
+      "id": "echo_sheet02_exploded_assembly",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "exploded-view", "axonometric"],
+      "stems": ["exploded assembly", "staged disassembly", "axonometric trajectory"],
+      "pairs": [["exploded", "disassembly"], ["base", "lock"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["explodedAssemblyView"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): Axonometric 45-degree dashed disassembly trajectory (BASE, PIN, LOCK)."
+    },
+    {
+      "id": "echo_sheet02_orthographic_detail_insert",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "orthographic", "macro-crop"],
+      "stems": ["orthographic detail insert", "macro 4x crop", "overview 1x"],
+      "pairs": [["orthographic", "macro"], ["overview", "crop"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["orthographicDetailInsert"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): 1X overview panel paired with 4X macro detail crop callout."
+    },
+    {
+      "id": "echo_sheet02_material_transformation_strip",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "filmstrip", "transformation"],
+      "stems": ["material transformation strip", "raw sheet", "crease created"],
+      "pairs": [["transformation", "strip"], ["flat", "scored"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["materialTransformationStrip"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): 3-step material transformation filmstrip (0° flat -> 45° scored -> 90° box)."
+    },
+    {
+      "id": "echo_sheet02_internal_cutaway_xray",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "cutaway", "xray"],
+      "stems": ["internal cutaway", "internal cavity", "x-ray cross-section"],
+      "pairs": [["cutaway", "cavity"], ["internal", "barrier"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["internalCutawayXray"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): Dark X-ray cross-section exposing internal cavity channel and stalled barrier."
+    },
+    {
+      "id": "echo_sheet02_matched_specimen_delta",
+      "category": "staging",
+      "role": "staging",
+      "sheet": "02",
+      "batch": 9,
+      "source": "echo-engine/core/staging_sheet2.js",
+      "tags": ["sheet-02", "staging", "specimen", "delta"],
+      "stems": ["matched specimen delta", "nominal vs defective", "defective delta"],
+      "pairs": [["nominal", "defective"], ["specimen", "delta"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["matchedSpecimenDelta"]
+      },
+      "note": "Sheet 02 (echo-engine/core/staging_sheet2.js): Matched before/after (State A nominal vs State B defective) specimen delta."
+    },
+    {
+      "id": "echo_sheet03_matched_specimens_card",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "specimens", "dual-origin"],
+      "stems": ["matched specimens card", "identical shell", "dual origin"],
+      "pairs": [["labored", "factory"], ["specimen", "control"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["matchedSpecimensCard"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Dual-origin comparison card (Specimen A Labored vs Specimen B Factory Control)."
+    },
+    {
+      "id": "echo_sheet03_paired_valuation_ledger",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "valuation", "ledger"],
+      "stems": ["paired valuation ledger", "commodity pricing", "perceived worth"],
+      "pairs": [["valuation", "ledger"], ["benchmark", "appraisal"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["pairedValuationLedger"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Paired baseline bar chart with diagonal delta badge and 2-column ledger cards."
+    },
+    {
+      "id": "echo_sheet03_baseline_delta_strip",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "baseline", "delta-strip"],
+      "stems": ["baseline delta strip", "labor surplus", "effort coefficient"],
+      "pairs": [["baseline", "surplus"], ["tick", "ruler"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["baselineDeltaStrip"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Proportional base + effort surplus strip with calibrated multiplier tick ruler."
+    },
+    {
+      "id": "echo_sheet03_three_condition_matrix",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "experiment-matrix", "conditions"],
+      "stems": ["three condition matrix", "experiment matrix", "observer only"],
+      "pairs": [["complete", "incomplete"], ["condition", "matrix"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["threeConditionMatrix"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): 3-column experiment matrix (Complete, Incomplete, Observer Only / Disqualified)."
+    },
+    {
+      "id": "echo_sheet03_ranked_marker_rail",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "ranking", "rail"],
+      "stems": ["ranked marker rail", "labor allocation", "cognitive elevation"],
+      "pairs": [["ranked", "rail"], ["selector", "rank"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["rankedMarkerRail"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Calibrated vertical track with sliding selector head and ranked valuation rows."
+    },
+    {
+      "id": "echo_sheet03_dual_track_chrono_ruler",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "chronological", "ruler"],
+      "stems": ["dual track chrono ruler", "chronological ruler", "raw value anchor"],
+      "pairs": [["chrono", "ruler"], ["milestone", "anchor"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["dualTrackChronoRuler"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards."
+    },
+    {
+      "id": "echo_sheet03_pure_placement_study",
+      "category": "comparison",
+      "role": "evidence",
+      "sheet": "03",
+      "batch": 10,
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "tags": ["sheet-03", "comparison", "elevation", "datum"],
+      "stems": ["pure placement study", "z-datum", "elevation differential"],
+      "pairs": [["elevation", "datum"], ["control", "labored"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["purePlacementStudy"]
+      },
+      "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Axis-free elevation/datum differential between low control and high labored artifact."
+    },
+    {
+      "id": "echo_sheet04_annotated_macro_seam",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "04",
+      "batch": 11,
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "tags": ["sheet-04", "source-evidence", "macro-seam", "reticle"],
+      "stems": ["annotated macro seam", "micro-tolerance gap", "tensile tear"],
+      "pairs": [["macro", "seam"], ["reticle", "callout"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["annotatedMacroSeam"]
+      },
+      "note": "Sheet 04 (echo-engine/core/source_evidence_sheet4.js): Macro seam plate with target reticle, horizontal leader, and tolerance callout card."
+    },
+    {
+      "id": "echo_sheet04_research_source_crop",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "04",
+      "batch": 11,
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "tags": ["sheet-04", "source-evidence", "research-crop", "ocr"],
+      "stems": ["research source crop", "certified ocr", "archival citation"],
+      "pairs": [["source", "crop"], ["ocr", "citation"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["researchSourceCrop"]
+      },
+      "note": "Sheet 04 (echo-engine/core/source_evidence_sheet4.js): Archival research/ledger source crop with delta overlay badge and OCR footer."
+    },
+    {
+      "id": "echo_sheet04_artifact_id_tag",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "04",
+      "batch": 11,
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "tags": ["sheet-04", "source-evidence", "artifact-id", "tag"],
+      "stems": ["artifact id tag", "lateral pin", "specimen tag"],
+      "pairs": [["artifact", "tag"], ["jagged", "edge"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["artifactIdTag"]
+      },
+      "note": "Sheet 04 (echo-engine/core/source_evidence_sheet4.js): Specimen ID tag with lateral pin axis and jagged raw paper edge."
+    },
+    {
+      "id": "echo_sheet04_stamped_bom_ledger",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "04",
+      "batch": 11,
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "tags": ["sheet-04", "source-evidence", "bom", "ledger", "stamp"],
+      "stems": ["stamped bom ledger", "bill of materials", "physical log"],
+      "pairs": [["bill", "materials"], ["bom", "stamp"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["stampedBomLedger"]
+      },
+      "note": "Sheet 04 (echo-engine/core/source_evidence_sheet4.js): Bill of Materials physical log with defective row highlight and rotated stamp."
+    },
+    {
+      "id": "echo_sheet04_layered_mechanism_schematic",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "04",
+      "batch": 11,
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "tags": ["sheet-04", "source-evidence", "schematic", "z-index"],
+      "stems": ["layered mechanism schematic", "layer deconstruction", "margin annotation rail"],
+      "pairs": [["layered", "schematic"], ["z-index", "rail"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["layeredMechanismSchematic"]
+      },
+      "note": "Sheet 04 (echo-engine/core/source_evidence_sheet4.js): Z-index layered mechanism stack with unboxed left margin annotation rail."
+    },
+    {
+      "id": "echo_sheet04_dual_variant_comparison",
+      "category": "evidence",
+      "role": "evidence",
+      "sheet": "04",
+      "batch": 11,
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "tags": ["sheet-04", "source-evidence", "variant-comparison", "shift"],
+      "stems": ["dual variant comparison", "eccentric bend", "registration marks"],
+      "pairs": [["sample", "modified"], ["variant", "deviation"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["dualVariantComparison"]
+      },
+      "note": "Sheet 04 (echo-engine/core/source_evidence_sheet4.js): Sample A original vs Sample B modified comparison with L-registration marks."
+    },
+    {
+      "id": "echo_sheet05_slide_registration",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "slide", "registration"],
+      "stems": ["slide registration study", "flush lock", "slide registration"],
+      "pairs": [["slide", "registration"], ["flush", "tolerance"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["slideRegistrationStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame horizontal travel study into flush lock (0.00 TOL)."
+    },
+    {
+      "id": "echo_sheet05_cam_lock_dowel_snap",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "cam-lock", "dowel", "latch"],
+      "stems": ["cam lock dowel snap", "dowel snap", "latch detent"],
+      "pairs": [["dowel", "latch"], ["cam-lock", "snap"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["camLockDowelSnapStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame vertical dowel insertion and latch detent study."
+    },
+    {
+      "id": "echo_sheet05_hinge_displacement",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "hinge", "displacement"],
+      "stems": ["hinge displacement study", "flap rotation", "z-normal"],
+      "pairs": [["hinge", "displacement"], ["pivot", "90°"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["hingeDisplacementStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame 0->45->90 degree flap rotation study around pivot pin."
+    },
+    {
+      "id": "echo_sheet05_score_crease_fold",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "score", "crease", "fold"],
+      "stems": ["score crease fold", "score trace", "split 180"],
+      "pairs": [["score", "crease"], ["cut", "split"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["scoreCreaseFoldStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame flat sheet -> score cut trace -> 180-degree split fold study."
+    },
+    {
+      "id": "echo_sheet05_staggered_parsing",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "staggered", "reading-order"],
+      "stems": ["staggered parsing study", "staggered parsing", "reading-order sequence"],
+      "pairs": [["staggered", "parsing"], ["cadence", "artifact"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["staggeredParsingStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame 1 -> 2 -> 3 staggered reading-order sequence study."
+    },
+    {
+      "id": "echo_sheet05_physical_step_counter",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "step-counter", "discrete-ticks"],
+      "stems": ["physical step counter", "discrete ticks", "optical gate"],
+      "pairs": [["step", "counter"], ["discrete", "batch"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["physicalStepCounterStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame discrete batch unit tick counter study (1/3 -> 2/3 -> 3/3)."
+    },
+    {
+      "id": "echo_sheet05_incomplete_stop_gap",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "stop-gap", "brake"],
+      "stems": ["incomplete stop gap", "brake engaged", "reject unseated"],
+      "pairs": [["stop", "gap"], ["brake", "unseated"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["incompleteStopGapStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame approach -> brake engaged -> 4.0mm unseated halt gap study."
+    },
+    {
+      "id": "echo_sheet05_silhouette_surplus",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "silhouette", "surplus"],
+      "stems": ["silhouette surplus study", "silhouette surplus", "delta shelf"],
+      "pairs": [["silhouette", "surplus"], ["overlay", "volume"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["silhouetteSurplusStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame base form -> overlay -> exposed volume surplus shelf study."
+    },
+    {
+      "id": "echo_sheet05_hold_detail_isolation",
+      "category": "motion",
+      "role": "study",
+      "sheet": "05",
+      "batch": 12,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-05", "motion-study", "detail-isolation", "reticle-lock"],
+      "stems": ["hold detail isolation", "reticle lock", "stress lock"],
+      "pairs": [["detail", "isolation"], ["reticle", "zoom"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["holdDetailIsolationStudy"]
+      },
+      "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame active quad -> focus reticle zoom -> stress lock node study."
+    },
+    {
+      "id": "echo_sheet06_orthogonal_clearance_bypass",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "connector", "orthogonal", "bypass"],
+      "stems": ["orthogonal clearance bypass", "clearance bypass", "obstacle card"],
+      "pairs": [["orthogonal", "bypass"], ["clearance", "obstacle"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["orthogonalClearanceBypass"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): 90-degree orthogonal connector routing around an obstacle card."
+    },
+    {
+      "id": "echo_sheet06_branch_merge_bifurcation",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "connector", "bifurcation", "branch-merge"],
+      "stems": ["branch merge bifurcation", "dual stream", "latent branch"],
+      "pairs": [["branch", "merge"], ["bifurcation", "stream"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["branchMergeBifurcation"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Dual-stream split/merge bezier connector (active Signal route vs latent dashed route)."
+    },
+    {
+      "id": "echo_sheet06_parallel_alignment_rails",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "connector", "parallel-rails", "alignment"],
+      "stems": ["parallel alignment rails", "mating deck", "chuck axis"],
+      "pairs": [["parallel", "rails"], ["alignment", "dock"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["parallelAlignmentRails"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Parallel guided tracks advancing widgets synchronously into a mating deck."
+    },
+    {
+      "id": "echo_sheet06_persistent_silhouette_transfer",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "handoff", "silhouette-transfer", "invariant-geometry"],
+      "stems": ["persistent silhouette transfer", "invariant geometry", "kinetic anchor"],
+      "pairs": [["silhouette", "transfer"], ["idle", "arrived"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["persistentSilhouetteTransfer"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): 3-state invariant-geometry artifact handoff (Idle -> Transit -> Arrived)."
+    },
+    {
+      "id": "echo_sheet06_endpoint_contact_acknowledge",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "handoff", "latch", "verification-seal"],
+      "stems": ["endpoint contact acknowledge", "latch verified", "indelible seal"],
+      "pairs": [["endpoint", "latch"], ["padlock", "seal"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["endpointContactAcknowledge"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Feeder stem contact into padlock latch with SHA-256 verification seal."
+    },
+    {
+      "id": "echo_sheet06_minimal_direct_hairline_link",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "connector", "hairline-link", "calibration"],
+      "stems": ["minimal direct hairline link", "hairline link", "low visual tier"],
+      "pairs": [["hairline", "link"], ["calibrated", "connection"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["minimalDirectHairlineLink"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Low-visual-tier 1px calibrated hairline link between two timed endpoints."
+    },
+    {
+      "id": "echo_sheet06_cross_domain_handoff",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "06",
+      "batch": 13,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-06", "handoff", "cross-domain", "waybill"],
+      "stems": ["cross domain handoff", "migrating waybill", "canvas migration"],
+      "pairs": [["cross-domain", "handoff"], ["waybill", "ledger"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["crossDomainHandoff"]
+      },
+      "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Logistics crate -> migrating tilted waybill -> ledger audit cross-domain handoff."
+    },
+    {
+      "id": "echo_sheet07_cognitive_hard_cut",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "hard-cut", "inversion"],
+      "stems": ["cognitive hard cut", "instant seam", "forensic macro inversion"],
+      "pairs": [["cognitive", "cut"], ["question", "inversion"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["cognitiveHardCut"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Instant 0ms outgoing prompt question to dark forensic macro inversion."
+    },
+    {
+      "id": "echo_sheet07_shape_match_cut",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "match-cut", "isomorphic"],
+      "stems": ["shape match cut", "isomorphic match", "contour resonance"],
+      "pairs": [["shape", "match"], ["isomorphic", "axis"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["shapeMatchCut"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Isomorphic 1:1 central-axis geometric match cut from solid enclosure to internals."
+    },
+    {
+      "id": "echo_sheet07_cut_on_action",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "cut-on-action", "momentum"],
+      "stems": ["cut on action", "vector persistence", "lever drop"],
+      "pairs": [["lever", "detent"], ["actuation", "impact"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["cutOnAction"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Continuous momentum cut across wide lever actuation to close detent lock."
+    },
+    {
+      "id": "echo_sheet07_macro_insert_cut",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "macro-insert", "fracture"],
+      "stems": ["macro insert cut", "resolution jump", "40x fracture"],
+      "pairs": [["macro", "insert"], ["shear", "fracture"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["macroInsertCut"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): 1.0X nominal assembly view cutting to 40X shear fracture macro inspection."
+    },
+    {
+      "id": "echo_sheet07_direction_carry_cut",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "direction-carry", "x-axis"],
+      "stems": ["direction carry cut", "momentum carry", "seam exit"],
+      "pairs": [["direction", "carry"], ["exit", "entered"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["directionCarryCut"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Continuous X-axis velocity exit/entry carry cut across shot boundary."
+    },
+    {
+      "id": "echo_sheet07_mechanical_evidence_shutter",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "shutter-wipe", "planar-slice"],
+      "stems": ["mechanical evidence shutter", "planar slice", "truth layer"],
+      "pairs": [["shutter", "blade"], ["obscured", "truth"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["mechanicalEvidenceShutter"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Rectilinear mechanical shutter blade wipe exposing truth layer beneath."
+    },
+    {
+      "id": "echo_sheet07_planar_coaxial_push",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "coaxial-push", "horizon"],
+      "stems": ["planar coaxial push", "shared horizon", "orthogonal shift"],
+      "pairs": [["coaxial", "push"], ["shared", "horizon"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["planarCoaxialPush"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Horizontal shared-horizon coaxial slide between outgoing and incoming decks."
+    },
+    {
+      "id": "echo_sheet07_short_masked_overlap",
+      "category": "motion",
+      "role": "choreography",
+      "sheet": "07",
+      "batch": 14,
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "tags": ["sheet-07", "cut-archetype", "masked-overlap", "reticle-anchor"],
+      "stems": ["short masked overlap", "reticle anchor", "target retention"],
+      "pairs": [["masked", "overlap"], ["persistent", "reticle"]],
+      "metric_kinds": [],
+      "cooldown_eligible": false,
+      "engines": {
+        "echo": ["shortMaskedOverlap"]
+      },
+      "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Background environment cut bridged by persistent central focus reticle."
+    },
+    {
+      "id": "echo_sheet08_asymmetric_two_line_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "asymmetric", "two-line"],
+      "stems": ["asymmetric two line caption", "monolithic root word", "staggered mono subline"],
+      "pairs": [["asymmetric", "caption"], ["headline", "subline"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["asymmetricTwoLineCaptionBeat"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Monolithic uppercase headline + staggered mono subline caption beat."
+    },
+    {
+      "id": "echo_sheet08_micro_spacing_hero_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "tracking", "letter-spacing"],
+      "stems": ["micro spacing hero caption", "letter-spacing expansion", "spacing lock"],
+      "pairs": [["micro-spacing", "caption"], ["spacing", "lock"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["microSpacingHeroCaption"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Single hero line with letter-spacing contraction lock (0.34em -> 0.06em)."
+    },
+    {
+      "id": "echo_sheet08_cut_vs_baseline_mask_compare",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "hard-cut", "baseline-mask"],
+      "stems": ["cut vs baseline mask compare", "0-frame hard cut", "baseline mask slide"],
+      "pairs": [["hard-cut", "mask"], ["baseline", "mask"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["cutVsBaselineMaskCompare"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Side-by-side 0-frame hard cut vs baseline mask slide caption timing comparison."
+    },
+    {
+      "id": "echo_sheet08_scale_snap_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "scale-snap", "phonetic"],
+      "stems": ["scale snap caption", "restrained scale snap", "phonetic accent"],
+      "pairs": [["scale", "snap"], ["scale-snap", "caption"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["scaleSnapCaptionBeat"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Inline 3-segment phrase with phonetic 1.0 -> 1.14 -> 1.0 target scale snap."
+    },
+    {
+      "id": "echo_sheet08_signal_marker_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "signal-marker", "wipe"],
+      "stems": ["signal marker caption", "signal rectangle", "calibration tape wipe"],
+      "pairs": [["signal", "marker"], ["tape", "wipe"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["signalMarkerCaptionBeat"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Inline 3-segment phrase with Signal Orange calibration tape wipe."
+    },
+    {
+      "id": "echo_sheet08_paper_inversion_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "paper-inversion", "snap-pop"],
+      "stems": ["paper inversion caption", "paper-field inversion", "negative snap-pop"],
+      "pairs": [["paper", "inversion"], ["negative", "snap-pop"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["paperInversionCaptionBeat"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Inline 3-segment phrase with brutalist negative inversion snap-pop box."
+    },
+    {
+      "id": "echo_sheet08_two_thought_reveal_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "two-thought", "reveal"],
+      "stems": ["two thought reveal caption", "two-thought reveal", "resolution line"],
+      "pairs": [["two-thought", "reveal"], ["anchor", "reply"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["twoThoughtRevealCaption"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Static anchor lead line paired with clipped rising resolution line."
+    },
+    {
+      "id": "echo_sheet08_baseline_nudge_rule_caption",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "baseline-nudge", "underline"],
+      "stems": ["baseline nudge rule caption", "baseline nudge", "underline rule"],
+      "pairs": [["baseline", "nudge"], ["underline", "rule"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["baselineNudgeRuleCaption"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Mono caption line with subtle upward baseline nudge and underline rule wipe."
+    },
+    {
+      "id": "echo_sheet08_type_to_object_match_cut",
+      "category": "typography",
+      "role": "caption",
+      "sheet": "08",
+      "batch": 15,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-08", "caption", "match-cut", "schematic"],
+      "stems": ["type to object match cut", "typographic envelope", "schematic cross-section"],
+      "pairs": [["type", "object"], ["typography", "schematic"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["typeToObjectMatchCut"]
+      },
+      "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Typographic envelope cutting hard into aligned schematic cross-section."
+    },
+    {
+      "id": "echo_sheet09_box_study_proof",
+      "category": "proofs",
+      "role": "proof",
+      "sheet": "09",
+      "batch": 16,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-09", "video-proof", "ikea-effect", "crate-study"],
+      "stems": ["box study video proof", "ikea effect ledger", "crate slats"],
+      "pairs": [["box", "proof"], ["target", "envelope"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["boxStudyVideoProof"]
+      },
+      "note": "Sheet 09 (echo-engine/core/captions_proofs_sheet8_9.js): Assembled IKEA-effect crate assembly chamber and paired valuation ledger stage."
+    },
+    {
+      "id": "echo_sheet09_origami_fold_proof",
+      "category": "proofs",
+      "role": "proof",
+      "sheet": "09",
+      "batch": 16,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-09", "video-proof", "origami", "flap-translation"],
+      "stems": ["origami fold video proof", "flap translation", "silhouette identity"],
+      "pairs": [["origami", "proof"], ["135°", "flap"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["origamiFoldVideoProof"]
+      },
+      "note": "Sheet 09 (echo-engine/core/captions_proofs_sheet8_9.js): Assembled 135-degree origami crease flap chamber and silhouette identity ledger."
+    },
+    {
+      "id": "echo_sheet09_unfinished_joint_proof",
+      "category": "proofs",
+      "role": "proof",
+      "sheet": "09",
+      "batch": 16,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-09", "video-proof", "unfinished-build", "joint-obstruction"],
+      "stems": ["unfinished joint video proof", "joint obstruction", "abort gap"],
+      "pairs": [["unfinished", "proof"], ["value", "collapse"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["unfinishedJointVideoProof"]
+      },
+      "note": "Sheet 09 (echo-engine/core/captions_proofs_sheet8_9.js): Assembled mortise/tenon 4.00mm abort-gap chamber and value-collapse ledger."
+    },
+    {
+      "id": "echo_sheet09_heidelberg_press_proof",
+      "category": "proofs",
+      "role": "proof",
+      "sheet": "09",
+      "batch": 16,
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "tags": ["sheet-09", "video-proof", "heidelberg-press", "tensile-break"],
+      "stems": ["heidelberg press video proof", "heidelberg press", "rotary cylinder"],
+      "pairs": [["heidelberg", "press"], ["tensile", "break"]],
+      "metric_kinds": [],
+      "cooldown_eligible": true,
+      "engines": {
+        "echo": ["heidelbergPressVideoProof"]
+      },
+      "note": "Sheet 09 (echo-engine/core/captions_proofs_sheet8_9.js): Assembled rotary press impact chamber with hard-cut flash and tensile break ledger."
+    }
+  ]
+}

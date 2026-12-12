@@ -1,0 +1,35 @@
+{
+  "title": "The ,000 Junk Mail Check",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "This guy cashed a ninety five thousand dollar junk mail check for fun.",
+      "caps": "This guy cashed | a *ninety five thousand dollar | *junk mail check for fun."
+    },
+    {
+      "text": "In 1995, Patrick Combs got a fake promotional check stamped NOT NEGOTIABLE in his junk mail.",
+      "caps": "In *1995, Patrick Combs got | a *fake promotional check | stamped *NOT *NEGOTIABLE in his junk mail."
+    },
+    {
+      "text": "As a joke, he signed the back and fed it straight into his bank ATM.",
+      "caps": "As a joke, | he *signed the back | and fed it straight into his *bank *ATM."
+    },
+    {
+      "text": "Days later, the bank cleared the full ninety five thousand dollars, and Patrick locked it inside a safe deposit box.",
+      "caps": "Days later, the bank cleared | the full *ninety five thousand dollars, | and Patrick locked it inside a *safe deposit box."
+    },
+    {
+      "text": "When the bank panicked a month later, he returned the cash only after getting a written promise they would never sue.",
+      "caps": "When the bank *panicked a month later, | he returned the cash only after getting | a *written promise they would never sue."
+    },
+    {
+      "text": "And that is the wild true story of how",
+      "caps": "And that is | the *wild true story | of how"
+    }
+  ]
+}

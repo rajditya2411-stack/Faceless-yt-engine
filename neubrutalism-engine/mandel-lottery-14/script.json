@@ -1,0 +1,35 @@
+{
+  "title": "The Man Who Won the Lottery 14 Times",
+  "voice": "am_puck",
+  "speed": 1.13,
+  "lead": 0.18,
+  "outro": 0.28,
+  "gap": 0.15,
+  "music": "groove",
+  "lines": [
+    {
+      "text": "This math nerd won the lottery fourteen times legally.",
+      "caps": "This math *nerd | won the *lottery | *fourteen times *legally."
+    },
+    {
+      "text": "Economist Stefan Mandel noticed that when a jackpot explodes, buying every single combination guarantees a profit.",
+      "caps": "Economist Stefan *Mandel | noticed that when | a *jackpot explodes, | buying every *single | *combination | guarantees a *profit."
+    },
+    {
+      "text": "So he recruited investors, wrote printer code, and targeted a twenty-seven million dollar Virginia jackpot.",
+      "caps": "So he recruited *investors, | wrote *printer code, | and targeted a | *twenty-seven million | dollar Virginia *jackpot."
+    },
+    {
+      "text": "His crew printed five million tickets before stores literally ran out of paper.",
+      "caps": "His crew *printed | *five million tickets | before stores *literally | ran out of *paper."
+    },
+    {
+      "text": "Even after the CIA and FBI investigated him, they found zero crimes.",
+      "caps": "Even after the | *CIA and *FBI | *investigated him, | they found *zero crimes."
+    },
+    {
+      "text": "No wonder lotteries had to rewrite the rules after",
+      "caps": "No wonder *lotteries | had to *rewrite | the *rules after"
+    }
+  ]
+}

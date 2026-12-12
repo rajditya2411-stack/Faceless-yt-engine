@@ -1,0 +1,39 @@
+{
+  "title": "The Town That Asked the USSR for Aid",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lead": 0.18,
+  "outro": 0.28,
+  "gap": 0.16,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "This American town asked the Soviet Union to fix their bridge.",
+      "caps": "This American *town | asked the *Soviet Union | to fix their *bridge."
+    },
+    {
+      "text": "In 1975, the only bridge into Vulcan, West Virginia collapsed into the river.",
+      "caps": "In *1975, | the only *bridge | into *Vulcan, | West Virginia *collapsed | into the *river."
+    },
+    {
+      "text": "For two years, state officials ignored every single plea for help.",
+      "caps": "For two *years, | state officials *ignored | every single *plea | for *help."
+    },
+    {
+      "text": "So the mayor mailed a formal letter requesting foreign aid straight from Moscow.",
+      "caps": "So the *mayor | mailed a formal *letter | requesting foreign *aid | straight from *Moscow."
+    },
+    {
+      "text": "When a Soviet journalist actually showed up, Washington panicked over the Cold War embarrassment.",
+      "caps": "When a *Soviet journalist | actually *showed up, | Washington *panicked | over the *Cold War | *embarrassment."
+    },
+    {
+      "text": "Within hours, lawmakers magically found one point three million dollars for a brand-new bridge.",
+      "caps": "Within *hours, | lawmakers magically *found | one point three *million | dollars for a *brand-new bridge."
+    },
+    {
+      "text": "When your own government won't listen, just remember how",
+      "caps": "When your own *government | won't *listen, | just *remember how"
+    }
+  ]
+}

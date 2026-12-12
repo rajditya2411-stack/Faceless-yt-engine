@@ -1,0 +1,14 @@
+{
+  "method": "whisper_excerpt",
+  "source_project": "echo-engine/confirmation-loop",
+  "estimated_word_indices": [
+    0,
+    4
+  ],
+  "voice_sha256": "dba74f5a864b203530d21e2e9bb6418262bc751cb621681558be5745be8082f9",
+  "files": {
+    "narration.wav": "6b2bb5114caed31cba472300948bd8d2427676b970f25f71b594dac9ea6bfc2b",
+    "lines.json": "aec7e9937f52bb16b50eb25d8cc196d87dc9e388d5c7ee28ed7f4595c3d2f976",
+    "words.json": "3fd5422356182f0adf941fb868e3c7132f3696335cf0841559e318e60f5d117d"
+  }
+}

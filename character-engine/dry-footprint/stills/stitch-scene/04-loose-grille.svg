@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 270 480"><defs><filter id="matte-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="11" result="noise" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.07 0" in="noise" result="grain" />
+        <feComposite in="grain" in2="SourceGraphic" operator="atop" />
+      </filter></defs><rect width="270" height="480" fill="#181e27"/><g transform="translate(-55 92) scale(1.35)">
+            <defs>
+              <linearGradient id="c3-graze" x1="0" y1="1" x2="0.8" y2="0.2">
+                <stop offset="0%" stop-color="#DCE8F5" stop-opacity="0.52" />
+                <stop offset="100%" stop-color="#DCE8F5" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <rect width="280" height="200" fill="#353E4B" filter="url(#matte-grain)" />
+            <rect x="34" y="28" width="212" height="144" fill="#050709" />
+            <polygon points="40,34 240,34 240,166 32,162" fill="#2A3340" stroke="#0B0E13" stroke-width="3" />
+            <polygon points="32,162 110,166 40,172" fill="#030406" />
+            <line x1="32" y1="162" x2="112" y2="166" stroke="#DCE8F5" stroke-width="2.5" />
+            <g stroke="#06080B" stroke-width="8">
+              <line x1="46" y1="54" x2="232" y2="54" />
+              <line x1="46" y1="76" x2="232" y2="76" />
+              <line x1="44" y1="98" x2="232" y2="98" />
+              <line x1="42" y1="120" x2="232" y2="120" />
+              <line x1="40" y1="142" x2="232" y2="142" />
+            </g>
+            <polygon points="0,200 135,95 160,175 0,200" fill="url(#c3-graze)" />
+            <circle cx="34" cy="158" r="5" fill="#DCE8F5" stroke="#0B0E13" stroke-width="1.5" />
+          </g></svg>

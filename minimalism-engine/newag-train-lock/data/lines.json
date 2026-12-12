@@ -1,0 +1,43 @@
+{
+ "duration": 39.757,
+ "voice": "am_michael",
+ "speed": 1.13,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This train maker secretly coded its trains to brick themselves.",
+   "start": 0.12,
+   "end": 3.851
+  },
+  {
+   "i": 1,
+   "text": "In 2022, Polish regional trains built by Newag mysteriously refused to restart after visiting independent repair shops.",
+   "start": 3.971,
+   "end": 13.268
+  },
+  {
+   "i": 2,
+   "text": "Stumped mechanics hired hacker group Dragon Sector to reverse-engineer the onboard computer code.",
+   "start": 13.388,
+   "end": 19.037
+  },
+  {
+   "i": 3,
+   "text": "They discovered hidden GPS locks that deliberately disabled trains parked at rival workshops or stopped over ten days.",
+   "start": 19.157,
+   "end": 26.838
+  },
+  {
+   "i": 4,
+   "text": "Newag had charged roughly 25,000 euros per unlock before the December 2023 expos\u00e9 sparked a massive lawsuit.",
+   "start": 26.958,
+   "end": 35.991
+  },
+  {
+   "i": 5,
+   "text": "Poland's entire rail industry erupted in scandal when",
+   "start": 36.111,
+   "end": 39.457
+  }
+ ]
+}

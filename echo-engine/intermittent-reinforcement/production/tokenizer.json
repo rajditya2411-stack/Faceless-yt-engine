@@ -1,0 +1,519 @@
+{
+  "title": "Intermittent Reinforcement",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {},
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "ignored",
+      "warm",
+      "text",
+      "whole",
+      "mood",
+      "Steady",
+      "affection",
+      "hard",
+      "Intermittent",
+      "Reinforcement",
+      "rewards",
+      "arrive",
+      "unpredictably",
+      "brain",
+      "treats",
+      "uncertainty",
+      "slot",
+      "machine",
+      "mirror",
+      "You're",
+      "hooked",
+      "good",
+      "feel",
+      "knowing",
+      "they'll",
+      "reply"
+    ]
+  },
+  "beats": [
+    {
+      "text": "They ignored you for three days—then sent one warm text, and your whole mood flipped.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "three days",
+          "span": [
+            21,
+            31
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "ignored",
+          "stem": "ignor",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "warm",
+          "stem": "warm",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            50
+          ]
+        },
+        {
+          "token": "text",
+          "stem": "text",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            55
+          ]
+        },
+        {
+          "token": "whole",
+          "stem": "whole",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            71
+          ]
+        },
+        {
+          "token": "mood",
+          "stem": "mood",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            76
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "sent",
+          "action": "show a handoff",
+          "span": [
+            37,
+            41
+          ]
+        },
+        {
+          "token": "flipped",
+          "action": "show the physical action",
+          "span": [
+            77,
+            84
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 5.975,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Steady affection never hits that hard.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Steady",
+          "stem": "steady",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "affection",
+          "stem": "affection",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            16
+          ]
+        },
+        {
+          "token": "hard",
+          "stem": "hard",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "hits",
+          "action": "show the physical action",
+          "span": [
+            23,
+            27
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 6.115,
+        "end": 8.628,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called Intermittent Reinforcement.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Intermittent",
+          "stem": "intermittent",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            24
+          ]
+        },
+        {
+          "token": "Reinforcement",
+          "stem": "reinforcement",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            38
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:it's called",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            0,
+            11
+          ],
+          "score": 30,
+          "role": "choreography",
+          "timing": {
+            "start": 8.94,
+            "end": 9.5,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 8.768,
+        "end": 11.621,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "When rewards arrive unpredictably—four minutes, then nineteen hours, then two minutes—your brain treats uncertainty like a slot machine.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "four minutes",
+          "span": [
+            34,
+            46
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "nineteen hours",
+          "span": [
+            53,
+            67
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "two minutes",
+          "span": [
+            74,
+            85
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "rewards",
+          "stem": "reward",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "arrive",
+          "stem": "arrive",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "unpredictably",
+          "stem": "unpredictably",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            33
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            96
+          ]
+        },
+        {
+          "token": "treats",
+          "stem": "treat",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            103
+          ]
+        },
+        {
+          "token": "uncertainty",
+          "stem": "uncertainty",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            115
+          ]
+        },
+        {
+          "token": "slot",
+          "stem": "slot",
+          "status": "ONLINE / NEW",
+          "span": [
+            123,
+            127
+          ]
+        },
+        {
+          "token": "machine",
+          "stem": "machine",
+          "status": "ONLINE / NEW",
+          "span": [
+            128,
+            135
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 11.761,
+        "end": 21.555,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.695,
+        "end": 23.261,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "You're not hooked on how good they make you feel. You're hooked on not knowing when they'll reply next.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "You're",
+          "stem": "youre",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "hooked",
+          "stem": "hook",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            17
+          ]
+        },
+        {
+          "token": "good",
+          "stem": "good",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            29
+          ]
+        },
+        {
+          "token": "feel",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            48
+          ]
+        },
+        {
+          "token": "knowing",
+          "stem": "know",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            78
+          ]
+        },
+        {
+          "token": "they'll",
+          "stem": "theyll",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            91
+          ]
+        },
+        {
+          "token": "reply",
+          "stem": "reply",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            97
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 23.401,
+        "end": 30.332,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 8,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 5,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 5,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

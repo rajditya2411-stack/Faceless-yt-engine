@@ -1,0 +1,905 @@
+{
+  "title": "The Man Who Built His Own Private Toll Road",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15",
+      "video-31"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15",
+      "video-31"
+    ],
+    "tickerstrip": [
+      "video-15",
+      "video-31"
+    ],
+    "statbadge": [
+      "video-31"
+    ],
+    "grid": [
+      "video-31"
+    ],
+    "alertbubble": [
+      "video-31"
+    ],
+    "hudheader": [
+      "video-31"
+    ],
+    "timeline_span": [
+      "video-31"
+    ],
+    "progressbar": [
+      "video-31"
+    ],
+    "splitcompare": [
+      "video-31"
+    ],
+    "comparison_split": [
+      "video-31"
+    ],
+    "checklistgrid": [
+      "video-31"
+    ],
+    "checklist_progress": [
+      "video-31"
+    ],
+    "bezierconnector": [
+      "video-31"
+    ],
+    "system_wiring_connector": [
+      "video-31"
+    ],
+    "action_cta_band": [
+      "video-31"
+    ],
+    "drawcityworld": [
+      "video-31"
+    ],
+    "grid_state": [
+      "video-31"
+    ],
+    "bounded_progress": [
+      "video-31"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "evidence_route",
+      "transfer_route"
+    ],
+    "cooldown_warnings": [
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "businessman",
+      "built",
+      "private",
+      "toll",
+      "road",
+      "farmland",
+      "February",
+      "landslide",
+      "shut",
+      "England's",
+      "A431",
+      "Bath",
+      "forcing",
+      "drivers",
+      "onto",
+      "detour",
+      "Local",
+      "businessman",
+      "Mike",
+      "Watts",
+      "spent",
+      "building",
+      "bypass",
+      "neighboring",
+      "farmer's",
+      "field",
+      "council",
+      "permission",
+      "August",
+      "charged",
+      "car",
+      "clock",
+      "grateful",
+      "drivers",
+      "shortcut",
+      "main",
+      "highway",
+      "tore",
+      "British",
+      "commuters",
+      "happily",
+      "trip"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This businessman built his own private toll road across farmland.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "businessman",
+          "stem": "businessman",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            16
+          ]
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            22
+          ]
+        },
+        {
+          "token": "private",
+          "stem": "private",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            38
+          ]
+        },
+        {
+          "token": "toll",
+          "stem": "toll",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            43
+          ]
+        },
+        {
+          "token": "road",
+          "stem": "road",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            48
+          ]
+        },
+        {
+          "token": "farmland",
+          "stem": "farmland",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            64
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.409,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In February 2014, a landslide shut down England's A431 near Bath, forcing drivers onto a 14-mile detour.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2014",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "kind": "dimensions",
+          "value": "14-mile",
+          "span": [
+            89,
+            96
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-31",
+            "video-15"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "hudHeader": [
+              "video-31"
+            ],
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-31"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "evidence_route",
+          "category": "evidence",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:detour",
+          "recommended_widgets": [
+            "dispatchRouteConsole"
+          ],
+          "widget_cooldowns": {},
+          "note": "",
+          "span": [
+            97,
+            103
+          ],
+          "score": 10,
+          "role": "support"
+        },
+        {
+          "id": "transfer_route",
+          "category": "navigation",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:detour",
+          "recommended_widgets": [
+            "drawIllustratedMap",
+            "radarPing"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use map/route visuals for spatial or global beats rather than radial nodeGraph.",
+          "span": [
+            97,
+            103
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "February",
+          "stem": "february",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "landslide",
+          "stem": "landslide",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            29
+          ]
+        },
+        {
+          "token": "shut",
+          "stem": "shut",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        },
+        {
+          "token": "England's",
+          "stem": "england",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            49
+          ]
+        },
+        {
+          "token": "A431",
+          "stem": "a431",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        },
+        {
+          "token": "Bath",
+          "stem": "bath",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            64
+          ]
+        },
+        {
+          "token": "forcing",
+          "stem": "forc",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            73
+          ]
+        },
+        {
+          "token": "drivers",
+          "stem": "driver",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            81
+          ]
+        },
+        {
+          "token": "onto",
+          "stem": "onto",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            86
+          ]
+        },
+        {
+          "token": "detour",
+          "stem": "detour",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            103
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "detour",
+          "concept": "detour",
+          "category": "process",
+          "span": [
+            97,
+            103
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.529,
+        "end": 11.987,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Local businessman Mike Watts spent 150,000 pounds building a 365-meter bypass across a neighboring farmer's field.",
+      "metrics": [
+        {
+          "kind": "dimensions",
+          "value": "150,000 pounds",
+          "span": [
+            35,
+            49
+          ]
+        },
+        {
+          "kind": "dimensions",
+          "value": "365-meter",
+          "span": [
+            61,
+            70
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Local",
+          "stem": "local",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "businessman",
+          "stem": "businessman",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            17
+          ]
+        },
+        {
+          "token": "Mike",
+          "stem": "mike",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ]
+        },
+        {
+          "token": "Watts",
+          "stem": "watt",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            28
+          ]
+        },
+        {
+          "token": "spent",
+          "stem": "spent",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            34
+          ]
+        },
+        {
+          "token": "building",
+          "stem": "build",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            58
+          ]
+        },
+        {
+          "token": "bypass",
+          "stem": "bypass",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            77
+          ]
+        },
+        {
+          "token": "neighboring",
+          "stem": "neighbor",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            98
+          ]
+        },
+        {
+          "token": "farmer's",
+          "stem": "farmer",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            107
+          ]
+        },
+        {
+          "token": "field",
+          "stem": "field",
+          "status": "ONLINE / NEW",
+          "span": [
+            108,
+            113
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.107,
+        "end": 20.373,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Opening without council permission in August 2014, he charged two pounds per car around the clock.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2014",
+          "span": [
+            45,
+            49
+          ]
+        },
+        {
+          "kind": "dimensions",
+          "value": "two pounds",
+          "span": [
+            62,
+            72
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-31",
+            "video-15"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "hudHeader": [
+              "video-31"
+            ],
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-31"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "council",
+          "stem": "council",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            23
+          ]
+        },
+        {
+          "token": "permission",
+          "stem": "permission",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            34
+          ]
+        },
+        {
+          "token": "August",
+          "stem": "august",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            44
+          ]
+        },
+        {
+          "token": "charged",
+          "stem": "charg",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            61
+          ]
+        },
+        {
+          "token": "car",
+          "stem": "car",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            80
+          ]
+        },
+        {
+          "token": "clock",
+          "stem": "clock",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            97
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "Opening",
+          "action": "show the physical action",
+          "span": [
+            0,
+            7
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_reveal",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:opened",
+          "recommended_widgets": [
+            "cueReveal",
+            "controlledStickerEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Start the entrance on the spoken reveal cue.",
+          "span": [
+            0,
+            7
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 20.54,
+            "end": 20.76,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.493,
+        "end": 26.559,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Over 100,000 grateful drivers used his shortcut before the main highway reopened and he tore it down.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "grateful",
+          "stem": "grateful",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            21
+          ]
+        },
+        {
+          "token": "drivers",
+          "stem": "driver",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            29
+          ]
+        },
+        {
+          "token": "shortcut",
+          "stem": "shortcut",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            47
+          ]
+        },
+        {
+          "token": "main",
+          "stem": "main",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            63
+          ]
+        },
+        {
+          "token": "highway",
+          "stem": "highway",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            71
+          ]
+        },
+        {
+          "token": "tore",
+          "stem": "tore",
+          "status": "ONLINE / NEW",
+          "span": [
+            88,
+            92
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "reopened",
+          "action": "show state changing",
+          "span": [
+            72,
+            80
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.679,
+        "end": 32.608,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "British commuters happily paid two pounds a trip because",
+      "metrics": [
+        {
+          "kind": "dimensions",
+          "value": "two pounds",
+          "span": [
+            31,
+            41
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "British",
+          "stem": "british",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "commuters",
+          "stem": "commuter",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            17
+          ]
+        },
+        {
+          "token": "happily",
+          "stem": "happily",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            25
+          ]
+        },
+        {
+          "token": "trip",
+          "stem": "trip",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "paid",
+          "action": "show a handoff",
+          "span": [
+            26,
+            30
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 32.728,
+        "end": 35.395,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 7,
+    "findings": [
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone."
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      },
+      {
+        "code": "busy_side_regions",
+        "owner": "library",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Keep secondary background detail subordinate to the central evidence."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "busy_side_regions",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "area": "gateway",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

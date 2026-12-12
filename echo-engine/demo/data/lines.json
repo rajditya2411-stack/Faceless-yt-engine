@@ -1,0 +1,25 @@
+{
+ "duration": 7.349,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "They texted back. You still read it as rejection.",
+   "start": 0.16,
+   "end": 2.461
+  },
+  {
+   "i": 1,
+   "text": "That read started before the message arrived.",
+   "start": 2.601,
+   "end": 4.541
+  },
+  {
+   "i": 2,
+   "text": "You didn't compare them. You compared a random anchor.",
+   "start": 4.681,
+   "end": 6.969
+  }
+ ]
+}

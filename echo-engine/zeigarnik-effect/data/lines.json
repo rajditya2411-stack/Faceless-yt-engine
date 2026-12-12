@@ -1,0 +1,49 @@
+{
+ "duration": 34.063,
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You forgot what you ate for lunch. But you still remember that one text you never sent.",
+   "start": 0.16,
+   "end": 4.357
+  },
+  {
+   "i": 1,
+   "text": "That's not a memory flaw. It's the Zeigarnik Effect.",
+   "start": 4.497,
+   "end": 6.979
+  },
+  {
+   "i": 2,
+   "text": "In 1927, psychologist Bluma Zeigarnik noticed waiters in a Berlin cafe could recite complex, unpaid orders from memory, without writing a word.",
+   "start": 7.119,
+   "end": 16.952
+  },
+  {
+   "i": 3,
+   "text": "The moment the bill was paid, they forgot the order completely.",
+   "start": 17.092,
+   "end": 19.865
+  },
+  {
+   "i": 4,
+   "text": "Her lab tests proved it: your brain recalls unfinished tasks up to twice as well as finished ones.",
+   "start": 20.005,
+   "end": 25.295
+  },
+  {
+   "i": 5,
+   "text": "An open loop creates mental tension that keeps the file pinned to your working memory.",
+   "start": 25.435,
+   "end": 29.886
+  },
+  {
+   "i": 6,
+   "text": "Your brain isn't overthinking. It's just waiting for you to close the tab.",
+   "start": 30.026,
+   "end": 33.573
+  }
+ ]
+}

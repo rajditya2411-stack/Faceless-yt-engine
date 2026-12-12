@@ -1,0 +1,5 @@
+{
+  "episode": "src/character-engine/dry-footprint-pilot.json",
+  "voice_bundle": "data/kokoro",
+  "voice_offset_seconds": 0.2
+}

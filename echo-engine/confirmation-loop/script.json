@@ -1,0 +1,22 @@
+{
+  "title": "ECHO 02 — Confirmation Loop",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "Forty-seven minutes of silence. You already wrote the ending." },
+    { "text": "Silence is neutral data, delivered at 2:14 PM." },
+    { "text": "It's called Confirmation Loop." },
+    { "text": "Your brain filters out three warm replies and amplifies one delayed message." },
+    { "text": "As minutes pass, your tone tag swaps from busy to cold, locking in panic over patience." },
+    { "text": "So here's the mirror. You weren't reading their silence. You were rehearsing your own exit." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

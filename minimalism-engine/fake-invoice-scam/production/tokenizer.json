@@ -1,0 +1,1144 @@
+{
+  "title": "The $122 Million Fake Invoice Scam",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "finance_money_kpi",
+      "timeline_span",
+      "device_computer",
+      "artifact_payment"
+    ],
+    "cooldown_warnings": [
+      "finance_money_kpi",
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "scammer",
+      "billed",
+      "Google",
+      "Facebook",
+      "Lithuanian",
+      "con",
+      "Evaldas",
+      "Rimasauskas",
+      "noticed",
+      "giants",
+      "hardware",
+      "Taiwan's",
+      "Quanta",
+      "registered",
+      "shell",
+      "company",
+      "Latvia",
+      "name",
+      "spoofed",
+      "official",
+      "supplier",
+      "emails",
+      "crew",
+      "forged",
+      "invoices",
+      "instructing",
+      "accounting",
+      "departments",
+      "wire",
+      "routine",
+      "payments",
+      "overseas",
+      "bank",
+      "Google",
+      "Facebook",
+      "wired",
+      "authorities",
+      "caught",
+      "gave",
+      "Tech",
+      "security",
+      "teams",
+      "stunned",
+      "discover"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This scammer billed Google and Facebook $122 million.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$122 million",
+          "span": [
+            40,
+            52
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "scammer",
+          "stem": "scammer",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "billed",
+          "stem": "bil",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Google",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Facebook",
+          "stem": "facebook",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 4.046,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "From 2013 to 2015, Lithuanian con man Evaldas Rimasauskas noticed both giants bought hardware from Taiwan's Quanta Computer.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2013",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "kind": "year",
+          "value": "2015",
+          "span": [
+            13,
+            17
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "device_computer",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:computer",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Terminal / desktop window UI.",
+          "span": [
+            115,
+            123
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Lithuanian",
+          "stem": "lithuanian",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "con",
+          "stem": "con",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Evaldas",
+          "stem": "evalda",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Rimasauskas",
+          "stem": "rimasauska",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "noticed",
+          "stem": "notic",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "giants",
+          "stem": "giant",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hardware",
+          "stem": "hardware",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Taiwan's",
+          "stem": "taiwan",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            107
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Quanta",
+          "stem": "quanta",
+          "status": "ONLINE / NEW",
+          "span": [
+            108,
+            114
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "bought",
+          "action": "show a handoff",
+          "span": [
+            78,
+            84
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.166,
+        "end": 14.742,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He registered a shell company in Latvia with the exact same name and spoofed official supplier emails.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "registered",
+          "stem": "register",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "shell",
+          "stem": "shell",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "company",
+          "stem": "company",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Latvia",
+          "stem": "latvia",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "name",
+          "stem": "name",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spoofed",
+          "stem": "spoof",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            76
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "official",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "supplier",
+          "stem": "supplier",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "emails",
+          "stem": "email",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            101
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.862,
+        "end": 21.112,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "His crew sent forged invoices instructing accounting departments to wire routine payments into overseas bank accounts.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "artifact_payment",
+          "category": "evidence",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:invoice",
+          "recommended_widgets": [
+            "paymentArtifact"
+          ],
+          "widget_cooldowns": {},
+          "note": "",
+          "span": [
+            21,
+            29
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "crew",
+          "stem": "crew",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "forged",
+          "stem": "forg",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "invoices",
+          "stem": "invoice",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            29
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "instructing",
+          "stem": "instruct",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "accounting",
+          "stem": "account",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "departments",
+          "stem": "department",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "wire",
+          "stem": "wire",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            72
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "routine",
+          "stem": "routine",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "payments",
+          "stem": "payment",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            89
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "overseas",
+          "stem": "oversea",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            103
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bank",
+          "stem": "bank",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            108
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "invoices",
+          "concept": "invoice",
+          "category": "paperwork",
+          "span": [
+            21,
+            29
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "sent",
+          "action": "show a handoff",
+          "span": [
+            9,
+            13
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.232,
+        "end": 28.76,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Google paid $23 million and Facebook wired $99 million before authorities caught him and gave him five years.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$23 million",
+          "span": [
+            12,
+            23
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "$99 million",
+          "span": [
+            43,
+            54
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "five years",
+          "span": [
+            98,
+            108
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Google",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Facebook",
+          "stem": "facebook",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "wired",
+          "stem": "wir",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "authorities",
+          "stem": "authority",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "caught",
+          "stem": "caught",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gave",
+          "stem": "gave",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "paid",
+          "action": "show a handoff",
+          "span": [
+            7,
+            11
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 28.88,
+        "end": 37.079,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Tech security teams were stunned to discover how",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Tech",
+          "stem": "tech",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "security",
+          "stem": "security",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "teams",
+          "stem": "team",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stunned",
+          "stem": "stun",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "discover",
+          "stem": "discover",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 37.199,
+        "end": 39.748,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 4,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": null,
+            "seconds": 17.26
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": null,
+            "seconds": 2.24
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": null,
+            "seconds": 27.46
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S04",
+            "seconds": 18.197
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.235
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.214
+          }
+        ]
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S02",
+            "seconds": 7.602
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.603
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.465
+          }
+        ]
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone.",
+        "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S01",
+            "seconds": 2.322
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S01",
+            "seconds": 2.507
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": null,
+              "seconds": 17.26
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": null,
+              "seconds": 2.24
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": null,
+              "seconds": 27.46
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 17.26,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S04",
+              "seconds": 18.197
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S02",
+              "seconds": 8.235
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": "S03",
+              "seconds": 13.214
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 18.197,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "owner": "gateway",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Check transformed panel edges and required text against the safe zone.",
+          "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+          "examples": [
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S01",
+              "seconds": 2.322
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S01",
+              "seconds": 2.507
+            }
+          ],
+          "area": "gateway",
+          "level": "review",
+          "at": 2.322,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

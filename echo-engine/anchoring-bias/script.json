@@ -1,0 +1,22 @@
+{
+  "title": "ECHO 01 — Anchoring Bias",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "They texted back. You still read it as rejection." },
+    { "text": "That read started before the message even arrived." },
+    { "text": "It's called Anchoring Bias." },
+    { "text": "Look at the message. Hey, free later? If they seemed distant earlier, your brain reads it as brushing you off." },
+    { "text": "If they seemed warm, the exact same text means they want to see you." },
+    { "text": "So here's the mirror. You didn't compare them. You compared a random number." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

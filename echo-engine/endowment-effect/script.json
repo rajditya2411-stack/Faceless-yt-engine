@@ -1,0 +1,25 @@
+{
+  "title": "ECHO 06 — The Endowment Effect",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "You didn't want that mug ten minutes ago. Now you won't sell it for seven." },
+    { "text": "In 1990, Kahneman, Knetsch, and Thaler tested Cornell students with identical university coffee mugs." },
+    { "text": "Buyers offered a median two dollars and eighty-seven cents. Owners handed the same mug demanded seven dollars and twelve cents." },
+    { "text": "It's called the Endowment Effect." },
+    { "text": "It runs on loss aversion. Losing what you hold hurts more than twice as much as gaining the exact same item." },
+    { "text": "That two-to-one split is an evolutionary foraging reflex. Losing secured food or territory threatened survival, so your brain learned to defend possession over chasing upside." },
+    { "text": "You can break it with the reversal test. Stop asking what price would make you give something up." },
+    { "text": "Ask what you would pay if you had never owned it. The imaginary seven-dollar premium vanishes immediately." },
+    { "text": "So here's the mirror. Ownership doesn't raise the value of an object. It only raises the cost of letting it go." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

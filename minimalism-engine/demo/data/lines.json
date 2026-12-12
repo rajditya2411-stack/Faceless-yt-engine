@@ -1,0 +1,49 @@
+{
+ "duration": 26.773,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "One Tuesday morning, a glowing meteor slammed straight into downtown.",
+   "start": 0.18,
+   "end": 4.094
+  },
+  {
+   "i": 1,
+   "text": "Seconds earlier, Maya got an emergency alert on her phone.",
+   "start": 4.254,
+   "end": 7.631
+  },
+  {
+   "i": 2,
+   "text": "Seismic sensors spiked past nine hundred percent across the city grid.",
+   "start": 7.791,
+   "end": 11.672
+  },
+  {
+   "i": 3,
+   "text": "When Leo ran outside, a giant hand reached straight through the clouds.",
+   "start": 11.832,
+   "end": 15.778
+  },
+  {
+   "i": 4,
+   "text": "Then a towering monster rose behind the glass skyline and roared.",
+   "start": 15.938,
+   "end": 19.588
+  },
+  {
+   "i": 5,
+   "text": "Even the escape route app rerouted them away from the crater.",
+   "start": 19.748,
+   "end": 23.007
+  },
+  {
+   "i": 6,
+   "text": "And somehow, that wasn't even the wildest thing that happened on",
+   "start": 23.166,
+   "end": 26.333
+  }
+ ]
+}

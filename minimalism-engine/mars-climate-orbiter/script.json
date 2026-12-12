@@ -1,0 +1,21 @@
+{
+  "title": "The $125 Million Metric Conversion Mistake",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This unit mix-up destroyed a $125 million Mars spacecraft." },
+    { "text": "In December 1998, NASA launched the Mars Climate Orbiter to study the red planet's weather from orbit." },
+    { "text": "Lockheed Martin built the ground software using English imperial units, while NASA's navigation team expected metric measurements." },
+    { "text": "Nobody caught the conversion error during the nine-month journey, sending thruster calculations wildly off course." },
+    { "text": "On September 23, 1999, the probe dipped too low into Mars's atmosphere and burned to pieces." },
+    { "text": "NASA engineers still double-check their math today because" }
+  ]
+}

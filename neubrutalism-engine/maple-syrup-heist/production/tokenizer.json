@@ -1,0 +1,1038 @@
+{
+  "title": "The Great Canadian Maple Syrup Heist",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "finance_money_kpi",
+      "stat_growth_chart",
+      "timeline_span",
+      "city_context"
+    ],
+    "cooldown_warnings": [
+      "finance_money_kpi",
+      "stat_growth_chart",
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "heist",
+      "stole",
+      "maple",
+      "syrup",
+      "Quebec",
+      "produces",
+      "world's",
+      "maple",
+      "syrup",
+      "guards",
+      "surplus",
+      "massive",
+      "strategic",
+      "reserve",
+      "insiders",
+      "snuck",
+      "unmarked",
+      "barrels",
+      "Quebec",
+      "remote",
+      "sugar",
+      "shack",
+      "siphoned",
+      "nearly",
+      "tons",
+      "syrup",
+      "barrels",
+      "refilled",
+      "water",
+      "stacked",
+      "July",
+      "inspector",
+      "noticed",
+      "weight",
+      "mismatch",
+      "sparking",
+      "arrests",
+      "Canada",
+      "United",
+      "States",
+      "Police",
+      "launched",
+      "stickiest",
+      "investigation",
+      "history"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This heist stole $18.7 million of maple syrup.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$18.7 million",
+          "span": [
+            17,
+            30
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statBadge",
+            "bentoStat",
+            "actionBannerStrip"
+          ],
+          "widget_cooldowns": {
+            "bentoStat": [
+              "video-15"
+            ],
+            "actionBannerStrip": [
+              "video-15"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "heist",
+          "stem": "heist",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stole",
+          "stem": "stole",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "maple",
+          "stem": "maple",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "syrup",
+          "stem": "syrup",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 4.122,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Quebec produces over 70 percent of the world's maple syrup and guards its surplus in a massive strategic reserve.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "70 percent",
+          "span": [
+            21,
+            31
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "miniTelemetry",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "miniTelemetry": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Quebec",
+          "stem": "quebec",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "produces",
+          "stem": "produce",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "world's",
+          "stem": "world",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "maple",
+          "stem": "maple",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "syrup",
+          "stem": "syrup",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "guards",
+          "stem": "guard",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "surplus",
+          "stem": "surplu",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "massive",
+          "stem": "massive",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "strategic",
+          "stem": "strategic",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            104
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reserve",
+          "stem": "reserve",
+          "status": "ONLINE / NEW",
+          "span": [
+            105,
+            112
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.242,
+        "end": 11.297,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Between 2011 and 2012, insiders snuck unmarked barrels from a Quebec warehouse to a remote sugar shack.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2011",
+          "span": [
+            8,
+            12
+          ]
+        },
+        {
+          "kind": "year",
+          "value": "2012",
+          "span": [
+            17,
+            21
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "city_context",
+          "category": "world",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:warehouse",
+          "recommended_widgets": [
+            "drawCityWorld",
+            "drawStreetProp"
+          ],
+          "widget_cooldowns": {},
+          "note": "Choose this component only when it clarifies the beat.",
+          "span": [
+            69,
+            78
+          ],
+          "score": 10,
+          "role": "staging"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "insiders",
+          "stem": "insider",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "snuck",
+          "stem": "snuck",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "unmarked",
+          "stem": "unmark",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "barrels",
+          "stem": "barrel",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            54
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Quebec",
+          "stem": "quebec",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "remote",
+          "stem": "remote",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sugar",
+          "stem": "sugar",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            96
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "shack",
+          "stem": "shack",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            102
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "warehouse",
+          "concept": "warehouse",
+          "category": "setting",
+          "span": [
+            69,
+            78
+          ],
+          "status": "LIBRARY",
+          "component": "drawDistrictBuilding",
+          "options": {
+            "kind": "warehouse"
+          }
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "warehouse",
+          "span": [
+            69,
+            78
+          ],
+          "component": "drawDistrictBuilding",
+          "fit": "literal_object",
+          "options": {
+            "kind": "warehouse"
+          },
+          "fit_rank": 3,
+          "timing": {
+            "start": 17.26,
+            "end": 17.76,
+            "precision": "word"
+          }
+        }
+      ],
+      "timing": {
+        "start": 11.417,
+        "end": 19.692,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They siphoned nearly 3,000 tons of syrup from 9,571 barrels, refilled them with water, and stacked them back inside.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "siphoned",
+          "stem": "siphon",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "nearly",
+          "stem": "nearly",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tons",
+          "stem": "ton",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "syrup",
+          "stem": "syrup",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "barrels",
+          "stem": "barrel",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "refilled",
+          "stem": "refil",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "water",
+          "stem": "water",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stacked",
+          "stem": "stack",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            98
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.812,
+        "end": 29.034,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "A July 2012 inspector finally noticed the weight mismatch, sparking arrests across Canada and the United States.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2012",
+          "span": [
+            7,
+            11
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "July",
+          "stem": "july",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "inspector",
+          "stem": "inspector",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "noticed",
+          "stem": "notic",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "weight",
+          "stem": "weight",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mismatch",
+          "stem": "mismatch",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sparking",
+          "stem": "spark",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "arrests",
+          "stem": "arrest",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            75
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Canada",
+          "stem": "canada",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            89
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "United",
+          "stem": "unit",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            104
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "States",
+          "stem": "state",
+          "status": "ONLINE / NEW",
+          "span": [
+            105,
+            111
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 29.154,
+        "end": 37.469,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Police launched the stickiest investigation in history after",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Police",
+          "stem": "police",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "launched",
+          "stem": "launch",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stickiest",
+          "stem": "stickiest",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "investigation",
+          "stem": "investigation",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "history",
+          "stem": "history",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            54
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 37.589,
+        "end": 41.015,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 4,
+    "findings": [
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+            "kind": "released",
+            "project": "myspace-samy-worm",
+            "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+            "shot": "S02_HiddenScript",
+            "seconds": 8.64
+          },
+          {
+            "event": "293d01ef40f84fb48320fd8b63365900:finish",
+            "kind": "candidate",
+            "project": "rose-bowl-hack-neu-v2",
+            "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+            "shot": "S03_HeistSheets",
+            "seconds": 14.733
+          },
+          {
+            "event": "22383d2ff1dd495dbe11116d4f22ed9e:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "fdcfaad92a9fb91dc009cac6821db137cc5efc82234fd137e82027b39c10ce93",
+            "shot": "S03",
+            "seconds": 11.94
+          }
+        ]
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone.",
+        "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+        "examples": [
+          {
+            "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+            "kind": "released",
+            "project": "myspace-samy-worm",
+            "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+            "shot": "S01_Hook",
+            "seconds": 1.749
+          },
+          {
+            "event": "293d01ef40f84fb48320fd8b63365900:finish",
+            "kind": "candidate",
+            "project": "rose-bowl-hack-neu-v2",
+            "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+            "shot": "S01_Hook",
+            "seconds": 2.075
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "panel_safe_zone_risk",
+          "owner": "gateway",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Check transformed panel edges and required text against the safe zone.",
+          "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+          "examples": [
+            {
+              "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+              "kind": "released",
+              "project": "myspace-samy-worm",
+              "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+              "shot": "S01_Hook",
+              "seconds": 1.749
+            },
+            {
+              "event": "293d01ef40f84fb48320fd8b63365900:finish",
+              "kind": "candidate",
+              "project": "rose-bowl-hack-neu-v2",
+              "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+              "shot": "S01_Hook",
+              "seconds": 2.075
+            }
+          ],
+          "area": "gateway",
+          "level": "review",
+          "at": 1.749,
+          "scope": "neubrutalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "owner": "library",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Vary the dominant evidence layout between adjacent beats.",
+          "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+          "examples": [
+            {
+              "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+              "kind": "released",
+              "project": "myspace-samy-worm",
+              "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+              "shot": "S02_HiddenScript",
+              "seconds": 8.64
+            },
+            {
+              "event": "293d01ef40f84fb48320fd8b63365900:finish",
+              "kind": "candidate",
+              "project": "rose-bowl-hack-neu-v2",
+              "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+              "shot": "S03_HeistSheets",
+              "seconds": 14.733
+            },
+            {
+              "event": "22383d2ff1dd495dbe11116d4f22ed9e:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "fdcfaad92a9fb91dc009cac6821db137cc5efc82234fd137e82027b39c10ce93",
+              "shot": "S03",
+              "seconds": 11.94
+            }
+          ],
+          "area": "library",
+          "level": "review",
+          "at": 8.64,
+          "scope": "neubrutalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "nishi",
+  "engine": "omnivoice",
+  "description": "Cloned Nishi ECHO narrator (via VoiceStudio / OmniVoice)",
+  "ref_audio": "shared/voices/nishi_ref.wav",
+  "ref_text": "You didn't actually fall in love with who they are. You fell in love with the version of them your brain invented in the first ten minutes. Every quiet pause, every short reply, every mixed signal—you filled in the blanks yourself, and called it chemistry.",
+  "language": "English",
+  "num_step": 16,
+  "guidance_scale": 2.0
+}

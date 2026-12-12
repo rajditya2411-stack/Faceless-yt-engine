@@ -1,0 +1,1235 @@
+{
+  "categories": {
+    "count evidence": [
+      "repeat count grid"
+    ],
+    "document and payment variants": [
+      "boarding ticket",
+      "flight pass",
+      "rail ticket",
+      "paper currency",
+      "paper money",
+      "imperial note",
+      "promissory note",
+      "payment receipt",
+      "sales receipt",
+      "proclamation",
+      "official proclamation",
+      "royal decree",
+      "printed decree",
+      "shipping crate",
+      "shipping carton",
+      "cargo box"
+    ],
+    "paperwork": [
+      "access pass",
+      "airline ticket",
+      "arrival card",
+      "audit binder",
+      "bank check",
+      "banknote",
+      "boarding pass",
+      "certificate",
+      "claim form",
+      "contract",
+      "court order",
+      "credit card",
+      "envelope",
+      "flight manifest",
+      "foreign aid request",
+      "handwritten letter",
+      "instruction sheet",
+      "invoice",
+      "lottery slip",
+      "lottery ticket",
+      "membership card",
+      "menu",
+      "permit",
+      "receipt",
+      "refund notice",
+      "rule book",
+      "rulebook",
+      "score sheet",
+      "ticket stub",
+      "warrant"
+    ],
+    "transport and street": [
+      "airplane",
+      "antenna",
+      "air traffic tower",
+      "barricade",
+      "bike lane",
+      "bollard",
+      "border marker",
+      "border stone",
+      "bridge",
+      "cargo crate",
+      "cargo ship",
+      "clock tower",
+      "crosswalk",
+      "delivery van",
+      "dumpster",
+      "forklift",
+      "freight train",
+      "handcart",
+      "highway roadblock",
+      "manhole cover",
+      "parking meter",
+      "pedestrian bridge",
+      "planter",
+      "railroad track",
+      "red wagon",
+      "road sign",
+      "runway",
+      "sidewalk bench",
+      "street bench",
+      "street lamp",
+      "streetlamp",
+      "subway train",
+      "tactile paving",
+      "taxi",
+      "tow truck",
+      "tractor",
+      "traffic cone",
+      "traffic light",
+      "traffic jam",
+      "water tower",
+      "wheelbarrow"
+    ],
+    "signal and hardware": [
+      "answering machine",
+      "arcade cabinet",
+      "barcode scanner",
+      "cash register",
+      "cathode ray tube",
+      "circuit board",
+      "coffee cup",
+      "control panel",
+      "crt",
+      "dash cam",
+      "dial tone",
+      "flip card",
+      "floppy disk",
+      "headphones",
+      "laptop",
+      "meteor",
+      "microphone",
+      "monitor",
+      "oscilloscope",
+      "payphone",
+      "phone",
+      "power cord",
+      "push button",
+      "qr code",
+      "radio antenna",
+      "remote control",
+      "router",
+      "scoreboard",
+      "security camera",
+      "server rack",
+      "signal switch",
+      "smartphone",
+      "stopwatch",
+      "television",
+      "ticket printer",
+      "toll booth",
+      "typewriter",
+      "vcr",
+      "videotape",
+      "walkie talkie"
+    ],
+    "setting": [
+      "airport lounge",
+      "airplane cabin",
+      "auction house",
+      "bank vault",
+      "broadcast studio",
+      "buffet",
+      "city hall",
+      "customs checkpoint",
+      "data center",
+      "diner",
+      "factory floor",
+      "food counter",
+      "game show stage",
+      "harbor",
+      "hardware store",
+      "hotel lobby",
+      "kitchen",
+      "lottery office",
+      "office cubicle",
+      "parcel depot",
+      "post office",
+      "press room",
+      "restaurant",
+      "stadium",
+      "storefront",
+      "suburban street",
+      "ticket counter",
+      "warehouse"
+    ],
+    "story objects": [
+      "auction gavel",
+      "backpack",
+      "bread loaf",
+      "cereal box",
+      "coin",
+      "crate",
+      "flag",
+      "gavel",
+      "giant hand",
+      "ink stamp",
+      "invisible sculpture",
+      "jackpot",
+      "mailbox",
+      "mannequin",
+      "map pin",
+      "mascot",
+      "megaphone",
+      "monster",
+      "pedestal",
+      "pizza box",
+      "portal",
+      "prize wheel",
+      "ribbon",
+      "sculpture",
+      "shipping label",
+      "shopping cart",
+      "tape reel",
+      "toaster",
+      "trophy",
+      "whistle",
+      "wooden statue"
+    ],
+    "process": [
+      "approval queue",
+      "before and after",
+      "border crossing",
+      "border shift",
+      "bulk purchase",
+      "buyout",
+      "card stunt",
+      "cash payout",
+      "chain of custody",
+      "check in",
+      "checkout",
+      "customer handoff",
+      "data flow",
+      "detour",
+      "error recovery",
+      "escalation",
+      "false positive",
+      "fee waiver",
+      "flight reschedule",
+      "frame freeze",
+      "freeze frame",
+      "inventory count",
+      "jackpot rollover",
+      "legal loophole",
+      "manual override",
+      "order routing",
+      "payment flow",
+      "price change",
+      "repeat pattern",
+      "return on investment",
+      "roll down",
+      "rolldown",
+      "supply chain",
+      "system failure",
+      "time lapse",
+      "traffic reroute",
+      "two factor authentication",
+      "word lock"
+    ],
+    "reviewed aliases": [
+      "refundable first-class ticket"
+    ],
+    "echo physical props": [
+      "flat pack chassis",
+      "storage box kinematics",
+      "paper deformation",
+      "hinge mechanism",
+      "dovetail interlock",
+      "receipt slip",
+      "price tag",
+      "document dossier",
+      "evidence tape"
+    ],
+    "echo physical staging": [
+      "flatpack workbench",
+      "crease macro",
+      "missing step comparative",
+      "exploded assembly",
+      "orthographic detail insert",
+      "material transformation strip",
+      "internal cutaway",
+      "matched specimen delta"
+    ],
+    "echo comparison metrics": [
+      "matched specimens card",
+      "paired valuation ledger",
+      "baseline delta strip",
+      "three condition matrix",
+      "ranked marker rail",
+      "dual track chrono ruler",
+      "pure placement study"
+    ],
+    "echo source evidence": [
+      "annotated macro seam",
+      "research source crop",
+      "artifact id tag",
+      "stamped bom ledger",
+      "layered mechanism schematic",
+      "dual variant comparison"
+    ],
+    "echo motion studies": [
+      "slide registration study",
+      "cam lock dowel snap",
+      "hinge displacement study",
+      "score crease fold",
+      "staggered parsing study",
+      "physical step counter",
+      "incomplete stop gap",
+      "silhouette surplus study",
+      "hold detail isolation"
+    ],
+    "echo connectors and handoffs": [
+      "orthogonal clearance bypass",
+      "branch merge bifurcation",
+      "parallel alignment rails",
+      "persistent silhouette transfer",
+      "endpoint contact acknowledge",
+      "minimal direct hairline link",
+      "cross domain handoff"
+    ],
+    "echo cuts and transitions": [
+      "cognitive hard cut",
+      "shape match cut",
+      "cut on action",
+      "macro insert cut",
+      "direction carry cut",
+      "mechanical evidence shutter",
+      "planar coaxial push",
+      "short masked overlap"
+    ],
+    "echo stylised captions": [
+      "asymmetric two line caption",
+      "micro spacing hero caption",
+      "cut vs baseline mask compare",
+      "scale snap caption",
+      "signal marker caption",
+      "paper inversion caption",
+      "two thought reveal caption",
+      "baseline nudge rule caption",
+      "type to object match cut"
+    ],
+    "echo video proofs": [
+      "box study video proof",
+      "origami fold video proof",
+      "unfinished joint video proof",
+      "heidelberg press video proof"
+    ]
+  },
+  "actions": {
+    "show a handoff": [
+      "bought",
+      "delivered",
+      "deposited",
+      "handed over",
+      "mailed",
+      "paid",
+      "received",
+      "sent",
+      "sold",
+      "transferred"
+    ],
+    "show before and after": [
+      "changed",
+      "collapsed",
+      "crossed out",
+      "demolished",
+      "moved",
+      "replaced",
+      "restored",
+      "rerouted",
+      "shifted"
+    ],
+    "show a repeated sequence": [
+      "repeated",
+      "replayed",
+      "rewound",
+      "rescheduled",
+      "cycled"
+    ],
+    "show state changing": [
+      "approved",
+      "canceled",
+      "declined",
+      "denied",
+      "paused",
+      "rejected",
+      "reopened",
+      "revoked",
+      "unlocked"
+    ],
+    "show the physical action": [
+      "flipped",
+      "folded",
+      "froze",
+      "hit",
+      "opened",
+      "pressed",
+      "printed",
+      "pulled",
+      "scanned",
+      "stamped",
+      "swiped"
+    ],
+    "show change in magnitude": [
+      "doubled",
+      "dropped",
+      "fell",
+      "grew",
+      "increased",
+      "rose",
+      "shrank",
+      "tripled"
+    ]
+  },
+  "asset_aliases": {
+    "boarding ticket": "boarding pass",
+    "flight pass": "boarding pass",
+    "rail ticket": "boarding pass",
+    "access pass": "boarding pass",
+    "airline ticket": "boarding pass",
+    "ticket stub": "boarding pass",
+    "paper currency": "banknote",
+    "paper money": "banknote",
+    "imperial note": "banknote",
+    "promissory note": "banknote",
+    "payment receipt": "receipt",
+    "sales receipt": "receipt",
+    "refund notice": "receipt",
+    "proclamation": "official proclamation",
+    "royal decree": "official proclamation",
+    "printed decree": "official proclamation",
+    "court order": "official proclamation",
+    "certificate": "official proclamation",
+    "permit": "official proclamation",
+    "shipping crate": "cargo crate",
+    "shipping carton": "cargo crate",
+    "cargo box": "cargo crate",
+    "refundable first-class ticket": "boarding pass"
+  },
+  "capabilities": {
+    "repeat count grid": {
+      "component": "repeatCountMatrix",
+      "source": "minimalism-engine/core/motion_graphics.js",
+      "states": []
+    },
+    "boarding pass": {
+      "component": "ticketPassKit",
+      "source": "shared/evidence.js",
+      "states": [
+        "rerouted"
+      ]
+    },
+    "banknote": {
+      "component": "paymentArtifact",
+      "source": "shared/evidence.js",
+      "states": [
+        "accepted",
+        "declined",
+        "issued"
+      ],
+      "caveat": "Shows denomination and status; period-specific banknote artwork needs a bespoke drawing."
+    },
+    "receipt": {
+      "component": "paymentArtifact",
+      "source": "shared/evidence.js",
+      "states": [
+        "accepted",
+        "declined",
+        "refunded",
+        "issued"
+      ]
+    },
+    "official proclamation": {
+      "component": "documentStampKit",
+      "source": "shared/evidence.js",
+      "states": [
+        "approved",
+        "rejected",
+        "stamped",
+        "revoked"
+      ]
+    },
+    "cargo crate": {
+      "component": "parcelCargoKit",
+      "source": "shared/evidence.js",
+      "states": []
+    },
+    "flat pack chassis": {
+      "component": "flatPackChassisProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["physical-prop", "flat-pack", "hardware"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "storage box kinematics": {
+      "component": "storageBoxKinematicsProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["physical-prop", "storage-box", "kinematics"],
+      "states": ["folded"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "paper deformation": {
+      "component": "paperDeformationProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["physical-prop", "paper", "deformation"],
+      "states": ["folded"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "hinge mechanism": {
+      "component": "hingeMechanismProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["physical-prop", "hinge", "pivot"],
+      "states": ["opened"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "dovetail interlock": {
+      "component": "dovetailInterlockProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["physical-prop", "dovetail", "joint"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "receipt slip": {
+      "component": "receiptSlipProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["ephemera", "receipt", "barcode"],
+      "states": ["printed", "issued"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "price tag": {
+      "component": "priceTagProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["ephemera", "price-tag", "retail"],
+      "states": ["printed"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "document dossier": {
+      "component": "documentDossierProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["ephemera", "dossier", "stamp"],
+      "states": ["stamped", "approved"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "evidence tape": {
+      "component": "evidenceTapeProp",
+      "source": "echo-engine/core/props_sheet1.js",
+      "engine": "echo",
+      "sheet": "01",
+      "tags": ["ephemera", "evidence-tape", "seal"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "flatpack workbench": {
+      "component": "flatpackWorkbenchStage",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "workbench", "blueprint"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "crease macro": {
+      "component": "creaseMacroStage",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "crease", "macro"],
+      "states": ["folded"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "missing step comparative": {
+      "component": "missingStepComparative",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "comparative", "mortise", "tenon"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "exploded assembly": {
+      "component": "explodedAssemblyView",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "exploded-view", "axonometric"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "orthographic detail insert": {
+      "component": "orthographicDetailInsert",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "orthographic", "macro-crop"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "material transformation strip": {
+      "component": "materialTransformationStrip",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "filmstrip", "transformation"],
+      "states": ["folded"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "internal cutaway": {
+      "component": "internalCutawayXray",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "cutaway", "xray"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "matched specimen delta": {
+      "component": "matchedSpecimenDelta",
+      "source": "echo-engine/core/staging_sheet2.js",
+      "engine": "echo",
+      "sheet": "02",
+      "tags": ["staging", "specimen", "delta"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "matched specimens card": {
+      "component": "matchedSpecimensCard",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "specimens", "dual-origin"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "paired valuation ledger": {
+      "component": "pairedValuationLedger",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "valuation", "ledger"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "baseline delta strip": {
+      "component": "baselineDeltaStrip",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "baseline", "delta-strip"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "three condition matrix": {
+      "component": "threeConditionMatrix",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "experiment-matrix", "conditions"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "ranked marker rail": {
+      "component": "rankedMarkerRail",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "ranking", "rail"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "dual track chrono ruler": {
+      "component": "dualTrackChronoRuler",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "chronological", "ruler"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "pure placement study": {
+      "component": "purePlacementStudy",
+      "source": "echo-engine/core/comparison_sheet3.js",
+      "engine": "echo",
+      "sheet": "03",
+      "tags": ["comparison", "elevation", "datum"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "annotated macro seam": {
+      "component": "annotatedMacroSeam",
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "engine": "echo",
+      "sheet": "04",
+      "tags": ["source-evidence", "macro-seam", "reticle"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "research source crop": {
+      "component": "researchSourceCrop",
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "engine": "echo",
+      "sheet": "04",
+      "tags": ["source-evidence", "research-crop", "ocr"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "artifact id tag": {
+      "component": "artifactIdTag",
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "engine": "echo",
+      "sheet": "04",
+      "tags": ["source-evidence", "artifact-id", "tag"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "stamped bom ledger": {
+      "component": "stampedBomLedger",
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "engine": "echo",
+      "sheet": "04",
+      "tags": ["source-evidence", "bom", "ledger", "stamp"],
+      "states": ["stamped"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "layered mechanism schematic": {
+      "component": "layeredMechanismSchematic",
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "engine": "echo",
+      "sheet": "04",
+      "tags": ["source-evidence", "schematic", "z-index"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "dual variant comparison": {
+      "component": "dualVariantComparison",
+      "source": "echo-engine/core/source_evidence_sheet4.js",
+      "engine": "echo",
+      "sheet": "04",
+      "tags": ["source-evidence", "variant-comparison", "shift"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "slide registration study": {
+      "component": "slideRegistrationStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "slide", "registration"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "cam lock dowel snap": {
+      "component": "camLockDowelSnapStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "cam-lock", "dowel", "latch"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "hinge displacement study": {
+      "component": "hingeDisplacementStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "hinge", "displacement"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "score crease fold": {
+      "component": "scoreCreaseFoldStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "score", "crease", "fold"],
+      "states": ["folded"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "staggered parsing study": {
+      "component": "staggeredParsingStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "staggered", "reading-order"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "physical step counter": {
+      "component": "physicalStepCounterStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "step-counter", "discrete-ticks"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "incomplete stop gap": {
+      "component": "incompleteStopGapStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "stop-gap", "brake"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "silhouette surplus study": {
+      "component": "silhouetteSurplusStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "silhouette", "surplus"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "hold detail isolation": {
+      "component": "holdDetailIsolationStudy",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "05",
+      "tags": ["motion-study", "detail-isolation", "reticle-lock"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "orthogonal clearance bypass": {
+      "component": "orthogonalClearanceBypass",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["connector", "orthogonal", "bypass"],
+      "states": ["rerouted"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "branch merge bifurcation": {
+      "component": "branchMergeBifurcation",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["connector", "bifurcation", "branch-merge"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "parallel alignment rails": {
+      "component": "parallelAlignmentRails",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["connector", "parallel-rails", "alignment"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "persistent silhouette transfer": {
+      "component": "persistentSilhouetteTransfer",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["handoff", "silhouette-transfer", "invariant-geometry"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "endpoint contact acknowledge": {
+      "component": "endpointContactAcknowledge",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["handoff", "latch", "verification-seal"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "minimal direct hairline link": {
+      "component": "minimalDirectHairlineLink",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["connector", "hairline-link", "calibration"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "cross domain handoff": {
+      "component": "crossDomainHandoff",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "06",
+      "tags": ["handoff", "cross-domain", "waybill"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "cognitive hard cut": {
+      "component": "cognitiveHardCut",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "hard-cut", "inversion"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "shape match cut": {
+      "component": "shapeMatchCut",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "match-cut", "isomorphic"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "cut on action": {
+      "component": "cutOnAction",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "cut-on-action", "momentum"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "macro insert cut": {
+      "component": "macroInsertCut",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "macro-insert", "fracture"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "direction carry cut": {
+      "component": "directionCarryCut",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "direction-carry", "x-axis"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "mechanical evidence shutter": {
+      "component": "mechanicalEvidenceShutter",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "shutter-wipe", "planar-slice"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "planar coaxial push": {
+      "component": "planarCoaxialPush",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "coaxial-push", "horizon"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "short masked overlap": {
+      "component": "shortMaskedOverlap",
+      "source": "echo-engine/core/motion_sheet5_6_7.js",
+      "engine": "echo",
+      "sheet": "07",
+      "tags": ["cut-archetype", "masked-overlap", "reticle-anchor"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "asymmetric two line caption": {
+      "component": "asymmetricTwoLineCaptionBeat",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "asymmetric", "two-line"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "micro spacing hero caption": {
+      "component": "microSpacingHeroCaption",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "tracking", "letter-spacing"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "cut vs baseline mask compare": {
+      "component": "cutVsBaselineMaskCompare",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "hard-cut", "baseline-mask"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "scale snap caption": {
+      "component": "scaleSnapCaptionBeat",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "scale-snap", "phonetic"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "signal marker caption": {
+      "component": "signalMarkerCaptionBeat",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "signal-marker", "wipe"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "paper inversion caption": {
+      "component": "paperInversionCaptionBeat",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "paper-inversion", "snap-pop"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "two thought reveal caption": {
+      "component": "twoThoughtRevealCaption",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "two-thought", "reveal"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "baseline nudge rule caption": {
+      "component": "baselineNudgeRuleCaption",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "baseline-nudge", "underline"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "type to object match cut": {
+      "component": "typeToObjectMatchCut",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "08",
+      "tags": ["caption", "match-cut", "schematic"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "box study video proof": {
+      "component": "boxStudyVideoProof",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "09",
+      "tags": ["video-proof", "ikea-effect", "crate-study"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "origami fold video proof": {
+      "component": "origamiFoldVideoProof",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "09",
+      "tags": ["video-proof", "origami", "flap-translation"],
+      "states": ["folded"],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "unfinished joint video proof": {
+      "component": "unfinishedJointVideoProof",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "09",
+      "tags": ["video-proof", "unfinished-build", "joint-obstruction"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    },
+    "heidelberg press video proof": {
+      "component": "heidelbergPressVideoProof",
+      "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+      "engine": "echo",
+      "sheet": "09",
+      "tags": ["video-proof", "heidelberg-press", "tensile-break"],
+      "states": [],
+      "exclude": ["minimalism", "neubrutalism", "character"]
+    }
+  },
+  "state_words": {
+    "accepted": "accepted",
+    "honored": "accepted",
+    "declined": "declined",
+    "issued": "issued",
+    "approved": "approved",
+    "revoked": "revoked",
+    "rejected": "rejected",
+    "stamped": "stamped",
+    "printed": "printed",
+    "cancelled": "canceled",
+    "canceled": "canceled",
+    "signed": "signed",
+    "refunded": "refunded",
+    "opened": "opened",
+    "rerouted": "rerouted"
+  },
+  "assets": {
+    "backpack": {
+      "component": "prop",
+      "options": {
+        "kind": "backpack"
+      },
+      "exclude": [
+        "neubrutalism"
+      ]
+    },
+    "coffee cup": {
+      "component": "prop",
+      "options": {
+        "kind": "coffee"
+      }
+    },
+    "headphones": {
+      "component": "prop",
+      "options": {
+        "kind": "headphones"
+      }
+    },
+    "phone": {
+      "component": "prop",
+      "options": {
+        "kind": "phone"
+      }
+    },
+    "smartphone": {
+      "component": "prop",
+      "options": {
+        "kind": "phone"
+      }
+    },
+    "meteor": {
+      "component": "meteor"
+    },
+    "monster": {
+      "component": "monster"
+    },
+    "giant hand": {
+      "component": "giantHand"
+    },
+    "portal": {
+      "component": "portal"
+    },
+    "manhole cover": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "manhole"
+      }
+    },
+    "sidewalk bench": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "bench"
+      }
+    },
+    "street bench": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "bench"
+      }
+    },
+    "street lamp": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "lamp"
+      }
+    },
+    "streetlamp": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "lamp"
+      }
+    },
+    "bollard": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "bollard"
+      }
+    },
+    "planter": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "planter"
+      }
+    },
+    "tactile paving": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "tactile"
+      }
+    },
+    "traffic cone": {
+      "component": "drawStreetProp",
+      "options": {
+        "kind": "cone"
+      }
+    },
+    "water tower": {
+      "component": "drawRooftopProps",
+      "options": {
+        "props": [
+          "waterTower"
+        ]
+      }
+    },
+    "radio antenna": {
+      "component": "drawRooftopProps",
+      "options": {
+        "props": [
+          "antenna"
+        ]
+      }
+    },
+    "clock tower": {
+      "component": "drawDistrictBuilding",
+      "options": {
+        "kind": "clock"
+      }
+    },
+    "storefront": {
+      "component": "drawDistrictBuilding",
+      "options": {
+        "kind": "shop"
+      }
+    },
+    "warehouse": {
+      "component": "drawDistrictBuilding",
+      "options": {
+        "kind": "warehouse"
+      }
+    }
+  },
+  "reviewed_alias_evidence": {
+    "refundable first-class ticket": {
+      "engine": "minimalism",
+      "example": "In 2014, a clever traveler bought one fully refundable first-class ticket on China Eastern Airlines.",
+      "counterexample": "He got a refund on a first-class hotel stay."
+    }
+  }
+}

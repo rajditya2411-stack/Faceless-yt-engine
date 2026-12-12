@@ -1,0 +1,198 @@
+[
+  {
+    "id": "story_01",
+    "title": "The Train Maker Caught Bricking Its Own Trains",
+    "engine": "minimalism",
+    "hook": "This train maker secretly coded its trains to brick themselves.",
+    "tags": "newag,dragonsector,righttorepair,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This train maker secretly coded its trains to brick themselves."
+      },
+      {
+        "text": "In 2022, Polish regional trains built by Newag mysteriously refused to restart after visiting independent repair shops."
+      },
+      {
+        "text": "Stumped mechanics hired hacker group Dragon Sector to reverse-engineer the onboard computer code."
+      },
+      {
+        "text": "They discovered hidden GPS locks that deliberately disabled trains parked at rival workshops or stopped over ten days."
+      },
+      {
+        "text": "Newag had charged roughly 25,000 euros per unlock before the December 2023 exposé sparked a massive lawsuit."
+      },
+      {
+        "text": "Poland's entire rail industry erupted in scandal when"
+      }
+    ],
+    "description": "In 2023, Polish hackers Dragon Sector exposed hidden GPS lockout code inside Newag Impuls trains that bricked them at independent repair shops. Newag denied planting the code and even sued the hackers who found it.\n\n#Shorts #history #facts"
+  },
+  {
+    "id": "story_02",
+    "title": "The 99-Phone Fake Google Maps Traffic Jam",
+    "engine": "minimalism",
+    "hook": "This artist faked a Berlin traffic jam using 99 phones.",
+    "tags": "googlemaps,simonweckert,berlin,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This artist faked a Berlin traffic jam using 99 phones."
+      },
+      {
+        "text": "In February 2020, German artist Simon Weckert borrowed 99 secondhand smartphones and opened Google Maps on every screen."
+      },
+      {
+        "text": "He piled all 99 phones into a small red handcart and walked slowly down empty Berlin streets."
+      },
+      {
+        "text": "Google's servers mistook the crawling cluster of phones for bumper-to-bumper gridlock, turning green roads dark red."
+      },
+      {
+        "text": "Real drivers instantly rerouted away from completely empty bridges—even right outside Google's own Berlin office."
+      },
+      {
+        "text": "Commuters across the city never realized why they detoured when"
+      }
+    ],
+    "description": "In February 2020, Berlin artist Simon Weckert wheeled 99 smartphones in a red wagon down empty streets to trigger virtual Google Maps traffic jams. Real drivers were automatically rerouted away from completely clear roads.\n\n#Shorts #history #facts"
+  },
+  {
+    "id": "story_03",
+    "title": "The Airline Sued Over Its Rogue AI Chatbot",
+    "engine": "minimalism",
+    "hook": "This airline claimed its own AI chatbot was legally independent.",
+    "tags": "aircanada,aichatbot,lawsuit,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This airline claimed its own AI chatbot was legally independent."
+      },
+      {
+        "text": "After his grandmother died in November 2022, Jake Moffatt asked Air Canada's support chatbot about bereavement discounts."
+      },
+      {
+        "text": "The AI hallucinated a fake rule, promising he could pay full price and claim a refund within 90 days."
+      },
+      {
+        "text": "When Air Canada rejected his claim, the airline argued in court that its chatbot was a separate legal entity."
+      },
+      {
+        "text": "In February 2024, a British Columbia tribunal rejected that excuse and ordered Air Canada to pay $812."
+      },
+      {
+        "text": "Corporate lawyers everywhere scrambled to rewrite disclaimers after"
+      }
+    ],
+    "description": "In February 2024, a Canadian tribunal ruled Air Canada liable after its support chatbot invented a fake bereavement refund policy. The airline's defense that its AI was a separate legal entity failed in court.\n\n#Shorts #history #facts"
+  },
+  {
+    "id": "story_04",
+    "title": "The Man Who Rewrote His Bank's Fine Print",
+    "engine": "neubrutalism",
+    "hook": "This man rewrote his bank's contract to zero percent interest.",
+    "tags": "creditcard,loophole,banking,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This man rewrote his bank's contract to zero percent interest."
+      },
+      {
+        "text": "In 2008, Russian businessman Dmitry Agarkov received a credit card offer in the mail from Tinkoff Credit Systems."
+      },
+      {
+        "text": "He scanned the paperwork, matched the tiny font, and changed the terms to zero interest and no fees."
+      },
+      {
+        "text": "He even added a six-million-ruble penalty if the bank canceled—and Tinkoff signed it without reading."
+      },
+      {
+        "text": "In 2013, a Russian judge ruled the altered contract valid, forcing the bank into an out-of-court settlement."
+      },
+      {
+        "text": "Bank executives finally started reading their own mail after"
+      }
+    ],
+    "description": "In 2008, Dmitry Agarkov scanned a Tinkoff credit card offer, rewrote the fine print to 0% interest with huge bank penalties, and mailed it back. The bank signed it unread, and a Russian court upheld his custom contract in 2013.\n\n#Shorts #history #facts"
+  },
+  {
+    "id": "story_05",
+    "title": "The Worker Caught Skipping Work for Six Years",
+    "engine": "neubrutalism",
+    "hook": "This employee skipped work six years until winning an award.",
+    "tags": "workplace,spain,bizarre,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This employee skipped work six years until winning an award."
+      },
+      {
+        "text": "Joaquín García was a Spanish water-plant supervisor in Cádiz earning 37,000 euros a year on city payroll."
+      },
+      {
+        "text": "Because two local departments each assumed the other managed him, nobody noticed when he stopped showing up."
+      },
+      {
+        "text": "In 2010, the deputy mayor tried to present him a 20-year loyalty medal and discovered his empty office."
+      },
+      {
+        "text": "In February 2016, a court fined the phantom official 27,000 euros—the maximum penalty allowed by law."
+      },
+      {
+        "text": "Red-faced city officials had to explain the mess after"
+      }
+    ],
+    "description": "Spanish civil servant Joaquín García collected a €37,000 salary while skipping work for at least six years due to a departmental mix-up. Officials only caught him when they tried to give him a 20-year service award.\n\n#Shorts #history #facts"
+  },
+  {
+    "id": "story_06",
+    "title": "The Man Who Built His Own Private Toll Road",
+    "engine": "neubrutalism",
+    "hook": "This businessman built his own private toll road across farmland.",
+    "tags": "kelston,tollroad,entrepreneur,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This businessman built his own private toll road across farmland."
+      },
+      {
+        "text": "In February 2014, a landslide shut down England's A431 near Bath, forcing drivers onto a 14-mile detour."
+      },
+      {
+        "text": "Local businessman Mike Watts spent 150,000 pounds building a 365-meter bypass across a neighboring farmer's field."
+      },
+      {
+        "text": "Opening without council permission in August 2014, he charged two pounds per car around the clock."
+      },
+      {
+        "text": "Over 100,000 grateful drivers used his shortcut before the main highway reopened and he tore it down."
+      },
+      {
+        "text": "British commuters happily paid two pounds a trip because"
+      }
+    ],
+    "description": "When a 2014 landslide closed a key road near Bath, entrepreneur Mike Watts spent £150,000 building a private 365-meter toll road across a farmer's field. Over 100,000 drivers paid £2 each to skip the 14-mile detour.\n\n#Shorts #history #facts"
+  },
+  {
+    "id": "story_07",
+    "title": "The Secret Apartment Built Inside a Shopping Mall",
+    "engine": "neubrutalism",
+    "hook": "This artist secretly lived inside a shopping mall for years.",
+    "tags": "secretmallapartment,providence,art,shorts,history,facts",
+    "lines": [
+      {
+        "text": "This artist secretly lived inside a shopping mall for years."
+      },
+      {
+        "text": "In 2003, artist Michael Townsend and seven friends found an unused 750-square-foot void inside Providence Place Mall."
+      },
+      {
+        "text": "They smuggled in cinderblocks, built a hidden wall with a locking door, and wired power from mall outlets."
+      },
+      {
+        "text": "Inside, they furnished a cozy apartment with a sofa, television, and PlayStation right beside the parking garage."
+      },
+      {
+        "text": "They hung out undetected for four years until security caught Townsend in 2007—inspiring a hit 2024 documentary."
+      },
+      {
+        "text": "Mall guards could barely believe their own eyes when"
+      }
+    ],
+    "description": "In 2003, artist Michael Townsend and seven friends built a hidden 750-square-foot apartment inside Rhode Island's Providence Place Mall. They kept the furnished hideout secret for four years until security finally found it in 2007.\n\n#Shorts #history #facts"
+  }
+]

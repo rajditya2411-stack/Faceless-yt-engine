@@ -1,0 +1,35 @@
+{
+  "title": "The $250,000 Unlimited First-Class Pass",
+  "voice": "am_puck",
+  "speed": 1.13,
+  "lead": 0.18,
+  "outro": 0.28,
+  "gap": 0.15,
+  "music": "groove",
+  "lines": [
+    {
+      "text": "This man cost an airline twenty-one million dollars legally.",
+      "caps": "This man *cost | an *airline | *twenty-one million | dollars *legally."
+    },
+    {
+      "text": "In 1987, American Airlines sold Steve Rothstein a lifetime unlimited first-class pass for two hundred fifty thousand dollars.",
+      "caps": "In *1987, | American Airlines *sold | Steve Rothstein a | *lifetime unlimited | *first-class pass | for *two hundred | fifty thousand *dollars."
+    },
+    {
+      "text": "He treated planes like city buses, flying to Paris just for lunch.",
+      "caps": "He treated *planes | like *city buses, | flying to *Paris | just for *lunch."
+    },
+    {
+      "text": "He racked up ten million miles across ten thousand flights, costing them twenty-one million dollars.",
+      "caps": "He racked up | *ten million miles | across *ten thousand flights, | costing them *twenty-one | million *dollars."
+    },
+    {
+      "text": "Desperate to stop the bleeding in 2008, the airline revoked his pass right at the boarding gate.",
+      "caps": "Desperate to *stop | the bleeding in *2008, | the airline *revoked | his pass right at | the *boarding gate."
+    },
+    {
+      "text": "And airlines never offered unlimited passes again after",
+      "caps": "And *airlines | never *offered | *unlimited passes | again *after"
+    }
+  ]
+}

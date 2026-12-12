@@ -1,0 +1,853 @@
+{
+  "title": "The Great 1961 Rose Bowl Hack",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "grid_state",
+      "document_permit"
+    ],
+    "cooldown_warnings": [
+      "timeline_span",
+      "document_permit"
+    ],
+    "online_new_tokens": [
+      "nerdy",
+      "college",
+      "kids",
+      "hijacked",
+      "Bowl",
+      "live",
+      "Caltech",
+      "didn't",
+      "football",
+      "team",
+      "students",
+      "decided",
+      "crash",
+      "championship",
+      "game",
+      "instead",
+      "Posing",
+      "reporters",
+      "stole",
+      "Washington's",
+      "halftime",
+      "flip-card",
+      "sheets",
+      "secretly",
+      "rewrote",
+      "single",
+      "seat",
+      "front",
+      "viewers",
+      "Huskies",
+      "fans",
+      "held",
+      "cards",
+      "expecting",
+      "spell",
+      "Washington",
+      "Instead",
+      "massive",
+      "grandstand",
+      "flashed",
+      "Caltech",
+      "giant",
+      "alongside",
+      "beaver",
+      "mascot",
+      "leaving",
+      "announcers",
+      "speechless",
+      "viewers",
+      "watched",
+      "shock"
+    ]
+  },
+  "beats": [
+    {
+      "text": "These nerdy college kids hijacked the Rose Bowl on live TV.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "nerdy",
+          "stem": "nerdy",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "college",
+          "stem": "college",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "kids",
+          "stem": "kid",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hijacked",
+          "stem": "hijack",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Bowl",
+          "stem": "bowl",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "live",
+          "stem": "live",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "Rose",
+          "action": "show change in magnitude",
+          "span": [
+            38,
+            42
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "In 1961, Caltech didn't even have a football team, so 14 students decided to crash the championship game instead.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1961",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span \u2014 avoid repeating identical checklist calendars on non-daily stories.",
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Caltech",
+          "stem": "caltech",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            16
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "didn't",
+          "stem": "didnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "football",
+          "stem": "football",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "team",
+          "stem": "team",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "students",
+          "stem": "student",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "decided",
+          "stem": "decid",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "crash",
+          "stem": "crash",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "championship",
+          "stem": "championship",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "game",
+          "stem": "game",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            104
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "instead",
+          "stem": "instead",
+          "status": "ONLINE / NEW",
+          "span": [
+            105,
+            112
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Posing as reporters, they stole Washington's halftime flip-card sheets and secretly rewrote every single seat.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "grid_state",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:flip card",
+          "recommended_widgets": [
+            "checklistGrid"
+          ],
+          "widget_cooldowns": {},
+          "note": "Choose this component only when it clarifies the beat.",
+          "score": 30,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Posing",
+          "stem": "pos",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reporters",
+          "stem": "reporter",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stole",
+          "stem": "stole",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Washington's",
+          "stem": "washington",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "halftime",
+          "stem": "halftime",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            53
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "flip-card",
+          "stem": "flip card",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            63
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "sheets",
+          "stem": "sheet",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            70
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "secretly",
+          "stem": "secretly",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            83
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rewrote",
+          "stem": "rewrote",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            91
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "single",
+          "stem": "single",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            104
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "seat",
+          "stem": "seat",
+          "status": "ONLINE / NEW",
+          "span": [
+            105,
+            109
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "flip-card",
+          "concept": "flip card",
+          "category": "signal and hardware",
+          "span": [
+            54,
+            63
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "flip-card",
+          "span": [
+            54,
+            63
+          ],
+          "fit": "visual_gap",
+          "fit_rank": 0
+        }
+      ]
+    },
+    {
+      "text": "In front of 30 million TV viewers, 2,200 Huskies fans held up their cards expecting to spell Washington.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "front",
+          "stem": "front",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "viewers",
+          "stem": "viewer",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Huskies",
+          "stem": "husky",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fans",
+          "stem": "fan",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "held",
+          "stem": "held",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cards",
+          "stem": "card",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "expecting",
+          "stem": "expect",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            83
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spell",
+          "stem": "spell",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            92
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Washington",
+          "stem": "washington",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            103
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Instead, the massive grandstand flashed Caltech in giant letters alongside a beaver mascot, leaving the announcers speechless.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "document_permit",
+          "category": "files",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "stem:letter",
+          "recommended_widgets": [
+            "brutalWindow"
+          ],
+          "widget_cooldowns": {
+            "brutalWindow": [
+              "video-15"
+            ]
+          },
+          "note": "Document/legal/bureaucracy object insert.",
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Instead",
+          "stem": "instead",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "massive",
+          "stem": "massive",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "grandstand",
+          "stem": "grandstand",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "flashed",
+          "stem": "flash",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Caltech",
+          "stem": "caltech",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            47
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "giant",
+          "stem": "giant",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            56
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "alongside",
+          "stem": "alongside",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            74
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "beaver",
+          "stem": "beaver",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            83
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mascot",
+          "stem": "mascot",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            90
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "leaving",
+          "stem": "leav",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "announcers",
+          "stem": "announcer",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            114
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "speechless",
+          "stem": "speechless",
+          "status": "ONLINE / NEW",
+          "span": [
+            115,
+            125
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "mascot",
+          "concept": "mascot",
+          "category": "story objects",
+          "span": [
+            84,
+            90
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "document_permit",
+          "reason": "stem:letter",
+          "story_examples": {
+            "ruleBook": [
+              "neubrutalism-engine/mandel-lottery-14/story.js"
+            ],
+            "goldenPass": [
+              "neubrutalism-engine/aairpass-unlimited/story.js"
+            ]
+          },
+          "reference_hints": [
+            "ruleBook (entity)",
+            "goldenPass (entity)",
+            "brutalWindow"
+          ]
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "mascot",
+          "span": [
+            84,
+            90
+          ],
+          "fit": "visual_gap",
+          "fit_rank": 0
+        }
+      ]
+    },
+    {
+      "text": "Thirty million viewers watched in shock as",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "viewers",
+          "stem": "viewer",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "watched",
+          "stem": "watch",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "shock",
+          "stem": "shock",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 2,
+    "findings": [],
+    "visual_demand": []
+  }
+}

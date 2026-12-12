@@ -1,0 +1,43 @@
+{
+ "duration": 30.415,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This artist sold literal thin air for eighteen thousand dollars.",
+   "start": 0.4,
+   "end": 3.507
+  },
+  {
+   "i": 1,
+   "text": "In 2021, Italian artist Salvatore Garau put an invisible sculpture up for auction.",
+   "start": 3.807,
+   "end": 9.25
+  },
+  {
+   "i": 2,
+   "text": "Titled Io sono, meaning I am, the piece had no physical form and existed only as air and spirit.",
+   "start": 9.55,
+   "end": 15.324
+  },
+  {
+   "i": 3,
+   "text": "Instead of laughing it off, collectors bid on the empty space until it hit eighteen thousand three hundred dollars.",
+   "start": 15.624,
+   "end": 21.122
+  },
+  {
+   "i": 4,
+   "text": "The buyer got zero physical art, just a paper certificate and instructions to keep it in a five by five foot room.",
+   "start": 21.422,
+   "end": 27.607
+  },
+  {
+   "i": 5,
+   "text": "You'd have to see it to believe how",
+   "start": 27.907,
+   "end": 29.215
+  }
+ ]
+}

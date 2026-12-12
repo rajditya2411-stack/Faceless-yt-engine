@@ -1,0 +1,582 @@
+{
+  "title": "The Fake Emperor Who Printed Money",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "bankrupt",
+      "declared",
+      "Emperor",
+      "money",
+      "eighteen",
+      "Joshua",
+      "Norton",
+      "proclamation",
+      "San",
+      "Francisco",
+      "newspaper",
+      "paper",
+      "Norton",
+      "official",
+      "power",
+      "city",
+      "played",
+      "newspapers",
+      "published",
+      "decrees",
+      "cash",
+      "issued",
+      "notes",
+      "signed",
+      "Norton",
+      "Emperor",
+      "San",
+      "Francisco",
+      "businesses",
+      "accepted",
+      "notes",
+      "Norton",
+      "died",
+      "eighteen",
+      "thousands",
+      "funeral",
+      "San",
+      "Francisco"
+    ]
+  },
+  "beats": [
+    {
+      "text": "A bankrupt man declared himself Emperor and printed his own money.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "bankrupt",
+          "stem": "bankrupt",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "declared",
+          "stem": "declar",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Emperor",
+          "stem": "emperor",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "money",
+          "stem": "money",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "printed",
+          "action": "show the physical action",
+          "span": [
+            44,
+            51
+          ]
+        }
+      ],
+      "choreography": []
+    },
+    {
+      "text": "In eighteen fifty-nine, Joshua Norton sent a proclamation to a San Francisco newspaper. The paper printed it.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "eighteen",
+          "stem": "eighteen",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Joshua",
+          "stem": "joshua",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Norton",
+          "stem": "norton",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "proclamation",
+          "stem": "proclamation",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "San",
+          "stem": "san",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Francisco",
+          "stem": "francisco",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            76
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "newspaper",
+          "stem": "newspaper",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            86
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "paper",
+          "stem": "paper",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            97
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "sent",
+          "action": "show a handoff",
+          "span": [
+            38,
+            42
+          ]
+        },
+        {
+          "token": "printed",
+          "action": "show the physical action",
+          "span": [
+            98,
+            105
+          ]
+        }
+      ],
+      "choreography": []
+    },
+    {
+      "text": "Norton had no official power. But the city still played along, and newspapers published his decrees.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Norton",
+          "stem": "norton",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "official",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "power",
+          "stem": "power",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "city",
+          "stem": "city",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "played",
+          "stem": "play",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "newspapers",
+          "stem": "newspaper",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "published",
+          "stem": "publish",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            87
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "decrees",
+          "stem": "decree",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": []
+    },
+    {
+      "text": "When he needed cash, he issued his own notes. He signed them Norton the First, Emperor.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "cash",
+          "stem": "cash",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "issued",
+          "stem": "issu",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "notes",
+          "stem": "note",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "signed",
+          "stem": "sign",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Norton",
+          "stem": "norton",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Emperor",
+          "stem": "emperor",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            86
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": []
+    },
+    {
+      "text": "Some San Francisco businesses accepted the notes. When Norton died in eighteen eighty, thousands turned out for his funeral.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "San",
+          "stem": "san",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Francisco",
+          "stem": "francisco",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            18
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "businesses",
+          "stem": "business",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "accepted",
+          "stem": "accept",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            38
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "notes",
+          "stem": "note",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Norton",
+          "stem": "norton",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            61
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "died",
+          "stem": "died",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "eighteen",
+          "stem": "eighteen",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            78
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "thousands",
+          "stem": "thousand",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            96
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "funeral",
+          "stem": "funeral",
+          "status": "ONLINE / NEW",
+          "span": [
+            116,
+            123
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": []
+    },
+    {
+      "text": "That is how, in San Francisco,",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "San",
+          "stem": "san",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Francisco",
+          "stem": "francisco",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": []
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 1,
+    "findings": [],
+    "visual_demand": []
+  }
+}

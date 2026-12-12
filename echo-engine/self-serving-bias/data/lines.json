@@ -1,0 +1,43 @@
+{
+ "duration": 25.271,
+ "voice": "am_puck",
+ "speed": 1.06,
+ "lines": [
+  {
+   "i": 0,
+   "text": "When it works, it was your skill. When it fails, it was their timing.",
+   "start": 0.16,
+   "end": 3.241
+  },
+  {
+   "i": 1,
+   "text": "Two outcomes from the exact same effort, yet your brain files them under completely different rules.",
+   "start": 3.381,
+   "end": 8.782
+  },
+  {
+   "i": 2,
+   "text": "It's called Self-Serving Bias.",
+   "start": 8.922,
+   "end": 10.256
+  },
+  {
+   "i": 3,
+   "text": "When a plan lands, you highlight every late night, every message you sent, and every call you made.",
+   "start": 10.396,
+   "end": 15.226
+  },
+  {
+   "i": 4,
+   "text": "When the exact same plan falls apart, the spotlight swings to traffic, their mood, or bad luck.",
+   "start": 15.366,
+   "end": 20.621
+  },
+  {
+   "i": 5,
+   "text": "So here's the mirror. Credit isn't a scoreboard of truth. It's armor for your ego.",
+   "start": 20.761,
+   "end": 24.891
+  }
+ ]
+}

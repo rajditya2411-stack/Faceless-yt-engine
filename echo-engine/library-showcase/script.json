@@ -1,0 +1,22 @@
+{
+  "title": "ECHO Three-Sheet Library Showcase",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "She checked her phone at 2:14." },
+    { "text": "The text never changed, only the interpretation." },
+    { "text": "Your brain kept replaying one cue while filtering the rest." },
+    { "text": "Eighteen months waited in a dark loop." },
+    { "text": "Even on paper, the audit stays negative." },
+    { "text": "Step off the cycle before another lap." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

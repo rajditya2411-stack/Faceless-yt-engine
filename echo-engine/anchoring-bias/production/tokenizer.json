@@ -1,0 +1,526 @@
+{
+  "title": "ECHO 01 — Anchoring Bias",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "echo_interpretation_shift"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "texted",
+      "read",
+      "started",
+      "message",
+      "arrived",
+      "Look",
+      "message",
+      "Hey",
+      "free",
+      "earlier",
+      "brain",
+      "reads",
+      "means",
+      "mirror",
+      "didn't",
+      "compare",
+      "compared",
+      "random",
+      "number"
+    ]
+  },
+  "beats": [
+    {
+      "text": "They texted back. You still read it as rejection.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_interpretation_shift",
+          "category": "psychology",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:read+rejection",
+          "recommended_widgets": [
+            "interpretationSplit",
+            "assumptionSwap",
+            "toneTagSwap",
+            "impressionTiles"
+          ],
+          "widget_cooldowns": {},
+          "note": "Swap the active read or tone tag while keeping fixed evidence intact.",
+          "span": [
+            28,
+            48
+          ],
+          "score": 40,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "texted",
+          "stem": "text",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 2.473,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That read started before the message even arrived.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "read",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "started",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "message",
+          "stem": "message",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "arrived",
+          "stem": "arriv",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 2.613,
+        "end": 4.996,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called Anchoring Bias.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_route",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:anchors",
+          "recommended_widgets": [
+            "routedConnector",
+            "drawSignalRoute"
+          ],
+          "widget_cooldowns": {},
+          "note": "Route orthogonal signal stroke between impression source and interpretation target.",
+          "span": [
+            12,
+            21
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 5.44,
+            "end": 5.76,
+            "precision": "word"
+          }
+        },
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:called+bias",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            5,
+            26
+          ],
+          "score": 40,
+          "role": "choreography",
+          "timing": {
+            "start": 5.32,
+            "end": 6.1,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.136,
+        "end": 6.33,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Look at the message. Hey, free later? If they seemed distant earlier, your brain reads it as brushing you off.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_interpretation_shift",
+          "category": "psychology",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:brushing+off",
+          "recommended_widgets": [
+            "interpretationSplit",
+            "assumptionSwap",
+            "toneTagSwap",
+            "impressionTiles"
+          ],
+          "widget_cooldowns": {},
+          "note": "Swap the active read or tone tag while keeping fixed evidence intact.",
+          "span": [
+            93,
+            109
+          ],
+          "score": 40,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Look",
+          "stem": "look",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "message",
+          "stem": "message",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Hey",
+          "stem": "hey",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "free",
+          "stem": "free",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "earlier",
+          "stem": "earlier",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reads",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            86
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 6.47,
+        "end": 11.828,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "If they seemed warm, the exact same text means they want to see you.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_interpretation_shift",
+          "category": "psychology",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:seemed warm",
+          "recommended_widgets": [
+            "interpretationSplit",
+            "assumptionSwap",
+            "toneTagSwap",
+            "impressionTiles"
+          ],
+          "widget_cooldowns": {},
+          "note": "Swap the active read or tone tag while keeping fixed evidence intact.",
+          "span": [
+            8,
+            19
+          ],
+          "score": 30,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "means",
+          "stem": "mean",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_continuity",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:exact same text",
+          "recommended_widgets": [
+            "sharedAxisShift",
+            "shutterWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Carry the same evidence ID through a hard match cut or an authored incoming shutter/push. Preserve position when comparing readings.",
+          "span": [
+            25,
+            40
+          ],
+          "score": 30,
+          "role": "choreography",
+          "timing": {
+            "start": 13.16,
+            "end": 14.16,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 11.968,
+        "end": 15.422,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror. You didn't compare them. You compared a random number.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "didn't",
+          "stem": "didnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "compare",
+          "stem": "compare",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "compared",
+          "stem": "compar",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "random",
+          "stem": "random",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "number",
+          "stem": "number",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            75
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.562,
+        "end": 19.111,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 0,
+    "findings": [],
+    "visual_demand": []
+  }
+}

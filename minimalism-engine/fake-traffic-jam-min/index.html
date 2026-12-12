@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>The 99-Phone Fake Google Maps Traffic Jam — Minimalism Engine</title>
+  <style>
+    @font-face { font-family: 'Inter'; font-weight: 700; src: url('../assets/fonts/inter-700.ttf'); }
+    @font-face { font-family: 'Inter'; font-weight: 800; src: url('../assets/fonts/inter-800.ttf'); }
+    @font-face { font-family: 'Inter'; font-weight: 900; src: url('../assets/fonts/Inter-Black.otf'); }
+    @font-face { font-family: 'DM Sans'; font-weight: 700; src: url('../assets/fonts/dm-sans-700.ttf'); }
+    @font-face { font-family: 'FreeMono'; font-weight: 700; src: url('../assets/fonts/FreeMonoBold.ttf'); }
+    html, body { margin: 0; background: #181A1D; height: 100%; display: flex; align-items: center; justify-content: center; }
+    canvas { display: block; height: 100vh; width: auto; background: #F4F1EA; }
+    body.capture canvas { height: auto; }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+  <script type="module" src="story.js"></script>
+</body>
+</html>

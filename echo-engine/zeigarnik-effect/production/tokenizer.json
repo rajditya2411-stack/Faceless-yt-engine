@@ -1,0 +1,1039 @@
+{
+  "title": "The Zeigarnik Effect",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 7,
+    "library_archetypes_matched": [
+      "echo_missing_join"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "forgot",
+      "ate",
+      "lunch",
+      "remember",
+      "text",
+      "memory",
+      "flaw",
+      "Zeigarnik",
+      "Effect",
+      "psychologist",
+      "Bluma",
+      "Zeigarnik",
+      "noticed",
+      "waiters",
+      "Berlin",
+      "cafe",
+      "recite",
+      "complex",
+      "unpaid",
+      "orders",
+      "memory",
+      "writing",
+      "word",
+      "moment",
+      "bill",
+      "forgot",
+      "order",
+      "completely",
+      "lab",
+      "tests",
+      "proved",
+      "brain",
+      "recalls",
+      "tasks",
+      "twice",
+      "finished",
+      "ones",
+      "loop",
+      "creates",
+      "mental",
+      "tension",
+      "keeps",
+      "file",
+      "pinned",
+      "working",
+      "memory",
+      "brain",
+      "isn't",
+      "overthinking",
+      "waiting",
+      "close",
+      "tab"
+    ]
+  },
+  "beats": [
+    {
+      "text": "You forgot what you ate for lunch. But you still remember that one text you never sent.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "forgot",
+          "stem": "forgot",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ate",
+          "stem": "ate",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "lunch",
+          "stem": "lunch",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "remember",
+          "stem": "remember",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "text",
+          "stem": "text",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            71
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "sent",
+          "action": "show a handoff",
+          "span": [
+            82,
+            86
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 4.357,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That's not a memory flaw. It's the Zeigarnik Effect.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "memory",
+          "stem": "memory",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "flaw",
+          "stem": "flaw",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Zeigarnik",
+          "stem": "zeigarnik",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Effect",
+          "stem": "effect",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.497,
+        "end": 6.979,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 1927, psychologist Bluma Zeigarnik noticed waiters in a Berlin cafe could recite complex, unpaid orders from memory, without writing a word.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1927",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "psychologist",
+          "stem": "psychologist",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Bluma",
+          "stem": "bluma",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            27
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Zeigarnik",
+          "stem": "zeigarnik",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "noticed",
+          "stem": "notic",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "waiters",
+          "stem": "waiter",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            53
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Berlin",
+          "stem": "berlin",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cafe",
+          "stem": "cafe",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            70
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "recite",
+          "stem": "recite",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            83
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "complex",
+          "stem": "complex",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            91
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "unpaid",
+          "stem": "unpaid",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "orders",
+          "stem": "order",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            106
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "memory",
+          "stem": "memory",
+          "status": "ONLINE / NEW",
+          "span": [
+            112,
+            118
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "writing",
+          "stem": "writ",
+          "status": "ONLINE / NEW",
+          "span": [
+            128,
+            135
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "word",
+          "stem": "word",
+          "status": "ONLINE / NEW",
+          "span": [
+            138,
+            142
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:year",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.119,
+        "end": 16.952,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The moment the bill was paid, they forgot the order completely.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "moment",
+          "stem": "moment",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bill",
+          "stem": "bill",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "forgot",
+          "stem": "forgot",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "order",
+          "stem": "order",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "completely",
+          "stem": "completely",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            62
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "paid",
+          "action": "show a handoff",
+          "span": [
+            24,
+            28
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 17.092,
+        "end": 19.865,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Her lab tests proved it: your brain recalls unfinished tasks up to twice as well as finished ones.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_missing_join",
+          "category": "physical",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:unfinished",
+          "recommended_widgets": [
+            "missingJointCutaway"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: compare completed vs interrupted builds in the same framing with the missing final joint legible before showing the outcome.",
+          "span": [
+            44,
+            54
+          ],
+          "score": 10,
+          "role": "mechanism"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "lab",
+          "stem": "lab",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            7
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tests",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "proved",
+          "stem": "prov",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "recalls",
+          "stem": "recall",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tasks",
+          "stem": "task",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "twice",
+          "stem": "twice",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            72
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "finished",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            92
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ones",
+          "stem": "one",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            97
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.005,
+        "end": 25.295,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "An open loop creates mental tension that keeps the file pinned to your working memory.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "loop",
+          "stem": "loop",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "creates",
+          "stem": "create",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mental",
+          "stem": "mental",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            27
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tension",
+          "stem": "tension",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            35
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "keeps",
+          "stem": "keep",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "file",
+          "stem": "file",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pinned",
+          "stem": "pin",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            62
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "working",
+          "stem": "work",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            78
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "memory",
+          "stem": "memory",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.435,
+        "end": 29.886,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Your brain isn't overthinking. It's just waiting for you to close the tab.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "overthinking",
+          "stem": "overthink",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "waiting",
+          "stem": "wait",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "close",
+          "stem": "close",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tab",
+          "stem": "tab",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.026,
+        "end": 33.573,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 7,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 5,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "release:f471ac5526f949b5580c7966250c7c6ed89349c4ea43133fc0b2dab0825cfc66:G:\\GitHub\\faceless-shorts-skill\\echo vids\\sunk-cost-fallacy.mp4",
+            "kind": "released",
+            "project": "sunk-cost-fallacy",
+            "sha256": "f471ac5526f949b5580c7966250c7c6ed89349c4ea43133fc0b2dab0825cfc66",
+            "shot": null,
+            "seconds": 2.34
+          },
+          {
+            "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+            "kind": "released",
+            "project": "self-serving-bias",
+            "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+            "shot": null,
+            "seconds": 2.74
+          },
+          {
+            "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+            "kind": "candidate",
+            "project": "endowment-effect",
+            "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+            "shot": null,
+            "seconds": 7.9799999999999995
+          },
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": null,
+            "seconds": 4.86
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": null,
+            "seconds": 1.84
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+            "kind": "released",
+            "project": "self-serving-bias",
+            "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+            "shot": "S02_DualRule",
+            "seconds": 6.152
+          },
+          {
+            "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+            "kind": "candidate",
+            "project": "endowment-effect",
+            "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+            "shot": "S02_CornellSetup",
+            "seconds": 7.135
+          },
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": "S02_BoxStudy",
+            "seconds": 5.657
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": "S04_DistantAnchor",
+            "seconds": 9.219
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 5,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "release:f471ac5526f949b5580c7966250c7c6ed89349c4ea43133fc0b2dab0825cfc66:G:\\GitHub\\faceless-shorts-skill\\echo vids\\sunk-cost-fallacy.mp4",
+              "kind": "released",
+              "project": "sunk-cost-fallacy",
+              "sha256": "f471ac5526f949b5580c7966250c7c6ed89349c4ea43133fc0b2dab0825cfc66",
+              "shot": null,
+              "seconds": 2.34
+            },
+            {
+              "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+              "kind": "released",
+              "project": "self-serving-bias",
+              "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+              "shot": null,
+              "seconds": 2.74
+            },
+            {
+              "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+              "kind": "candidate",
+              "project": "endowment-effect",
+              "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+              "shot": null,
+              "seconds": 7.9799999999999995
+            },
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": null,
+              "seconds": 4.86
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": null,
+              "seconds": 1.84
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 2.34,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+              "kind": "released",
+              "project": "self-serving-bias",
+              "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+              "shot": "S02_DualRule",
+              "seconds": 6.152
+            },
+            {
+              "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+              "kind": "candidate",
+              "project": "endowment-effect",
+              "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+              "shot": "S02_CornellSetup",
+              "seconds": 7.135
+            },
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": "S02_BoxStudy",
+              "seconds": 5.657
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": "S04_DistantAnchor",
+              "seconds": 9.219
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 6.152,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

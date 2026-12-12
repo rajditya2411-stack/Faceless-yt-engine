@@ -1,0 +1,43 @@
+{
+ "duration": 36.445,
+ "voice": "am_michael",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This employee skipped work six years until winning an award.",
+   "start": 0.12,
+   "end": 3.445
+  },
+  {
+   "i": 1,
+   "text": "Joaqu\u00edn Garc\u00eda was a Spanish water-plant supervisor in C\u00e1diz earning 37,000 euros a year on city payroll.",
+   "start": 3.565,
+   "end": 11.031
+  },
+  {
+   "i": 2,
+   "text": "Because two local departments each assumed the other managed him, nobody noticed when he stopped showing up.",
+   "start": 11.151,
+   "end": 17.031
+  },
+  {
+   "i": 3,
+   "text": "In 2010, the deputy mayor tried to present him a 20-year loyalty medal and discovered his empty office.",
+   "start": 17.151,
+   "end": 24.323
+  },
+  {
+   "i": 4,
+   "text": "In February 2016, a court fined the phantom official 27,000 euros\u2014the maximum penalty allowed by law.",
+   "start": 24.443,
+   "end": 32.952
+  },
+  {
+   "i": 5,
+   "text": "Red-faced city officials had to explain the mess after",
+   "start": 33.072,
+   "end": 36.145
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+  "title": "ECHO 02 — Confirmation Loop",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "echo_delivered_timestamp",
+      "echo_brain_replay"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "silence",
+      "wrote",
+      "ending",
+      "Silence",
+      "neutral",
+      "data",
+      "Confirmation",
+      "Loop",
+      "brain",
+      "warm",
+      "replies",
+      "amplifies",
+      "delayed",
+      "message",
+      "minutes",
+      "pass",
+      "tone",
+      "tag",
+      "swaps",
+      "busy",
+      "cold",
+      "locking",
+      "panic",
+      "patience",
+      "mirror",
+      "weren't",
+      "reading",
+      "silence",
+      "rehearsing"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Forty-seven minutes of silence. You already wrote the ending.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "forty-seven minutes",
+          "span": [
+            0,
+            19
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "silence",
+          "stem": "silence",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "wrote",
+          "stem": "wrote",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ending",
+          "stem": "end",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 2.978,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Silence is neutral data, delivered at 2:14 PM.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_delivered_timestamp",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:delivered at",
+          "recommended_widgets": [
+            "evidenceLog",
+            "createPhoneProp"
+          ],
+          "widget_cooldowns": {},
+          "note": "Hold delivery timestamp fixed across elapsed-time beats.",
+          "span": [
+            25,
+            37
+          ],
+          "score": 30,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Silence",
+          "stem": "silence",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "neutral",
+          "stem": "neutral",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            18
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "data",
+          "stem": "data",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "delivered",
+          "action": "show a handoff",
+          "span": [
+            25,
+            34
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.118,
+        "end": 6.278,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called Confirmation Loop.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Confirmation",
+          "stem": "confirmation",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Loop",
+          "stem": "loop",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:it's called",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            0,
+            11
+          ],
+          "score": 30,
+          "role": "choreography",
+          "timing": {
+            "start": 6.52,
+            "end": 6.7,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 6.418,
+        "end": 7.722,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Your brain filters out three warm replies and amplifies one delayed message.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_brain_replay",
+          "category": "psychology",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:filtered",
+          "recommended_widgets": [
+            "createBrainProp",
+            "recallFilter",
+            "attentionWeighting"
+          ],
+          "widget_cooldowns": {},
+          "note": "Label brainProp as a conceptual model when the scene could otherwise imply anatomy.",
+          "span": [
+            11,
+            18
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "warm",
+          "stem": "warm",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "replies",
+          "stem": "reply",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "amplifies",
+          "stem": "amplify",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "delayed",
+          "stem": "delay",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "message",
+          "stem": "message",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            75
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.862,
+        "end": 12.195,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "As minutes pass, your tone tag swaps from busy to cold, locking in panic over patience.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "minutes",
+          "stem": "minute",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pass",
+          "stem": "pass",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tone",
+          "stem": "tone",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tag",
+          "stem": "tag",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "swaps",
+          "stem": "swap",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "busy",
+          "stem": "busy",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cold",
+          "stem": "cold",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "locking",
+          "stem": "lock",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            63
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "panic",
+          "stem": "panic",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            72
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "patience",
+          "stem": "patience",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            86
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.335,
+        "end": 17.399,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror. You weren't reading their silence. You were rehearsing your own exit.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "weren't",
+          "stem": "werent",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reading",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "silence",
+          "stem": "silence",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rehearsing",
+          "stem": "rehears",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            76
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_loop_exit",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:exit",
+          "recommended_widgets": [
+            "loopExit",
+            "mirrorStaircase"
+          ],
+          "widget_cooldowns": {},
+          "note": "Show closed cycle repetition and an explicit signal exit vector.",
+          "span": [
+            86,
+            90
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 21.28,
+            "end": 21.6,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 17.539,
+        "end": 21.696,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 0,
+    "findings": [],
+    "visual_demand": []
+  }
+}

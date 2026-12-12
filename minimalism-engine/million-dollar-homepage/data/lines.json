@@ -1,0 +1,43 @@
+{
+ "duration": 32.275,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This broke student sold empty pixels for over one million dollars.",
+   "start": 0.16,
+   "end": 4.111
+  },
+  {
+   "i": 1,
+   "text": "Facing university tuition bills in 2005, twenty one year old Alex Tew needed fast cash.",
+   "start": 4.251,
+   "end": 10.598
+  },
+  {
+   "i": 2,
+   "text": "He launched a blank thousand by thousand pixel grid website and sold tiny ads for one dollar per pixel.",
+   "start": 10.738,
+   "end": 16.958
+  },
+  {
+   "i": 3,
+   "text": "Companies rushed to buy a piece of internet history, turning his page into a viral billboard.",
+   "start": 17.098,
+   "end": 22.549
+  },
+  {
+   "i": 4,
+   "text": "In five months, he auctioned the final thousand pixels on eBay and walked away with over one million dollars.",
+   "start": 22.689,
+   "end": 29.425
+  },
+  {
+   "i": 5,
+   "text": "All it took was one blank webpage before",
+   "start": 29.565,
+   "end": 31.895
+  }
+ ]
+}

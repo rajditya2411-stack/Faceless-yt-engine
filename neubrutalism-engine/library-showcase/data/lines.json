@@ -1,0 +1,43 @@
+{
+ "duration": 26.984,
+ "voice": "am_puck",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This fictional airport pass changed gates without making the passenger start over.",
+   "start": 0.16,
+   "end": 4.114
+  },
+  {
+   "i": 1,
+   "text": "The original ticket carried one detail that every screen could recognize: ticket A seventeen.",
+   "start": 4.264,
+   "end": 9.453
+  },
+  {
+   "i": 2,
+   "text": "A delay closed the old gate, so dispatch routed that same ticket to a new desk.",
+   "start": 9.603,
+   "end": 13.702
+  },
+  {
+   "i": 3,
+   "text": "Watch the handoff: the new desk receives the ticket, then confirms the updated gate.",
+   "start": 13.852,
+   "end": 18.179
+  },
+  {
+   "i": 4,
+   "text": "The operator records a refund for the missed service, while the trip itself stays active.",
+   "start": 18.329,
+   "end": 22.613
+  },
+  {
+   "i": 5,
+   "text": "The pass, the route, and the receipt all agree. That is how the gate change works.",
+   "start": 22.763,
+   "end": 26.644
+  }
+ ]
+}

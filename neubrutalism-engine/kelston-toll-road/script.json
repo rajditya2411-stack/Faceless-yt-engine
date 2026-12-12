@@ -1,0 +1,21 @@
+{
+  "title": "The Man Who Built His Own Private Toll Road",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This businessman built his own private toll road across farmland." },
+    { "text": "In February 2014, a landslide shut down England's A431 near Bath, forcing drivers onto a 14-mile detour." },
+    { "text": "Local businessman Mike Watts spent 150,000 pounds building a 365-meter bypass across a neighboring farmer's field." },
+    { "text": "Opening without council permission in August 2014, he charged two pounds per car around the clock." },
+    { "text": "Over 100,000 grateful drivers used his shortcut before the main highway reopened and he tore it down." },
+    { "text": "British commuters happily paid two pounds a trip because" }
+  ]
+}

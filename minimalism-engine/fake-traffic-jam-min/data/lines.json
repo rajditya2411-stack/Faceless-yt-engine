@@ -1,0 +1,43 @@
+{
+ "duration": 38.098,
+ "voice": "am_michael",
+ "speed": 1.13,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This artist faked a Berlin traffic jam using 99 phones.",
+   "start": 0.12,
+   "end": 3.951
+  },
+  {
+   "i": 1,
+   "text": "In February 2020, German artist Simon Weckert borrowed 99 secondhand smartphones and opened Google Maps on every screen.",
+   "start": 4.071,
+   "end": 13.07
+  },
+  {
+   "i": 2,
+   "text": "He piled all 99 phones into a small red handcart and walked slowly down empty Berlin streets.",
+   "start": 13.19,
+   "end": 19.495
+  },
+  {
+   "i": 3,
+   "text": "Google's servers mistook the crawling cluster of phones for bumper-to-bumper gridlock, turning green roads dark red.",
+   "start": 19.615,
+   "end": 26.24
+  },
+  {
+   "i": 4,
+   "text": "Real drivers instantly rerouted away from completely empty bridges\u2014even right outside Google's own Berlin office.",
+   "start": 26.36,
+   "end": 33.973
+  },
+  {
+   "i": 5,
+   "text": "Commuters across the city never realized why they detoured when",
+   "start": 34.093,
+   "end": 37.798
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "duration": 30.997,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This man rewrote his bank's contract to zero percent interest.",
+   "start": 0.12,
+   "end": 3.244
+  },
+  {
+   "i": 1,
+   "text": "In 2008, Russian businessman Dmitry Agarkov received a credit card offer in the mail from Tinkoff Credit Systems.",
+   "start": 3.364,
+   "end": 10.066
+  },
+  {
+   "i": 2,
+   "text": "He scanned the paperwork, matched the tiny font, and changed the terms to zero interest and no fees.",
+   "start": 10.186,
+   "end": 15.356
+  },
+  {
+   "i": 3,
+   "text": "He even added a six-million-ruble penalty if the bank canceled\u2014and Tinkoff signed it without reading.",
+   "start": 15.476,
+   "end": 20.845
+  },
+  {
+   "i": 4,
+   "text": "In 2013, a Russian judge ruled the altered contract valid, forcing the bank into an out-of-court settlement.",
+   "start": 20.965,
+   "end": 27.441
+  },
+  {
+   "i": 5,
+   "text": "Bank executives finally started reading their own mail after",
+   "start": 27.561,
+   "end": 30.697
+  }
+ ]
+}

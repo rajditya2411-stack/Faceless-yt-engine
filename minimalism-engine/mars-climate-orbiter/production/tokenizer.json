@@ -1,0 +1,1181 @@
+{
+  "title": "The $125 Million Metric Conversion Mistake",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "finance_money_kpi",
+      "timeline_span"
+    ],
+    "cooldown_warnings": [
+      "finance_money_kpi",
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "unit",
+      "mix",
+      "destroyed",
+      "Mars",
+      "spacecraft",
+      "December",
+      "NASA",
+      "launched",
+      "Mars",
+      "Climate",
+      "Orbiter",
+      "study",
+      "red",
+      "planet's",
+      "weather",
+      "orbit",
+      "Lockheed",
+      "Martin",
+      "built",
+      "ground",
+      "software",
+      "English",
+      "imperial",
+      "units",
+      "NASA's",
+      "navigation",
+      "team",
+      "expected",
+      "metric",
+      "measurements",
+      "caught",
+      "conversion",
+      "error",
+      "journey",
+      "sending",
+      "thruster",
+      "calculations",
+      "wildly",
+      "course",
+      "September",
+      "probe",
+      "dipped",
+      "low",
+      "Mars's",
+      "atmosphere",
+      "burned",
+      "pieces",
+      "NASA",
+      "engineers",
+      "double",
+      "check",
+      "math"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This unit mix-up destroyed a $125 million Mars spacecraft.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$125 million",
+          "span": [
+            29,
+            41
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "unit",
+          "stem": "unit",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mix",
+          "stem": "mix",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "destroyed",
+          "stem": "destroy",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Mars",
+          "stem": "mar",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spacecraft",
+          "stem": "spacecraft",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 5.093,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In December 1998, NASA launched the Mars Climate Orbiter to study the red planet's weather from orbit.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1998",
+          "span": [
+            12,
+            16
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "NASA",
+          "stem": "nasa",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "launched",
+          "stem": "launch",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Mars",
+          "stem": "mar",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Climate",
+          "stem": "climate",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Orbiter",
+          "stem": "orbiter",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            56
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "study",
+          "stem": "study",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "red",
+          "stem": "red",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "planet's",
+          "stem": "planet",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "weather",
+          "stem": "weather",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "orbit",
+          "stem": "orbit",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            101
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.213,
+        "end": 12.258,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Lockheed Martin built the ground software using English imperial units, while NASA's navigation team expected metric measurements.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Lockheed",
+          "stem": "lockhe",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Martin",
+          "stem": "martin",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ground",
+          "stem": "ground",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "software",
+          "stem": "software",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "English",
+          "stem": "english",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "imperial",
+          "stem": "imperial",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "units",
+          "stem": "unit",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "NASA's",
+          "stem": "nasa",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            84
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "navigation",
+          "stem": "navigation",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            95
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "team",
+          "stem": "team",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            100
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "expected",
+          "stem": "expect",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            109
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "metric",
+          "stem": "metric",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            116
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "measurements",
+          "stem": "measurement",
+          "status": "ONLINE / NEW",
+          "span": [
+            117,
+            129
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.378,
+        "end": 20.312,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Nobody caught the conversion error during the nine-month journey, sending thruster calculations wildly off course.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "nine-month",
+          "span": [
+            46,
+            56
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "caught",
+          "stem": "caught",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "conversion",
+          "stem": "conversion",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "error",
+          "stem": "error",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            34
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "journey",
+          "stem": "journey",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sending",
+          "stem": "send",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "thruster",
+          "stem": "thruster",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "calculations",
+          "stem": "calculation",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            95
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "wildly",
+          "stem": "wildly",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            102
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "course",
+          "stem": "course",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            113
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.432,
+        "end": 27.082,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On September 23, 1999, the probe dipped too low into Mars's atmosphere and burned to pieces.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1999",
+          "span": [
+            17,
+            21
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "September",
+          "stem": "september",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "probe",
+          "stem": "probe",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "dipped",
+          "stem": "dip",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "low",
+          "stem": "low",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            47
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Mars's",
+          "stem": "mar",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "atmosphere",
+          "stem": "atmosphere",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            70
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "burned",
+          "stem": "burn",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pieces",
+          "stem": "piece",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            91
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.202,
+        "end": 34.607,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "NASA engineers still double-check their math today because",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "NASA",
+          "stem": "nasa",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "engineers",
+          "stem": "engineer",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            14
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "double",
+          "stem": "double",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            27
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "check",
+          "stem": "check",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "math",
+          "stem": "math",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 34.727,
+        "end": 37.979,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 5,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": null,
+            "seconds": 13.98
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": null,
+            "seconds": 17.26
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": null,
+            "seconds": 2.24
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": null,
+            "seconds": 27.46
+          }
+        ]
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": "S03",
+            "seconds": 18.366
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S02",
+            "seconds": 7.602
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.603
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.465
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S04",
+            "seconds": 18.197
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.235
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.214
+          }
+        ]
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone.",
+        "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": "S02",
+            "seconds": 10.049
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S01",
+            "seconds": 2.322
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S01",
+            "seconds": 2.507
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+              "kind": "released",
+              "project": "fake-invoice-scam",
+              "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+              "shot": null,
+              "seconds": 13.98
+            },
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": null,
+              "seconds": 17.26
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": null,
+              "seconds": 2.24
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": null,
+              "seconds": 27.46
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 13.98,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S04",
+              "seconds": 18.197
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S02",
+              "seconds": 8.235
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": "S03",
+              "seconds": 13.214
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 18.197,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "owner": "gateway",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Check transformed panel edges and required text against the safe zone.",
+          "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+          "examples": [
+            {
+              "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+              "kind": "released",
+              "project": "fake-invoice-scam",
+              "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+              "shot": "S02",
+              "seconds": 10.049
+            },
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S01",
+              "seconds": 2.322
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S01",
+              "seconds": 2.507
+            }
+          ],
+          "area": "gateway",
+          "level": "review",
+          "at": 10.049,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "The Airline Sued Over Its Rogue AI Chatbot",
+  "voice": "am_michael",
+  "speed": 1.13,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This airline claimed its own AI chatbot was legally independent." },
+    { "text": "After his grandmother died in November 2022, Jake Moffatt asked Air Canada's support chatbot about bereavement discounts." },
+    { "text": "The AI hallucinated a fake rule, promising he could pay full price and claim a refund within 90 days." },
+    { "text": "When Air Canada rejected his claim, the airline argued in court that its chatbot was a separate legal entity." },
+    { "text": "In February 2024, a British Columbia tribunal rejected that excuse and ordered Air Canada to pay $812." },
+    { "text": "Corporate lawyers everywhere scrambled to rewrite disclaimers after" }
+  ]
+}

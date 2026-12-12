@@ -1,0 +1,43 @@
+{
+ "duration": 31.395,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This guy caused a fake traffic jam using a red wagon.",
+   "start": 0.16,
+   "end": 2.867
+  },
+  {
+   "i": 1,
+   "text": "In 2020, Berlin artist Simon Weckert wanted to prove how easily map apps control real-world streets.",
+   "start": 3.007,
+   "end": 9.441
+  },
+  {
+   "i": 2,
+   "text": "He loaded ninety-nine second-hand smartphones running Google Maps into a little red handcart and walked slowly down empty roads.",
+   "start": 9.581,
+   "end": 16.614
+  },
+  {
+   "i": 3,
+   "text": "Google's servers saw ninety-nine slow-moving devices clustered together and turned the empty streets dark red.",
+   "start": 16.754,
+   "end": 22.64
+  },
+  {
+   "i": 4,
+   "text": "Real drivers got rerouted away from completely empty roads, even right outside Google's Berlin office.",
+   "start": 22.78,
+   "end": 28.664
+  },
+  {
+   "i": 5,
+   "text": "So next time your GPS reroutes you, remember",
+   "start": 28.804,
+   "end": 31.015
+  }
+ ]
+}

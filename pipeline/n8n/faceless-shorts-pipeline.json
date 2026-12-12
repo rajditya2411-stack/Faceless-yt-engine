@@ -1,0 +1,258 @@
+{
+  "name": "Faceless Shorts \u2014 Weekly Queue + Gmail Review + YouTube Upload",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "### Stage 1: Trigger & File Load\nReceives metadata from Antigravity. Reads the rendered MP4 and cover thumbnail from disk.",
+        "height": 280,
+        "width": 500,
+        "color": 5
+      },
+      "id": "sticky-stage-1",
+      "name": "Stage 1: Load Files",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        200,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Stage 2: Gmail Review & HITL Gate\nSends an HTML email with video attached, thumbnail attached, details, and an [Approve] button.",
+        "height": 280,
+        "width": 580,
+        "color": 4
+      },
+      "id": "sticky-stage-2",
+      "name": "Stage 2: Gmail HITL",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        740,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Stage 3: YouTube Shorts Upload\nUploads the video with title, tags, description, and privacyStatus upon approval.",
+        "height": 280,
+        "width": 520,
+        "color": 3
+      },
+      "id": "sticky-stage-3",
+      "name": "Stage 3: YouTube Upload",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1360,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "faceless-shorts/publish",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-trigger",
+      "name": "Receive Rendered Short",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        280
+      ],
+      "webhookId": "faceless-shorts-publish"
+    },
+    {
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "={{ $json.body.videoPath }}",
+        "options": {
+          "dataPropertyName": "videoBinary"
+        }
+      },
+      "id": "read-video-file",
+      "name": "Read Rendered MP4",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        480,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "={{ $('Receive Rendered Short').item.json.body.thumbnailPath }}",
+        "options": {
+          "dataPropertyName": "thumbnailBinary"
+        }
+      },
+      "id": "read-thumbnail-file",
+      "name": "Read Thumbnail JPEG",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        740,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Receive Rendered Short').item.json.body.reviewEmail || 'YOUR_EMAIL@gmail.com' }}",
+        "subject": "={{ '\ud83c\udfac [Shorts Review] ' + $('Receive Rendered Short').item.json.body.title }}",
+        "message": "={{ '<h3>\ud83c\udfac New Short Ready for Review</h3>' + '<p><b>Title:</b> ' + $('Receive Rendered Short').item.json.body.title + '</p>' + '<p><b>Tags:</b> ' + $('Receive Rendered Short').item.json.body.tags + '</p>' + '<p><b>Description:</b><br>' + $('Receive Rendered Short').item.json.body.description.replace(/\\n/g, '<br>') + '</p>' + '<hr>' + '<p><i>The rendered video (MP4) and cover thumbnail are attached to this email.</i></p>' + '<div style=\"margin: 24px 0;\">' + '<a href=\"' + $execution.resumeUrl + '\" style=\"background-color: #16a34a; color: white; padding: 14px 28px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 16px; display: inline-block;\">APPROVE AND UPLOAD TO YOUTUBE</a>' + '</div>' }}",
+        "options": {
+          "attachmentsBinaryPropertyName": "videoBinary,thumbnailBinary"
+        }
+      },
+      "id": "send-gmail-review",
+      "name": "Send Review Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        960,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "resume": "webhook",
+        "options": {}
+      },
+      "id": "wait-hitl",
+      "name": "Wait For Approval Button",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1160,
+        280
+      ],
+      "webhookId": "faceless-shorts-hitl-approve"
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "={{ $('Receive Rendered Short').item.json.body.title }}",
+        "regionCode": "US",
+        "categoryId": "27",
+        "binaryProperty": "videoBinary",
+        "options": {
+          "description": "={{ ($('Receive Rendered Short').item.json.body.description || '') + '\\n\\n#Shorts' }}",
+          "privacyStatus": "private",
+          "tags": "={{ $('Receive Rendered Short').item.json.body.tags || 'shorts,history,facts' }}"
+        }
+      },
+      "id": "youtube-upload",
+      "name": "Upload YouTube Short",
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        1400,
+        280
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "youTubeOAuth2Api": {
+          "id": "hq7StJL4p9EYFcBk",
+          "name": "YouTube account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"uploaded\", \"videoId\": $json.id || null, \"title\": $('Receive Rendered Short').item.json.body.title } }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "respond-200",
+      "name": "Respond 200 Uploaded",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1640,
+        280
+      ]
+    }
+  ],
+  "connections": {
+    "Receive Rendered Short": {
+      "main": [
+        [
+          {
+            "node": "Read Rendered MP4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Rendered MP4": {
+      "main": [
+        [
+          {
+            "node": "Read Thumbnail JPEG",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Thumbnail JPEG": {
+      "main": [
+        [
+          {
+            "node": "Send Review Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Review Email": {
+      "main": [
+        [
+          {
+            "node": "Wait For Approval Button",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait For Approval Button": {
+      "main": [
+        [
+          {
+            "node": "Upload YouTube Short",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload YouTube Short": {
+      "main": [
+        [
+          {
+            "node": "Respond 200 Uploaded",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "The Train Maker Caught Bricking Its Own Trains",
+  "voice": "am_michael",
+  "speed": 1.13,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This train maker secretly coded its trains to brick themselves." },
+    { "text": "In 2022, Polish regional trains built by Newag mysteriously refused to restart after visiting independent repair shops." },
+    { "text": "Stumped mechanics hired hacker group Dragon Sector to reverse-engineer the onboard computer code." },
+    { "text": "They discovered hidden GPS locks that deliberately disabled trains parked at rival workshops or stopped over ten days." },
+    { "text": "Newag had charged roughly 25,000 euros per unlock before the December 2023 exposé sparked a massive lawsuit." },
+    { "text": "Poland's entire rail industry erupted in scandal when" }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 360 640"><defs><filter id="matte-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="11" result="noise" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.07 0" in="noise" result="grain" />
+        <feComposite in="grain" in2="SourceGraphic" operator="atop" />
+      </filter></defs><rect width="360" height="640" fill="#181e27"/><g transform="translate(-90 90) scale(1.5)">
+          <rect width="360" height="240" fill="#151B23" />
+          <line x1="115" y1="0" x2="115" y2="150" stroke="#0B0E13" stroke-width="3" />
+          <polygon points="0,98 360,34 360,72 0,136" fill="#3B4553" stroke="#0B0E13" stroke-width="3" />
+          <polygon points="0,124 360,60 360,72 0,136" fill="#1E252E" />
+          <rect x="160" y="34" width="40" height="46" fill="#2B333E" stroke="#0B0E13" stroke-width="2.5" />
+          <!-- Threaded Boss & Yoke Arms -->
+          <rect x="168" y="80" width="24" height="20" fill="#586271" stroke="#0B0E13" stroke-width="2.5" />
+          <path d="M168,100 Q152,120 162,140 M192,100 Q208,120 198,140" fill="none" stroke="#677487" stroke-width="4" />
+          <!-- Fusible Bulb -->
+          <rect x="177" y="102" width="6" height="36" rx="3" fill="#E89D42" stroke="#0B0E13" stroke-width="1.5" />
+          <!-- Serrated Deflector Disc -->
+          <ellipse cx="180" cy="144" rx="30" ry="6.5" fill="#8D99A8" stroke="#0B0E13" stroke-width="2" />
+          <!-- Residual Drops + One Hanging Bead -->
+          <circle cx="156" cy="150" r="3" fill="#9AC8E2" />
+          <circle cx="203" cy="149" r="2.5" fill="#9AC8E2" />
+          <path d="M180,150 Q189,169 180,180 Q171,169 180,150 Z" fill="#9AC8E2" stroke="#DCE8F5" stroke-width="1.2" />
+          <circle cx="178" cy="168" r="2" fill="#FFFFFF" opacity="0.8" />
+        </g></svg>

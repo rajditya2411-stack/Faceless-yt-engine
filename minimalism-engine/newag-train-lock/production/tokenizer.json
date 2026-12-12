@@ -1,0 +1,1235 @@
+{
+  "title": "The Train Maker Caught Bricking Its Own Trains",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "device_computer",
+      "finance_money_kpi"
+    ],
+    "cooldown_warnings": [
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "online_new_tokens": [
+      "train",
+      "maker",
+      "secretly",
+      "coded",
+      "brick",
+      "Polish",
+      "regional",
+      "trains",
+      "built",
+      "Newag",
+      "mysteriously",
+      "refused",
+      "restart",
+      "visiting",
+      "independent",
+      "repair",
+      "shops",
+      "Stumped",
+      "mechanics",
+      "hired",
+      "hacker",
+      "group",
+      "Dragon",
+      "Sector",
+      "reverse",
+      "engineer",
+      "onboard",
+      "code",
+      "discovered",
+      "hidden",
+      "GPS",
+      "locks",
+      "deliberately",
+      "disabled",
+      "trains",
+      "parked",
+      "rival",
+      "workshops",
+      "stopped",
+      "Newag",
+      "charged",
+      "roughly",
+      "December",
+      "exposé",
+      "sparked",
+      "massive",
+      "lawsuit",
+      "Poland's",
+      "entire",
+      "rail",
+      "industry",
+      "erupted",
+      "scandal"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This train maker secretly coded its trains to brick themselves.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "train",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "maker",
+          "stem": "maker",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "secretly",
+          "stem": "secretly",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "coded",
+          "stem": "cod",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "brick",
+          "stem": "brick",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.851,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 2022, Polish regional trains built by Newag mysteriously refused to restart after visiting independent repair shops.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2022",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Polish",
+          "stem": "polish",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "regional",
+          "stem": "regional",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "trains",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Newag",
+          "stem": "newag",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mysteriously",
+          "stem": "mysteriously",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "refused",
+          "stem": "refus",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "restart",
+          "stem": "restart",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            78
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "visiting",
+          "stem": "visit",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "independent",
+          "stem": "independent",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            105
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "repair",
+          "stem": "repair",
+          "status": "ONLINE / NEW",
+          "span": [
+            106,
+            112
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "shops",
+          "stem": "shop",
+          "status": "ONLINE / NEW",
+          "span": [
+            113,
+            118
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.971,
+        "end": 13.268,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Stumped mechanics hired hacker group Dragon Sector to reverse-engineer the onboard computer code.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "device_computer",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:computer",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Terminal / desktop window UI.",
+          "span": [
+            83,
+            91
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Stumped",
+          "stem": "stump",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mechanics",
+          "stem": "mechanic",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hired",
+          "stem": "hir",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hacker",
+          "stem": "hacker",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "group",
+          "stem": "group",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Dragon",
+          "stem": "dragon",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Sector",
+          "stem": "sector",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reverse",
+          "stem": "reverse",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            61
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "engineer",
+          "stem": "engineer",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            70
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "onboard",
+          "stem": "onboard",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "code",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            96
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 13.388,
+        "end": 19.037,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They discovered hidden GPS locks that deliberately disabled trains parked at rival workshops or stopped over ten days.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "ten days",
+          "span": [
+            109,
+            117
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "discovered",
+          "stem": "discover",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hidden",
+          "stem": "hidden",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "GPS",
+          "stem": "gps",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "locks",
+          "stem": "lock",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "deliberately",
+          "stem": "deliberately",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            50
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "disabled",
+          "stem": "disabl",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "trains",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "parked",
+          "stem": "park",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rival",
+          "stem": "rival",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "workshops",
+          "stem": "workshop",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            92
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stopped",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            103
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.157,
+        "end": 26.838,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Newag had charged roughly 25,000 euros per unlock before the December 2023 exposé sparked a massive lawsuit.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "25,000 euros",
+          "span": [
+            26,
+            38
+          ]
+        },
+        {
+          "kind": "year",
+          "value": "2023",
+          "span": [
+            70,
+            74
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Newag",
+          "stem": "newag",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "charged",
+          "stem": "charg",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "roughly",
+          "stem": "roughly",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "exposé",
+          "stem": "expo",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sparked",
+          "stem": "spark",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            89
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "massive",
+          "stem": "massive",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "lawsuit",
+          "stem": "lawsuit",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            107
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "unlock",
+          "action": "show state changing",
+          "span": [
+            43,
+            49
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.958,
+        "end": 35.991,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Poland's entire rail industry erupted in scandal when",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Poland's",
+          "stem": "poland",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "entire",
+          "stem": "entire",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rail",
+          "stem": "rail",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "industry",
+          "stem": "industry",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "erupted",
+          "stem": "erupt",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "scandal",
+          "stem": "scandal",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.111,
+        "end": 39.457,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 6,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": null,
+            "seconds": 13.98
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": null,
+            "seconds": 17.26
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": null,
+            "seconds": 2.24
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": null,
+            "seconds": 27.46
+          }
+        ]
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone.",
+        "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+        "examples": [
+          {
+            "event": "release:f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\26-the-125m-metric-conversion-mistake.mp4",
+            "kind": "released",
+            "project": "mars-climate-orbiter",
+            "sha256": "f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f",
+            "shot": "S01",
+            "seconds": 2.867
+          },
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": "S02",
+            "seconds": 10.049
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S01",
+            "seconds": 2.322
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S01",
+            "seconds": 2.507
+          }
+        ]
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": "S03",
+            "seconds": 18.366
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S02",
+            "seconds": 7.602
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.603
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.465
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S04",
+            "seconds": 18.197
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.235
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.214
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+              "kind": "released",
+              "project": "fake-invoice-scam",
+              "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+              "shot": null,
+              "seconds": 13.98
+            },
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": null,
+              "seconds": 17.26
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": null,
+              "seconds": 2.24
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": null,
+              "seconds": 27.46
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 13.98,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S04",
+              "seconds": 18.197
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S02",
+              "seconds": 8.235
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": "S03",
+              "seconds": 13.214
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 18.197,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "owner": "gateway",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Check transformed panel edges and required text against the safe zone.",
+          "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+          "examples": [
+            {
+              "event": "release:f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\26-the-125m-metric-conversion-mistake.mp4",
+              "kind": "released",
+              "project": "mars-climate-orbiter",
+              "sha256": "f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f",
+              "shot": "S01",
+              "seconds": 2.867
+            },
+            {
+              "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+              "kind": "released",
+              "project": "fake-invoice-scam",
+              "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+              "shot": "S02",
+              "seconds": 10.049
+            },
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S01",
+              "seconds": 2.322
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S01",
+              "seconds": 2.507
+            }
+          ],
+          "area": "gateway",
+          "level": "review",
+          "at": 2.867,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

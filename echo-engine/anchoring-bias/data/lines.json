@@ -1,0 +1,43 @@
+{
+ "duration": 19.491,
+ "voice": "am_puck",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "They texted back. You still read it as rejection.",
+   "start": 0.16,
+   "end": 2.473
+  },
+  {
+   "i": 1,
+   "text": "That read started before the message even arrived.",
+   "start": 2.613,
+   "end": 4.996
+  },
+  {
+   "i": 2,
+   "text": "It's called Anchoring Bias.",
+   "start": 5.136,
+   "end": 6.33
+  },
+  {
+   "i": 3,
+   "text": "Look at the message. Hey, free later? If they seemed distant earlier, your brain reads it as brushing you off.",
+   "start": 6.47,
+   "end": 11.828
+  },
+  {
+   "i": 4,
+   "text": "If they seemed warm, the exact same text means they want to see you.",
+   "start": 11.968,
+   "end": 15.422
+  },
+  {
+   "i": 5,
+   "text": "So here's the mirror. You didn't compare them. You compared a random number.",
+   "start": 15.562,
+   "end": 19.111
+  }
+ ]
+}

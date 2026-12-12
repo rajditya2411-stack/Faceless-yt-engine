@@ -1,0 +1,35 @@
+{
+  "title": "The Farmer Who Shrunk France",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "This farmer accidentally invaded France to park his tractor.",
+      "caps": "This farmer accidentally | *invaded France | to park *his tractor."
+    },
+    {
+      "text": "A Belgian farmer kept bumping into an annoying old rock blocking his tractor's path.",
+      "caps": "A Belgian farmer | kept *bumping into | an annoying *old rock | blocking his *tractor's path."
+    },
+    {
+      "text": "He moved it seven point five feet forward, not realizing it marked the French border since 1819.",
+      "caps": "He moved it | *seven point five feet forward, | not realizing it marked | the *French border since *1819."
+    },
+    {
+      "text": "Local historians spotted the moved stone and realized he had quietly expanded Belgium into France.",
+      "caps": "Local *historians spotted | the *moved stone | and realized he had | quietly *expanded Belgium into *France."
+    },
+    {
+      "text": "Both mayors laughed it off and simply asked him to put the rock back before things escalated.",
+      "caps": "Both mayors *laughed it off | and simply asked him | to put the *rock back | before things *escalated."
+    },
+    {
+      "text": "Just imagine the shock in Paris when",
+      "caps": "Just imagine | the *shock in Paris | when"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "duration": 30.712,
+ "voice": "nishi",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "They ignored you for three days\u2014then sent one warm text, and your whole mood flipped.",
+   "start": 0.16,
+   "end": 5.975
+  },
+  {
+   "i": 1,
+   "text": "Steady affection never hits that hard.",
+   "start": 6.115,
+   "end": 8.628
+  },
+  {
+   "i": 2,
+   "text": "It's called Intermittent Reinforcement.",
+   "start": 8.768,
+   "end": 11.621
+  },
+  {
+   "i": 3,
+   "text": "When rewards arrive unpredictably\u2014four minutes, then nineteen hours, then two minutes\u2014your brain treats uncertainty like a slot machine.",
+   "start": 11.761,
+   "end": 21.555
+  },
+  {
+   "i": 4,
+   "text": "So here's the mirror.",
+   "start": 21.695,
+   "end": 23.261
+  },
+  {
+   "i": 5,
+   "text": "You're not hooked on how good they make you feel. You're hooked on not knowing when they'll reply next.",
+   "start": 23.401,
+   "end": 30.332
+  }
+ ]
+}

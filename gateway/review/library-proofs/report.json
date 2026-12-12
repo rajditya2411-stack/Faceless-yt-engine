@@ -1,0 +1,465 @@
+{
+  "minimalism": {
+    "projects": [
+      "air-canada-chatbot",
+      "demo",
+      "fake-invoice-scam",
+      "fake-traffic-jam-min",
+      "ghost-worker-spain",
+      "library-showcase",
+      "mars-climate-orbiter",
+      "newag-train-lock",
+      "winston-pigeon"
+    ],
+    "cue_frames": [
+      {
+        "id": "S01",
+        "times": [
+          0.19000000000000003,
+          0.54,
+          1.1
+        ]
+      },
+      {
+        "id": "S02",
+        "times": [
+          7.969999999999999,
+          8.319999999999999,
+          8.879999999999999
+        ]
+      },
+      {
+        "id": "S03",
+        "times": [
+          13.03,
+          13.379999999999999,
+          13.94
+        ]
+      },
+      {
+        "id": "S04",
+        "times": [
+          17.51,
+          17.86,
+          18.42
+        ]
+      },
+      {
+        "id": "S05",
+        "times": [
+          21.790000000000003,
+          22.14,
+          22.700000000000003
+        ]
+      },
+      {
+        "id": "S06",
+        "times": [
+          27.310000000000002,
+          27.66,
+          28.220000000000002
+        ]
+      }
+    ],
+    "contrast": {
+      "swissPaper": {
+        "ink/bg": 13.62,
+        "ink/bgCard": 14.47,
+        "tooltipInk/tooltipBg": 14.47,
+        "tintInk/tint": 6.11,
+        "roseInk/roseBg": 4.82
+      },
+      "coolAlabaster": {
+        "ink/bg": 15.26,
+        "ink/bgCard": 17.74,
+        "tooltipInk/tooltipBg": 17.72,
+        "tintInk/tint": 4.57,
+        "roseInk/roseBg": 5.3
+      },
+      "warmIvoryForest": {
+        "ink/bg": 10.84,
+        "ink/bgCard": 12.12,
+        "tooltipInk/tooltipBg": 12.12,
+        "tintInk/tint": 10.33,
+        "roseInk/roseBg": 6.04
+      },
+      "porcelainGold": {
+        "ink/bg": 16.59,
+        "ink/bgCard": 18.07,
+        "tooltipInk/tooltipBg": 18.07,
+        "tintInk/tint": 6.02,
+        "roseInk/roseBg": 5.63
+      },
+      "mistNavyTeal": {
+        "ink/bg": 14.59,
+        "ink/bgCard": 16.68,
+        "tooltipInk/tooltipBg": 16.68,
+        "tintInk/tint": 6.22,
+        "roseInk/roseBg": 5.6
+      },
+      "sandstoneTerracotta": {
+        "ink/bg": 14.39,
+        "ink/bgCard": 15.91,
+        "tooltipInk/tooltipBg": 15.91,
+        "tintInk/tint": 6.04,
+        "roseInk/roseBg": 5.73
+      },
+      "pearlSage": {
+        "ink/bg": 15.03,
+        "ink/bgCard": 16.47,
+        "tooltipInk/tooltipBg": 16.47,
+        "tintInk/tint": 6.75,
+        "roseInk/roseBg": 5.3
+      },
+      "obsidianEmerald": {
+        "ink/bg": 17.58,
+        "ink/bgCard": 16.05,
+        "tooltipInk/tooltipBg": 13.88,
+        "tintInk/tint": 7.65,
+        "roseInk/roseBg": 5.81
+      },
+      "midnightIceBlue": {
+        "ink/bg": 16.02,
+        "ink/bgCard": 14.64,
+        "tooltipInk/tooltipBg": 12.57,
+        "tintInk/tint": 7.55,
+        "roseInk/roseBg": 6.27
+      }
+    },
+    "components": [
+      "documentStampKit",
+      "ticketPassKit",
+      "paymentArtifact",
+      "crtControlKit",
+      "parcelCargoKit",
+      "mapMarkersKit",
+      "vehicleSilhouette",
+      "venueStageKit",
+      "annotatedMacroPlate",
+      "evidenceComparison",
+      "focusedEventTimeline",
+      "processHandoffDiagram",
+      "routeBoundaryComparison",
+      "changingEvidenceLedger",
+      "repeatCountMatrix",
+      "swissHairlineConnector",
+      "maskedEditorialReveal",
+      "alignedEvidenceHandoff",
+      "newspaperFront",
+      "banknotePlate",
+      "merchantTerminal",
+      "imprintPress",
+      "filmstripEvidence",
+      "shippingManifest",
+      "routedEvidenceChain",
+      "trackedArtifactTransfer",
+      "sharedAxisCut",
+      "evidenceShutter"
+    ]
+  },
+  "neubrutalism": {
+    "projects": [
+      "bank-fine-print",
+      "demo",
+      "library-showcase",
+      "maple-syrup-heist",
+      "myspace-samy-worm",
+      "wojtek-bear"
+    ],
+    "cue_frames": [
+      {
+        "id": "S01",
+        "times": [
+          0.17,
+          0.52,
+          1.08
+        ]
+      },
+      {
+        "id": "S02",
+        "times": [
+          7.1899999999999995,
+          7.54,
+          8.1
+        ]
+      },
+      {
+        "id": "S03",
+        "times": [
+          11.51,
+          11.86,
+          12.42
+        ]
+      },
+      {
+        "id": "S04",
+        "times": [
+          15.129999999999999,
+          15.479999999999999,
+          16.04
+        ]
+      },
+      {
+        "id": "S05",
+        "times": [
+          19.25,
+          19.599999999999998,
+          20.16
+        ]
+      },
+      {
+        "id": "S06",
+        "times": [
+          24.310000000000002,
+          24.66,
+          25.220000000000002
+        ]
+      }
+    ],
+    "contrast": {
+      "cyberPoster": {
+        "ink/bg": 18.54,
+        "ink/bgCard": 18.54,
+        "cardText/white": 18.88,
+        "tagInk/tagBg": 16.88
+      },
+      "classicArcade": {
+        "ink/bg": 19.89,
+        "ink/bgCard": 21,
+        "cardText/white": 21,
+        "tagInk/tagBg": 21
+      },
+      "swissBrutalRed": {
+        "ink/bg": 17.17,
+        "ink/bgCard": 18.88,
+        "cardText/white": 18.88,
+        "tagInk/tagBg": 18.88
+      },
+      "editorialCobalt": {
+        "ink/bg": 17.39,
+        "ink/bgCard": 18.88,
+        "cardText/white": 18.88,
+        "tagInk/tagBg": 14.47
+      },
+      "bubblegumPop": {
+        "ink/bg": 18.05,
+        "ink/bgCard": 18.88,
+        "cardText/white": 18.88,
+        "tagInk/tagBg": 18.88
+      },
+      "industrialConcrete": {
+        "ink/bg": 15.37,
+        "ink/bgCard": 19.17,
+        "cardText/white": 19.17,
+        "tagInk/tagBg": 16.52
+      },
+      "midnightArcade": {
+        "ink/bg": 18.58,
+        "ink/bgCard": 16.66,
+        "cardText/white": 21,
+        "tagInk/tagBg": 18.58
+      },
+      "terminalAcid": {
+        "ink/bg": 18.92,
+        "ink/bgCard": 16.66,
+        "cardText/white": 21,
+        "tagInk/tagBg": 18.92
+      }
+    },
+    "components": [
+      "documentStampKit",
+      "ticketPassKit",
+      "paymentArtifact",
+      "crtControlKit",
+      "parcelCargoKit",
+      "mapMarkersKit",
+      "vehicleSilhouette",
+      "venueStageKit",
+      "statefulDeviceScreen",
+      "arcadeLightGrid",
+      "physicalControlPanel",
+      "incidentStatusBoard",
+      "dispatchRouteConsole",
+      "broadcastScoreboard",
+      "inkedSignalConnector",
+      "controlledStickerEntrance",
+      "layeredPanelHandoff",
+      "newspaperFront",
+      "banknotePlate",
+      "merchantTerminal",
+      "imprintPress",
+      "filmstripEvidence",
+      "shippingManifest",
+      "routedEvidenceChain",
+      "trackedArtifactTransfer",
+      "sharedAxisCut",
+      "evidenceShutter"
+    ]
+  },
+  "echo": {
+    "projects": [
+      "anchoring-bias",
+      "confirmation-loop",
+      "confirmation-loop-stylised",
+      "demo",
+      "endowment-effect",
+      "ikea-effect",
+      "library-showcase",
+      "self-serving-bias",
+      "stylised-captions-fixture",
+      "sunk-cost-fallacy",
+      "zeigarnik-effect"
+    ],
+    "cue_frames": [
+      {
+        "id": "S01_PhoneToInterpretation",
+        "times": [
+          0.21287999999999999,
+          0.887,
+          1.714
+        ]
+      },
+      {
+        "id": "S02_InterpretationSwap",
+        "times": [
+          2.07028,
+          3.0085,
+          4.183000000000001
+        ]
+      },
+      {
+        "id": "S03_BrainFocusStates",
+        "times": [
+          4.59928,
+          5.7275,
+          7.152
+        ]
+      },
+      {
+        "id": "S04_SunkCostDark",
+        "times": [
+          7.4214,
+          8.0845,
+          8.897
+        ]
+      },
+      {
+        "id": "S05_SunkCostPaper",
+        "times": [
+          9.21416,
+          10.028500000000001,
+          11.04
+        ]
+      },
+      {
+        "id": "S06_CustomCutAndStaircase",
+        "times": [
+          11.35644,
+          12.1685,
+          13.177
+        ]
+      }
+    ],
+    "components": [
+      "phoneProp",
+      "brainProp",
+      "clockProp",
+      "paperKitProp",
+      "stampProp",
+      "magnifierProp",
+      "notificationLightProp",
+      "fixedEvidence",
+      "impressionTiles",
+      "interpretationSplit",
+      "assumptionSwap",
+      "routedConnector",
+      "evidenceLog",
+      "attentionWeighting",
+      "recallFilter",
+      "elapsedTimeline",
+      "toneTagSwap",
+      "binarySplitVerdict",
+      "fractureNumber",
+      "redactionSweep",
+      "loopExit",
+      "auditTicket",
+      "wordTower",
+      "decisionQuadrant",
+      "splitFlapCounter",
+      "annotationRail",
+      "stampOverlay",
+      "mirrorStaircase",
+      "assemblyWorkbench",
+      "origamiFoldSpecimen",
+      "pairedValuationCompare",
+      "missingJointCutaway",
+      "flatPackChassisProp",
+      "storageBoxKinematicsProp",
+      "paperDeformationProp",
+      "hingeMechanismProp",
+      "dovetailInterlockProp",
+      "receiptSlipProp",
+      "priceTagProp",
+      "documentDossierProp",
+      "evidenceTapeProp",
+      "flatpackWorkbenchStage",
+      "creaseMacroStage",
+      "missingStepComparative",
+      "explodedAssemblyView",
+      "orthographicDetailInsert",
+      "materialTransformationStrip",
+      "internalCutawayXray",
+      "matchedSpecimenDelta",
+      "matchedSpecimensCard",
+      "pairedValuationLedger",
+      "baselineDeltaStrip",
+      "threeConditionMatrix",
+      "rankedMarkerRail",
+      "dualTrackChronoRuler",
+      "purePlacementStudy",
+      "annotatedMacroSeam",
+      "researchSourceCrop",
+      "artifactIdTag",
+      "stampedBomLedger",
+      "layeredMechanismSchematic",
+      "dualVariantComparison",
+      "slideRegistrationStudy",
+      "camLockDowelSnapStudy",
+      "hingeDisplacementStudy",
+      "scoreCreaseFoldStudy",
+      "staggeredParsingStudy",
+      "physicalStepCounterStudy",
+      "incompleteStopGapStudy",
+      "silhouetteSurplusStudy",
+      "holdDetailIsolationStudy",
+      "orthogonalClearanceBypass",
+      "branchMergeBifurcation",
+      "parallelAlignmentRails",
+      "persistentSilhouetteTransfer",
+      "endpointContactAcknowledge",
+      "minimalDirectHairlineLink",
+      "crossDomainHandoff",
+      "cognitiveHardCut",
+      "shapeMatchCut",
+      "cutOnAction",
+      "macroInsertCut",
+      "directionCarryCut",
+      "mechanicalEvidenceShutter",
+      "planarCoaxialPush",
+      "shortMaskedOverlap",
+      "asymmetricTwoLineCaptionBeat",
+      "microSpacingHeroCaption",
+      "cutVsBaselineMaskCompare",
+      "scaleSnapCaptionBeat",
+      "signalMarkerCaptionBeat",
+      "paperInversionCaptionBeat",
+      "twoThoughtRevealCaption",
+      "baselineNudgeRuleCaption",
+      "typeToObjectMatchCut",
+      "boxStudyVideoProof",
+      "origamiFoldVideoProof",
+      "unfinishedJointVideoProof",
+      "heidelbergPressVideoProof"
+    ]
+  }
+}

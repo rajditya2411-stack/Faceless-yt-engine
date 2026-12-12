@@ -1,0 +1,39 @@
+{
+  "title": "The 3AM One-Dollar Pizza Trap",
+  "voice": "am_michael",
+  "speed": 1.14,
+  "lead": 0.18,
+  "outro": 0.28,
+  "gap": 0.16,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "At three a.m., Leo ordered a one-dollar pizza and got trapped in a giant toaster.",
+      "caps": "A one-dollar *pizza | trapped him in a *toaster."
+    },
+    {
+      "text": "The delivery driver was a ten-foot-tall titan wearing a tiny apron.",
+      "caps": "A ten-foot *titan | in a *tiny apron."
+    },
+    {
+      "text": "He shoved Leo inside, slammed the lever down, and cranked the dial to volcanic.",
+      "caps": "Slammed the *lever | cranked it to *volcanic."
+    },
+    {
+      "text": "Maya sprinted across the crosswalk and yanked the power cord straight out of the street.",
+      "caps": "Maya *yanked the | *power cord out."
+    },
+    {
+      "text": "The toaster popped so hard it launched Leo clean over three skyscrapers.",
+      "caps": "Launched Leo *over | three *skyscrapers."
+    },
+    {
+      "text": "He landed in a dumpster full of cold fries, still holding the receipt.",
+      "caps": "Landed in *fries | holding the *receipt."
+    },
+    {
+      "text": "And he still gave it five stars, right before",
+      "caps": "Still gave *five stars | right *before"
+    }
+  ]
+}

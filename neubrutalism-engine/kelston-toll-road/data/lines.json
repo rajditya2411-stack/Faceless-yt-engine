@@ -1,0 +1,43 @@
+{
+ "duration": 35.695,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This businessman built his own private toll road across farmland.",
+   "start": 0.12,
+   "end": 3.409
+  },
+  {
+   "i": 1,
+   "text": "In February 2014, a landslide shut down England's A431 near Bath, forcing drivers onto a 14-mile detour.",
+   "start": 3.529,
+   "end": 11.987
+  },
+  {
+   "i": 2,
+   "text": "Local businessman Mike Watts spent 150,000 pounds building a 365-meter bypass across a neighboring farmer's field.",
+   "start": 12.107,
+   "end": 20.373
+  },
+  {
+   "i": 3,
+   "text": "Opening without council permission in August 2014, he charged two pounds per car around the clock.",
+   "start": 20.493,
+   "end": 26.559
+  },
+  {
+   "i": 4,
+   "text": "Over 100,000 grateful drivers used his shortcut before the main highway reopened and he tore it down.",
+   "start": 26.679,
+   "end": 32.608
+  },
+  {
+   "i": 5,
+   "text": "British commuters happily paid two pounds a trip because",
+   "start": 32.728,
+   "end": 35.395
+  }
+ ]
+}

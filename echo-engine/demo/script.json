@@ -1,0 +1,19 @@
+{
+  "title": "ECHO Phase 1 Proof Fixture",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "They texted back. You still read it as rejection." },
+    { "text": "That read started before the message arrived." },
+    { "text": "You didn't compare them. You compared a random anchor." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

@@ -1,0 +1,43 @@
+{
+ "duration": 30.704,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This guy cashed a ninety five thousand dollar junk mail check for fun.",
+   "start": 0.16,
+   "end": 4.019
+  },
+  {
+   "i": 1,
+   "text": "In 1995, Patrick Combs got a fake promotional check stamped NOT NEGOTIABLE in his junk mail.",
+   "start": 4.159,
+   "end": 11.088
+  },
+  {
+   "i": 2,
+   "text": "As a joke, he signed the back and fed it straight into his bank ATM.",
+   "start": 11.228,
+   "end": 15.248
+  },
+  {
+   "i": 3,
+   "text": "Days later, the bank cleared the full ninety five thousand dollars, and Patrick locked it inside a safe deposit box.",
+   "start": 15.388,
+   "end": 22.331
+  },
+  {
+   "i": 4,
+   "text": "When the bank panicked a month later, he returned the cash only after getting a written promise they would never sue.",
+   "start": 22.471,
+   "end": 28.259
+  },
+  {
+   "i": 5,
+   "text": "And that is the wild true story of how",
+   "start": 28.399,
+   "end": 30.324
+  }
+ ]
+}

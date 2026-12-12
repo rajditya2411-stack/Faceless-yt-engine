@@ -1,0 +1,39 @@
+{
+  "title": "300 Free Meals on One Plane Ticket",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "minimal",
+  "lines": [
+    {
+      "text": "This guy ate free luxury meals 300 times without ever flying.",
+      "caps": "This guy ate *free luxury meals | *300 times | without *ever flying."
+    },
+    {
+      "text": "In 2014, a clever traveler bought one fully refundable first-class ticket on China Eastern Airlines.",
+      "caps": "In *2014, a clever traveler | bought *one fully refundable | *first-class ticket | on *China Eastern Airlines."
+    },
+    {
+      "text": "Every day, he entered the airport VIP lounge, ate a gourmet buffet, then rescheduled his flight to tomorrow.",
+      "caps": "Every day, he *entered | the airport *VIP lounge, | ate a *gourmet buffet, | then *rescheduled his flight | to *tomorrow."
+    },
+    {
+      "text": "He repeated this exact trick over three hundred times for an entire year before staff noticed.",
+      "caps": "He repeated this *exact trick | over *three hundred times | for an *entire year | before staff *noticed."
+    },
+    {
+      "text": "When confronted, he had broken zero rules, so he canceled the ticket and got a 100% full refund.",
+      "caps": "When *confronted, | he had broken *zero rules, | so he *canceled the ticket | and got a *100% full refund."
+    },
+    {
+      "text": "Talk about a free lunch, especially when",
+      "caps": "Talk about a *free lunch, | especially *when"
+    }
+  ],
+  "quality": {
+    "format": "characterless"
+  },
+  "foley": true
+}

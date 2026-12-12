@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="555 1110 405 720"><defs><filter id="matte-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="11" result="noise" />
+        <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.07 0" in="noise" result="grain" />
+        <feComposite in="grain" in2="SourceGraphic" operator="atop" />
+      </filter></defs>
+          <defs>
+            <radialGradient id="a-lamp-glow" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0%" stop-color="#FFF4D6" stop-opacity="0.98" />
+              <stop offset="35%" stop-color="#F4B860" stop-opacity="0.58" />
+              <stop offset="100%" stop-color="#E89D42" stop-opacity="0" />
+            </radialGradient>
+            <clipPath id="a-wet-aisle-mask">
+              <path d="M90,1040 Q310,975 560,1010 Q840,1045 1040,1190 L1065,1870 Q720,1905 340,1880 Q75,1840 35,1480 Z" />
+            </clipPath>
+          </defs>
+          <rect width="1080" height="1920" fill="#151B23" />
+          <rect x="462" y="548" width="256" height="92" fill="#1E344D" stroke="#0B0E13" stroke-width="4" />
+          <rect x="545" y="596" width="13" height="19" fill="#F4B860" />
+          <rect x="614" y="570" width="11" height="16" fill="#E89D42" />
+          <rect x="455" y="640" width="265" height="276" fill="#202732" />
+          <polygon points="392,380 462,380 462,916 392,916" fill="#46505D" stroke="#0B0E13" stroke-width="3" filter="url(#matte-grain)" />
+          <polygon points="462,380 488,380 488,916 462,916" fill="#252D38" stroke="#0B0E13" stroke-width="3" />
+          <polygon points="392,380 278,148 352,148 428,380" fill="#586271" stroke="#0B0E13" stroke-width="3" />
+          <polygon points="462,380 562,148 494,148 428,380" fill="#313945" stroke="#0B0E13" stroke-width="3" />
+
+          <g id="floor" data-remotion-component="floor">
+            <polygon points="0,1320 286,916 718,916 1080,1170 1080,1920 0,1920" fill="#2E3640" filter="url(#matte-grain)" />
+            <line x1="502" y1="916" x2="540" y2="1920" stroke="#181E27" stroke-width="4" />
+            <line x1="160" y1="1125" x2="985" y2="1125" stroke="#181E27" stroke-width="4" />
+            <line x1="0" y1="1410" x2="1080" y2="1410" stroke="#181E27" stroke-width="5" />
+          </g>
+
+          <g id="wetMask" data-remotion-component="wetMask" clip-path="url(#a-wet-aisle-mask)">
+            <rect x="0" y="960" width="1080" height="960" fill="#151C24" opacity="0.74" />
+            <ellipse cx="260" cy="1220" rx="145" ry="40" fill="#E89D42" opacity="0.48" />
+            <rect x="740" y="1300" width="42" height="190" fill="#E89D42" opacity="0.48" />
+            <rect x="815" y="1335" width="24" height="165" fill="#F4B860" opacity="0.42" />
+            <rect x="640" y="1360" width="55" height="145" fill="#4A6582" opacity="0.45" />
+            <rect x="705" y="1465" width="190" height="28" fill="#E89D42" opacity="0.36" />
+          </g>
+
+          <g id="treadMask" data-remotion-component="treadMask">
+            <path d="M688,1360 Q765,1345 812,1385 Q845,1465 828,1545 Q775,1585 712,1555 Q668,1480 688,1360 Z" fill="#3F4854" stroke="#0B0E13" stroke-width="6" filter="url(#matte-grain)" />
+            <g transform="translate(755, 1465) rotate(-14)">
+              <path d="M-34,-68 Q0,-86 34,-68 L36,-10 Q32,12 28,22 L28,62 Q0,74 -28,62 L-28,22 Q-32,12 -36,-10 Z" fill="#2A313A" />
+              <rect x="-26" y="-56" width="52" height="8" rx="3" fill="#535C68" />
+              <rect x="-30" y="-40" width="60" height="8" rx="3" fill="#535C68" />
+              <rect x="-31" y="-24" width="62" height="8" rx="3" fill="#535C68" />
+              <rect x="-28" y="-8" width="56" height="8" rx="3" fill="#535C68" />
+              <rect x="-24" y="8" width="48" height="8" rx="3" fill="#535C68" />
+              <rect x="-22" y="28" width="44" height="28" rx="5" fill="#535C68" />
+            </g>
+          </g>
+
+          <polygon points="718,0 1080,0 1080,1170 718,916" fill="#434C59" stroke="#0B0E13" stroke-width="3" filter="url(#matte-grain)" />
+          <line x1="825" y1="0" x2="825" y2="990" stroke="#181E27" stroke-width="3" />
+          <line x1="955" y1="0" x2="955" y2="1082" stroke="#181E27" stroke-width="3" />
+          <polygon points="852,140 1048,46 1048,308 852,374" fill="#12171E" stroke="#0B0E13" stroke-width="3.5" />
+          <g stroke="#2C3542" stroke-width="6">
+            <line x1="864" y1="184" x2="1036" y2="102" />
+            <line x1="864" y1="218" x2="1036" y2="140" />
+            <line x1="864" y1="252" x2="1036" y2="178" />
+            <line x1="864" y1="286" x2="1036" y2="216" />
+            <line x1="864" y1="320" x2="1036" y2="254" />
+          </g>
+
+          <polygon points="690,82 1080,0 1080,26 690,98" fill="#353E4B" stroke="#0B0E13" stroke-width="2.5" />
+          <rect x="945" y="34" width="12" height="32" fill="#232A34" stroke="#0B0E13" stroke-width="2" />
+          <circle cx="951" cy="70" r="6.5" fill="#586271" />
+
+          <polygon points="0,205 268,465 268,1068 0,1315" fill="#2C3542" stroke="#0B0E13" stroke-width="3" />
+          <circle cx="222" cy="430" r="150" fill="url(#a-lamp-glow)" />
+          <path d="M54,364 L208,364 Q222,364 222,380 L222,396" fill="none" stroke="#475261" stroke-width="9" />
+          <ellipse cx="222" cy="404" rx="54" ry="14" fill="#2B333E" stroke="#0B0E13" stroke-width="2.5" />
+          <ellipse cx="222" cy="432" rx="34" ry="26" fill="#F4B860" stroke="#0B0E13" stroke-width="2.5" />
+        </svg>

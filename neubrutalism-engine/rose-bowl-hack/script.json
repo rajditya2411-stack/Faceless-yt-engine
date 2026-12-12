@@ -1,0 +1,32 @@
+{
+  "title": "The Great 1961 Rose Bowl Hack",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "music": "brutal",
+  "lines": [
+    {
+      "text": "These nerdy college kids hijacked the Rose Bowl on live TV.",
+      "caps": "These *nerdy college kids | hijacked the *Rose Bowl | on *live TV."
+    },
+    {
+      "text": "In 1961, Caltech didn't even have a football team, so 14 students decided to crash the championship game instead.",
+      "caps": "In *1961, Caltech had no football team, | so *14 students decided | to *crash the championship game."
+    },
+    {
+      "text": "Posing as reporters, they stole Washington's halftime flip-card sheets and secretly rewrote every single seat.",
+      "caps": "Posing as *reporters, | they stole Washington's *halftime card sheets | and *rewrote every seat."
+    },
+    {
+      "text": "In front of 30 million TV viewers, 2,200 Huskies fans held up their cards expecting to spell Washington.",
+      "caps": "In front of *30 million viewers, | *2,200 Huskies fans | expected to spell *Washington."
+    },
+    {
+      "text": "Instead, the massive grandstand flashed Caltech in giant letters alongside a beaver mascot, leaving the announcers speechless.",
+      "caps": "Instead, the grandstand flashed *CALTECH | with a *giant beaver mascot, | leaving announcers *speechless."
+    },
+    {
+      "text": "Thirty million viewers watched in shock as",
+      "caps": "Thirty million viewers | watched in *shock as"
+    }
+  ]
+}

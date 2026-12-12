@@ -1,0 +1,104 @@
+[
+  {
+    "id": "16-the-60-second-secession-war",
+    "title": "The 60-Second Secession War",
+    "status": "done",
+    "engine": "neubrutalism",
+    "folder": "conch-republic-war",
+    "videoPath": "/videos/16-the-60-second-secession-war.mp4",
+    "thumbnailPath": "/videos/16-the-60-second-secession-war-cover.jpg"
+  },
+  {
+    "id": "17-outsmarting-press-your-luck",
+    "title": "Outsmarting Press Your Luck",
+    "status": "done",
+    "engine": "minimalism",
+    "folder": "press-your-luck-hack",
+    "videoPath": "/videos/17-outsmarting-press-your-luck.mp4",
+    "thumbnailPath": "/videos/17-outsmarting-press-your-luck-cover.jpg"
+  },
+  {
+    "id": "18-the-26m-lottery-loophole",
+    "title": "The Retirees 26M Lottery Loophole",
+    "status": "done",
+    "engine": "minimalism",
+    "folder": "lottery-rolldown-loophole",
+    "script": {
+      "title": "The Retirees 26M Lottery Loophole",
+      "voice": "am_michael",
+      "speed": 1.15,
+      "music": "swiss",
+      "lines": [
+        {
+          "text": "This retired couple beat the lottery using sixth grade math.",
+          "caps": "This *retired couple | beat the *lottery | using *sixth grade math."
+        },
+        {
+          "text": "In 2003, 64-year-old Jerry Selbee read the rules for Michigan's new Winfall lottery and spotted a flaw in three minutes.",
+          "caps": "In *2003, 64-year-old *Jerry Selbee | read the *rules for Winfall | and spotted a *flaw in three minutes."
+        },
+        {
+          "text": "Whenever the five million jackpot went unclaimed, the prize rolled down to boost smaller three and four number matches.",
+          "caps": "Whenever the *five million jackpot rolled down, | smaller *three and four number matches | multiplied in value."
+        },
+        {
+          "text": "Jerry calculated that buying thousands of tickets during rolldowns mathematically guaranteed a 15 to 20 percent profit.",
+          "caps": "Jerry calculated that *buying bulk tickets | during rolldowns mathematically *guaranteed | a *massive cash profit."
+        },
+        {
+          "text": "Over nine years, Jerry and his wife grossed 26 million dollars legally, and state auditors fully cleared them.",
+          "caps": "Over *nine years, they grossed *26 million dollars legally, | and *state auditors fully cleared them."
+        },
+        {
+          "text": "Nobody could stop them because it was completely legal when",
+          "caps": "Nobody could *stop them | because it was *completely legal when"
+        }
+      ]
+    },
+    "renderedAt": "2026-11-28T13:05:00+05:30",
+    "videoPath": "/videos/18-the-26m-lottery-loophole.mp4",
+    "thumbnailPath": "/videos/18-the-26m-lottery-loophole-cover.jpg"
+  },
+  {
+    "id": "19-the-great-1961-rose-bowl-hack",
+    "title": "The Great 1961 Rose Bowl Hack",
+    "status": "done",
+    "engine": "neubrutalism",
+    "folder": "rose-bowl-hack",
+    "script": {
+      "title": "The Great 1961 Rose Bowl Hack",
+      "voice": "am_puck",
+      "speed": 1.14,
+      "music": "brutal",
+      "lines": [
+        {
+          "text": "These nerdy college kids hijacked the Rose Bowl on live TV.",
+          "caps": "These *nerdy college kids | hijacked the *Rose Bowl | on *live TV."
+        },
+        {
+          "text": "In 1961, Caltech didn't even have a football team, so 14 students decided to crash the championship game instead.",
+          "caps": "In *1961, Caltech had no football team, | so *14 students decided | to *crash the championship game."
+        },
+        {
+          "text": "Posing as reporters, they stole Washington's halftime flip-card sheets and secretly rewrote every single seat.",
+          "caps": "Posing as *reporters, | they stole Washington's *halftime card sheets | and *rewrote every seat."
+        },
+        {
+          "text": "In front of 30 million TV viewers, 2,200 Huskies fans held up their cards expecting to spell Washington.",
+          "caps": "In front of *30 million viewers, | *2,200 Huskies fans | expected to spell *Washington."
+        },
+        {
+          "text": "Instead, the massive grandstand flashed Caltech in giant letters alongside a beaver mascot, leaving the announcers speechless.",
+          "caps": "Instead, the grandstand flashed *CALTECH | with a *giant beaver mascot, | leaving announcers *speechless."
+        },
+        {
+          "text": "Thirty million viewers watched in shock as",
+          "caps": "Thirty million viewers | watched in *shock as"
+        }
+      ]
+    },
+    "renderedAt": "2026-11-28T13:43:00+05:30",
+    "videoPath": "/videos/19-the-great-1961-rose-bowl-hack.mp4",
+    "thumbnailPath": "/videos/19-the-great-1961-rose-bowl-hack-cover.jpg"
+  }
+]

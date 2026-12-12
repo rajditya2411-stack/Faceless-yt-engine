@@ -1,0 +1,43 @@
+{
+ "duration": 40.04,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This retired couple beat the lottery using sixth grade math.",
+   "start": 0.4,
+   "end": 3.958
+  },
+  {
+   "i": 1,
+   "text": "In 2003, 64-year-old Jerry Selbee read the rules for Michigan's new Winfall lottery and spotted a flaw in three minutes.",
+   "start": 4.258,
+   "end": 12.792
+  },
+  {
+   "i": 2,
+   "text": "Whenever the five million jackpot went unclaimed, the prize rolled down to boost smaller three and four number matches.",
+   "start": 13.092,
+   "end": 19.901
+  },
+  {
+   "i": 3,
+   "text": "Jerry calculated that buying thousands of tickets during rolldowns mathematically guaranteed a 15 to 20 percent profit.",
+   "start": 20.201,
+   "end": 28.038
+  },
+  {
+   "i": 4,
+   "text": "Over nine years, Jerry and his wife grossed 26 million dollars legally, and state auditors fully cleared them.",
+   "start": 28.338,
+   "end": 35.345
+  },
+  {
+   "i": 5,
+   "text": "Nobody could stop them because it was completely legal when",
+   "start": 35.645,
+   "end": 38.84
+  }
+ ]
+}

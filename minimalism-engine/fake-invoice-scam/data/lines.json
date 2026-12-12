@@ -1,0 +1,43 @@
+{
+ "duration": 40.048,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This scammer billed Google and Facebook $122 million.",
+   "start": 0.12,
+   "end": 4.046
+  },
+  {
+   "i": 1,
+   "text": "From 2013 to 2015, Lithuanian con man Evaldas Rimasauskas noticed both giants bought hardware from Taiwan's Quanta Computer.",
+   "start": 4.166,
+   "end": 14.742
+  },
+  {
+   "i": 2,
+   "text": "He registered a shell company in Latvia with the exact same name and spoofed official supplier emails.",
+   "start": 14.862,
+   "end": 21.112
+  },
+  {
+   "i": 3,
+   "text": "His crew sent forged invoices instructing accounting departments to wire routine payments into overseas bank accounts.",
+   "start": 21.232,
+   "end": 28.76
+  },
+  {
+   "i": 4,
+   "text": "Google paid $23 million and Facebook wired $99 million before authorities caught him and gave him five years.",
+   "start": 28.88,
+   "end": 37.079
+  },
+  {
+   "i": 5,
+   "text": "Tech security teams were stunned to discover how",
+   "start": 37.199,
+   "end": 39.748
+  }
+ ]
+}

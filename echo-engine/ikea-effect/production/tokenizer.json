@@ -1,0 +1,536 @@
+{
+  "title": "ECHO 05 — The IKEA Effect",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "echo_assembly_workbench",
+      "echo_paired_valuation",
+      "echo_origami_fold",
+      "echo_missing_join"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "crooked",
+      "think",
+      "priceless",
+      "study",
+      "builders",
+      "brain",
+      "value",
+      "hands",
+      "touched",
+      "attachment",
+      "mirror",
+      "aren't",
+      "defending",
+      "You're",
+      "sweat"
+    ]
+  },
+  "beats": [
+    {
+      "text": "You built a crooked shelf. Now you think it's priceless.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "category": "physical",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:built",
+          "recommended_widgets": [
+            "assemblyWorkbench"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: stage flat-pack pieces aligning into the finished silhouette on a workbench; do not copy another episode's widget stack.",
+          "span": [
+            20,
+            25
+          ],
+          "score": 10,
+          "role": "mechanism"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "crooked",
+          "stem": "crook",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "think",
+          "stem": "think",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "priceless",
+          "stem": "priceless",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 2.633,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In a 2012 study, builders paid sixty-three percent more for the exact same storage box.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2012",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "kind": "percentage",
+          "value": "sixty-three percent",
+          "span": [
+            31,
+            50
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "category": "physical",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:storage+box",
+          "recommended_widgets": [
+            "assemblyWorkbench"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: stage flat-pack pieces aligning into the finished silhouette on a workbench; do not copy another episode's widget stack.",
+          "span": [
+            75,
+            86
+          ],
+          "score": 40,
+          "role": "mechanism"
+        },
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:percent+more",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 40,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "study",
+          "stem": "study",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "builders",
+          "stem": "builder",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:year",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "stat_growth_chart",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "paid",
+          "action": "show a handoff",
+          "span": [
+            26,
+            30
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 2.773,
+        "end": 8.402,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called the IKEA Effect.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:called+effect",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            5,
+            27
+          ],
+          "score": 40,
+          "role": "choreography",
+          "timing": {
+            "start": 8.72,
+            "end": 9.56,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 8.542,
+        "end": 9.758,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Your brain folds five times more value into crumpled paper just because your hands touched it.",
+      "metrics": [
+        {
+          "kind": "multiplier",
+          "value": "five times",
+          "span": [
+            17,
+            27
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_origami_fold",
+          "category": "physical",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:crumpled+paper",
+          "recommended_widgets": [
+            "origamiFoldSpecimen"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: center the sheet and advance a crease mask into the folded specimen, then contrast Builder vs Outsider views on the same artifact.",
+          "span": [
+            44,
+            58
+          ],
+          "score": 40,
+          "role": "mechanism"
+        },
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:five+times",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": [
+            17,
+            27
+          ],
+          "score": 40,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "value",
+          "stem": "value",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            38
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hands",
+          "stem": "hand",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "touched",
+          "stem": "touch",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "folds",
+          "action": "show the physical action",
+          "span": [
+            11,
+            16
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 9.899,
+        "end": 14.815,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Leave one step unfinished, and that attachment vanishes to zero.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_missing_join",
+          "category": "physical",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:step+unfinished",
+          "recommended_widgets": [
+            "missingJointCutaway"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: compare completed vs interrupted builds in the same framing with the missing final joint legible before showing the outcome.",
+          "span": [
+            47,
+            63
+          ],
+          "score": 40,
+          "role": "mechanism"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "attachment",
+          "stem": "attachment",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.955,
+        "end": 18.358,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror. You aren't defending the thing. You're defending your sweat.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "aren't",
+          "stem": "arent",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "defending",
+          "stem": "defend",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "You're",
+          "stem": "youre",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sweat",
+          "stem": "sweat",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 18.498,
+        "end": 21.809,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 3,
+    "findings": [],
+    "visual_demand": []
+  }
+}

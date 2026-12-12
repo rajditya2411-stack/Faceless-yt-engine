@@ -1,0 +1,43 @@
+{
+ "duration": 39.592,
+ "voice": "am_michael",
+ "speed": 1.13,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This airline claimed its own AI chatbot was legally independent.",
+   "start": 0.12,
+   "end": 4.274
+  },
+  {
+   "i": 1,
+   "text": "After his grandmother died in November 2022, Jake Moffatt asked Air Canada's support chatbot about bereavement discounts.",
+   "start": 4.394,
+   "end": 12.652
+  },
+  {
+   "i": 2,
+   "text": "The AI hallucinated a fake rule, promising he could pay full price and claim a refund within 90 days.",
+   "start": 12.772,
+   "end": 19.421
+  },
+  {
+   "i": 3,
+   "text": "When Air Canada rejected his claim, the airline argued in court that its chatbot was a separate legal entity.",
+   "start": 19.541,
+   "end": 26.122
+  },
+  {
+   "i": 4,
+   "text": "In February 2024, a British Columbia tribunal rejected that excuse and ordered Air Canada to pay $812.",
+   "start": 26.242,
+   "end": 35.489
+  },
+  {
+   "i": 5,
+   "text": "Corporate lawyers everywhere scrambled to rewrite disclaimers after",
+   "start": 35.609,
+   "end": 39.292
+  }
+ ]
+}

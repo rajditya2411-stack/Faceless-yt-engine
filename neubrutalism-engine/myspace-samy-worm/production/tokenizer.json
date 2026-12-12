@@ -1,0 +1,890 @@
+{
+  "title": "The Teenager Who Crashed MySpace",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span"
+    ],
+    "cooldown_warnings": [
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "teenager",
+      "hacked",
+      "MySpace",
+      "friends",
+      "October",
+      "coder",
+      "Samy",
+      "Kamkar",
+      "slipped",
+      "hidden",
+      "JavaScript",
+      "onto",
+      "MySpace",
+      "profile",
+      "gain",
+      "friends",
+      "Anyone",
+      "viewed",
+      "page",
+      "automatically",
+      "friend",
+      "request",
+      "copied",
+      "code",
+      "onto",
+      "profile",
+      "infected",
+      "profile",
+      "added",
+      "phrase",
+      "Samy",
+      "hero",
+      "sparking",
+      "history's",
+      "fastest",
+      "spreading",
+      "worm",
+      "infected",
+      "MySpace",
+      "crashed",
+      "offline",
+      "Secret",
+      "Service",
+      "raided",
+      "home",
+      "Social",
+      "media",
+      "security",
+      "forever"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This teenager hacked MySpace for one million friends.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "teenager",
+          "stem": "teenager",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hacked",
+          "stem": "hack",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "MySpace",
+          "stem": "myspace",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "friends",
+          "stem": "friend",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.06,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On October 4, 2005, 19-year-old coder Samy Kamkar slipped hidden JavaScript onto his MySpace profile to gain a few friends.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2005",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "19-year",
+          "span": [
+            20,
+            27
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "October",
+          "stem": "october",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "coder",
+          "stem": "coder",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Samy",
+          "stem": "samy",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Kamkar",
+          "stem": "kamkar",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "slipped",
+          "stem": "slip",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hidden",
+          "stem": "hidden",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "JavaScript",
+          "stem": "javascript",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            75
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "onto",
+          "stem": "onto",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "MySpace",
+          "stem": "myspace",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            92
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "profile",
+          "stem": "profile",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            100
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gain",
+          "stem": "gain",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            108
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "friends",
+          "stem": "friend",
+          "status": "ONLINE / NEW",
+          "span": [
+            115,
+            122
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.18,
+        "end": 12.987,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Anyone who viewed his page automatically sent him a friend request and copied the code onto their own profile.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Anyone",
+          "stem": "anyone",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "viewed",
+          "stem": "view",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "page",
+          "stem": "page",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "automatically",
+          "stem": "automatically",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "friend",
+          "stem": "friend",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "request",
+          "stem": "request",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "copied",
+          "stem": "copi",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "code",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            86
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "onto",
+          "stem": "onto",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            91
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "profile",
+          "stem": "profile",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            109
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "sent",
+          "action": "show a handoff",
+          "span": [
+            41,
+            45
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 13.107,
+        "end": 19.437,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Every infected profile also added the phrase, \"but most of all, Samy is my hero,\" sparking history's fastest-spreading worm.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "infected",
+          "stem": "infect",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            14
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "profile",
+          "stem": "profile",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "added",
+          "stem": "ad",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "phrase",
+          "stem": "phrase",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Samy",
+          "stem": "samy",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hero",
+          "stem": "hero",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            79
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sparking",
+          "stem": "spark",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "history's",
+          "stem": "history",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            100
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fastest",
+          "stem": "fastest",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            108
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spreading",
+          "stem": "spread",
+          "status": "ONLINE / NEW",
+          "span": [
+            109,
+            118
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "worm",
+          "stem": "worm",
+          "status": "ONLINE / NEW",
+          "span": [
+            119,
+            123
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.557,
+        "end": 27.766,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Within 20 hours, one million users were infected, MySpace crashed offline, and the Secret Service raided his home.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "20 hours",
+          "span": [
+            7,
+            15
+          ]
+        },
+        {
+          "kind": "count",
+          "value": "one million users",
+          "span": [
+            17,
+            34
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "infected",
+          "stem": "infect",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "MySpace",
+          "stem": "myspace",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "crashed",
+          "stem": "crash",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "offline",
+          "stem": "offline",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Secret",
+          "stem": "secret",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            89
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Service",
+          "stem": "service",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            97
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "raided",
+          "stem": "raid",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            104
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "home",
+          "stem": "home",
+          "status": "ONLINE / NEW",
+          "span": [
+            109,
+            113
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.886,
+        "end": 35.337,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Social media security changed forever after",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Social",
+          "stem": "social",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "media",
+          "stem": "media",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "security",
+          "stem": "security",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "forever",
+          "stem": "forever",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "changed",
+          "action": "show before and after",
+          "span": [
+            22,
+            29
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 35.457,
+        "end": 38.399,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 3,
+    "findings": [
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "293d01ef40f84fb48320fd8b63365900:finish",
+            "kind": "candidate",
+            "project": "rose-bowl-hack-neu-v2",
+            "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+            "shot": "S03_HeistSheets",
+            "seconds": 14.733
+          },
+          {
+            "event": "22383d2ff1dd495dbe11116d4f22ed9e:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "fdcfaad92a9fb91dc009cac6821db137cc5efc82234fd137e82027b39c10ce93",
+            "shot": "S03",
+            "seconds": 11.94
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "repeated_panel_placement",
+          "owner": "library",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Vary the dominant evidence layout between adjacent beats.",
+          "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+          "examples": [
+            {
+              "event": "293d01ef40f84fb48320fd8b63365900:finish",
+              "kind": "candidate",
+              "project": "rose-bowl-hack-neu-v2",
+              "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+              "shot": "S03_HeistSheets",
+              "seconds": 14.733
+            },
+            {
+              "event": "22383d2ff1dd495dbe11116d4f22ed9e:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "fdcfaad92a9fb91dc009cac6821db137cc5efc82234fd137e82027b39c10ce93",
+              "shot": "S03",
+              "seconds": 11.94
+            }
+          ],
+          "area": "library",
+          "level": "review",
+          "at": 14.733,
+          "scope": "neubrutalism/characterless",
+          "reviewed_training_stories": 0,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

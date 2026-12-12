@@ -1,0 +1,249 @@
+{
+  "name": "Vey Cut",
+  "units": "m",
+  "axes": "GLB right-handed, Y-up; east +X, north -Z",
+  "footprint": [
+    656,
+    560
+  ],
+  "city_model": "vey-cut.glb",
+  "districts": [
+    {
+      "id": "crown_extension",
+      "name": "Upper Crown",
+      "anchor": [
+        -70,
+        6,
+        -153
+      ],
+      "description": "Limestone civic terraces and terracotta service cores"
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern Row",
+      "anchor": [
+        -174,
+        6,
+        0
+      ],
+      "description": "Warm street walls, recessed courts and teal storefronts"
+    },
+    {
+      "id": "west_garden",
+      "name": "Terrace Gardens",
+      "anchor": [
+        -259,
+        6,
+        -21
+      ],
+      "description": "A terraced park with a basin, tree walks and stone pavilions"
+    },
+    {
+      "id": "station",
+      "name": "North Station",
+      "anchor": [
+        -212,
+        6,
+        -195
+      ],
+      "description": "Rail platforms and a ribbed train hall"
+    },
+    {
+      "id": "cistern",
+      "name": "South Cistern",
+      "anchor": [
+        -178,
+        6,
+        175
+      ],
+      "description": "Ochre rowhouses, a circular water tower and switchback streets"
+    },
+    {
+      "id": "low_extension",
+      "name": "Low Ward",
+      "anchor": [
+        87,
+        1.6,
+        46
+      ],
+      "description": "Patina shop houses, amber windows and dense rear courts"
+    },
+    {
+      "id": "east_housing",
+      "name": "Brick Courts",
+      "anchor": [
+        195,
+        1.6,
+        -18
+      ],
+      "description": "Red brick perimeter housing and protected planted courts"
+    },
+    {
+      "id": "foundry",
+      "name": "North Foundry",
+      "anchor": [
+        160,
+        1.6,
+        -160
+      ],
+      "description": "Sawtooth workshops, chimneys and a freight yard"
+    },
+    {
+      "id": "dock",
+      "name": "South Docks",
+      "anchor": [
+        91,
+        1.6,
+        204
+      ],
+      "description": "Wharves, cranes, striped sheds and working boats"
+    },
+    {
+      "id": "exchange",
+      "name": "East Exchange",
+      "anchor": [
+        250,
+        1.6,
+        153
+      ],
+      "description": "Slate and limestone offices around a transit square"
+    }
+  ],
+  "sets": [
+    {
+      "id": "crown",
+      "name": "Crown Terrace",
+      "anchor": [
+        -88,
+        6,
+        -54
+      ],
+      "prefixes": [
+        "civic",
+        "crown_apartments"
+      ],
+      "scenes": [
+        3,
+        16
+      ]
+    },
+    {
+      "id": "annex",
+      "name": "Records Annex",
+      "anchor": [
+        -55,
+        6,
+        -13
+      ],
+      "prefixes": [
+        "annex",
+        "archive"
+      ],
+      "scenes": [
+        2,
+        4,
+        12
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bell Bridge",
+      "anchor": [
+        0,
+        7,
+        -1
+      ],
+      "prefixes": [
+        "bridge",
+        "bell"
+      ],
+      "scenes": [
+        1,
+        5,
+        13,
+        16
+      ]
+    },
+    {
+      "id": "market",
+      "name": "Low Steps Market",
+      "anchor": [
+        48,
+        1.6,
+        19
+      ],
+      "prefixes": [
+        "market",
+        "low_homes"
+      ],
+      "scenes": [
+        6,
+        7,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "listen",
+      "name": "Listening Court",
+      "anchor": [
+        18,
+        1.1,
+        48
+      ],
+      "prefixes": [
+        "listen"
+      ],
+      "scenes": [
+        7,
+        8,
+        14
+      ]
+    },
+    {
+      "id": "pumps",
+      "name": "North Pump House",
+      "anchor": [
+        35,
+        1.6,
+        -75
+      ],
+      "prefixes": [
+        "pump",
+        "headworks"
+      ],
+      "scenes": [
+        9,
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Dry Stair and Tail Lock",
+      "anchor": [
+        17,
+        1.1,
+        77
+      ],
+      "prefixes": [
+        "dry_stair",
+        "tail",
+        "stair"
+      ],
+      "scenes": [
+        1,
+        11,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "interior_sets": {
+    "archive": "records-archive.glb",
+    "pumps": "pump-interior.glb",
+    "notes": "Both interiors use the same world-space coordinates as the exterior."
+  }
+}

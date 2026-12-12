@@ -1,0 +1,23 @@
+{
+  "phase": "Phase 0 — Lock controls",
+  "control_project": "echo-engine/confirmation-loop",
+  "control_candidate": "echo-engine/confirmation-loop/renders/gateway/render-u1qoo2qr/candidate.mp4",
+  "control_candidate_sha256": "1455579cf254e42ce2af12e5be4af48c816abb4a54a9e03e8143e6044efb5a3b",
+  "script_sha256": "3813709bf31aa39752302310884110add7de95cd10f44653cefbd811c45ed4f8",
+  "narration_sha256": "1d8f9adebfeb3b4eab25e59586efca7a79a5b1c13581bf394fdc1e4afb9c1eab",
+  "lines_sha256": "d80a851898ddabb951d1ea8f2338f90f4bd6f9324b4eefd78d6f038d8d749090",
+  "words_sha256": "bfabd4adf59b286ce3608f486fc063175e621620886c419035f1b198ab979139",
+  "extracted_frames": [
+    { "file": "phase0-control/frame_01.png", "frame": 0, "t": 0.000, "note": "Incoming hook frame" },
+    { "file": "phase0-control/frame_02.png", "frame": 76, "t": 2.533, "note": "Frame before 'ending.' strike cue (2.58s)" },
+    { "file": "phase0-control/frame_03.png", "frame": 78, "t": 2.600, "note": "Early strike: white-on-orange contrast risk before emphP>0.5" },
+    { "file": "phase0-control/frame_04.png", "frame": 79, "t": 2.633, "note": "Midpoint strike: dark-on-dark 'g.' beyond moving Signal edge" },
+    { "file": "phase0-control/frame_05.png", "frame": 80, "t": 2.667, "note": "Late strike" },
+    { "file": "phase0-control/frame_06.png", "frame": 84, "t": 2.800, "note": "Settled Signal box on 'ending.'" }
+  ],
+  "legacy_hooks_preserved": [
+    "core/typography.js:brutalTypographicHook",
+    "core/typography.js:motionCaptionBeat",
+    "core/composition.js:editorialPayoff"
+  ]
+}

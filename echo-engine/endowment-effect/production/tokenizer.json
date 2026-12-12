@@ -1,0 +1,1235 @@
+{
+  "title": "ECHO 06 — The Endowment Effect",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 9,
+    "library_archetypes_matched": [
+      "echo_paired_valuation"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "didn't",
+      "mug",
+      "ago",
+      "won't",
+      "sell",
+      "Kahneman",
+      "Knetsch",
+      "Thaler",
+      "tested",
+      "Cornell",
+      "students",
+      "identical",
+      "university",
+      "coffee",
+      "mugs",
+      "Buyers",
+      "offered",
+      "median",
+      "cents",
+      "Owners",
+      "handed",
+      "mug",
+      "demanded",
+      "runs",
+      "loss",
+      "aversion",
+      "Losing",
+      "hold",
+      "hurts",
+      "twice",
+      "gaining",
+      "item",
+      "split",
+      "evolutionary",
+      "foraging",
+      "reflex",
+      "Losing",
+      "secured",
+      "food",
+      "territory",
+      "threatened",
+      "survival",
+      "brain",
+      "defend",
+      "possession",
+      "chasing",
+      "upside",
+      "break",
+      "reversal",
+      "test",
+      "Stop",
+      "asking",
+      "price",
+      "give",
+      "Ask",
+      "pay",
+      "owned",
+      "imaginary",
+      "premium",
+      "vanishes",
+      "immediately",
+      "mirror",
+      "Ownership",
+      "doesn't",
+      "raise",
+      "value",
+      "object",
+      "cost"
+    ]
+  },
+  "beats": [
+    {
+      "text": "You didn't want that mug ten minutes ago. Now you won't sell it for seven.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "ten minutes",
+          "span": [
+            25,
+            36
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "didn't",
+          "stem": "didnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mug",
+          "stem": "mug",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ago",
+          "stem": "ago",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "won't",
+          "stem": "wont",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "sell",
+          "stem": "sell",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 3.742,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 1990, Kahneman, Knetsch, and Thaler tested Cornell students with identical university coffee mugs.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1990",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Kahneman",
+          "stem": "kahneman",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Knetsch",
+          "stem": "knetsch",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Thaler",
+          "stem": "thaler",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            38
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tested",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Cornell",
+          "stem": "cornell",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            53
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "students",
+          "stem": "student",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            62
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "identical",
+          "stem": "identical",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "university",
+          "stem": "university",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            88
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "coffee",
+          "stem": "coffee",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            95
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mugs",
+          "stem": "mug",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            100
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:year",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.881,
+        "end": 10.248,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Buyers offered a median two dollars and eighty-seven cents. Owners handed the same mug demanded seven dollars and twelve cents.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "two dollars",
+          "span": [
+            24,
+            35
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "seven dollars",
+          "span": [
+            96,
+            109
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Buyers",
+          "stem": "buyer",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "offered",
+          "stem": "offer",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            14
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "median",
+          "stem": "median",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cents",
+          "stem": "cent",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Owners",
+          "stem": "owner",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "handed",
+          "stem": "hand",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mug",
+          "stem": "mug",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            86
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "demanded",
+          "stem": "demand",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            95
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.388,
+        "end": 17.754,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called the Endowment Effect.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:called+effect",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            5,
+            32
+          ],
+          "score": 40,
+          "role": "choreography",
+          "timing": {
+            "start": 18.08,
+            "end": 19.0,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 17.894,
+        "end": 19.168,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It runs on loss aversion. Losing what you hold hurts more than twice as much as gaining the exact same item.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "runs",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            7
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "loss",
+          "stem": "loss",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "aversion",
+          "stem": "aversion",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Losing",
+          "stem": "los",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hold",
+          "stem": "hold",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hurts",
+          "stem": "hurt",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "twice",
+          "stem": "twice",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gaining",
+          "stem": "gain",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            87
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "item",
+          "stem": "item",
+          "status": "ONLINE / NEW",
+          "span": [
+            103,
+            107
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.308,
+        "end": 25.692,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That two-to-one split is an evolutionary foraging reflex. Losing secured food or territory threatened survival, so your brain learned to defend possession over chasing upside.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "split",
+          "stem": "split",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "evolutionary",
+          "stem": "evolutionary",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "foraging",
+          "stem": "forag",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reflex",
+          "stem": "reflex",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            56
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Losing",
+          "stem": "los",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            64
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "secured",
+          "stem": "secur",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            72
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "food",
+          "stem": "food",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "territory",
+          "stem": "territory",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "threatened",
+          "stem": "threaten",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            101
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "survival",
+          "stem": "survival",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            110
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            120,
+            125
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "defend",
+          "stem": "defend",
+          "status": "ONLINE / NEW",
+          "span": [
+            137,
+            143
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "possession",
+          "stem": "possession",
+          "status": "ONLINE / NEW",
+          "span": [
+            144,
+            154
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "chasing",
+          "stem": "chas",
+          "status": "ONLINE / NEW",
+          "span": [
+            160,
+            167
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "upside",
+          "stem": "upside",
+          "status": "ONLINE / NEW",
+          "span": [
+            168,
+            174
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.832,
+        "end": 36.496,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "You can break it with the reversal test. Stop asking what price would make you give something up.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "break",
+          "stem": "break",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "reversal",
+          "stem": "reversal",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "test",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "price",
+          "stem": "price",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            63
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "give",
+          "stem": "give",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            83
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "stem:price",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.636,
+        "end": 41.543,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Ask what you would pay if you had never owned it. The imaginary seven-dollar premium vanishes immediately.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "seven-dollar",
+          "span": [
+            64,
+            76
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Ask",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pay",
+          "stem": "pay",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "owned",
+          "stem": "own",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "imaginary",
+          "stem": "imaginary",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            63
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "premium",
+          "stem": "premium",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            84
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "vanishes",
+          "stem": "vanish",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "immediately",
+          "stem": "immediately",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            105
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 41.683,
+        "end": 47.42,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror. Ownership doesn't raise the value of an object. It only raises the cost of letting it go.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Ownership",
+          "stem": "ownership",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "doesn't",
+          "stem": "doesnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "raise",
+          "stem": "raise",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "value",
+          "stem": "value",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "object",
+          "stem": "object",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cost",
+          "stem": "cost",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 47.56,
+        "end": 53.639,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 4,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": null,
+            "seconds": 4.86
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": null,
+            "seconds": 1.84
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": "S02_BoxStudy",
+            "seconds": 5.657
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": "S04_DistantAnchor",
+            "seconds": 9.219
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": null,
+              "seconds": 4.86
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": null,
+              "seconds": 1.84
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 4.86,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 0,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": "S02_BoxStudy",
+              "seconds": 5.657
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": "S04_DistantAnchor",
+              "seconds": 9.219
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 5.657,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 0,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

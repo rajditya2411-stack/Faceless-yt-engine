@@ -1,0 +1,22 @@
+{
+  "title": "ECHO — Sunk Cost Fallacy",
+  "voice": "am_puck",
+  "speed": 1.06,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "lines": [
+    { "text": "You already know it's over. You still stay another six months." },
+    { "text": "Every extra week feels like a rescue mission for the time you already spent." },
+    { "text": "It's called the Sunk Cost Fallacy." },
+    { "text": "You open the ledger: three years invested, shared trips, and every compromise you made to keep it alive." },
+    { "text": "So you pay one more month to protect yesterday, even though tomorrow keeps costing more." },
+    { "text": "So here's the mirror. Time already spent isn't a deposit. It's gone." }
+  ]
+}

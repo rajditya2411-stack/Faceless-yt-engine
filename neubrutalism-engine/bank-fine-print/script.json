@@ -1,0 +1,21 @@
+{
+  "title": "The Man Who Rewrote His Bank's Fine Print",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This man rewrote his bank's contract to zero percent interest." },
+    { "text": "In 2008, Russian businessman Dmitry Agarkov received a credit card offer in the mail from Tinkoff Credit Systems." },
+    { "text": "He scanned the paperwork, matched the tiny font, and changed the terms to zero interest and no fees." },
+    { "text": "He even added a six-million-ruble penalty if the bank canceled—and Tinkoff signed it without reading." },
+    { "text": "In 2013, a Russian judge ruled the altered contract valid, forcing the bank into an out-of-court settlement." },
+    { "text": "Bank executives finally started reading their own mail after" }
+  ]
+}

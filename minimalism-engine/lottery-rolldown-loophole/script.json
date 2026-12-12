@@ -1,0 +1,32 @@
+{
+  "title": "The Retirees 26M Lottery Loophole",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "music": "swiss",
+  "lines": [
+    {
+      "text": "This retired couple beat the lottery using sixth grade math.",
+      "caps": "This *retired couple | beat the *lottery | using *sixth grade math."
+    },
+    {
+      "text": "In 2003, 64-year-old Jerry Selbee read the rules for Michigan's new Winfall lottery and spotted a flaw in three minutes.",
+      "caps": "In *2003, 64-year-old *Jerry Selbee | read the *rules for Winfall | and spotted a *flaw in three minutes."
+    },
+    {
+      "text": "Whenever the five million jackpot went unclaimed, the prize rolled down to boost smaller three and four number matches.",
+      "caps": "Whenever the *five million jackpot rolled down, | smaller *three and four number matches | multiplied in value."
+    },
+    {
+      "text": "Jerry calculated that buying thousands of tickets during rolldowns mathematically guaranteed a 15 to 20 percent profit.",
+      "caps": "Jerry calculated that *buying bulk tickets | during rolldowns mathematically *guaranteed | a *massive cash profit."
+    },
+    {
+      "text": "Over nine years, Jerry and his wife grossed 26 million dollars legally, and state auditors fully cleared them.",
+      "caps": "Over *nine years, they grossed *26 million dollars legally, | and *state auditors fully cleared them."
+    },
+    {
+      "text": "Nobody could stop them because it was completely legal when",
+      "caps": "Nobody could *stop them | because it was *completely legal when"
+    }
+  ]
+}

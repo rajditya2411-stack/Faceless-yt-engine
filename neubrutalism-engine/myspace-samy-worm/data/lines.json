@@ -1,0 +1,43 @@
+{
+ "duration": 38.699,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This teenager hacked MySpace for one million friends.",
+   "start": 0.12,
+   "end": 3.06
+  },
+  {
+   "i": 1,
+   "text": "On October 4, 2005, 19-year-old coder Samy Kamkar slipped hidden JavaScript onto his MySpace profile to gain a few friends.",
+   "start": 3.18,
+   "end": 12.987
+  },
+  {
+   "i": 2,
+   "text": "Anyone who viewed his page automatically sent him a friend request and copied the code onto their own profile.",
+   "start": 13.107,
+   "end": 19.437
+  },
+  {
+   "i": 3,
+   "text": "Every infected profile also added the phrase, \"but most of all, Samy is my hero,\" sparking history's fastest-spreading worm.",
+   "start": 19.557,
+   "end": 27.766
+  },
+  {
+   "i": 4,
+   "text": "Within 20 hours, one million users were infected, MySpace crashed offline, and the Secret Service raided his home.",
+   "start": 27.886,
+   "end": 35.337
+  },
+  {
+   "i": 5,
+   "text": "Social media security changed forever after",
+   "start": 35.457,
+   "end": 38.399
+  }
+ ]
+}

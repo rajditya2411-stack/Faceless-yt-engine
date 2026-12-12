@@ -1,0 +1,43 @@
+{
+ "duration": 22.189,
+ "voice": "am_puck",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You built a crooked shelf. Now you think it's priceless.",
+   "start": 0.16,
+   "end": 2.633
+  },
+  {
+   "i": 1,
+   "text": "In a 2012 study, builders paid sixty-three percent more for the exact same storage box.",
+   "start": 2.773,
+   "end": 8.402
+  },
+  {
+   "i": 2,
+   "text": "It's called the IKEA Effect.",
+   "start": 8.542,
+   "end": 9.758
+  },
+  {
+   "i": 3,
+   "text": "Your brain folds five times more value into crumpled paper just because your hands touched it.",
+   "start": 9.899,
+   "end": 14.815
+  },
+  {
+   "i": 4,
+   "text": "Leave one step unfinished, and that attachment vanishes to zero.",
+   "start": 14.955,
+   "end": 18.358
+  },
+  {
+   "i": 5,
+   "text": "So here's the mirror. You aren't defending the thing. You're defending your sweat.",
+   "start": 18.498,
+   "end": 21.809
+  }
+ ]
+}

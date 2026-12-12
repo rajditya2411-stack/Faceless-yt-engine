@@ -1,0 +1,43 @@
+{
+ "duration": 30.122,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This hacker broke the phone system with a cereal toy.",
+   "start": 0.16,
+   "end": 2.6
+  },
+  {
+   "i": 1,
+   "text": "In 1971, phone networks relied on a secret twenty six hundred hertz tone to reset long distance lines.",
+   "start": 2.74,
+   "end": 9.411
+  },
+  {
+   "i": 2,
+   "text": "Electronics whiz John Draper learned that a free plastic whistle inside Cap'n Crunch cereal boxes blew that exact pitch.",
+   "start": 9.551,
+   "end": 16.43
+  },
+  {
+   "i": 3,
+   "text": "By blowing the whistle into a payphone receiver, he tricked switches into letting him route free calls worldwide.",
+   "start": 16.57,
+   "end": 22.051
+  },
+  {
+   "i": 4,
+   "text": "He earned the nickname Captain Crunch and forced telecom giants to rebuild how phone networks worked.",
+   "start": 22.191,
+   "end": 27.315
+  },
+  {
+   "i": 5,
+   "text": "And that's how a breakfast prize became legendary when",
+   "start": 27.455,
+   "end": 29.742
+  }
+ ]
+}

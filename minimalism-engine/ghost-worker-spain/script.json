@@ -1,0 +1,21 @@
+{
+  "title": "The Worker Caught Skipping Work for Six Years",
+  "voice": "am_michael",
+  "speed": 1.14,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This employee skipped work six years until winning an award." },
+    { "text": "Joaquín García was a Spanish water-plant supervisor in Cádiz earning 37,000 euros a year on city payroll." },
+    { "text": "Because two local departments each assumed the other managed him, nobody noticed when he stopped showing up." },
+    { "text": "In 2010, the deputy mayor tried to present him a 20-year loyalty medal and discovered his empty office." },
+    { "text": "In February 2016, a court fined the phantom official 27,000 euros—the maximum penalty allowed by law." },
+    { "text": "Red-faced city officials had to explain the mess after" }
+  ]
+}

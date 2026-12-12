@@ -1,0 +1,22 @@
+{
+  "title": "ECHO 05 — The IKEA Effect",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "You built a crooked shelf. Now you think it's priceless." },
+    { "text": "In a 2012 study, builders paid sixty-three percent more for the exact same storage box." },
+    { "text": "It's called the IKEA Effect." },
+    { "text": "Your brain folds five times more value into crumpled paper just because your hands touched it." },
+    { "text": "Leave one step unfinished, and that attachment vanishes to zero." },
+    { "text": "So here's the mirror. You aren't defending the thing. You're defending your sweat." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

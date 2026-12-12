@@ -1,0 +1,751 @@
+{
+  "title": "The Million Dollar Homepage",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "finance_money_kpi",
+      "timeline_span",
+      "network_hub",
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [
+      "finance_money_kpi",
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "student",
+      "empty",
+      "pixels",
+      "university",
+      "bills",
+      "Alex",
+      "Tew",
+      "launched",
+      "blank",
+      "pixel",
+      "grid",
+      "website",
+      "ads",
+      "internet",
+      "history",
+      "turning",
+      "page",
+      "auctioned",
+      "final",
+      "eBay",
+      "blank",
+      "webpage"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This broke student sold empty pixels for over one million dollars.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "one million dollars",
+          "span": [
+            46,
+            65
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI \u2014 vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "student",
+          "stem": "student",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            18
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "empty",
+          "stem": "empty",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pixels",
+          "stem": "pixel",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {
+            "grantCheck": [
+              "minimalism-engine/vulcan-ussr-bridge/story.js"
+            ]
+          },
+          "reference_hints": [
+            "statCard",
+            "trendPill",
+            "grantCheck (entity)"
+          ]
+        },
+        {
+          "id": "web_pixel_mosaic",
+          "reason": "pair:empty+pixels",
+          "story_examples": {
+            "pixelGridBrowser": [
+              "minimalism-engine/million-dollar-homepage/story.js"
+            ]
+          },
+          "reference_hints": [
+            "pixelGridBrowser (entity)"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "sold",
+          "action": "show a handoff",
+          "span": [
+            19,
+            23
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Facing university tuition bills in 2005, twenty one year old Alex Tew needed fast cash.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2005",
+          "span": [
+            35,
+            39
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "twenty one year",
+          "span": [
+            41,
+            56
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "pair:fast+cash",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI \u2014 vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "score": 40,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span \u2014 avoid repeating identical checklist calendars on non-daily stories.",
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "university",
+          "stem": "university",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bills",
+          "stem": "bill",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Alex",
+          "stem": "alex",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Tew",
+          "stem": "tew",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "pair:fast+cash",
+          "story_examples": {
+            "grantCheck": [
+              "minimalism-engine/vulcan-ussr-bridge/story.js"
+            ]
+          },
+          "reference_hints": [
+            "statCard",
+            "trendPill",
+            "grantCheck (entity)"
+          ]
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "He launched a blank thousand by thousand pixel grid website and sold tiny ads for one dollar per pixel.",
+      "metrics": [
+        {
+          "kind": "dimensions",
+          "value": "thousand by thousand",
+          "span": [
+            20,
+            40
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "one dollar",
+          "span": [
+            82,
+            92
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI \u2014 vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "launched",
+          "stem": "launch",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "blank",
+          "stem": "blank",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pixel",
+          "stem": "pixel",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "grid",
+          "stem": "grid",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "website",
+          "stem": "website",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ads",
+          "stem": "ads",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {
+            "grantCheck": [
+              "minimalism-engine/vulcan-ussr-bridge/story.js"
+            ]
+          },
+          "reference_hints": [
+            "statCard",
+            "trendPill",
+            "grantCheck (entity)"
+          ]
+        },
+        {
+          "id": "web_pixel_mosaic",
+          "reason": "pair:pixel+grid",
+          "story_examples": {
+            "pixelGridBrowser": [
+              "minimalism-engine/million-dollar-homepage/story.js"
+            ]
+          },
+          "reference_hints": [
+            "pixelGridBrowser (entity)"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "sold",
+          "action": "show a handoff",
+          "span": [
+            64,
+            68
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Companies rushed to buy a piece of internet history, turning his page into a viral billboard.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "network_hub",
+          "category": "connectivity",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:companies+rushed",
+          "recommended_widgets": [
+            "nodeGraph"
+          ],
+          "widget_cooldowns": {},
+          "note": "COOLDOWN-ELIGIBLE: Reserve hub-and-spoke diagram strictly for literal multi-party networks.",
+          "score": 40,
+          "role": "support"
+        },
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:rushed+buy",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "score": 40,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "internet",
+          "stem": "internet",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "history",
+          "stem": "history",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "turning",
+          "stem": "turn",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "page",
+          "stem": "page",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "In five months, he auctioned the final thousand pixels on eBay and walked away with over one million dollars.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "five months",
+          "span": [
+            3,
+            14
+          ]
+        },
+        {
+          "kind": "count",
+          "value": "thousand pixels",
+          "span": [
+            39,
+            54
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "one million dollars",
+          "span": [
+            89,
+            108
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI \u2014 vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span \u2014 avoid repeating identical checklist calendars on non-daily stories.",
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "auctioned",
+          "stem": "auction",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "final",
+          "stem": "final",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            38
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "eBay",
+          "stem": "ebay",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            62
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {
+            "grantCheck": [
+              "minimalism-engine/vulcan-ussr-bridge/story.js"
+            ]
+          },
+          "reference_hints": [
+            "statCard",
+            "trendPill",
+            "grantCheck (entity)"
+          ]
+        },
+        {
+          "id": "web_pixel_mosaic",
+          "reason": "stem:pixel",
+          "story_examples": {
+            "pixelGridBrowser": [
+              "minimalism-engine/million-dollar-homepage/story.js"
+            ]
+          },
+          "reference_hints": [
+            "pixelGridBrowser (entity)"
+          ]
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "All it took was one blank webpage before",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "blank",
+          "stem": "blank",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "webpage",
+          "stem": "webpage",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "web_pixel_mosaic",
+          "reason": "pair:blank+webpage",
+          "story_examples": {
+            "pixelGridBrowser": [
+              "minimalism-engine/million-dollar-homepage/story.js"
+            ]
+          },
+          "reference_hints": [
+            "pixelGridBrowser (entity)"
+          ]
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 1,
+    "findings": [],
+    "visual_demand": []
+  }
+}

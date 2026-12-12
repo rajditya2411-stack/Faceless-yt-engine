@@ -1,0 +1,159 @@
+{
+  "videos": [
+    {
+      "video_id": "video-10",
+      "engine": "minimalism",
+      "archetypes": [
+        "ticket_pass",
+        "finance_money_kpi",
+        "comparison_split",
+        "alert_rejection"
+      ]
+    },
+    {
+      "video_id": "video-11",
+      "engine": "minimalism",
+      "archetypes": [
+        "document_permit",
+        "alert_rejection",
+        "timeline_span",
+        "finance_money_kpi"
+      ]
+    },
+    {
+      "video_id": "video-12",
+      "engine": "minimalism",
+      "archetypes": [
+        "web_pixel_mosaic",
+        "finance_money_kpi",
+        "activity_feed",
+        "heatmap_matrix",
+        "arc_gauge",
+        "trend_line_chart",
+        "hatched_bar_chart",
+        "checklist_progress",
+        "system_wiring_connector"
+      ]
+    },
+    {
+      "video_id": "video-13",
+      "engine": "neubrutalism",
+      "archetypes": [
+        "action_cta_band",
+        "stacked_banner_list",
+        "system_wiring_connector",
+        "comparison_split",
+        "checklist_progress",
+        "network_hub",
+        "audio_whistle_wave",
+        "ticker_banner"
+      ]
+    },
+    {
+      "video_id": "video-14",
+      "engine": "minimalism",
+      "archetypes": [
+        "borderShiftMap",
+        "borderStone",
+        "tractorSilhouette",
+        "statCard",
+        "activityFeedCard",
+        "notificationToast",
+        "progressBar"
+      ]
+    },
+    {
+      "video_id": "video-15",
+      "engine": "neubrutalism",
+      "archetypes": [
+        "invisiblePedestal",
+        "auctionGavel",
+        "certificateDoc",
+        "brutalWindow",
+        "bentoStat",
+        "stackedBannerList",
+        "actionBannerStrip",
+        "miniTelemetry",
+        "tickerStrip"
+      ]
+    },
+    {
+      "video_id": "video-31",
+      "engine": "neubrutalism",
+      "archetypes": [
+        "brutalWindow",
+        "statBadge",
+        "grid",
+        "alertBubble",
+        "hudHeader",
+        "timeline_span",
+        "progressBar",
+        "splitCompare",
+        "comparison_split",
+        "miniTelemetry",
+        "checklistGrid",
+        "checklist_progress",
+        "bezierConnector",
+        "system_wiring_connector",
+        "tickerStrip",
+        "action_cta_band",
+        "drawCityWorld",
+        "grid_state",
+        "bounded_progress"
+      ]
+    },
+    {
+      "video_id": "video-32",
+      "engine": "minimalism",
+      "archetypes": [
+        "editorialCard",
+        "card",
+        "hatchedBarCard",
+        "checklistGrid",
+        "checklist_progress",
+        "nodeGraph",
+        "network_hub",
+        "bezierConnector",
+        "system_wiring_connector",
+        "swissTickerStrip",
+        "action_cta_band",
+        "drawCityWorld",
+        "grid_state",
+        "progressBar",
+        "bounded_progress"
+      ]
+    },
+    {
+      "video_id": "intermittent-reinforcement",
+      "engine": "echo",
+      "archetypes": [
+        "createPhoneProp",
+        "echo_phone_evidence",
+        "echo_delivered_timestamp",
+        "phenomenonReveal",
+        "shutterWipe"
+      ]
+    },
+    {
+      "video_id": "video-33",
+      "engine": "neubrutalism",
+      "archetypes": [
+        "brutalWindow",
+        "alertBubble",
+        "hudHeader",
+        "timeline_span",
+        "progressBar",
+        "splitCompare",
+        "comparison_split",
+        "miniTelemetry",
+        "checklistGrid",
+        "checklist_progress",
+        "tickerStrip",
+        "action_cta_band",
+        "drawCityWorld",
+        "grid_state",
+        "bounded_progress"
+      ]
+    }
+  ]
+}

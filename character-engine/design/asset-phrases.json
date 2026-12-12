@@ -1,0 +1,9 @@
+{
+  "records basement": {"id": "annex.basementWet", "note": "Painted wet-floor variant of the records annex."},
+  "footprint": {"id": "annex.basementWet", "note": "The tread is part of this plate. Use a close crop to isolate it."},
+  "sprinkler": {"id": "annex.sprinkler", "note": "The plate shows residual drips after the sprinkler shut off."},
+  "air vent": {"id": "annex.grille", "note": "This insert depicts a loose corner. Check the scripted condition."},
+  "grille": {"id": "annex.grille", "note": "Wall grille insert with a raised screw and a loose corner."},
+  "crouched": {"id": "maleLead.inspecting", "note": "Use this pose only when the speaking line refers to the male lead."},
+  "mailbox": {"id": "apartment.lobby", "note": "The lobby plate contains a mailbox bank."}
+}

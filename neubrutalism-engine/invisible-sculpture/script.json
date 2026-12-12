@@ -1,0 +1,32 @@
+{
+  "title": "The $18,300 Invisible Sculpture",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "music": "brutal",
+  "lines": [
+    {
+      "text": "This artist sold literal thin air for eighteen thousand dollars.",
+      "caps": "This artist sold literal thin air for *eighteen *thousand dollars."
+    },
+    {
+      "text": "In 2021, Italian artist Salvatore Garau put an invisible sculpture up for auction.",
+      "caps": "In *2021, Italian artist Salvatore Garau put an *invisible *sculpture up for *auction."
+    },
+    {
+      "text": "Titled Io sono, meaning I am, the piece had no physical form and existed only as air and spirit.",
+      "caps": "Titled *Io *sono, meaning I am, the piece had *no *physical *form and existed only as *air and *spirit."
+    },
+    {
+      "text": "Instead of laughing it off, collectors bid on the empty space until it hit eighteen thousand three hundred dollars.",
+      "caps": "Instead of laughing it off, collectors *bid on the *empty *space until it hit *eighteen *thousand *three *hundred *dollars."
+    },
+    {
+      "text": "The buyer got zero physical art, just a paper certificate and instructions to keep it in a five by five foot room.",
+      "caps": "The buyer got *zero *physical *art, just a *paper *certificate and instructions to keep it in a *five *by *five *foot *room."
+    },
+    {
+      "text": "You'd have to see it to believe how",
+      "caps": "You'd have to *see *it to believe how"
+    }
+  ]
+}

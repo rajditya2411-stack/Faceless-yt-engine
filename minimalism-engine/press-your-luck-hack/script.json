@@ -1,0 +1,32 @@
+{
+  "title": "Outsmarting Press Your Luck",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "music": "swiss",
+  "lines": [
+    {
+      "text": "This ice cream truck driver broke a game show legally.",
+      "caps": "This *ice cream truck driver | broke a *game show | *legally."
+    },
+    {
+      "text": "In 1984, Michael Larson noticed the flashing board on CBS's Press Your Luck wasn't random at all.",
+      "caps": "In *1984, Michael Larson noticed | the *flashing board on CBS's *Press Your Luck | wasn't *random at all."
+    },
+    {
+      "text": "Using his VCR's freeze frame button, he discovered the board cycled through just five fixed light patterns.",
+      "caps": "Using his *VCR's freeze frame button, | he discovered the board *cycled | through *just five fixed light patterns."
+    },
+    {
+      "text": "He flew to Los Angeles, memorized the sequences, and hit 45 straight spins without hitting a single Whammy.",
+      "caps": "He flew to *Los Angeles, | *memorized the sequences, | and hit *45 straight spins | without hitting a single *Whammy."
+    },
+    {
+      "text": "CBS investigated for fraud, found zero broken rules, and had to pay him a record one hundred ten thousand dollars.",
+      "caps": "CBS *investigated for fraud, | found *zero broken rules, | and had to pay him a record | *one hundred ten thousand dollars."
+    },
+    {
+      "text": "Game shows were never the same again after",
+      "caps": "Game shows were *never the same again | after"
+    }
+  ]
+}

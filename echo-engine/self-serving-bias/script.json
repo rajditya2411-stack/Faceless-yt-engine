@@ -1,0 +1,22 @@
+{
+  "title": "ECHO — Self-Serving Bias",
+  "voice": "am_puck",
+  "speed": 1.06,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "lines": [
+    { "text": "When it works, it was your skill. When it fails, it was their timing." },
+    { "text": "Two outcomes from the exact same effort, yet your brain files them under completely different rules." },
+    { "text": "It's called Self-Serving Bias." },
+    { "text": "When a plan lands, you highlight every late night, every message you sent, and every call you made." },
+    { "text": "When the exact same plan falls apart, the spotlight swings to traffic, their mood, or bad luck." },
+    { "text": "So here's the mirror. Credit isn't a scoreboard of truth. It's armor for your ego." }
+  ]
+}

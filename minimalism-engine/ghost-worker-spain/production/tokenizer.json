@@ -1,0 +1,851 @@
+{
+  "title": "The Worker Caught Skipping Work for Six Years",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15",
+      "video-31"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15",
+      "video-31"
+    ],
+    "tickerstrip": [
+      "video-15",
+      "video-31"
+    ],
+    "statbadge": [
+      "video-31"
+    ],
+    "grid": [
+      "video-31"
+    ],
+    "alertbubble": [
+      "video-31"
+    ],
+    "hudheader": [
+      "video-31"
+    ],
+    "timeline_span": [
+      "video-31"
+    ],
+    "progressbar": [
+      "video-31"
+    ],
+    "splitcompare": [
+      "video-31"
+    ],
+    "comparison_split": [
+      "video-31"
+    ],
+    "checklistgrid": [
+      "video-31"
+    ],
+    "checklist_progress": [
+      "video-31"
+    ],
+    "bezierconnector": [
+      "video-31"
+    ],
+    "system_wiring_connector": [
+      "video-31"
+    ],
+    "action_cta_band": [
+      "video-31"
+    ],
+    "drawcityworld": [
+      "video-31"
+    ],
+    "grid_state": [
+      "video-31"
+    ],
+    "bounded_progress": [
+      "video-31"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "cooldown_warnings": [
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "employee",
+      "skipped",
+      "winning",
+      "award",
+      "Joaquín",
+      "García",
+      "Spanish",
+      "water",
+      "plant",
+      "supervisor",
+      "Cádiz",
+      "earning",
+      "city",
+      "payroll",
+      "local",
+      "departments",
+      "assumed",
+      "managed",
+      "noticed",
+      "stopped",
+      "showing",
+      "deputy",
+      "mayor",
+      "present",
+      "loyalty",
+      "medal",
+      "discovered",
+      "empty",
+      "office",
+      "February",
+      "court",
+      "fined",
+      "phantom",
+      "official",
+      "maximum",
+      "penalty",
+      "allowed",
+      "law",
+      "Red",
+      "faced",
+      "city",
+      "officials",
+      "explain",
+      "mess"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This employee skipped work six years until winning an award.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "six years",
+          "span": [
+            27,
+            36
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-31"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "employee",
+          "stem": "employee",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ]
+        },
+        {
+          "token": "skipped",
+          "stem": "skip",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            21
+          ]
+        },
+        {
+          "token": "winning",
+          "stem": "win",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            50
+          ]
+        },
+        {
+          "token": "award",
+          "stem": "award",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.445,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Joaquín García was a Spanish water-plant supervisor in Cádiz earning 37,000 euros a year on city payroll.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "37,000 euros",
+          "span": [
+            69,
+            81
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Joaquín",
+          "stem": "joaqun",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "García",
+          "stem": "garca",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            14
+          ]
+        },
+        {
+          "token": "Spanish",
+          "stem": "spanish",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            28
+          ]
+        },
+        {
+          "token": "water",
+          "stem": "water",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            34
+          ]
+        },
+        {
+          "token": "plant",
+          "stem": "plant",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ]
+        },
+        {
+          "token": "supervisor",
+          "stem": "supervisor",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            51
+          ]
+        },
+        {
+          "token": "Cádiz",
+          "stem": "cdiz",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            60
+          ]
+        },
+        {
+          "token": "earning",
+          "stem": "earn",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            68
+          ]
+        },
+        {
+          "token": "city",
+          "stem": "city",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            96
+          ]
+        },
+        {
+          "token": "payroll",
+          "stem": "payroll",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            104
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.565,
+        "end": 11.031,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Because two local departments each assumed the other managed him, nobody noticed when he stopped showing up.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "local",
+          "stem": "local",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "departments",
+          "stem": "department",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            29
+          ]
+        },
+        {
+          "token": "assumed",
+          "stem": "assum",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            42
+          ]
+        },
+        {
+          "token": "managed",
+          "stem": "manag",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            60
+          ]
+        },
+        {
+          "token": "noticed",
+          "stem": "notic",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            80
+          ]
+        },
+        {
+          "token": "stopped",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            96
+          ]
+        },
+        {
+          "token": "showing",
+          "stem": "show",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            104
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 11.151,
+        "end": 17.031,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 2010, the deputy mayor tried to present him a 20-year loyalty medal and discovered his empty office.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2010",
+          "span": [
+            3,
+            7
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "20-year",
+          "span": [
+            49,
+            56
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-31"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "deputy",
+          "stem": "deputy",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "mayor",
+          "stem": "mayor",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "present",
+          "stem": "present",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            42
+          ]
+        },
+        {
+          "token": "loyalty",
+          "stem": "loyalty",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            64
+          ]
+        },
+        {
+          "token": "medal",
+          "stem": "medal",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ]
+        },
+        {
+          "token": "discovered",
+          "stem": "discover",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            85
+          ]
+        },
+        {
+          "token": "empty",
+          "stem": "empty",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            95
+          ]
+        },
+        {
+          "token": "office",
+          "stem": "office",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            102
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 17.151,
+        "end": 24.323,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In February 2016, a court fined the phantom official 27,000 euros—the maximum penalty allowed by law.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2016",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "27,000 euros",
+          "span": [
+            53,
+            65
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-31"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "February",
+          "stem": "february",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "court",
+          "stem": "court",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "fined",
+          "stem": "fin",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ]
+        },
+        {
+          "token": "phantom",
+          "stem": "phantom",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "official",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            52
+          ]
+        },
+        {
+          "token": "maximum",
+          "stem": "maximum",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            77
+          ]
+        },
+        {
+          "token": "penalty",
+          "stem": "penalty",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            85
+          ]
+        },
+        {
+          "token": "allowed",
+          "stem": "allow",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            93
+          ]
+        },
+        {
+          "token": "law",
+          "stem": "law",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            100
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 24.443,
+        "end": 32.952,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Red-faced city officials had to explain the mess after",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Red",
+          "stem": "red",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ]
+        },
+        {
+          "token": "faced",
+          "stem": "fac",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "city",
+          "stem": "city",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            14
+          ]
+        },
+        {
+          "token": "officials",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            24
+          ]
+        },
+        {
+          "token": "explain",
+          "stem": "explain",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ]
+        },
+        {
+          "token": "mess",
+          "stem": "mess",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 33.072,
+        "end": 36.145,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 9,
+    "findings": [
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 5,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "area": "gateway",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

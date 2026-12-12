@@ -1,0 +1,150 @@
+{
+  "poses": {
+    "femaleLead.neutral": {
+      "path": "character-engine/poses/femaleLead.neutral.png",
+      "height": 427
+    },
+    "femaleLead.listening": {
+      "path": "character-engine/poses/femaleLead.listening.png",
+      "height": 426
+    },
+    "femaleLead.speaking": {
+      "path": "character-engine/poses/femaleLead.speaking.png",
+      "height": 426
+    },
+    "femaleLead.concerned": {
+      "path": "character-engine/poses/femaleLead.concerned.png",
+      "height": 428
+    },
+    "femaleLead.startled": {
+      "path": "character-engine/poses/femaleLead.startled.png",
+      "height": 417
+    },
+    "femaleLead.inspecting": {
+      "path": "character-engine/poses/femaleLead.inspecting.png",
+      "height": 285
+    },
+    "femaleLead.pointing": {
+      "path": "character-engine/poses/femaleLead.pointing.png",
+      "height": 421
+    },
+    "femaleLead.walkingAway": {
+      "path": "character-engine/poses/femaleLead.walkingAway.png",
+      "height": 418
+    },
+    "maleLead.neutral": {
+      "path": "character-engine/poses/maleLead.neutral.png",
+      "height": 425
+    },
+    "maleLead.listening": {
+      "path": "character-engine/poses/maleLead.listening.png",
+      "height": 424
+    },
+    "maleLead.speaking": {
+      "path": "character-engine/poses/maleLead.speaking.png",
+      "height": 424
+    },
+    "maleLead.concerned": {
+      "path": "character-engine/poses/maleLead.concerned.png",
+      "height": 424
+    },
+    "maleLead.startled": {
+      "path": "character-engine/poses/maleLead.startled.png",
+      "height": 410
+    },
+    "maleLead.inspecting": {
+      "path": "character-engine/poses/maleLead.inspecting.png",
+      "height": 254
+    },
+    "maleLead.pointing": {
+      "path": "character-engine/poses/maleLead.pointing.png",
+      "height": 424
+    },
+    "maleLead.walkingAway": {
+      "path": "character-engine/poses/maleLead.walkingAway.png",
+      "height": 423
+    },
+    "recurringWoman.neutral": {
+      "path": "character-engine/poses/recurringWoman.neutral.png",
+      "height": 424
+    },
+    "recurringWoman.listening": {
+      "path": "character-engine/poses/recurringWoman.listening.png",
+      "height": 416
+    },
+    "recurringWoman.speaking": {
+      "path": "character-engine/poses/recurringWoman.speaking.png",
+      "height": 423
+    },
+    "recurringWoman.concerned": {
+      "path": "character-engine/poses/recurringWoman.concerned.png",
+      "height": 423
+    },
+    "recurringWoman.startled": {
+      "path": "character-engine/poses/recurringWoman.startled.png",
+      "height": 411
+    },
+    "recurringWoman.inspecting": {
+      "path": "character-engine/poses/recurringWoman.inspecting.png",
+      "height": 287
+    },
+    "recurringWoman.pointing": {
+      "path": "character-engine/poses/recurringWoman.pointing.png",
+      "height": 420
+    },
+    "recurringWoman.walkingAway": {
+      "path": "character-engine/poses/recurringWoman.walkingAway.png",
+      "height": 414
+    },
+    "recurringMan.neutral": {
+      "path": "character-engine/poses/recurringMan.neutral.png",
+      "height": 438
+    },
+    "recurringMan.listening": {
+      "path": "character-engine/poses/recurringMan.listening.png",
+      "height": 439
+    },
+    "recurringMan.speaking": {
+      "path": "character-engine/poses/recurringMan.speaking.png",
+      "height": 437
+    },
+    "recurringMan.concerned": {
+      "path": "character-engine/poses/recurringMan.concerned.png",
+      "height": 437
+    },
+    "recurringMan.startled": {
+      "path": "character-engine/poses/recurringMan.startled.png",
+      "height": 432
+    },
+    "recurringMan.inspecting": {
+      "path": "character-engine/poses/recurringMan.inspecting.png",
+      "height": 276
+    },
+    "recurringMan.pointing": {
+      "path": "character-engine/poses/recurringMan.pointing.png",
+      "height": 434
+    },
+    "recurringMan.walkingAway": {
+      "path": "character-engine/poses/recurringMan.walkingAway.png",
+      "height": 432
+    }
+  },
+  "backgrounds": {
+    "district.intersection": "character-engine/backgrounds/district.intersection.png",
+    "apartment.entrance": "character-engine/backgrounds/apartment.entrance.png",
+    "annex.frontage": "character-engine/backgrounds/annex.frontage.png",
+    "cafe.storefront": "character-engine/backgrounds/cafe.storefront.png",
+    "garage.ramp": "character-engine/backgrounds/garage.ramp.png",
+    "district.serviceAlley": "character-engine/backgrounds/district.serviceAlley.png",
+    "apartment.lobby": "character-engine/backgrounds/apartment.lobby.png",
+    "apartment.livingRoom": "character-engine/backgrounds/apartment.livingRoom.png",
+    "annex.reception": "character-engine/backgrounds/annex.reception.png",
+    "annex.recordsRoom": "character-engine/backgrounds/annex.recordsRoom.png",
+    "cafe.interior": "character-engine/backgrounds/cafe.interior.png",
+    "garage.deck": "character-engine/backgrounds/garage.deck.png",
+    "annex.basement": "character-engine/backgrounds/annex.basement.png",
+    "annex.basementWet": "character-engine/backgrounds/annex.basementWet.png",
+    "annex.sprinkler": "character-engine/backgrounds/annex.sprinkler.png",
+    "annex.grille": "character-engine/backgrounds/annex.grille.png"
+  }
+}

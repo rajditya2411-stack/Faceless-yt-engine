@@ -1,0 +1,481 @@
+{
+  "version": "quality-v1",
+  "technical": {
+    "hook_lead": 0.4,
+    "loop_silence": 1.6000000000000014,
+    "duration": 36.8,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "audio": {
+      "lufs": -14.1,
+      "peak_dbtp": -1.0
+    },
+    "decoded_samples": 147
+  },
+  "shots": [
+    {
+      "id": "S01_Hook",
+      "at": 0,
+      "end": 3.794,
+      "note": ""
+    },
+    {
+      "id": "S02_NotRandom",
+      "at": 3.794,
+      "end": 11.302,
+      "note": ""
+    },
+    {
+      "id": "S03_VCRFreeze",
+      "at": 11.302,
+      "end": 18,
+      "note": ""
+    },
+    {
+      "id": "S04_SpinsStreak",
+      "at": 18,
+      "end": 25.129,
+      "note": ""
+    },
+    {
+      "id": "S05_Payout",
+      "at": 25.129,
+      "end": 33.391,
+      "note": ""
+    },
+    {
+      "id": "S06_LoopExit",
+      "at": 33.391,
+      "end": 36.805,
+      "note": ""
+    }
+  ],
+  "rounded_paths_observed": 10,
+  "scores": {
+    "graphics": {
+      "value": 16.67,
+      "observations": 6,
+      "measure": "rounded panel groups avoiding narrow centered placement",
+      "coverage": []
+    },
+    "motion": {
+      "value": null,
+      "observations": 0,
+      "measure": "observable state changes at declared cues",
+      "coverage": []
+    },
+    "widgets": {
+      "value": 36.36,
+      "observations": 11,
+      "measure": "adjacent panel placements and default metric label checks",
+      "coverage": []
+    },
+    "editing": {
+      "value": 66.67,
+      "observations": 3,
+      "measure": "available mastering, caption coverage and narration margins",
+      "coverage": [
+        "audio",
+        "hook_lead",
+        "loop_silence"
+      ]
+    },
+    "backgrounds": {
+      "value": 100.0,
+      "observations": 4,
+      "measure": "side-region edge density relative to central evidence",
+      "coverage": []
+    }
+  },
+  "findings": [
+    {
+      "code": "narrow_center_group",
+      "dimension": "graphics",
+      "level": "review",
+      "shot": "S01_Hook",
+      "at": 2.087,
+      "evidence": {
+        "span_px": [
+          320,
+          760
+        ],
+        "dominant_rect_px": [
+          320,
+          530,
+          440,
+          490
+        ],
+        "method": "rounded panel paths; other drawings may extend the composition"
+      }
+    },
+    {
+      "code": "narrow_center_group",
+      "dimension": "graphics",
+      "level": "review",
+      "shot": "S02_NotRandom",
+      "at": 7.923,
+      "evidence": {
+        "span_px": [
+          320,
+          760
+        ],
+        "dominant_rect_px": [
+          320,
+          530,
+          440,
+          490
+        ],
+        "method": "rounded panel paths; other drawings may extend the composition"
+      }
+    },
+    {
+      "code": "repeated_panel_placement",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S02_NotRandom",
+      "at": 7.923,
+      "evidence": {
+        "previous_shot": "S01_Hook",
+        "previous_rect_px": [
+          320,
+          530,
+          440,
+          490
+        ],
+        "dominant_rect_px": [
+          320,
+          530,
+          440,
+          490
+        ]
+      }
+    },
+    {
+      "code": "narrow_center_group",
+      "dimension": "graphics",
+      "level": "review",
+      "shot": "S03_VCRFreeze",
+      "at": 14.986,
+      "evidence": {
+        "span_px": [
+          320,
+          760
+        ],
+        "dominant_rect_px": [
+          320,
+          540,
+          440,
+          380
+        ],
+        "method": "rounded panel paths; other drawings may extend the composition"
+      }
+    },
+    {
+      "code": "repeated_panel_placement",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S03_VCRFreeze",
+      "at": 14.986,
+      "evidence": {
+        "previous_shot": "S02_NotRandom",
+        "previous_rect_px": [
+          320,
+          530,
+          440,
+          490
+        ],
+        "dominant_rect_px": [
+          320,
+          540,
+          440,
+          380
+        ]
+      }
+    },
+    {
+      "code": "default_metric_text",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S03_VCRFreeze",
+      "at": 14.986,
+      "evidence": {
+        "observed_labels": [
+          "METRIC",
+          "100"
+        ],
+        "check": "verify these are intended values"
+      }
+    },
+    {
+      "code": "narrow_center_group",
+      "dimension": "graphics",
+      "level": "review",
+      "shot": "S04_SpinsStreak",
+      "at": 21.921,
+      "evidence": {
+        "span_px": [
+          320,
+          760
+        ],
+        "dominant_rect_px": [
+          320,
+          785,
+          440,
+          240
+        ],
+        "method": "rounded panel paths; other drawings may extend the composition"
+      }
+    },
+    {
+      "code": "default_metric_text",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S04_SpinsStreak",
+      "at": 21.921,
+      "evidence": {
+        "observed_labels": [
+          "METRIC",
+          "100"
+        ],
+        "check": "verify these are intended values"
+      }
+    },
+    {
+      "code": "default_metric_text",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S05_Payout",
+      "at": 29.673,
+      "evidence": {
+        "observed_labels": [
+          "METRIC",
+          "100"
+        ],
+        "check": "verify these are intended values"
+      }
+    },
+    {
+      "code": "narrow_center_group",
+      "dimension": "graphics",
+      "level": "review",
+      "shot": "S06_LoopExit",
+      "at": 35.269,
+      "evidence": {
+        "span_px": [
+          320,
+          760
+        ],
+        "dominant_rect_px": [
+          320,
+          540,
+          440,
+          240
+        ],
+        "method": "rounded panel paths; other drawings may extend the composition"
+      }
+    },
+    {
+      "code": "repeated_panel_placement",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S06_LoopExit",
+      "at": 35.269,
+      "evidence": {
+        "previous_shot": "S05_Payout",
+        "previous_rect_px": [
+          320,
+          540,
+          440,
+          220
+        ],
+        "dominant_rect_px": [
+          320,
+          540,
+          440,
+          240
+        ]
+      }
+    },
+    {
+      "code": "default_metric_text",
+      "dimension": "widgets",
+      "level": "review",
+      "shot": "S06_LoopExit",
+      "at": 35.269,
+      "evidence": {
+        "observed_labels": [
+          "METRIC",
+          "100"
+        ],
+        "check": "verify these are intended values"
+      }
+    },
+    {
+      "code": "insufficient_camera_staging",
+      "dimension": "graphics",
+      "level": "defect",
+      "shot": null,
+      "at": 0,
+      "evidence": {
+        "staged_shots": 0,
+        "total_shots": 6,
+        "unstaged": [
+          {
+            "shot": "S01_Hook",
+            "start": 0
+          },
+          {
+            "shot": "S02_NotRandom",
+            "start": 3.794
+          },
+          {
+            "shot": "S03_VCRFreeze",
+            "start": 11.302
+          },
+          {
+            "shot": "S04_SpinsStreak",
+            "start": 18
+          },
+          {
+            "shot": "S05_Payout",
+            "start": 25.129
+          },
+          {
+            "shot": "S06_LoopExit",
+            "start": 33.391
+          }
+        ]
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "S02_NotRandom",
+      "at": 7.548,
+      "evidence": {
+        "start": 3.794,
+        "end": 11.302,
+        "max_changed_fraction": 0.0397
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "S03_VCRFreeze",
+      "at": 14.651,
+      "evidence": {
+        "start": 11.302,
+        "end": 18,
+        "max_changed_fraction": 0.0
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "S04_SpinsStreak",
+      "at": 21.565,
+      "evidence": {
+        "start": 18,
+        "end": 25.129,
+        "max_changed_fraction": 0.0
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "S05_Payout",
+      "at": 29.26,
+      "evidence": {
+        "start": 25.129,
+        "end": 33.391,
+        "max_changed_fraction": 0.0
+      }
+    },
+    {
+      "code": "loop_silence",
+      "dimension": "editing",
+      "level": "review",
+      "shot": null,
+      "at": 0,
+      "evidence": {
+        "seconds": 1.6000000000000014,
+        "target_max": 0.655
+      }
+    }
+  ],
+  "project": "press-your-luck-hack",
+  "engine": "minimalism",
+  "format": "characterless",
+  "title": "Outsmarting Press Your Luck",
+  "sha256": "0d9dbe1daf611faaf5ef8831eeed27adac1bd34564ab5fc4cfa20340aeacc885",
+  "path": "G:\\GitHub\\faceless-shorts-skill\\YT-videos\\17-outsmarting-press-your-luck.mp4",
+  "provenance": "encoded MP4 plus current source replay; geometry describes replay",
+  "comparison": {
+    "last_release": {
+      "event": "seed:quality-v1:released:2f3a40b8522534e216b5d77afba5f604c432a4db93fdd9c135bf5a38a8516c31",
+      "baseline_kind": "released",
+      "at": "2026-11-28T11:39:17.508010+00:00",
+      "version": "comparison-v1",
+      "status": "regression_or_defect",
+      "delta_points": {
+        "graphics": null,
+        "motion": null,
+        "widgets": null,
+        "editing": null,
+        "backgrounds": null
+      },
+      "improved": [],
+      "regressed": [],
+      "unmeasured": [
+        "graphics",
+        "motion",
+        "widgets",
+        "editing",
+        "backgrounds"
+      ],
+      "reduced_observation_counts": [],
+      "defects": [
+        "insufficient_camera_staging"
+      ],
+      "previous_sha256": "2f3a40b8522534e216b5d77afba5f604c432a4db93fdd9c135bf5a38a8516c31",
+      "previous_project": "junk-mail-check",
+      "basis": "prior_release"
+    },
+    "last_comparable": null,
+    "same_engine_context": {
+      "event": "seed:quality-v1:released:2f3a40b8522534e216b5d77afba5f604c432a4db93fdd9c135bf5a38a8516c31",
+      "baseline_kind": "released",
+      "at": "2026-11-28T11:39:17.508010+00:00",
+      "version": "comparison-v1",
+      "status": "regression_or_defect",
+      "delta_points": {
+        "graphics": null,
+        "motion": null,
+        "widgets": null,
+        "editing": null,
+        "backgrounds": null
+      },
+      "improved": [],
+      "regressed": [],
+      "unmeasured": [
+        "graphics",
+        "motion",
+        "widgets",
+        "editing",
+        "backgrounds"
+      ],
+      "reduced_observation_counts": [],
+      "defects": [
+        "insufficient_camera_staging"
+      ],
+      "previous_sha256": "2f3a40b8522534e216b5d77afba5f604c432a4db93fdd9c135bf5a38a8516c31",
+      "previous_project": "junk-mail-check",
+      "basis": "prior_release"
+    }
+  }
+}

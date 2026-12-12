@@ -1,0 +1,19 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    5,
+    23,
+    6,
+    33
+  ],
+  "voice_sha256": "ba990f5e163cce53cdc17979d2a4786ebcdabf8fb2c785ea5f41ac47d61f3352",
+  "preparation": {
+    "voice_s": 22.581,
+    "alignment_s": 17.087
+  },
+  "files": {
+    "narration.wav": "1f953e66f5e8d4644e290a3a170316756b93913cb6e5976b76b47d7e6d280d87",
+    "lines.json": "820d42bc533c698e74d13ed1365f2e10b775a5a924257352ff7d7d52e5e76b0f",
+    "words.json": "81df7b011491f66dcb9bdc81c8682e7dcbb681f7dcbd0dae35f644f53c9f8792"
+  }
+}

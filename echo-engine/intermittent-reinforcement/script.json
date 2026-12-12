@@ -1,0 +1,22 @@
+{
+  "title": "Intermittent Reinforcement",
+  "voice": "nishi",
+  "speed": 1.0,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    { "text": "They ignored you for three days—then sent one warm text, and your whole mood flipped." },
+    { "text": "Steady affection never hits that hard." },
+    { "text": "It's called Intermittent Reinforcement." },
+    { "text": "When rewards arrive unpredictably—four minutes, then nineteen hours, then two minutes—your brain treats uncertainty like a slot machine." },
+    { "text": "So here's the mirror." },
+    { "text": "You're not hooked on how good they make you feel. You're hooked on not knowing when they'll reply next." }
+  ],
+  "quality": {
+    "format": "echo-editorial"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

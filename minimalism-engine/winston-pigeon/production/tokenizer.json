@@ -1,0 +1,944 @@
+{
+  "title": "The Carrier Pigeon Faster Than Broadband",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "carrier",
+      "pigeon",
+      "beat",
+      "South",
+      "Africa's",
+      "biggest",
+      "broadband",
+      "provider",
+      "September",
+      "company",
+      "Howick",
+      "fed",
+      "slow",
+      "internet",
+      "Telkom",
+      "strapped",
+      "gigabyte",
+      "memory",
+      "card",
+      "homing",
+      "pigeon",
+      "named",
+      "Winston",
+      "started",
+      "online",
+      "released",
+      "Winston",
+      "flight",
+      "Hillcrest",
+      "Durban",
+      "Winston's",
+      "entire",
+      "card",
+      "copied",
+      "Telkom",
+      "state",
+      "broadband"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This carrier pigeon beat South Africa's biggest broadband provider.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "carrier",
+          "stem": "carrier",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pigeon",
+          "stem": "pigeon",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "beat",
+          "stem": "beat",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "South",
+          "stem": "south",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Africa's",
+          "stem": "africa",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "biggest",
+          "stem": "biggest",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            47
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "broadband",
+          "stem": "broadband",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "provider",
+          "stem": "provider",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.1,
+        "end": 4.091,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In September 2009, an IT company in Howick was fed up with slow internet from Telkom.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2009",
+          "span": [
+            13,
+            17
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "September",
+          "stem": "september",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "company",
+          "stem": "company",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Howick",
+          "stem": "howick",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fed",
+          "stem": "fed",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            50
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "slow",
+          "stem": "slow",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            63
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "internet",
+          "stem": "internet",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            72
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Telkom",
+          "stem": "telkom",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            84
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.221,
+        "end": 10.238,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They strapped a four gigabyte memory card to a homing pigeon named Winston.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "strapped",
+          "stem": "strap",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gigabyte",
+          "stem": "gigabyte",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            29
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "memory",
+          "stem": "memory",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "card",
+          "stem": "card",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "homing",
+          "stem": "hom",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            53
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pigeon",
+          "stem": "pigeon",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "named",
+          "stem": "nam",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Winston",
+          "stem": "winston",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            74
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.368,
+        "end": 14.835,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then they started an online transfer and released Winston for a fifty mile flight to Hillcrest, near Durban.",
+      "metrics": [
+        {
+          "kind": "dimensions",
+          "value": "fifty mile",
+          "span": [
+            64,
+            74
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "started",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "online",
+          "stem": "online",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            27
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "released",
+          "stem": "releas",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Winston",
+          "stem": "winston",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "flight",
+          "stem": "flight",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Hillcrest",
+          "stem": "hillcrest",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Durban",
+          "stem": "durban",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            107
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "transfer",
+          "action": "show a handoff",
+          "span": [
+            28,
+            36
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_path",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:transfer",
+          "recommended_widgets": [
+            "edgeAnchor",
+            "routeConnector",
+            "swissHairlineConnector"
+          ],
+          "widget_cooldowns": {},
+          "note": "Route the connector between panel edges, then update the destination.",
+          "span": [
+            28,
+            36
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 16.16,
+            "end": 16.64,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.965,
+        "end": 21.298,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In two hours and seven minutes, Winston's entire card had been copied. Telkom had transferred just four percent.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "two hours",
+          "span": [
+            3,
+            12
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "seven minutes",
+          "span": [
+            17,
+            30
+          ]
+        },
+        {
+          "kind": "percentage",
+          "value": "four percent",
+          "span": [
+            99,
+            111
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Winston's",
+          "stem": "winston",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "entire",
+          "stem": "entire",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "card",
+          "stem": "card",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "copied",
+          "stem": "copi",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Telkom",
+          "stem": "telkom",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "transferred",
+          "action": "show a handoff",
+          "span": [
+            82,
+            93
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_path",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:transfer",
+          "recommended_widgets": [
+            "edgeAnchor",
+            "routeConnector",
+            "swissHairlineConnector"
+          ],
+          "widget_cooldowns": {},
+          "note": "Route the connector between panel edges, then update the destination.",
+          "span": [
+            82,
+            93
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 26.84,
+            "end": 27.34,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.428,
+        "end": 28.607,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That was the state of broadband when",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "state",
+          "stem": "state",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "broadband",
+          "stem": "broadband",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 28.737,
+        "end": 30.434,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 3,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": null,
+            "seconds": 2.24
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": null,
+            "seconds": 27.46
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.235
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.214
+          }
+        ]
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.603
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.465
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": null,
+              "seconds": 2.24
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": null,
+              "seconds": 27.46
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 2.24,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 0,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S02",
+              "seconds": 8.235
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": "S03",
+              "seconds": 13.214
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 8.235,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 0,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "owner": "library",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Vary the dominant evidence layout between adjacent beats.",
+          "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+          "examples": [
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S02",
+              "seconds": 8.603
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": "S03",
+              "seconds": 13.465
+            }
+          ],
+          "area": "library",
+          "level": "review",
+          "at": 8.603,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 0,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

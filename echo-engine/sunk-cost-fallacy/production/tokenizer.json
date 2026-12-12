@@ -1,0 +1,786 @@
+{
+  "title": "ECHO — Sunk Cost Fallacy",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "echo_sunk_cost_counter"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "stay",
+      "extra",
+      "week",
+      "feels",
+      "rescue",
+      "mission",
+      "time",
+      "Fallacy",
+      "ledger",
+      "invested",
+      "shared",
+      "trips",
+      "compromise",
+      "alive",
+      "pay",
+      "month",
+      "protect",
+      "yesterday",
+      "tomorrow",
+      "keeps",
+      "costing",
+      "mirror",
+      "Time",
+      "isn't",
+      "gone"
+    ]
+  },
+  "beats": [
+    {
+      "text": "You already know it's over. You still stay another six months.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "six months",
+          "span": [
+            51,
+            61
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "stay",
+          "stem": "stay",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 3.172,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Every extra week feels like a rescue mission for the time you already spent.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_sunk_cost_counter",
+          "category": "decision",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:already+spent",
+          "recommended_widgets": [
+            "splitFlapCounter",
+            "fractureNumber",
+            "auditTicket"
+          ],
+          "widget_cooldowns": {},
+          "note": "Advance elapsed investment counter while keeping pattern-change counter fixed.",
+          "span": [
+            62,
+            75
+          ],
+          "score": 40,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "extra",
+          "stem": "extra",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "week",
+          "stem": "week",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "feels",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rescue",
+          "stem": "rescue",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mission",
+          "stem": "mission",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.312,
+        "end": 7.238,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called the Sunk Cost Fallacy.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_sunk_cost_counter",
+          "category": "decision",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:sunk cost",
+          "recommended_widgets": [
+            "splitFlapCounter",
+            "fractureNumber",
+            "auditTicket"
+          ],
+          "widget_cooldowns": {},
+          "note": "Advance elapsed investment counter while keeping pattern-change counter fixed.",
+          "span": [
+            16,
+            25
+          ],
+          "score": 30,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Fallacy",
+          "stem": "fallacy",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_mask",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:it's called",
+          "recommended_widgets": [
+            "drawMaskReveal",
+            "phenomenonReveal",
+            "redactionSweep",
+            "widgetEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use 0/120/240ms mask clipping when a label or phenomenon title enters.",
+          "span": [
+            0,
+            11
+          ],
+          "score": 30,
+          "role": "choreography",
+          "timing": {
+            "start": 7.42,
+            "end": 7.64,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.378,
+        "end": 8.862,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "You open the ledger: three years invested, shared trips, and every compromise you made to keep it alive.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "three years",
+          "span": [
+            21,
+            32
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "ledger",
+          "stem": "ledger",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "invested",
+          "stem": "invest",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "shared",
+          "stem": "shar",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "trips",
+          "stem": "trip",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            55
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "compromise",
+          "stem": "compromise",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "alive",
+          "stem": "alive",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            103
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        },
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            4,
+            8
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 9.002,
+        "end": 14.553,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So you pay one more month to protect yesterday, even though tomorrow keeps costing more.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "pay",
+          "stem": "pay",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "month",
+          "stem": "month",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "protect",
+          "stem": "protect",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            36
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "yesterday",
+          "stem": "yesterday",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tomorrow",
+          "stem": "tomorrow",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "keeps",
+          "stem": "keep",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            74
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "costing",
+          "stem": "cost",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.693,
+        "end": 19.319,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So here's the mirror. Time already spent isn't a deposit. It's gone.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_sunk_cost_counter",
+          "category": "decision",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:already+spent",
+          "recommended_widgets": [
+            "splitFlapCounter",
+            "fractureNumber",
+            "auditTicket"
+          ],
+          "widget_cooldowns": {},
+          "note": "Advance elapsed investment counter while keeping pattern-change counter fixed.",
+          "span": [
+            27,
+            40
+          ],
+          "score": 40,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "mirror",
+          "stem": "mirror",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gone",
+          "stem": "gone",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "deposit",
+          "action": "show a handoff",
+          "span": [
+            49,
+            56
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.459,
+        "end": 22.931,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 6,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+            "kind": "released",
+            "project": "self-serving-bias",
+            "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+            "shot": null,
+            "seconds": 2.74
+          },
+          {
+            "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+            "kind": "candidate",
+            "project": "endowment-effect",
+            "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+            "shot": null,
+            "seconds": 7.9799999999999995
+          },
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": null,
+            "seconds": 4.86
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": null,
+            "seconds": 1.84
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+            "kind": "released",
+            "project": "self-serving-bias",
+            "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+            "shot": "S02_DualRule",
+            "seconds": 6.152
+          },
+          {
+            "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+            "kind": "candidate",
+            "project": "endowment-effect",
+            "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+            "shot": "S02_CornellSetup",
+            "seconds": 7.135
+          },
+          {
+            "event": "914278928b2f4fdea0566430a5faaab2:finish",
+            "kind": "candidate",
+            "project": "ikea-effect",
+            "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+            "shot": "S02_BoxStudy",
+            "seconds": 5.657
+          },
+          {
+            "event": "f9acf4404d04489784619f6a7835262f:finish",
+            "kind": "candidate",
+            "project": "anchoring-bias",
+            "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+            "shot": "S04_DistantAnchor",
+            "seconds": 9.219
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+              "kind": "released",
+              "project": "self-serving-bias",
+              "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+              "shot": null,
+              "seconds": 2.74
+            },
+            {
+              "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+              "kind": "candidate",
+              "project": "endowment-effect",
+              "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+              "shot": null,
+              "seconds": 7.9799999999999995
+            },
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": null,
+              "seconds": 4.86
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": null,
+              "seconds": 1.84
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 2.74,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "release:73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e:G:\\GitHub\\faceless-shorts-skill\\echo vids\\self-serving-bias.mp4",
+              "kind": "released",
+              "project": "self-serving-bias",
+              "sha256": "73935c9b38cf90f21b65fb512c57f9caf45bb5c087b917e4afafd06953e3419e",
+              "shot": "S02_DualRule",
+              "seconds": 6.152
+            },
+            {
+              "event": "657505d5395e42619bbda8bae6e9a93e:finish",
+              "kind": "candidate",
+              "project": "endowment-effect",
+              "sha256": "d7fd38cd396cddf09e8d3ea7c7a05b8ef2a2bbe0bef7ab03ce064a25a5e6c01c",
+              "shot": "S02_CornellSetup",
+              "seconds": 7.135
+            },
+            {
+              "event": "914278928b2f4fdea0566430a5faaab2:finish",
+              "kind": "candidate",
+              "project": "ikea-effect",
+              "sha256": "99214a4a8925a48bbe93faae46aa6861aca76c1503d15caf8aa747c7a02b17d6",
+              "shot": "S02_BoxStudy",
+              "seconds": 5.657
+            },
+            {
+              "event": "f9acf4404d04489784619f6a7835262f:finish",
+              "kind": "candidate",
+              "project": "anchoring-bias",
+              "sha256": "d2f5c76fa80a79d120a45d99f81527d4b01cbfb8ea3e5c4a8b0a4176f1add94d",
+              "shot": "S04_DistantAnchor",
+              "seconds": 9.219
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 6.152,
+          "scope": "echo/echo-editorial",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

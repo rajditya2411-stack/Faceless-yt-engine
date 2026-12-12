@@ -1,0 +1,43 @@
+{
+ "duration": 23.311,
+ "voice": "am_puck",
+ "speed": 1.06,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You already know it's over. You still stay another six months.",
+   "start": 0.16,
+   "end": 3.172
+  },
+  {
+   "i": 1,
+   "text": "Every extra week feels like a rescue mission for the time you already spent.",
+   "start": 3.312,
+   "end": 7.238
+  },
+  {
+   "i": 2,
+   "text": "It's called the Sunk Cost Fallacy.",
+   "start": 7.378,
+   "end": 8.862
+  },
+  {
+   "i": 3,
+   "text": "You open the ledger: three years invested, shared trips, and every compromise you made to keep it alive.",
+   "start": 9.002,
+   "end": 14.553
+  },
+  {
+   "i": 4,
+   "text": "So you pay one more month to protect yesterday, even though tomorrow keeps costing more.",
+   "start": 14.693,
+   "end": 19.319
+  },
+  {
+   "i": 5,
+   "text": "So here's the mirror. Time already spent isn't a deposit. It's gone.",
+   "start": 19.459,
+   "end": 22.931
+  }
+ ]
+}

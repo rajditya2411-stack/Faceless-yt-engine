@@ -1,0 +1,21 @@
+{
+  "title": "The $122 Million Fake Invoice Scam",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This scammer billed Google and Facebook $122 million." },
+    { "text": "From 2013 to 2015, Lithuanian con man Evaldas Rimasauskas noticed both giants bought hardware from Taiwan's Quanta Computer." },
+    { "text": "He registered a shell company in Latvia with the exact same name and spoofed official supplier emails." },
+    { "text": "His crew sent forged invoices instructing accounting departments to wire routine payments into overseas bank accounts." },
+    { "text": "Google paid $23 million and Facebook wired $99 million before authorities caught him and gave him five years." },
+    { "text": "Tech security teams were stunned to discover how" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "The Cap'n Crunch Phone Hack",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "hyper",
+  "lines": [
+    {
+      "text": "This hacker broke the phone system with a cereal toy.",
+      "caps": "This *hacker broke | the *phone system | with a *cereal toy."
+    },
+    {
+      "text": "In 1971, phone networks relied on a secret twenty six hundred hertz tone to reset long distance lines.",
+      "caps": "In *1971, phone networks | relied on a *secret | *twenty six hundred hertz tone | to reset *long distance lines."
+    },
+    {
+      "text": "Electronics whiz John Draper learned that a free plastic whistle inside Cap'n Crunch cereal boxes blew that exact pitch.",
+      "caps": "Electronics whiz *John Draper | learned that a *free plastic whistle | inside *Cap'n Crunch cereal boxes | blew that *exact pitch."
+    },
+    {
+      "text": "By blowing the whistle into a payphone receiver, he tricked switches into letting him route free calls worldwide.",
+      "caps": "By *blowing the whistle | into a *payphone receiver, | he *tricked switches | into letting him route *free calls worldwide."
+    },
+    {
+      "text": "He earned the nickname Captain Crunch and forced telecom giants to rebuild how phone networks worked.",
+      "caps": "He earned the nickname | *Captain Crunch | and forced *telecom giants | to rebuild how *phone networks worked."
+    },
+    {
+      "text": "And that's how a breakfast prize became legendary when",
+      "caps": "And that's how | a *breakfast prize | became *legendary when"
+    }
+  ]
+}

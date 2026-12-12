@@ -1,0 +1,55 @@
+{
+ "duration": 20.48,
+ "voice": "am_fenrir",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The records basement was soaked.",
+   "start": 0.4,
+   "end": 1.924
+  },
+  {
+   "i": 1,
+   "text": "Except for one footprint.",
+   "start": 2.224,
+   "end": 3.482
+  },
+  {
+   "i": 2,
+   "text": "That print's dry, the woman said.",
+   "start": 3.782,
+   "end": 5.296
+  },
+  {
+   "i": 3,
+   "text": "The lead detective crouched beside it.",
+   "start": 5.596,
+   "end": 7.333
+  },
+  {
+   "i": 4,
+   "text": "A boot had kept that patch dry while the sprinklers ran.",
+   "start": 7.633,
+   "end": 10.391
+  },
+  {
+   "i": 5,
+   "text": "He followed the wall up. The print was directly below an air vent.",
+   "start": 10.691,
+   "end": 14.601
+  },
+  {
+   "i": 6,
+   "text": "Then came a click. One corner of the grille was loose.",
+   "start": 14.901,
+   "end": 17.61
+  },
+  {
+   "i": 7,
+   "text": "Hold the light there, he whispered.",
+   "start": 17.91,
+   "end": 19.28
+  }
+ ]
+}

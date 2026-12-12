@@ -1,0 +1,876 @@
+{
+  "title": "The Pudding Guy Who Flew Free Forever",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "cooldown_warnings": [
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "online_new_tokens": [
+      "engineer",
+      "pudding",
+      "cups",
+      "fly",
+      "free",
+      "civil",
+      "engineer",
+      "David",
+      "Phillips",
+      "spotted",
+      "Healthy",
+      "Choice",
+      "promo",
+      "offering",
+      "air",
+      "miles",
+      "barcodes",
+      "raided",
+      "California",
+      "stores",
+      "spending",
+      "cent",
+      "pudding",
+      "cups",
+      "claiming",
+      "prepping",
+      "Y2K",
+      "Unable",
+      "peel",
+      "label",
+      "donated",
+      "pudding",
+      "Salvation",
+      "Army",
+      "volunteers",
+      "cut",
+      "codes",
+      "collected",
+      "frequent",
+      "flyer",
+      "miles",
+      "Gold",
+      "status",
+      "tax",
+      "write",
+      "Corporate",
+      "marketers",
+      "panicked",
+      "fine"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This engineer bought 12,150 pudding cups to fly free.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "engineer",
+          "stem": "engineer",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pudding",
+          "stem": "pud",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            35
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cups",
+          "stem": "cup",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fly",
+          "stem": "fly",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            47
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "free",
+          "stem": "free",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "bought",
+          "action": "show a handoff",
+          "span": [
+            14,
+            20
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 3.977,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In May 1999, civil engineer David Phillips spotted a Healthy Choice promo offering 1,000 air miles per ten barcodes.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1999",
+          "span": [
+            7,
+            11
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "civil",
+          "stem": "civil",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "engineer",
+          "stem": "engineer",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            27
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "David",
+          "stem": "david",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Phillips",
+          "stem": "phillip",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spotted",
+          "stem": "spot",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            50
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Healthy",
+          "stem": "healthy",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Choice",
+          "stem": "choice",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "promo",
+          "stem": "promo",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            73
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "offering",
+          "stem": "offer",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "air",
+          "stem": "air",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            92
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "miles",
+          "stem": "mile",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            98
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "barcodes",
+          "stem": "barcode",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            115
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.117,
+        "end": 11.98,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He raided ten California stores, spending $3,140 on 25-cent pudding cups and claiming he was prepping for Y2K.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$3,140",
+          "span": [
+            42,
+            48
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statBadge",
+            "bentoStat",
+            "actionBannerStrip"
+          ],
+          "widget_cooldowns": {
+            "bentoStat": [
+              "video-15"
+            ],
+            "actionBannerStrip": [
+              "video-15"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "raided",
+          "stem": "raid",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            9
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "California",
+          "stem": "california",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "stores",
+          "stem": "store",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "spending",
+          "stem": "spend",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cent",
+          "stem": "cent",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pudding",
+          "stem": "pud",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cups",
+          "stem": "cup",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            72
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "claiming",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "prepping",
+          "stem": "prep",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            101
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Y2K",
+          "stem": "y2k",
+          "status": "ONLINE / NEW",
+          "span": [
+            106,
+            109
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.12,
+        "end": 20.485,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Unable to peel every label himself, he donated the pudding to the Salvation Army so volunteers cut the codes.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Unable",
+          "stem": "unable",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "peel",
+          "stem": "peel",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            14
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "label",
+          "stem": "label",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "donated",
+          "stem": "donat",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pudding",
+          "stem": "pud",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Salvation",
+          "stem": "salvation",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            75
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Army",
+          "stem": "army",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "volunteers",
+          "stem": "volunteer",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cut",
+          "stem": "cut",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            98
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "codes",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            103,
+            108
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.625,
+        "end": 26.8,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He collected 1,253,000 frequent-flyer miles, lifetime Gold status, and an $815 tax write-off.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$815",
+          "span": [
+            74,
+            78
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statBadge",
+            "bentoStat",
+            "actionBannerStrip"
+          ],
+          "widget_cooldowns": {
+            "bentoStat": [
+              "video-15"
+            ],
+            "actionBannerStrip": [
+              "video-15"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "stem:lifetime",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": [
+            45,
+            53
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "collected",
+          "stem": "collect",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "frequent",
+          "stem": "frequent",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "flyer",
+          "stem": "flyer",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "miles",
+          "stem": "mile",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Gold",
+          "stem": "gold",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "status",
+          "stem": "statu",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tax",
+          "stem": "tax",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "write",
+          "stem": "write",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            88
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.94,
+        "end": 35.341,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Corporate marketers panicked about fine print after",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Corporate",
+          "stem": "corporate",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            9
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "marketers",
+          "stem": "marketer",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "panicked",
+          "stem": "panick",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fine",
+          "stem": "fine",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "print",
+          "action": "show the physical action",
+          "span": [
+            40,
+            45
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 35.481,
+        "end": 37.823,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "character-story",
+    "observed_stories": 0,
+    "findings": [],
+    "visual_demand": []
+  }
+}

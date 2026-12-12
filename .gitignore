@@ -1,0 +1,57 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Rendered videos & media outputs
+YT-videos/
+trial vids/
+echo vids/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.part
+
+# Archives & large local bundles
+*.zip
+*.tar.gz
+*.7z
+
+# Generated render artifacts & caches
+**/renders/
+**/dist/
+**/build/
+**/.cache/
+**/.next/
+.local/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp
+*~
+
+# Remotion local agent noise
+REMOTION/.remotion/
+REMOTION/out/

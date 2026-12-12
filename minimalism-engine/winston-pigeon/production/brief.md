@@ -1,0 +1,2 @@
+# Brief
+Week 2 story 02. Minimalism, characterless, 9:16. Deliver one MP4 to YT-videos as video 22. This production corrects the supplied mileage, card type and finish time using [Reuters](https://www.wired.com/2009/09/in-africa-a-pigeon-transfers-data-faster-than-the-internet/) and [contemporary local reporting](https://www.timeslive.co.za/news/2009-09-10-pigeon-whips-telkom2/). The two hour seven minute result includes copying the card after landing.

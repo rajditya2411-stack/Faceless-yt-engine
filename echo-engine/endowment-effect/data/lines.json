@@ -1,0 +1,61 @@
+{
+ "duration": 54.019,
+ "voice": "am_puck",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You didn't want that mug ten minutes ago. Now you won't sell it for seven.",
+   "start": 0.16,
+   "end": 3.742
+  },
+  {
+   "i": 1,
+   "text": "In 1990, Kahneman, Knetsch, and Thaler tested Cornell students with identical university coffee mugs.",
+   "start": 3.881,
+   "end": 10.248
+  },
+  {
+   "i": 2,
+   "text": "Buyers offered a median two dollars and eighty-seven cents. Owners handed the same mug demanded seven dollars and twelve cents.",
+   "start": 10.388,
+   "end": 17.754
+  },
+  {
+   "i": 3,
+   "text": "It's called the Endowment Effect.",
+   "start": 17.894,
+   "end": 19.168
+  },
+  {
+   "i": 4,
+   "text": "It runs on loss aversion. Losing what you hold hurts more than twice as much as gaining the exact same item.",
+   "start": 19.308,
+   "end": 25.692
+  },
+  {
+   "i": 5,
+   "text": "That two-to-one split is an evolutionary foraging reflex. Losing secured food or territory threatened survival, so your brain learned to defend possession over chasing upside.",
+   "start": 25.832,
+   "end": 36.496
+  },
+  {
+   "i": 6,
+   "text": "You can break it with the reversal test. Stop asking what price would make you give something up.",
+   "start": 36.636,
+   "end": 41.543
+  },
+  {
+   "i": 7,
+   "text": "Ask what you would pay if you had never owned it. The imaginary seven-dollar premium vanishes immediately.",
+   "start": 41.683,
+   "end": 47.42
+  },
+  {
+   "i": 8,
+   "text": "So here's the mirror. Ownership doesn't raise the value of an object. It only raises the cost of letting it go.",
+   "start": 47.56,
+   "end": 53.639
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Shot Plan — Video 32: The Worker Caught Skipping Work for Six Years
+
+- **Premise & Throughline:** Spanish water-plant supervisor Joaquín García skipped work for 6 years on €37,000/yr city payroll because two departments each assumed the other managed him—until a 2010 20-year loyalty medal exposed his empty office and led to a €27,000 court fine. The **empty supervisor desk / loyalty medal** carries across the cut into the final city-officials explanation, looping into `"This employee skipped work six years until winning an award."`
+- **Engine & Format:** `minimalism` (`characterless`, `coolAlabaster` + `obsidianEmerald`), `1080×1920 @ 30fps`, `36.44 s` (`87` words).
+
+| Shot | Window | Viewer Question | Focal Subject & Custom Entities | Start -> End State | Spoken Cue (`Wd`) | Transition & SFX | Camera & Quality Cue |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `S01` | `0.00–3.50s` | What happened? | `emptyOfficeDesk` + `loyaltyMedal` + `kineticHeadline` (`highlighter`) | Dusty empty desk -> `6 YEARS ABSENT` + gold `20-YR AWARD` drop | `skipped` (`0.6s`), `award` (`3.0s`) | Hard open + `whoosh`, `pop`, `thud` | `1.02->1.12` + punch; `q_S01` |
+| `S02` | `3.50–11.09s` | Who was he & pay? | `drawCityWorld` (Cádiz) + `payrollStub` + `hatchedBarCard` | Cádiz water-plant skyline -> `€37,000 / YR` payroll bars growing | `37,000` (`7.8s`), `payroll` (`10.2s`) | `slide` + `whoosh`, `click` | Pan `500->555`, `0.98->1.07`; `q_S02` |
+| `S03` | `11.09–17.09s` | How did nobody notice? | `obsidianEmerald` + `nodeGraph` + `bezierConnector` (`DEPT A <-> DEPT B`) | Two dept nodes -> broken oversight link + `0% OVERSIGHT` progressBar | `assumed` (`13.2s`), `nobody` (`14.8s`) | `shutter` + `whoosh`, `tap` | `1.0->1.11` + punch; `q_S03` |
+| `S04` | `17.09–24.38s` | How was he caught? | `loyaltyMedal` + `emptyOfficeDesk` (`2010`) + `checklistGrid` | Deputy mayor medal arrival -> `EMPTY OFFICE` red alert | `medal` (`20.8s`), `empty` (`23.2s`) | `iris` + `whoosh`, `pop`, `thud` | `1.03->1.14` + punch/shake; `q_S04` |
+| `S05` | `24.38–33.01s` | What was the penalty? | `obsidianEmerald` + `courtFineDoc` + `miniTelemetry` (`€27,000`) | `FEB 2016` court ruling -> `MAX PENALTY €27,000` + telemetry bars | `fined` (`26.8s`), `27,000` (`28.4s`) | `slide` + `whoosh`, `boom` | `1.02->1.13` + punch/shake; `q_S05` |
+| `S06` | `33.01–36.44s` | How did it end? | `editorialCard` (`p` animated) + `swissTickerStrip` + `emptyOfficeDesk` | City officials audit -> `6 YEARS // 0 DAYS` loop to `S01` | `explain` (`34.5s`) | `slide` + `whoosh`, `click` | `1.08->1.00` + `drift: 0.35`; `q_S06` |

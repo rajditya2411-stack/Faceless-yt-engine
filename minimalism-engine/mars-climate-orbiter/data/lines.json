@@ -1,0 +1,43 @@
+{
+ "duration": 38.279,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This unit mix-up destroyed a $125 million Mars spacecraft.",
+   "start": 0.12,
+   "end": 5.093
+  },
+  {
+   "i": 1,
+   "text": "In December 1998, NASA launched the Mars Climate Orbiter to study the red planet's weather from orbit.",
+   "start": 5.213,
+   "end": 12.258
+  },
+  {
+   "i": 2,
+   "text": "Lockheed Martin built the ground software using English imperial units, while NASA's navigation team expected metric measurements.",
+   "start": 12.378,
+   "end": 20.312
+  },
+  {
+   "i": 3,
+   "text": "Nobody caught the conversion error during the nine-month journey, sending thruster calculations wildly off course.",
+   "start": 20.432,
+   "end": 27.082
+  },
+  {
+   "i": 4,
+   "text": "On September 23, 1999, the probe dipped too low into Mars's atmosphere and burned to pieces.",
+   "start": 27.202,
+   "end": 34.607
+  },
+  {
+   "i": 5,
+   "text": "NASA engineers still double-check their math today because",
+   "start": 34.727,
+   "end": 37.979
+  }
+ ]
+}

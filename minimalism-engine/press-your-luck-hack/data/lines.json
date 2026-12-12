@@ -1,0 +1,43 @@
+{
+ "duration": 36.805,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This ice cream truck driver broke a game show legally.",
+   "start": 0.4,
+   "end": 3.494
+  },
+  {
+   "i": 1,
+   "text": "In 1984, Michael Larson noticed the flashing board on CBS's Press Your Luck wasn't random at all.",
+   "start": 3.794,
+   "end": 11.002
+  },
+  {
+   "i": 2,
+   "text": "Using his VCR's freeze frame button, he discovered the board cycled through just five fixed light patterns.",
+   "start": 11.302,
+   "end": 17.7
+  },
+  {
+   "i": 3,
+   "text": "He flew to Los Angeles, memorized the sequences, and hit 45 straight spins without hitting a single Whammy.",
+   "start": 18.0,
+   "end": 24.829
+  },
+  {
+   "i": 4,
+   "text": "CBS investigated for fraud, found zero broken rules, and had to pay him a record one hundred ten thousand dollars.",
+   "start": 25.129,
+   "end": 33.091
+  },
+  {
+   "i": 5,
+   "text": "Game shows were never the same again after",
+   "start": 33.391,
+   "end": 35.605
+  }
+ ]
+}

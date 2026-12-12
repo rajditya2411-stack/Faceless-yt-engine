@@ -1,0 +1,1433 @@
+{
+  "title": "The 99-Phone Fake Google Maps Traffic Jam",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "device_phone",
+      "transfer_route",
+      "timeline_span",
+      "evidence_route"
+    ],
+    "cooldown_warnings": [
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "artist",
+      "faked",
+      "Berlin",
+      "traffic jam",
+      "February",
+      "German",
+      "artist",
+      "Simon",
+      "Weckert",
+      "borrowed",
+      "secondhand",
+      "Google",
+      "Maps",
+      "screen",
+      "piled",
+      "small",
+      "red",
+      "handcart",
+      "slowly",
+      "empty",
+      "Berlin",
+      "streets",
+      "Google's",
+      "servers",
+      "mistook",
+      "crawling",
+      "cluster",
+      "bumper",
+      "gridlock",
+      "turning",
+      "green",
+      "roads",
+      "dark",
+      "red",
+      "Real",
+      "drivers",
+      "instantly",
+      "completely",
+      "empty",
+      "bridges",
+      "right",
+      "outside",
+      "Google's",
+      "Berlin",
+      "office",
+      "Commuters",
+      "city",
+      "realized",
+      "detoured"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This artist faked a Berlin traffic jam using 99 phones.",
+      "metrics": [
+        {
+          "kind": "count",
+          "value": "99 phones",
+          "span": [
+            45,
+            54
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "device_phone",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:99+phones",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Reusable device graphic; pair with radarPing or frequency/route visual depending on beat.",
+          "span": [
+            45,
+            54
+          ],
+          "score": 40,
+          "role": "support"
+        },
+        {
+          "id": "transfer_route",
+          "category": "navigation",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:traffic jam",
+          "recommended_widgets": [
+            "drawIllustratedMap",
+            "mapRouteWidget",
+            "radarScan"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use map/route visuals for spatial or global beats rather than radial nodeGraph.",
+          "span": [
+            27,
+            38
+          ],
+          "score": 30,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "artist",
+          "stem": "artist",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "faked",
+          "stem": "fak",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Berlin",
+          "stem": "berlin",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "traffic jam",
+          "stem": "traffic jam",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            38
+          ],
+          "action": "Find or draw the literal story evidence."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "traffic jam",
+          "concept": "traffic jam",
+          "category": "transport and street",
+          "span": [
+            27,
+            38
+          ],
+          "status": "ONLINE / NEW"
+        },
+        {
+          "token": "phones",
+          "concept": "phone",
+          "category": "signal and hardware",
+          "span": [
+            48,
+            54
+          ],
+          "status": "LIBRARY",
+          "component": "prop",
+          "options": {
+            "kind": "phone"
+          }
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "phones",
+          "span": [
+            48,
+            54
+          ],
+          "component": "prop",
+          "fit": "literal_object",
+          "options": {
+            "kind": "phone"
+          },
+          "fit_rank": 3,
+          "timing": {
+            "start": 3.28,
+            "end": 3.74,
+            "precision": "word"
+          }
+        }
+      ],
+      "timing": {
+        "start": 0.12,
+        "end": 3.951,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In February 2020, German artist Simon Weckert borrowed 99 secondhand smartphones and opened Google Maps on every screen.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2020",
+          "span": [
+            12,
+            16
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "device_phone",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:smartphone",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Reusable device graphic; pair with radarPing or frequency/route visual depending on beat.",
+          "span": [
+            69,
+            80
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "February",
+          "stem": "february",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "German",
+          "stem": "german",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "artist",
+          "stem": "artist",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Simon",
+          "stem": "simon",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Weckert",
+          "stem": "weckert",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "borrowed",
+          "stem": "borrow",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            54
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "secondhand",
+          "stem": "secondhand",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Google",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            98
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Maps",
+          "stem": "map",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            103
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "screen",
+          "stem": "screen",
+          "status": "ONLINE / NEW",
+          "span": [
+            113,
+            119
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "smartphones",
+          "concept": "smartphone",
+          "category": "signal and hardware",
+          "span": [
+            69,
+            80
+          ],
+          "status": "LIBRARY",
+          "component": "prop",
+          "options": {
+            "kind": "phone"
+          }
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "opened",
+          "action": "show the physical action",
+          "span": [
+            85,
+            91
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_reveal",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:opened",
+          "recommended_widgets": [
+            "cueReveal",
+            "maskedEditorialReveal"
+          ],
+          "widget_cooldowns": {},
+          "note": "Start the entrance on the spoken reveal cue.",
+          "span": [
+            85,
+            91
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 10.98,
+            "end": 11.28,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [
+        {
+          "object": "smartphones",
+          "span": [
+            69,
+            80
+          ],
+          "component": "prop",
+          "fit": "state_gap",
+          "options": {
+            "kind": "phone"
+          },
+          "state": "opened",
+          "state_span": [
+            85,
+            91
+          ],
+          "fit_rank": 2,
+          "timing": {
+            "start": 9.72,
+            "end": 10.28,
+            "precision": "word"
+          }
+        }
+      ],
+      "timing": {
+        "start": 4.071,
+        "end": 13.07,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He piled all 99 phones into a small red handcart and walked slowly down empty Berlin streets.",
+      "metrics": [
+        {
+          "kind": "count",
+          "value": "99 phones",
+          "span": [
+            13,
+            22
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "device_phone",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:99+phones",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Reusable device graphic; pair with radarPing or frequency/route visual depending on beat.",
+          "span": [
+            13,
+            22
+          ],
+          "score": 40,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "piled",
+          "stem": "pil",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "small",
+          "stem": "small",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "red",
+          "stem": "red",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            39
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "handcart",
+          "stem": "handcart",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "slowly",
+          "stem": "slowly",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "empty",
+          "stem": "empty",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Berlin",
+          "stem": "berlin",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            84
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "streets",
+          "stem": "street",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            92
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "phones",
+          "concept": "phone",
+          "category": "signal and hardware",
+          "span": [
+            16,
+            22
+          ],
+          "status": "LIBRARY",
+          "component": "prop",
+          "options": {
+            "kind": "phone"
+          }
+        },
+        {
+          "token": "handcart",
+          "concept": "handcart",
+          "category": "transport and street",
+          "span": [
+            40,
+            48
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "phones",
+          "span": [
+            16,
+            22
+          ],
+          "component": "prop",
+          "fit": "literal_object",
+          "options": {
+            "kind": "phone"
+          },
+          "fit_rank": 3,
+          "timing": {
+            "start": 14.52,
+            "end": 14.94,
+            "precision": "word"
+          }
+        }
+      ],
+      "timing": {
+        "start": 13.19,
+        "end": 19.495,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Google's servers mistook the crawling cluster of phones for bumper-to-bumper gridlock, turning green roads dark red.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "device_phone",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:phone",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Reusable device graphic; pair with radarPing or frequency/route visual depending on beat.",
+          "span": [
+            49,
+            55
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Google's",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "servers",
+          "stem": "server",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            16
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "mistook",
+          "stem": "mistook",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "crawling",
+          "stem": "crawl",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cluster",
+          "stem": "cluster",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bumper",
+          "stem": "bumper",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            66
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gridlock",
+          "stem": "gridlock",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "turning",
+          "stem": "turn",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "green",
+          "stem": "green",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            100
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "roads",
+          "stem": "road",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            106
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "dark",
+          "stem": "dark",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            111
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "red",
+          "stem": "red",
+          "status": "ONLINE / NEW",
+          "span": [
+            112,
+            115
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "phones",
+          "concept": "phone",
+          "category": "signal and hardware",
+          "span": [
+            49,
+            55
+          ],
+          "status": "LIBRARY",
+          "component": "prop",
+          "options": {
+            "kind": "phone"
+          }
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "phones",
+          "span": [
+            49,
+            55
+          ],
+          "component": "prop",
+          "fit": "literal_object",
+          "options": {
+            "kind": "phone"
+          },
+          "fit_rank": 3,
+          "timing": {
+            "start": 19.615,
+            "end": 26.24,
+            "precision": "line"
+          }
+        }
+      ],
+      "timing": {
+        "start": 19.615,
+        "end": 26.24,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Real drivers instantly rerouted away from completely empty bridges—even right outside Google's own Berlin office.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "drivers",
+          "stem": "driver",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "instantly",
+          "stem": "instantly",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "completely",
+          "stem": "completely",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            52
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "empty",
+          "stem": "empty",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bridges",
+          "stem": "bridge",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            66
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "right",
+          "stem": "right",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "outside",
+          "stem": "outside",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Google's",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            94
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Berlin",
+          "stem": "berlin",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            105
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "office",
+          "stem": "office",
+          "status": "ONLINE / NEW",
+          "span": [
+            106,
+            112
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "bridges",
+          "concept": "bridge",
+          "category": "transport and street",
+          "span": [
+            59,
+            66
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "rerouted",
+          "action": "show before and after",
+          "span": [
+            23,
+            31
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.36,
+        "end": 33.973,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Commuters across the city never realized why they detoured when",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "evidence_route",
+          "category": "evidence",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:detour",
+          "recommended_widgets": [
+            "routeBoundaryComparison"
+          ],
+          "widget_cooldowns": {},
+          "note": "",
+          "span": [
+            50,
+            58
+          ],
+          "score": 10,
+          "role": "support"
+        },
+        {
+          "id": "transfer_route",
+          "category": "navigation",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:detour",
+          "recommended_widgets": [
+            "drawIllustratedMap",
+            "mapRouteWidget",
+            "radarScan"
+          ],
+          "widget_cooldowns": {},
+          "note": "Use map/route visuals for spatial or global beats rather than radial nodeGraph.",
+          "span": [
+            50,
+            58
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Commuters",
+          "stem": "commuter",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            9
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "city",
+          "stem": "city",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "realized",
+          "stem": "realiz",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "detoured",
+          "stem": "detour",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            58
+          ],
+          "action": "Find or draw the literal story evidence."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "detoured",
+          "concept": "detour",
+          "category": "process",
+          "span": [
+            50,
+            58
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 34.093,
+        "end": 37.798,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 7,
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+        "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": null,
+            "seconds": 13.98
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": null,
+            "seconds": 17.26
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": null,
+            "seconds": 2.24
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": null,
+            "seconds": 27.46
+          }
+        ]
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone.",
+        "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+        "examples": [
+          {
+            "event": "release:f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\26-the-125m-metric-conversion-mistake.mp4",
+            "kind": "released",
+            "project": "mars-climate-orbiter",
+            "sha256": "f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f",
+            "shot": "S01",
+            "seconds": 2.867
+          },
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": "S02",
+            "seconds": 10.049
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S01",
+            "seconds": 2.322
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S01",
+            "seconds": 2.507
+          }
+        ]
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+            "kind": "released",
+            "project": "fake-invoice-scam",
+            "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+            "shot": "S03",
+            "seconds": 18.366
+          },
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S02",
+            "seconds": 7.602
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.603
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.465
+          }
+        ]
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration.",
+        "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+        "examples": [
+          {
+            "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+            "kind": "candidate",
+            "project": "winston-pigeon",
+            "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+            "shot": "S04",
+            "seconds": 18.197
+          },
+          {
+            "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+            "kind": "candidate",
+            "project": "free-lounge-meals-300-fresh",
+            "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+            "shot": "S02",
+            "seconds": 8.235
+          },
+          {
+            "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+            "shot": "S03",
+            "seconds": 13.214
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "owner": "engine",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Call out the visible source, change, and destination at the spoken cue.",
+          "verification": "Check the cue region before and after its word anchor, using a missed cue as a control.",
+          "examples": [
+            {
+              "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+              "kind": "released",
+              "project": "fake-invoice-scam",
+              "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+              "shot": null,
+              "seconds": 13.98
+            },
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": null,
+              "seconds": 17.26
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": null,
+              "seconds": 2.24
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": null,
+              "seconds": 27.46
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 13.98,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "owner": "engine",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Review long holds and time meaningful state changes to the narration.",
+          "verification": "Compare an intentional reading hold with a shot that misses an expected evidence beat.",
+          "examples": [
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S04",
+              "seconds": 18.197
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S02",
+              "seconds": 8.235
+            },
+            {
+              "event": "d9c0c05e89a54e05bd4c1f874b4befc6:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "684b53a0d8bdc31a5a0220cd4db9b4d9578338154ec878a37646c9418ec7c3c9",
+              "shot": "S03",
+              "seconds": 13.214
+            }
+          ],
+          "area": "engine",
+          "level": "review",
+          "at": 18.197,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "owner": "gateway",
+          "stories": 4,
+          "status": "recurring",
+          "guidance": "Check transformed panel edges and required text against the safe zone.",
+          "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+          "examples": [
+            {
+              "event": "release:f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\26-the-125m-metric-conversion-mistake.mp4",
+              "kind": "released",
+              "project": "mars-climate-orbiter",
+              "sha256": "f952802fc0192591c5faa805dd3887bffe4bce6ec74fdac2da296e7aff30b43f",
+              "shot": "S01",
+              "seconds": 2.867
+            },
+            {
+              "event": "release:11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\23-the-122m-fake-invoice-scam.mp4",
+              "kind": "released",
+              "project": "fake-invoice-scam",
+              "sha256": "11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b",
+              "shot": "S02",
+              "seconds": 10.049
+            },
+            {
+              "event": "1fabccac67a643ba905f1539f7ea2a6b:finish",
+              "kind": "candidate",
+              "project": "winston-pigeon",
+              "sha256": "5a6fb0efb72ea71a66d07677b5df2172c1c1abbab99c8d0329a4987857576b53",
+              "shot": "S01",
+              "seconds": 2.322
+            },
+            {
+              "event": "cf40bfe3c57d49478ab531f16e94011a:finish",
+              "kind": "candidate",
+              "project": "free-lounge-meals-300-fresh",
+              "sha256": "f3b395586bebeb5912b9cfbefae8451483f00657a64099752274d5f8058b53e6",
+              "shot": "S01",
+              "seconds": 2.507
+            }
+          ],
+          "area": "gateway",
+          "level": "review",
+          "at": 2.867,
+          "scope": "minimalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

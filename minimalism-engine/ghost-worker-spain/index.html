@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>The Worker Caught Skipping Work for Six Years</title>
+  <style>
+    @font-face { font-family: 'Inter'; font-weight: 700; src: url('../assets/fonts/inter-700.ttf'); }
+    @font-face { font-family: 'Inter'; font-weight: 800; src: url('../assets/fonts/inter-800.ttf'); }
+    @font-face { font-family: 'Inter'; font-weight: 900; src: url('../assets/fonts/Inter-Black.otf'); }
+    @font-face { font-family: 'DM Sans'; font-weight: 700; src: url('../assets/fonts/dm-sans-700.ttf'); }
+    @font-face { font-family: 'FreeMono'; font-weight: 700; src: url('../assets/fonts/FreeMonoBold.ttf'); }
+    html, body { margin: 0; background: #181A1D; height: 100%; display: flex; align-items: center; justify-content: center; }
+    canvas { display: block; height: 100vh; width: auto; background: #F4F1EA; }
+    body.capture canvas { height: auto; }
+    #play { position: fixed; font: 800 26px Inter, sans-serif; padding: 16px 34px; border: 2px solid #232528; border-radius: 14px; background: #FAF8F2; color: #232528; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <button id="play" hidden>PLAY PREVIEW</button>
+  <script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+  <script type="module" src="story.js"></script>
+</body>
+</html>

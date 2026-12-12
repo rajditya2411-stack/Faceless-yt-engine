@@ -1,0 +1,43 @@
+{
+ "duration": 30.901,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This man built a giant middle finger to spite his town.",
+   "start": 0.16,
+   "end": 3.244
+  },
+  {
+   "i": 1,
+   "text": "In 2018, Westford Vermont's zoning board repeatedly rejected Ted Pelkey's permit to build a garage.",
+   "start": 3.384,
+   "end": 10.486
+  },
+  {
+   "i": 2,
+   "text": "Fed up, he spent four thousand dollars to carve a 700-pound wooden middle finger atop a 16-foot pole.",
+   "start": 10.626,
+   "end": 17.239
+  },
+  {
+   "i": 3,
+   "text": "Furious town officials tried to take it down, claiming it was an illegal roadside sign.",
+   "start": 17.379,
+   "end": 22.468
+  },
+  {
+   "i": 4,
+   "text": "Because it advertised no business, it was protected as free speech and public art, so it stayed up.",
+   "start": 22.608,
+   "end": 28.275
+  },
+  {
+   "i": 5,
+   "text": "And drivers still see it every day because",
+   "start": 28.415,
+   "end": 30.521
+  }
+ ]
+}

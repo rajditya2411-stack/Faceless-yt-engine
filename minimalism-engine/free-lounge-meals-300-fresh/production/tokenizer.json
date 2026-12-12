@@ -1,0 +1,880 @@
+{
+  "title": "300 Free Meals on One Plane Ticket",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "checklist_progress",
+      "stage_venue",
+      "stat_growth_chart",
+      "evidence_ledger",
+      "finance_money_kpi"
+    ],
+    "cooldown_warnings": [
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "online_new_tokens": [
+      "guy",
+      "ate",
+      "free",
+      "luxury",
+      "meals",
+      "flying",
+      "clever",
+      "traveler",
+      "fully",
+      "China",
+      "Eastern",
+      "Airlines",
+      "entered",
+      "VIP",
+      "lounge",
+      "ate",
+      "gourmet",
+      "buffet",
+      "flight",
+      "tomorrow",
+      "trick",
+      "entire",
+      "staff",
+      "noticed",
+      "confronted",
+      "broken",
+      "rules",
+      "ticket",
+      "Talk",
+      "free",
+      "lunch",
+      "especially"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This guy ate free luxury meals 300 times without ever flying.",
+      "metrics": [
+        {
+          "kind": "multiplier",
+          "value": "300 times",
+          "span": [
+            31,
+            40
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "guy",
+          "stem": "guy",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ate",
+          "stem": "ate",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            12
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "free",
+          "stem": "free",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "luxury",
+          "stem": "luxury",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            24
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "meals",
+          "stem": "meal",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "flying",
+          "stem": "fly",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "ticket_pass",
+          "reason": "pair:free+meals",
+          "story_examples": {
+            "chinaEasternTicket": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ],
+            "vipLoungeBuffet": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ]
+          },
+          "reference_hints": [
+            "chinaEasternTicket (entity)",
+            "vipLoungeBuffet (entity)"
+          ]
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.16,
+        "end": 4.418,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 2014, a clever traveler bought one fully refundable first-class ticket on China Eastern Airlines.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2014",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "clever",
+          "stem": "clever",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "traveler",
+          "stem": "traveler",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            26
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "fully",
+          "stem": "fully",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "China",
+          "stem": "china",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            82
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Eastern",
+          "stem": "eastern",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Airlines",
+          "stem": "airline",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            99
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "refundable first-class ticket",
+          "concept": "refundable first-class ticket",
+          "category": "reviewed aliases",
+          "span": [
+            44,
+            73
+          ],
+          "status": "LIBRARY",
+          "component": "ticketPassKit",
+          "options": {}
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "ticket_pass",
+          "reason": "stem:ticket",
+          "story_examples": {
+            "chinaEasternTicket": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ],
+            "vipLoungeBuffet": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ]
+          },
+          "reference_hints": [
+            "chinaEasternTicket (entity)",
+            "vipLoungeBuffet (entity)"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "bought",
+          "action": "show a handoff",
+          "span": [
+            27,
+            33
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "refundable first-class ticket",
+          "span": [
+            44,
+            73
+          ],
+          "component": "ticketPassKit",
+          "fit": "literal_object",
+          "options": {},
+          "source": "shared/evidence.js",
+          "fit_rank": 3,
+          "timing": {
+            "start": 4.558,
+            "end": 11.772,
+            "precision": "line"
+          }
+        }
+      ],
+      "timing": {
+        "start": 4.558,
+        "end": 11.772,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Every day, he entered the airport VIP lounge, ate a gourmet buffet, then rescheduled his flight to tomorrow.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "checklist_progress",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:every+day",
+          "recommended_widgets": [
+            "checklistGrid",
+            "heatmapCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "COOLDOWN-ELIGIBLE: Only use when beat truly describes discrete countable attempts/days/checks.",
+          "span": [
+            0,
+            9
+          ],
+          "score": 40,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "stem:every day",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {
+            "activityFeedCard": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": [
+            0,
+            9
+          ],
+          "score": 30,
+          "role": "support"
+        },
+        {
+          "id": "stage_venue",
+          "category": "evidence",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:airport",
+          "recommended_widgets": [
+            "venueStageKit"
+          ],
+          "widget_cooldowns": {},
+          "note": "",
+          "span": [
+            26,
+            33
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "entered",
+          "stem": "enter",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "VIP",
+          "stem": "vip",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            37
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "lounge",
+          "stem": "lounge",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ate",
+          "stem": "ate",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "gourmet",
+          "stem": "gourmet",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            59
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "buffet",
+          "stem": "buffet",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            66
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "flight",
+          "stem": "flight",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            95
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "tomorrow",
+          "stem": "tomorrow",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            107
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "buffet",
+          "concept": "buffet",
+          "category": "setting",
+          "span": [
+            60,
+            66
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "ticket_pass",
+          "reason": "stem:buffet",
+          "story_examples": {
+            "chinaEasternTicket": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ],
+            "vipLoungeBuffet": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ]
+          },
+          "reference_hints": [
+            "chinaEasternTicket (entity)",
+            "vipLoungeBuffet (entity)"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "rescheduled",
+          "action": "show a repeated sequence",
+          "span": [
+            73,
+            84
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 11.912,
+        "end": 18.637,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He repeated this exact trick over three hundred times for an entire year before staff noticed.",
+      "metrics": [
+        {
+          "kind": "multiplier",
+          "value": "three hundred times",
+          "span": [
+            34,
+            53
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "trick",
+          "stem": "trick",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            28
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "entire",
+          "stem": "entire",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "staff",
+          "stem": "staff",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            85
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "noticed",
+          "stem": "notic",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "repeated",
+          "action": "show a repeated sequence",
+          "span": [
+            3,
+            11
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 18.777,
+        "end": 24.041,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "When confronted, he had broken zero rules, so he canceled the ticket and got a 100% full refund.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "100%",
+          "span": [
+            79,
+            83
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "evidence_ledger",
+          "category": "evidence",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:refund",
+          "recommended_widgets": [
+            "changingEvidenceLedger"
+          ],
+          "widget_cooldowns": {},
+          "note": "",
+          "span": [
+            89,
+            95
+          ],
+          "score": 10,
+          "role": "support"
+        },
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-14"
+          ],
+          "reason": "stem:refund",
+          "recommended_widgets": [
+            "trendPill",
+            "statCard"
+          ],
+          "widget_cooldowns": {
+            "statCard": [
+              "video-14"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": [
+            89,
+            95
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "confronted",
+          "stem": "confront",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "broken",
+          "stem": "broken",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rules",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            41
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "ticket",
+          "stem": "ticket",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "stem:refund",
+          "story_examples": {
+            "grantCheck": [
+              "minimalism-engine/vulcan-ussr-bridge/story.js"
+            ]
+          },
+          "reference_hints": [
+            "statCard",
+            "trendPill",
+            "grantCheck (entity)"
+          ]
+        },
+        {
+          "id": "ticket_pass",
+          "reason": "stem:ticket",
+          "story_examples": {
+            "chinaEasternTicket": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ],
+            "vipLoungeBuffet": [
+              "minimalism-engine/free-lounge-meals-300/story.js"
+            ]
+          },
+          "reference_hints": [
+            "chinaEasternTicket (entity)",
+            "vipLoungeBuffet (entity)"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "canceled",
+          "action": "show state changing",
+          "span": [
+            49,
+            57
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 24.181,
+        "end": 30.599,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Talk about a free lunch, especially when",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Talk",
+          "stem": "talk",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "free",
+          "stem": "free",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            17
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "lunch",
+          "stem": "lunch",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "especially",
+          "stem": "especially",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            35
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.739,
+        "end": 32.966,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 2,
+    "findings": [],
+    "visual_demand": []
+  }
+}
