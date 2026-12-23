@@ -1,0 +1,43 @@
+{
+  "title": "DEXON | GPT-Ada Built a 5x Faster Chip — Locked Behind Voyager",
+  "voice": "elevenlabs_habib",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.34,
+  "gap": 0.0,
+  "picture": "16:9",
+  "quality": {
+    "format": "dexon-editorial-v1"
+  },
+  "lines": [
+    {
+      "text": "OpenAI just dropped an AI that built a working Linux processor from plain text.",
+      "caps": "OpenAI just dropped | an AI that built | a working Linux processor | from plain text."
+    },
+    {
+      "text": "Everyone is talking about GPT-Ada turning the film Critterz into a playable 3D game. That's cool.",
+      "caps": "Everyone is talking | about GPT-Ada | turning the film Critterz | into a playable 3D game. | That's cool."
+    },
+    {
+      "text": "Look deeper."
+    },
+    {
+      "text": "OpenAI handed GPT-Ada nothing but a written spec and a strict area cap. It designed a sixty-four-bit RISC-V chip.",
+      "caps": "OpenAI handed GPT-Ada | nothing but | a written spec | and a strict area cap. | It designed | a sixty-four-bit | RISC-V chip."
+    },
+    {
+      "text": "Ninety percent of its designs passed every check, booted Linux in simulation, and averaged five times the reference chip's estimated throughput. Over double GPT-6.3 Astra's two point one.",
+      "caps": "Ninety percent | of its designs | passed every check, | booted Linux in simulation, | and averaged five times | the reference chip's | estimated throughput. | Over double | GPT-6.3 Astra's | two point one."
+    },
+    {
+      "text": "So if it can already design chips like that, why isn't it inside your ChatGPT?"
+    },
+    {
+      "text": "Because of the Voyager Gate. GPT-Ada hit OpenAI's Critical cybersecurity threshold. So there's no public API. No Plus tier. Only vetted partners like AMD, Epic Games, and Shopify get inside.",
+      "caps": "Because of | the Voyager Gate. | GPT-Ada hit OpenAI's | Critical cybersecurity | threshold. | So there's | no public API. | No Plus tier. | Only vetted partners | like AMD, | Epic Games, and Shopify | get inside."
+    },
+    {
+      "text": "The model designing tomorrow's chips isn't shipping to you yet. It's invite-only."
+    }
+  ]
+}

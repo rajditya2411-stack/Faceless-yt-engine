@@ -130,3 +130,11 @@ Every 30–35s video MUST contain at least:
 - Rules 1–4 exist to prevent static `statCard` slideshows—they **never** require `800px` rectangular boxes or dashboard widgets on every beat.
 - Prioritize custom `registerEntity` hero props, `drawCityWorld` / `drawIllustratedMap` worlds, `kineticHeadline` / `kineticSlam` typography, and active within-shot state animations over generic card wrappers.
 - Never stagger card `x/y` coordinates just to game a proxy metric, and never wrap Minimalism/Neubrutalism shorts in a Remotion post-pass to fake missing in-scene camera/motion.
+
+## Pinned Visual Benchmark — ECHO (`echo-v1`)
+
+- **Pinned Goal (`default-effect`, `render-07kwfo90`, `echo vids/benchmark candidate.mp4`, formerly `default-effect.mp4`, SHA-256 `12a3d73bb7fb06cc7c95ccc83e743d9959b172457584969549dfb4436c053de1`)**: Visual quality benchmark for every future ECHO video (`graphics: 100.0`, `editing: 100.0`, `motion: 88.89`, `rounded_paths_observed: 0`). Not uploaded/approved for script, but pinned as the visual standard: match every beat with bespoke, story-specific Canvas 2D physical mechanisms and visual metaphors rather than generic widgets.
+
+## Pinned Boundary / Visual Benchmark — DEXON (`dexon-editorial-v1`)
+
+- **Pinned Boundary (`gpt-ada-voyager`, `render-ct3r_rq3`, `dexon vids/gpt-ada-voyager.mp4`, SHA-256 `96aab75875e955f20256ebe9427e9425ba8871fae89cfb246d755d16d7e3ffcc`, `57.000 s`, `-13.9 LUFS / -2.6 dBTP`)**: Quality boundary & benchmark for future DEXON Minimalism shorts (`motion: 100.0` [16/16], `editing: 100.0`, `backgrounds: 100.0` [8/8], `rounded_paths_observed: 0`, `findings: []`). Built with ElevenLabs **Habib** (`B38bnACm3cY51Va1UYDR`), Stitch project `16620435312342537442` (`#111110` / `#FFFFFF` / `#E6D3B5` / `#1F5EFF` Cobalt / `#E03A24` Vermilion, zero peat/green), pixel-verified System Card + Tom's Hardware captures, and mandatory open-line kinetic typography (`look`, `rehook`, `ending`) with stylised captions reserved strictly for visual beats. Automated SIE engine wiring for the updated Minimalism/DEXON engine is deferred to a later pass.

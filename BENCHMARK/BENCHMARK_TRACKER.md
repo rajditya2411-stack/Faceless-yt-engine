@@ -15,9 +15,11 @@ Select the [channel profile](../profiles/README.md) at storyboard time. Use [Ben
 
 Confirm sound on the exact media. Compare the hardest explanation and adjacent major beat with paired timestamps. The earlier unavailable Confirmation Loop cut is documented in the [ECHO boundary](../echo-engine/boundary.md). Measured improvement follows the [SIE comparison policy](../gateway/quality/LEARNING.md).
 
-## CIPHER × Minimalism
+## DEXON × Minimalism
 
-Reference and format pending user direction. Apply the [Minimalism boundary](../minimalism-engine/boundary.md). Use the [CIPHER profile](../profiles/CIPHER.md) to capture the first reference, its scope, playback evidence and two techniques to compare. Record the gap if no reference is available.
+| Video | Project Folder | Output File | Status / Label | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **GPT-Ada Voyager** (`57.00 s`, Habib VO) | `minimalism-engine/gpt-ada-voyager/` | [gpt-ada-voyager.mp4](../dexon%20vids/gpt-ada-voyager.mp4) | **Boundary / Benchmark Reference** *(SIE wiring deferred)* | `render-ct3r_rq3`, SHA-256 `96aab75875e955f20256ebe9427e9425ba8871fae89cfb246d755d16d7e3ffcc`, `-13.9 LUFS / -2.6 dBTP`, `motion: 100.0` (16/16), `editing: 100.0`, `backgrounds: 100.0` (8/8), `rounded_paths_observed: 0`, `findings: []`. First full production with Stitch Editorial palette (no peat/green), dual-signal Cobalt/Vermilion accents, fresh OpenAI System Card & Tom's Hardware captures, and mandatory open-line kinetic typography (`look`, `rehook`, `ending`). Apply the [DEXON boundary](../minimalism-engine/boundary.md) and [DEXON profile](../profiles/DEXON.md). |
 
 ---
 

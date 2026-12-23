@@ -10,13 +10,18 @@ from .schema import DIMENSIONS, VERSION
 
 FPS, WIDTH, HEIGHT = 4, 90, 160
 ECHO_ACTIVE_RECT = (0.0, 656.25, 1080.0, 607.5)
+DEXON_ACTIVE_RECT = (0.0, 656.25, 1080.0, 607.5)
 
 
 def is_echo_trace(trace):
     return isinstance(trace, dict) and (
         trace.get("version") == "echo-trace-v1"
-        or ("quality_cues" in trace and "active_rect" in trace)
+        or ("quality_cues" in trace and "active_rect" in trace and trace.get("version") != "dexon-trace-v1")
     )
+
+
+def is_dexon_trace(trace):
+    return isinstance(trace, dict) and trace.get("version") == "dexon-trace-v1"
 
 
 def finding(code, dimension, evidence, *, shot=None, at=None, level="review"):
@@ -103,12 +108,20 @@ def trace_metrics(trace, findings):
             widget_checks += 1
             widget_passes += not repeat
         previous = (shot_id, dominant, cur_sig)
-        text = {row["text"].strip().upper() for row in sample.get("labels", []) if 460 <= row["y"] <= 1280}
+        raw_texts = [row["text"].strip().upper() for row in sample.get("labels", []) if 460 <= row["y"] <= 1280]
+        text = set(raw_texts)
         has_default_label = "METRIC" in text
-        placeholder = has_default_label and "100" in text
+        repeated_100 = raw_texts.count("100") >= 2
+        has_obj_bug = any("[OBJECT OBJECT]" in lbl or "UNDEFINED" == lbl or "NAN" == lbl for lbl in text)
+        has_you_hub = "YOU" in text and any(d in text for d in ("1", "2", "3", "4"))
+        placeholder = (has_default_label and "100" in text) or repeated_100 or has_obj_bug or has_you_hub
         if placeholder:
+            evidence_labels = (
+                ["METRIC", "100"] if (has_default_label and "100" in text)
+                else sorted(lbl for lbl in text if lbl in {"100", "YOU", "UNDEFINED", "NAN"} or "[OBJECT OBJECT]" in lbl)
+            )
             findings.append(finding("default_metric_text", "widgets",
-                {"observed_labels": ["METRIC", "100"], "check": "verify these are intended values"},
+                {"observed_labels": evidence_labels, "check": "verify these are intended values"},
                 shot=shot_id, at=at))
         if text:
             widget_checks += 1
@@ -269,7 +282,7 @@ def decoded_metrics(frames, shots, cues, findings, technical, *, echo=False, act
         if technical["caption_issues"]:
             findings.append(finding("caption_mismatch", "editing", {"issues": technical["caption_issues"]}, level="defect"))
     background_checks = background_pass = 0
-    if not echo:
+    if not echo and technical.get("engine") != "roblox":
         # Side regions with dense, sharp edges need inspection. Only evaluate when a
         # visible central subject exists. This is a separation proxy, not art grading.
         for shot in shots:
@@ -298,14 +311,27 @@ def build_report(trace=None, video=None, technical=None):
     findings = []
     shots = trace.get("shots", [])
     echo = is_echo_trace(trace)
-    if echo:
-        graphics = echo_text_bounds(trace, findings)
-        widgets = echo_panel_layout(trace, findings)
+    dexon = is_dexon_trace(trace)
+    wide = echo or dexon
+    webgl = trace.get("version") == "roblox-trace-v1" or (technical or {}).get("engine") == "roblox"
+    if webgl:
+        echo = dexon = wide = False
+        from .roblox import measure
+        graphics = measure(trace, findings)
+        widgets = score(0, 0, "no canvas panels in WebGL")
+        shapes_seen = 0
+    elif wide:
+        graphics = echo_text_bounds(trace, findings, label_prefix="DEXON" if dexon else "ECHO")
+        widgets = echo_panel_layout(trace, findings, label_prefix="DEXON" if dexon else "ECHO")
         shapes_seen = 0
     else:
         graphics, widgets, shapes_seen = trace_metrics(trace, findings)
         camera_findings(trace, findings)
     metadata = dict(technical or {})
+    if webgl:
+        metadata["engine"] = "roblox"
+        metadata["webgl"] = {key: trace.get(key) for key in ("precision", "words", "lines", "models", "inputs")}
+        metadata["webgl"]["sample_count"] = len(trace.get("samples", []))
     known_media = metadata.pop("_known_media", None)
     motion = editing = backgrounds = score(0, 0, "encoded evidence unavailable")
     if video is not None:
@@ -313,11 +339,11 @@ def build_report(trace=None, video=None, technical=None):
         metadata.update(media)
         if not shots:
             shots = infer_shots(frames, media["duration"])
-        cues = trace.get("quality_cues", []) if echo else trace.get("cues", [])
-        active_rect = (trace.get("active_rect") if echo and isinstance(trace.get("active_rect"), list)
-                       and len(trace.get("active_rect")) == 4 else (list(ECHO_ACTIVE_RECT) if echo else None))
+        cues = [] if webgl else trace.get("quality_cues", []) if wide else trace.get("cues", [])
+        active_rect = (trace.get("active_rect") if wide and isinstance(trace.get("active_rect"), list)
+                       and len(trace.get("active_rect")) == 4 else (list(DEXON_ACTIVE_RECT if dexon else ECHO_ACTIVE_RECT) if wide else None))
         motion, editing, backgrounds = decoded_metrics(
-            frames, shots, cues, findings, metadata, echo=echo, active_rect=active_rect)
+            frames, shots, cues, findings, metadata, echo=wide, active_rect=active_rect)
         metadata["decoded_samples"] = len(frames)
     if metadata.get("failure"):
         findings.append(finding("pipeline_failure", "editing", {"reason": metadata["failure"]}, level="defect"))
@@ -325,7 +351,7 @@ def build_report(trace=None, video=None, technical=None):
             "scores": dict(zip(DIMENSIONS, (graphics, motion, widgets, editing, backgrounds))), "findings": findings}
 
 
-def echo_text_bounds(trace, findings):
+def echo_text_bounds(trace, findings, *, label_prefix="ECHO"):
     x, y, w, h = trace.get("active_rect", ECHO_ACTIVE_RECT)
     passed, coverage = 0, []
     for shot, samples in zip(trace.get("shots", ()), trace.get("frames", ())):
@@ -344,10 +370,10 @@ def echo_text_bounds(trace, findings):
                     {"labels": outside, "active_rect": [x, y, w, h], "method": "glyph bounds before mask clipping"},
                     shot=shot["id"], at=round(sample["t"], 3)))
             passed += not outside
-    return score(passed, len(coverage), "ECHO active-picture glyph bounds v1", coverage)
+    return score(passed, len(coverage), f"{label_prefix} active-picture glyph bounds v1", coverage)
 
 
-def echo_panel_layout(trace, findings):
+def echo_panel_layout(trace, findings, *, label_prefix="ECHO"):
     # Use the late settled sample. Count only a pair with visible plates on both sides.
     previous = None
     coverage, passed = [], 0
@@ -366,10 +392,10 @@ def echo_panel_layout(trace, findings):
             if repeat:
                 findings.append(finding("repeated_panel_placement", "widgets", {
                     "previous_shot": prior, "previous_rect_px": prior_box, "dominant_rect_px": box,
-                    "method": "ECHO widget plate bounds; inspect intentional evidence continuity",
+                    "method": f"{label_prefix} widget plate bounds; inspect intentional evidence continuity",
                 }, shot=shot["id"], at=round(sample["t"], 3)))
         previous = shot["id"], box
-    return score(passed, len(coverage), "ECHO adjacent widget plate placement v1", coverage)
+    return score(passed, len(coverage), f"{label_prefix} adjacent widget plate placement v1", coverage)
 
 
 def infer_shots(frames, duration):

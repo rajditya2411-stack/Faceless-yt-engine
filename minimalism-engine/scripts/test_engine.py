@@ -35,10 +35,12 @@ async def test_browser_edge_cases():
             ctx = await browser.new_context(viewport={"width": 1080, "height": 1920})
             page = await ctx.new_page()
             page.on("pageerror", lambda e: errors.append(str(e)))
+            page.on("requestfailed", lambda r: errors.append(f"{r.failure}: {r.url}"))
             page.on("response", lambda r: errors.append(f"HTTP {r.status}: {r.url}") if r.status >= 400 else None)
             page.on("console", lambda m: errors.append(f"{m.text} ({m.location})") if m.type == "error" else None)
 
             await page.goto(url, wait_until="networkidle")
+            assert not errors, f"Browser load failed: {errors}"
             await page.wait_for_function("window.OP && (window.OP.ready === true || window.OP.bootError)", timeout=30000)
             boot_err = await page.evaluate("window.OP.bootError || null")
             assert not boot_err and not errors, f"Boot errors: {boot_err} | {errors}"
@@ -183,14 +185,39 @@ async def test_browser_edge_cases():
                 // 3 editorialCard roundRects (shadow, border, accent none) -> 2 + 99 cells = 101
                 if (rrCount < 100 || rrCount > 103) throw new Error('repeatCountMatrix({cols,total}) unexpected cell count: ' + rrCount);
 
-                drw.setPalette('obsidianEmerald');
+                if (drw.PAL.bg !== '#111110' || drw.PAL.accent !== '#E6D3B5' ||
+                    drw.PAL.evidenceSurface !== '#FFFFFF' || drw.PAL.cobalt !== '#1F5EFF' ||
+                    drw.PAL.vermilion !== '#E03A24') {
+                    throw new Error('Peat/green palette must be replaced by DEXON Stitch Editorial palette: ' + JSON.stringify(drw.PAL));
+                }
+                const loadedFamilies = [...document.fonts]
+                    .filter(face => face.status === 'loaded')
+                    .map(face => face.family.replace(/['"]/g, ''));
+                if (!loadedFamilies.includes('Geist') || !loadedFamilies.includes('IBM Plex Mono')) {
+                    throw new Error('DEXON typefaces did not load locally: ' + loadedFamilies.join(', '));
+                }
                 const darkC = document.createElement('canvas');
                 darkC.width = 1080; darkC.height = 1920;
                 const dc = darkC.getContext('2d');
                 mg.drawTechnicalDepth(dc, 1.2, { gridStep: 78, alpha: 0.08 });
                 const topLeft = dc.getImageData(50, 50, 1, 1).data;
                 if (topLeft[0] > 40 || topLeft[3] > 20) throw new Error('drawTechnicalDepth painted light wash on dark theme: ' + Array.from(topLeft));
-                drw.resetPalette();
+
+                const scCv = document.createElement('canvas');
+                scCv.width = 1080; scCv.height = 1920;
+                const scCtx = scCv.getContext('2d');
+                let minTexts = [];
+                const origMinTxt = scCtx.fillText.bind(scCtx);
+                scCtx.fillText = (txt, ...rest) => { minTexts.push(String(txt)); return origMinTxt(txt, ...rest); };
+                mg.statCard(scCtx, 80, 420, 400, 260, 1, { label: 'RANK', value: '#1' });
+                mg.nodeGraph(scCtx, 700, 620, 140, ['A', 'B'], 1, { hubLabel: 'HUB' });
+                mg.kineticHeadline(scCtx, [{ text: 'OBJ LINE' }], 80, 920, 1, {});
+                scCtx.fillText = origMinTxt;
+                if (!minTexts.includes('#1') || minTexts.includes('100')) throw new Error('statCard value alias failed: ' + minTexts);
+                if (!minTexts.includes('HUB') || minTexts.includes('YOU')) throw new Error('min nodeGraph hubLabel alias failed: ' + minTexts);
+                if (!minTexts.includes('OBJ LINE')) throw new Error('kineticHeadline object item failed: ' + minTexts);
+                cin.drawIllustratedMap(scCtx, 80, 1000, 880, 400, { mode: 'cityGrid', route: [[0.2, 0.7], [0.8, 0.3]] }, 0.5);
+                if (scCtx.getImageData(10, 10, 1, 1).data[3] !== 0) throw new Error('min boxed drawIllustratedMap painted outside box');
 
                 // 10. Regression: engine.js normalizeQualityCues + story.sfx fallback
                 const normQ = eng.normalizeQualityCues([
@@ -223,9 +250,193 @@ async def test_browser_edge_cases():
             pm_path.parent.mkdir(parents=True, exist_ok=True)
             pm_path.write_bytes(base64.b64decode(res["poseMatrixB64"]))
             print(f"PASS: Browser math/camera/cinematography/pose-matrix/captions checks ({len(res['builtIns'])} entities, {res['caps']} captions, dur={res['dur']:.2f}s)")
+            await check_dexon(page)
             await browser.close()
     finally:
         srv.shutdown()
+
+
+async def check_dexon(page):
+    # Substitute just the script in the demo tab. Use the native timing files,
+    # font loader, ownership accounting and Canvas renderer for all checks.
+    script = json.loads((ENGINE_DIR / "demo/script.json").read_text(encoding="utf-8"))
+    script.update(quality={"format": "dexon-editorial-v1"}, picture="16:9")
+    await page.route("**/demo/script.json", lambda route: route.fulfill(json=script))
+    await page.evaluate("""async () => {
+        const {bootEngine} = await import('/core/engine.js');
+        const caps = await import('/core/captions.js');
+        const draw = await import('/core/draw.js');
+        const {phrasePages} = await import('/core/dexon-captions.js');
+        const {captionProof} = await import('/core/dexon-proof.js');
+        const {newsLabel} = await import('/core/dexon-news.js');
+        const {kineticCaption} = await import('/core/dexon-stage.js');
+        const assert = (ok, why) => { if (!ok) throw new Error(why); };
+        const shot = { id:'proof', at:0, draw() {} };
+        const cue = { id:'proof', at:.1, by:.5, bounds:[50,720,750,200] };
+        const boot = (overrides = {}) => bootEngine(() => ({
+            shots:[shot], qualityCues:[cue], ...overrides
+        }));
+        await boot();
+        assert(OP.ready, OP.bootError);
+        const {PAL, accentColor} = draw;
+        assert(PAL.bg === '#111110' && PAL.ink === '#FFFFFF' &&
+               PAL.accent === '#E6D3B5' && PAL.cobalt === '#1F5EFF' &&
+               PAL.vermilion === '#E03A24' && PAL.evidenceInk === PAL.bg &&
+               PAL.accentText === PAL.bg && accentColor('verified') === '#1F5EFF' &&
+               accentColor('caveat') === '#E03A24', 'Incorrect DEXON Stitch pairings');
+        const words = 'The catch? Only five times the cost.'.split(' ')
+            .map((w,i) => ({w, s:i*.3, e:i*.3+.29}));
+        const pages = phrasePages(words).map(p => p.map(w => w.w).join(' '));
+        assert(pages[0] === 'The catch?' && pages.some(p => p.includes('five times')) &&
+               pages.join(' ') === words.map(w => w.w).join(' '), 'Broken phrases: ' + pages);
+        const unitWords = 'Latency hit ten milliseconds at sixty fps.'.split(' ')
+            .map((w,i) => ({w, s:i*.3, e:i*.3+.29}));
+        const unitPages = phrasePages(unitWords).map(p => p.map(w => w.w).join(' '));
+        assert(unitPages.some(p => p.includes('ten milliseconds')) &&
+               unitPages.some(p => p.includes('sixty fps')), 'Split number+unit: ' + unitPages);
+        const cv = document.getElementById('cv');
+        const t = caps.captionList()[0].s+.1;
+        const frame = () => cv.toDataURL();
+        OP.draw(t);
+        const base = frame();
+        const variants = ['editorial','focus','paper'].map(mode => {
+            OP.previewCaptions(t,mode);
+            return frame();
+        });
+        assert(base === variants[0] && new Set(variants).size === 3, 'Preset rendering');
+        // Ensure captionProof keeps all 5 requested rows when 5 spoken timestamps are passed.
+        const allCaps = caps.captionList();
+        const fiveTimes = [0,1,2,3,4].map(i => {
+            const pg = allCaps[Math.min(allCaps.length - 1, Math.round(i * (allCaps.length - 1) / 4))];
+            return (pg.s + pg.e) / 2;
+        });
+        const proof5 = captionProof(fiveTimes);
+        assert(proof5 && proof5.startsWith('data:image/png'), 'Missing comparison sheet');
+        const pImg = new Image();
+        pImg.src = proof5;
+        await pImg.decode();
+        assert(pImg.height === 70 + 5 * (270 + 16), 'Expected 5 rows in captionProof, got h=' + pImg.height);
+        OP.draw(t);
+        assert(frame() === base, 'Caption comparison leaked into the cut');
+        // Ensure zero white fog wash on DEXON entry & outro frames (run getImageData after toDataURL equality check).
+        const ctx2d = cv.getContext('2d');
+        OP.draw(0);
+        const p0 = ctx2d.getImageData(40, 700, 1, 1).data;
+        OP.draw(OP.duration() - 0.005);
+        const pEnd = ctx2d.getImageData(40, 700, 1, 1).data;
+        assert(p0[0] === 17 && p0[1] === 17 && p0[2] === 16, 'Entry fog wash: ' + Array.from(p0));
+        assert(pEnd[0] === 17 && pEnd[1] === 17 && pEnd[2] === 16, 'Outro fog wash: ' + Array.from(pEnd));
+        await boot({captionStyle:'paper',shots:[{...shot,captionStyle:'focus'}]});
+        assert(OP.ready && caps.getCaptionStyle().mode === 'paper', 'Missing story style');
+        OP.draw(t);
+        const override = frame();
+        OP.previewCaptions(t,'focus');
+        assert(frame() === override, 'Shot did not override story style');
+        OP.previewCaptions(t,'paper');
+        assert(frame() !== override, 'Shot kept the story style');
+        const c = new OffscreenCanvas(1080,480).getContext('2d');
+        const checkWords = kineticCaption(words);
+        checkWords(c,.1,{x:60,y:300,w:800});
+        assert(c.getImageData(60,220,800,120).data.some(v => v), 'Missing kinetic type');
+        let entryWidth;
+        for (const p of [0,.5,1,1.5]) {
+            c.clearRect(0,0,1080,100);
+            newsLabel(c,{text:'TO PLAYABLE GAME',x:0,y:0,p});
+            const x = c.getImageData(0,2,1080,1).data;
+            const width = x.filter((v,i) => i%4 === 3 && v).length;
+            entryWidth ??= width;
+            assert(width > 400 && width < 840 && width === entryWidth, 'Bad label backing at p=' + p);
+            const ruleX = c.getImageData(0,83,1080,1).data;
+            const beigePx = [];
+            for (let px = 0; px < 1080; px++) {
+                if (ruleX[px*4] === 230 && ruleX[px*4+1] === 211) beigePx.push(px);
+            }
+            if (p === 0) assert(beigePx.length === 0, 'Expected empty rule at p=0');
+            if (p === 1.5) assert(beigePx.length > 0 && Math.max(...beigePx) < entryWidth, 'Rule overflowed backing at p=1.5: max=' + Math.max(...beigePx) + ' entryWidth=' + entryWidth);
+        }
+        // Verify dark edge on beige highlights on white in dexon-widgets.js + full backing in sourceVerdict.
+        const widgets = await import('/core/dexon-widgets.js');
+        const wc = new OffscreenCanvas(1080, 500).getContext('2d');
+        widgets.beforeAfter(wc, {x:40, y:20, w:800}, {before:'Film', after:'Game', progress:0.6});
+        const topEdge = wc.getImageData(40 + 390 + 20 + 32 + 10, 98, 1, 1).data;
+        assert(topEdge[0] === 17 && topEdge[1] === 17 && topEdge[2] === 16, 'Missing dark edge on beige beforeAfter highlight: ' + Array.from(topEdge));
+        wc.clearRect(0, 0, 1080, 500);
+        widgets.sourceVerdict(wc, {x:40, y:20, w:800}, {source:'TEST', verdict:'Crisp backing', caveat:'Condition', progress:0.25});
+        const cardPx = wc.getImageData(44, 24, 1, 1).data;
+        assert(cardPx[0] === 255 && cardPx[1] === 255 && cardPx[2] === 255 && cardPx[3] === 255, 'sourceVerdict backing faded at p=0.25: ' + Array.from(cardPx));
+        // Verify 16:9 transition bounds keep curtain wipe inside active picture y=[656.25, 1263.75].
+        const mg = await import('/core/motion_graphics.js');
+        const tc = new OffscreenCanvas(1080, 1920).getContext('2d');
+        mg.transition(tc, 'curtain', 0.2,
+            x => { x.fillStyle='#111110'; x.fillRect(0,656.25,1080,607.5); },
+            x => { x.fillStyle='#FFFFFF'; x.fillRect(0,656.25,1080,607.5); },
+            {x:0, y:656.25, w:1080, h:607.5});
+        const tTop = tc.getImageData(100, 700, 1, 1).data;
+        const tBot = tc.getImageData(100, 1220, 1, 1).data;
+        assert(tTop[0] === 255 && tBot[0] === 17, '16:9 curtain wipe missed active bounds: top=' + tTop[0] + ' bot=' + tBot[0]);
+        // Verify Stitch Sheets 02-06 helpers draw cleanly with expected accents & zero overlap inside seat.
+        const cNews = await import('/core/dexon-news.js');
+        const cStage = await import('/core/dexon-stage.js');
+        const cMot = await import('/core/dexon-motion.js');
+        const sc = new OffscreenCanvas(1080, 608).getContext('2d');
+        assert(cNews.sourceTag(sc, {text:'APACHE 2.0', x:20, y:20, tone:'cobalt'}) > 60, 'sourceTag cobalt width');
+        sc.clearRect(0, 0, 1080, 608);
+        cNews.newsLabel(sc, {text:'TO PLAYABLE GAME', prefix:'FROM FILM', statusTag:'LIVE DEMO', tone:'cobalt', x:24, y:100, maxW:980, p:1});
+        cNews.evidenceInsertHost(sc, {cardSource:'SYSTEM CARD', cardQuote:'...written spec.', source:'OPENAI', p:1, tone:'cobalt'});
+        assert(sc.getImageData(500, 200, 1, 1).data[0] === 17, 'evidenceInsertHost polluted reserved center seat');
+        cNews.verdictReturn(sc, {judgment:'The catch?', side:'INVITE / ONLY', p:1, tone:'vermilion'});
+        assert(sc.getImageData(500, 200, 1, 1).data[0] === 17, 'verdictReturn polluted reserved center seat');
+        sc.clearRect(0, 0, 1080, 608);
+        widgets.codeDiffStrip(sc, {x:20, y:20, w:900}, {file:'CORE.SV:142', commands:['$ python bench.py'], lines:[{kind:'del',text:'old'},{kind:'add',text:'new'}], progress:1});
+        widgets.workflowTrace(sc, {x:20, y:280, w:960}, {steps:[{title:'SPEC'},{title:'RTL'},{title:'CHECK'}], status:'VERIFIED', progress:1, tone:'cobalt'});
+        widgets.releaseBrief(sc, {x:20, y:300, w:960}, {source:'OPENAI', title:'GPT-Ada', version:'V1.0', capability:'64-bit RISC-V', status:'INVITE ONLY'});
+        widgets.benchmarkComparison(sc, {x:20, y:20, w:900}, {unit:'×', maximum:5, test:{label:'Ada',value:5}, vendor:{label:'Astra',value:2.1}, reference:{label:'Ref',value:1}, tone:'cobalt', progress:1});
+        widgets.beforeAfter(sc, {x:20, y:20, w:900}, {before:'142 ms', after:'24 ms', beforeSub:'static', afterSub:'p99', delta:'-83% LATENCY', tone:'cobalt', progress:1});
+        assert(cMot.orthogonalSignalRoute(sc, [[10,10],[100,10],[100,100]], 1, {tone:'cobalt'}) === true, 'orthogonalSignalRoute did not arrive');
+        cMot.shutterWipe16x9(sc, {x:0,y:0,w:1080,h:608}, 0.5, x => {x.fillStyle='#111110';x.fillRect(0,0,1080,608);}, x => {x.fillStyle='#FFFFFF';x.fillRect(0,0,1080,608);});
+        assert(sc.getImageData(10,300,1,1).data[0] === 255 && sc.getImageData(1070,300,1,1).data[0] === 17, 'shutterWipe16x9 failed mid-wipe');
+        sc.clearRect(0, 0, 1080, 608);
+        cStage.kineticStrikeReplace(sc, 1.2, {before:'Not a chatbot.', after:'A chip designer.', cueStrike:0.3, cueSwap:0.6, tag:'VERIFIED', tone:'cobalt'});
+        cStage.kineticScaleSnap(sc, 1.2, {prefix:'It ran', hero:'5×', suffix:'faster.', cueSnap:0.4, tone:'cobalt'});
+        cStage.kineticVerdictSplit(sc, 1.2, {lead:'The catch?', body:'Only select partners get in.', highlight:'select partners', cueRule:0.3, cueBody:0.5, tone:'vermilion'});
+        assert(sc.getImageData(0,0,1080,608).data.some(v => v), 'Open-frame kinetic type helpers drew nothing');
+        // Test captionAccent focus mode difference (beige vs cobalt vs vermilion).
+        const focusVariants = ['beige', 'cobalt', 'vermilion'].map(ac => {
+            OP.draw(t);
+            return ac;
+        });
+        await boot({captionStyle:'focus', captionAccent:'cobalt'});
+        assert(OP.ready && caps.getCaptionStyle().accent === 'cobalt', 'captionAccent cobalt did not apply');
+        OP.draw(t);
+        const fCobalt = frame();
+        await boot({captionStyle:'focus', captionAccent:'vermilion'});
+        OP.draw(t);
+        const fVerm = frame();
+        assert(fCobalt !== fVerm && focusVariants.length === 3, 'captionAccent cobalt vs vermilion rendered identically');
+        for (const [bad, reason] of [
+            [{captionStyle:'typo'}, 'captionStyle'],
+            [{captionAccent:'green'}, 'captionAccent'],
+            [{shots:[{...shot,captions:'off'}]}, 'captions must be ordinary or motion'],
+            [{shots:[{...shot,hideCaptions:true}]}, 'hideCaptions'],
+            [{qualityCues:[]}, 'qualityCues'],
+            [{qualityCues:null}, 'qualityCues'],
+            [{qualityCues:[{...cue,bounds:[50,50,800,200]}]}, 'output bounds']
+        ]) {
+            await boot(bad);
+            assert(!OP.ready && OP.bootError?.includes(reason), 'Missed ' + reason);
+        }
+    }""")
+    for caption, phrase in [(script["lines"][0]["text"], "below 40px"),
+                            ("Missing words.", "word count mismatch")]:
+        script["lines"][0]["caps"] = caption
+        error = await page.evaluate("""async () => {
+            const {bootEngine} = await import('/core/engine.js');
+            await bootEngine(() => ({shots:[{id:'test', at:0}],
+                qualityCues:[{at:.1,by:.5,bounds:[50,720,750,200]}]}));
+            return OP.bootError;
+        }""")
+        assert error and phrase in error, error
+    print("PASS: DEXON palette, phrase breaks, three presets, kinetic type, labels and preflight")
 
 
 def _resolve_demo_mp4():

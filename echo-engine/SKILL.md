@@ -1,43 +1,30 @@
 ---
 name: echo-engine
-description: ECHO Brutalist Canvas 2D and editorial typography storytelling engine with a centered 16:9 active picture in 1080x1920.
+description: Direct and preview original characterless motion graphics in ECHO. Use Canvas 2D for physical mechanisms, comparisons, evidence, kinetic type and narrated shorts across subjects.
 ---
 
-# ECHO Engine (`echo-engine/`)
+# ECHO • Start with the action
 
-Apply the [engine boundary](boundary.md) and [channel profile](../profiles/README.md) for the current brief.
+Write the viewer’s question and a sentence describing what changes on screen with sound off. Do this before opening a catalog or older episode. Honor an existing channel and its approved words. If a performance carries the story, return to the workspace route table.
 
-Use the [ECHO director](DIRECTOR.md) to plan shots and the [motion guide](MOTION.md) to author and review the edit. ECHO accepts the common narration and authored timeline contracts. Choose the episode structure, speech, and visual beat order per brief. For a motion-owned shot, declare the spoken display text in `motionText` and draw it in the shot. Use the [shared handoff](../PRODUCTION_HANDOFF.md) and Normal runner for production.
+## First five minutes
 
-Read the [ECHO quality boundary](boundary.md) and inspect the linked reference before directing. Work entirely in Canvas 2D. Use recognizable prop silhouettes, plates, cutouts, type, line work, and hard planar offsets for depth. Build a readable prior state at entry and inspect the exact transition, first readable frame and settle. Treat the reference's flagged 4 s, 8–9 s, 14 s and ending frames as required failure cases to check against your own shots.
+1. **Direct.** For each hard beat write question → visible start → action → changed state → exact cue → next cut. Pitch a second way to prove it. Use the [decision tree](DIRECTOR.md#choose-the-action) if the answer is unclear.
+2. **Choose tools.** Reuse a component when it performs that action, adapt when its behavior is close, draw locally when the mechanism is missing. Zero tokenizer hits are fine. Inspect a prior story for repetition after pitching. Never copy an episode layout as the starting point.
+   Before writing custom comparison, connector, cut, or caption code, check `production/tokenizer.json` for `library_matches` and `choreography`, then look up promising candidates in the [Sheet quick picker](MOTION.md#sheet-quick-picker).
+   In the shot plan, explicitly decide which lines need a visual (silhouette, widget, B-roll, or screenshot) and which do not, and mark who owns captions at each beat. **Caption rule:** show **stylised** captions only when a visual is on screen; when nothing else is on screen, do **not** add filler covers — give the full spoken line a [kinetic caption treatment](MOTION.md#kinetic-caption-direction) (`captionOwner: 'motion'`) with no duplicate caption bar.
+3. **Prove.** Build the hardest 5–8 seconds first. Check entry, moving edge, arrival and hold muted at phone size. Then check type, words and sound. Record a failed frame, correction and retest if anything misses. Deliver editable source with the preview. Stop there for a preview request.
 
-- **Engine ID:** `echo`
-- **Default Quality Format:** `echo-editorial`
-- **Output Geometry:** `1080×1920` @ 30fps portrait frame with centered `16:9` active picture (`[0, 656.25, 1080, 607.5]`) and `#000000` black bars above and below.
-- **Logical Stage:** `1920×1080` Canvas 2D picture with measured text and fixed caption composition.
-- **Palette (Ink & Signal):** Ink `#111110`, Matte `#1D1D1A`, Paper `#F1EFE8`, Ivory `#F5F2E9`, Paper Text `#161614`, Signal `#F0784A`, Burnt `#A63E24`, Alt Blue `#5B8DB8`.
-- **Typography (`assets/fonts/`):** `Barlow Condensed` (800/900), `Commissioner` (500/600), `Spline Sans Mono` (500).
-- **Library:** Flat phone, brain diagram, clock, paper, stamp, magnifier and indicator props. Each prop factory returns a 2D draw function `(ctx, rect, state)`. Evidence and motion widgets live in `core/library.js`. Use `editorialField`, `evidencePlate`, `evidenceStack`, and `editorialPayoff` to build meaningful foreground, support, and payoff compositions. Opt-in full-picture typographic beats live in `core/stylised_captions.js` (`createStylisedCaptions`, exported from `core/library.js`) and use `captionOwner: 'motion'` with `motionText` derived from the authored lines. See [motion authoring](MOTION.md) and the [visual library](../shared/VISUAL_LIBRARY.md).
+## What stays fixed
 
-## Stylised captions (ECHO opt-in)
+Use `echo` and `echo-editorial`. Keep Canvas 2D at 1920×1080 logical pixels inside the centered 1080×607.5 picture starting at y=656.25 on a black 1080×1920 portrait at 30 fps. Use Ink and Paper (alternating high contrast — never monotonous all-dark slabs or 9+ color clutter), Signal for a meaningful change, Barlow Condensed for display, Commissioner for reading and Spline Sans Mono for details. See [tokens](core/theme.js) and [boundary](boundary.md). Use planar camera moves for a reason. Hold the reference still during measurement.
 
-Use `createStylisedCaptions(ctx, spec)` at boot for occasional text-only beats on plain Ink or Paper fields while keeping existing widgets, props, and ordinary captions between beats. The spec validates word `occurrence`, emphasis spans, contrast (`>= 4.5:1`), and fit (`authored split -> readable floor >= 44px -> verified-cue phrase pages -> StylisedCaptionFitError`) once fonts load. Review two distinct episodes before locking cross-episode typography defaults; Min and Neu porting stays opt-in per engine in the next phase.
+**Channel lane & learned targets (mandatory):** ECHO is **applied everyday psychology (Spot + Build)** — focus, building, decisions, habits, learning, and communication. **Never write dating/relationship/crush/ex/texting-anxiety episodes.** Target the proven **6-beat Spot-to-Build arc** (**6 lines · 70–82 words · 33–37 s · 120–138 WPM**), **40–50% open kinetic typography** (`captionOwner: 'motion'`), and active within-shot motion (`lumaΔ >= 1.2`, `endHold <= 1.0 s`). See [DIRECTOR.md](DIRECTOR.md#applied-psychology-lane-spot--build-mandatory).
 
-## Choose from the nine Stitch sheets
+**Voiceover rule:** ECHO videos must use the user's **ElevenLabs voicenote** from `echo vns/` — never silently generate Kokoro TTS. Check `echo vns/` first; if the matching voicenote is missing, give the user the exact script and wait for them to place the ElevenLabs MP3 there (unless they explicitly request Kokoro).
 
-Use Sheets 01–04 for flat physical props and ephemera, physical staging, data comparisons, and sourced evidence. Use Sheets 05–07 for per-object motion, readable connector endpoints and handoffs, and deliberate cuts or transitions. Use Sheet 08 for typographic beats and Sheet 09 to study how evidence, motion and type can share an edit. The [visual catalog](../shared/VISUAL_LIBRARY.md) lists the callable functions and the [export index](core/library.js) groups them by sheet. The 99 browser fixtures include earlier ECHO components. Stories can author their own arrangements and 2D visuals.
+## Open only what you need
 
-In the shot plan, compare the hardest explanation and the adjacent major beat with a different recent ECHO story. When Gateway surfaces a cross-story lead, inspect the available clips and note the focal object, state change, staging and cut in the packet's critique. Label retained-trace evidence when exact playback is unavailable. Use the [ECHO boundary](boundary.md) for release observations.
-
-Build from the director's action and handoff plan. Preview the main explanation at phone size and confirm the focal change reads independently of the captions. Check that transitions carry the viewer to the next action and leave a readable arrival. Verify any widget's actual rendered labels and values against the brief, especially when a library proof provides sample data.
-
-## Commands
-```powershell
-$py = "C:\Users\inatel\.faceless-shorts\venv\Scripts\python.exe"
-& $py echo-engine\scripts\render.py demo --audio
-& $py echo-engine\scripts\render.py demo --check
-& $py echo-engine\scripts\render.py demo --stills
-& $py echo-engine\scripts\render.py demo
-& $py echo-engine\scripts\test_engine.py
-& $py echo-engine\scripts\test_stylised_captions.py
-```
+- For a runnable example, open [setup](SETUP.md) and run `python -B fluid-link/preview.py --encode` from this folder. [Fluid link](fluid-link/story.js) shows a sealed mechanism and an alternate type treatment. Study the technique after your first pitch.
+- For clips, cues, text fit, cuts or sound, use [motion recipes](MOTION.md#working-recipes). For optional assets, inspect [exports](core/library.js) after choosing the action. For a new chat, use [prompts](PROMPTS.md).
+- For production, use the repository profile, shared director, lessons and Normal handoff listed in [setup](SETUP.md#repository-production). Apply the four reference failure checks in the boundary. Keep any existing delivery until the exact replacement clears Gateway. A preview grants no release, training or publishing authority.

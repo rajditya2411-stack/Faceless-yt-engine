@@ -1,80 +1,37 @@
 ---
 name: minimalism-engine
-description: Code-drawn 2D Minimalist Editorial & Storytelling Video Engine (9:16 Shorts/Reels). Combines Western-indie vector characters (Male & Female leads, front/side/back views, 6 expressions), multi-plane parallax worlds (skyline, glass towers, roads, crosswalks, interiors, reactive damage), an open extensible crazy-event entity registry (meteors, giant hands, kaiju monsters, portals, custom entities), and Swiss-grid Motion Graphics & UI widgets—with audio-first Kokoro/Whisper word-locked sync and -14 LUFS mastering.
+description: Direct DEXON AI and tech launches, browser evidence, word-timed captions, kinetic type and widgets in native Minimalism. Use for Antigravity news edits and review of a centered 16:9 picture in portrait.
 ---
 
-# Minimalism Engine (`minimalism-engine/`)
+# DEXON in Minimalism
 
-Apply the [engine boundary](boundary.md) and [channel profile](../profiles/README.md) for the current brief.
+Antigravity, start with [the news desk](NEWS.md). Default to reporting what just shipped. Tutorials and longer workflow tests are separate commissions. A launch cut needs the name, an actual capability, a comparison or concrete result and the access condition. Preserve an empty center for the seated silhouette on presenter beats. Cut away to full-picture stills and sources when the viewer needs to inspect them.
 
-## Start from the shot plan
+Use the [DEXON profile](../profiles/DEXON.md) and [quality boundary](boundary.md). The engine key is `minimalism` and the quality format for new DEXON work is `dexon-editorial-v1`. DEXON is a curious builder with a practical take. Every episode should give a viewer a reason to care, a visible reason to believe it, and a specific next action or verdict.
 
-Read the [director's handoff](../tokenizer/DIRECTOR.md) and [production playbook](../shared/PRODUCTION_PLAYBOOK.md). Build the hook, hardest explanation, and payoff as readable stills before animating. Use scale and whitespace to put the physical evidence first. A thin connector should follow a meaningful relationship, and a restrained accent should identify the current state. Use a macro insert when the detail matters and an aligned comparison when the viewer needs both states. A quiet hold works when the viewer is still learning something from the frame.
+**Before encoding, show the proof.** Follow the [caption and cut review](NEWS.md#caption-and-cut-review). Attach the Normal contact sheet and caption comparison to the working review. Name the frame you changed or kept, the flaw you checked, and the timestamp that verifies the decision. A successful browser check alone cannot establish that the edit reads.
 
-For Ticket A17, anchor the ticket during the aligned handoff and let the destination react on arrival. Test that the same ticket remains recognizable at phone scale. If the catalog cannot show the desired change, draw the specific prop or state in the story using the engine's palette and typography. Adjust framing, timing, and emphasis based on the rendered evidence.
+## Think like the editor before choosing a widget
 
-> **Mandatory delivery rule.** Read [lessons.md](../gateway/lessons.md) before designing. Every video must pass [refining tests](../gateway/refining-tests/SKILL.md), then [encoded video review](../gateway/review/README.md), then the current lessons audit. The renderer stages a candidate. Only gateway release produces the approved output and receipt. Fix failures, rerender, and complete all three stages before copying to YT-videos, submitting to the queue, or delivering the video.
+Read the [editing guide](EDITORIAL.md) for the Vaibhav Sisinty and Varun Mayya observations, the shot decision process, screenshot treatment, and worked formats. Choose the first image and the strongest source before drafting narration. If the result is the hook, show it upfront. Then cut to the line, setting, or action that explains it. Bring the result back when the viewer can understand what changed.
 
-**Quality evidence.** Set a stable `quality.format` in `script.json` so the quality history can find comparable releases. Expose meaningful spoken visual changes through `story.qualityCues` (`[{ id, at, by, bounds: [x, y, w, h] }]`), using the actual `Wd` time and the focal bounds of the change. After a full render, inspect the timestamped findings and missing measurements in the candidate’s `quality-report.json` during refinement. See [the quality loop](../gateway/quality/README.md).
+- Write in plain English with one visible idea per sentence. DEXON can say what was tested or noticed and what would change the judgment. Preserve the uncertainty a source or test leaves open.
+- Choose a composition per line. Pair a screenshot or widget with kinetic type, coordinate two or three related widgets for a comparison, or pair the seated silhouette with type, a screenshot or a widget when the script needs the host. Keep the center of presenter beats empty for the seated silhouette. Use the entire active picture on cutaways. For every capture decide between a full viewport, a detail crop and a full view moving to a detail. Record why, what stays visible and when the eye moves. Follow the decision table in EDITORIAL.md.
+- Cut when the audience needs different information. Use a direct cut for a new source or state. Use a match, a travel, or a continuous crop when the same thing has to stay identifiable. Sound and motion should mark the change the viewer is listening for.
+- Put a useful source in the shot plan, with its exact crop and the cue that exposes it. A repo description supports what the maintainer says. A recorded command and output support what happened in a test. Show conditions and label mixed setups. Do not present design-sheet samples as test results.
 
-Use the tokenizer’s quality watchlist during storyboarding. Run `python -m gateway.quality learn` to inspect the evidence and regression ideas behind recurring findings.
+## Direct and build
 
-## Native Motion Graphics & Anti-Template Rules
+1. Read [current lessons](../gateway/lessons.md), the [director's guide](../tokenizer/DIRECTOR.md), and the [production playbook](../shared/PRODUCTION_PLAYBOOK.md). Record the title promise, viewer question, engine, format, source set, and verification in `production/brief.md`.
+2. Capture and verify the evidence. Save local excerpts and the shared manifest under `assets/evidence/`. Record the intended shot, source-pixel crop, URL, date, hash, and applied redactions. Use [the browser capture and renderer reference](cypher-evidence/README.md). Preview and render read the verified local files.
+3. Write and align the narration. Run the tokenizer for `minimalism`, retaining `production/tokenizer.json`. In `production/shot-plan.md` record the entry image, cue, visible change, hold, cut rationale, and caption owner. Compare two treatments for the hardest beat. Choose the simplest one that lets a viewer verify the claim.
+4. Build in `story.js` with `L` and `wordCue` for exact spoken phrases. Use `wideCamera` where a reframe helps. Set `"picture": "16:9"` in script.json. Draw inside 1080 × 607.5 local units. The engine centers the picture at y=656.25 on black 1080 × 1920 output. Keep key facts at x=48–940 and y=36–465. Ordinary captions sit at local y=542.5. Add 656.25 to local y for output quality bounds. Use [PAL](core/draw.js) for black, white and beige. Keep source pixels intact. Use Geist for speech and display type, IBM Plex Mono for short technical labels. `dexon-editorial-v1` skips the legacy `PAL.ink` entry/outro fog wash and clips `transition()` sweeps inside the active 16:9 picture.
+5. Run the native Normal preview and inspect entry, cue, and hold at 270×480, including the source labels and caption timing. Once the hardest beat reads, run one full native encode via Normal when commissioned. Resolve and review the exact packet file with sound. Follow [critique](../gateway/review/CRITIQUE.md), [Gateway](../gateway/review/README.md), and [learning](../gateway/quality/LEARNING.md). Stage candidate and feedback hashes for explicit approval. Publish only on request.
 
-Minimalism renders **complete native motion graphics** (dynamic camera `drift`/`punches`/`shakes`, animated widget entrances, continuous within-shot motion, transitions, and `-14 LUFS / <= -1.0 dBTP` mastered audio) directly through Normal + Gateway — do **not** wrap or re-render Minimalism outputs through Remotion.
+## Native components and their contracts
 
-- **Ban the post-20 boxy copy-paste recipe:** Never repeat a uniform `page()` + static `editorialCard(..., p = 1)` + flat `zoom: 1.00 -> 1.04` stack across shots.
-- **Animate every layer and vary worlds:** Use `drawCityWorld`, `drawInteriorRoom`, `registerEntity`, `drawIllustratedMap`, `kineticHeadline` (including `highlighter: true` + `underline: true`), animated `editorialCard(..., p)` entrances (`p` driven by `seg`/`cueReveal`, never hardcoded `1` on focal enters), `nodeGraph`, `checklistGrid`, `miniTelemetry`, `trackedArtifactTransfer`, `routedEvidenceChain`, and `camera.js` `drift`, `punches`, and `shakes`.
-- **Exact core API contracts:**
-  - `buildStory()` returns `{ shots, cues, qualityCues }` (`cues` holds SFX events `{ t, type, gain }`; `qualityCues` holds `{ id, at, by, bounds: [x, y, w, h] }`).
-  - `bezierConnector(ctx, from, to, p, opts)`: pass `[x, y]` points (or `{ x, y }`), `p` in `0..1`, `{ color, lw, arrow, pulseT, stateProgress }`.
-  - `progressBar(ctx, x, y, w, pct, opts)`: pass normalized `pct` in `0..1` and `{ h, color }` (or 6-arg `(ctx, x, y, w, h, pct, opts)`).
-  - `repeatCountMatrix(ctx, bounds, { columns, rows, total, progress, value, highlight })`: use `columns` (or `cols`) + `rows` + optional `total`.
-  - `swissCanvas(ctx, t, opts)` already calls `drawTechnicalDepth(ctx, opts)` with palette awareness; never call `drawTechnicalDepth(ctx, t, opts)` manually inside `page()`.
-
-## 1. Visual Identity (Locked to Approved Minimalist 2D Sheet)
-- **2026-11-26 reference revision:** Character art now comes from `../shared/characters.js`: cream tops, charcoal cargo/culotte bottoms, angular hair, crossbody bags and detailed off-white sneakers. World art comes from `../shared/city.js`: neutral architecture, blue glass and blocky foliage. The `PAL` below remains the UI/effects palette, not the cast wardrobe. Read `../review/README.md` for the current API, named cast, serious variants, review workflow and shared-folder deployment requirement.
-- **Palette (`PAL` in `core/draw.js`):** Warm Off-White `#F4F1EA` / `#FAF8F2`, Charcoal Ink `#232528` (`2.5px` crisp outlines, `1px` hairline Swiss grid `#D6D0C4`), Slate Grey `#4A525A` / `#6E7780`, Muted Sage `#8AA08B`, Muted Terracotta `#B86B52`.
-- **Typography (`assets/fonts/`):** `Inter` (700/800/900) & `DM Sans` (700) for clean editorial display/body, `FreeMono` (700) for `// 01 // TELEMETRY` technical headers.
-- **9:16 Safe Zone:** Top `15%` (`0..288`), Bottom `22%` (`1498..1920`), Right `12%` (`950..1080`). Captions live safely at `(495, 1435)`.
-
-## 2. Engine Modules (`core/`)
-
-**Storyboarding requirement.** Run the tokenizer for this engine before coding. For each beat, record the literal focal evidence, the library component or bespoke visual, the spoken `Wd` anchor, and why the entrance, connector, or handoff helps. Use the new library when it fits the beat. Vary dominant composition across adjacent shots and keep cue-driven graphic motion independent of the static character and automatic camera settings. See [the component catalog](../shared/VISUAL_LIBRARY.md) and the runnable `library-showcase/` project.
-| File | What It Gives You |
-|---|---|
-| `math.js` | `clamp`, `lerp`, `seg`, `ez` (`out3`, `outExpo`, `back`, `spring`, `impulse`), `SWISS_EASE`, `rng(seed)`, `fbm1`, `blinkAt`, `talkAt`, `solveIK` |
-| `camera.js` | `evalCamera(spec, lt, dur, t)` (keyframed pan/zoom/rot, handheld drift, crash-zoom `punches`, trauma `shakes`), `withCamera(ctx, cam, depth, fn)` |
-| `cinematography.js` | Still-first "Photos in Motion" presets: `kenBurns`, `drawAtmosphere` (fog, radial spotlight, vignette, motes, foreground silhouettes), `drawCloseUpStage`, `drawObjectInsertStage`, `drawIllustratedMap` |
-| `draw.js` | `PAL`, `FONT`, `rr`, `circle`, `ell`, `poly`, `line`, `celBox`, `inkChain` (2-pass seamless limb outlines), `swissGrid`, `groundShadow`, `fitText` |
-| `world.js` | `drawCityWorld(ctx, cam, t, opts)` (parallax sky/far/mid/street, `day|dusk|night|alert`, damageable/tilting buildings, crosswalks, craters, cars, trees, streetlamps, layer callbacks `onSky`, `onFar`, `onMid`, `onStreet`, `onForeground`), `drawInteriorRoom(...)` |
-| `characters.js` | Shared reference-sheet rig; `male` / `female`, named cast and custom `CHAR_PRESETS`; front, side, back, threeQuarter; ten poses including crossed; expressions, talk, blink, squash and anchored hold callback. |
-| `entities.js` | Open Entity Registry: `registerEntity(name, fn)`, `drawEntity(ctx, name, opts, t)`. Built-ins: `meteor`, `giantHand`, `monster`, `portal`, `shockwave`, `debrisBurst`, `prop` (`phone`, `coffee`, `headphones`, `backpack`) |
-| `motion_graphics.js` | Style-locked Swiss UI & Motion Graphics: `swissCanvas`, `kineticHeadline`, `editorialCard`, `statCard`, `notificationToast`, `speechBubble`, `mapRouteWidget`, `progressBar`, `barChart`, `cursor`, `transition` (`curtain`, `slide`, `iris`, `gridWipe`) |
-| `sfx.js` | Synthesized Web Audio SFX (`whoosh`, `click`, `tap`, `pop`, `slide`, `thud`, `boom`, `riser`, `roar`) + minimal ambient music bed with auto-ducking |
-| `timing.js` / `captions.js` / `engine.js` | Word-locked timing (`L(i)`, `Le(i)`, `Wd(word, line)`), safe-zone captions, deterministic runner & `--safe-zone` overlay |
-
-## 3. Adding Any New "Crazy Event" Entity (15-Line Pattern)
-To invent any new element (UFO, tsunami, giant chess piece, dragon, portal) while staying 100% locked to the Minimalism style:
-```js
-import { registerEntity } from '../core/entities.js';
-import { PAL, poly, circle } from '../core/draw.js';
-
-registerEntity('myCustomEvent', (ctx, o = {}, t = 0) => {
-  ctx.save();
-  ctx.translate(o.x ?? 540, o.y ?? 700);
-  // Draw using PAL.* and 2.5px PAL.ink outlines
-  poly(ctx, [[-40, 20], [0, -40], [40, 20]], PAL.terra, PAL.ink, 2.5);
-  ctx.restore();
-});
-```
-
-## 4. Render & QA Commands
-```powershell
-$py = "C:\Users\inatel\.faceless-shorts\venv\Scripts\python.exe"
-& $py minimalism-engine\scripts\render.py demo --audio
-& $py minimalism-engine\scripts\render.py demo --check
-& $py minimalism-engine\scripts\render.py demo --stills
-& $py minimalism-engine\scripts\render.py demo
-& $py minimalism-engine\scripts\test_engine.py
-```
+- [Screenshots](core/screenshots.js) are loaded with `bootEngine(buildStory, { screenshots: true })`. The builder receives a screenshot lookup by shot ID and optional file. Animate a cue-driven crop in the original image's pixel coordinates. The source context must read before the target expands.
+- [DEXON widgets](cypher-showcase/README.md) implement Stitch project `16620435312342537442`: `releaseBrief` (version/capability/access statuses), `repoInspection` / `drawScreenshot` (`tone` + `callout`), `benchmarkComparison` (optional `reference` bar + `tone`), `workflowTrace` (legacy vertical or 3-step horizontal linear trace), `beforeAfter` (sub-labels + delta + highlight edge on changed half only), `codeDiffStrip` (unified diff `+` Cobalt / `-` Vermilion), and `sourceVerdict` (`date` + `tone`). Palette (`core/draw.js`) is pure Near-Black `#111110` + Pure White `#FFFFFF` + Warm Beige `#E6D3B5` (baseline, 2 px dark keyline on white) + Signal Cobalt `#1F5EFF` (verified/win/live/added) + Newsroom Vermilion `#E03A24` (breaking/caveat/gated/removed). All peat/greenish legacy palettes (`#142A26`, `#D9F24F`, `#DFE5CD`, `#8AA08B`, green world trees) are removed.
+- [Host, motion & kinetic type](core/dexon-stage.js): `presenter`, `evidenceInsertHost`, and `verdictReturn` (`core/dexon-news.js`) preserve an empty center `seat` rectangle. `core/dexon-motion.js` exports `SNAP_EASE`, `SHUTTER_EASE`, `frameProgress`, `barSweep`, `zoomHold`, `orthogonalSignalRoute`, and `shutterWipe16x9`. **Caption rule:** show stylised captions (`editorial` / `focus` / `paper` with `captionAccent`: `'bw' | 'beige' | 'cobalt' | 'vermilion'`) only when a silhouette, widget, B-roll, or screenshot is on screen. On open lines with no visual, do not add filler covers — set `captionOwner: 'motion'` and draw every spoken word with `kineticCaption`, `kineticStrikeReplace`, `kineticScaleSnap`, or `kineticVerdictSplit` (no duplicate caption bar). Keep ordinary stylised captions active when a short headline merely overlays a visual.
+- Return `{ shots, cues, qualityCues }`. Sound cues use `{ t, type, gain }`. Quality cues use `{ id, at, by, bounds: [x, y, w, h] }` around the actual change. `bezierConnector(ctx, from, to, p, opts)` takes two point arrays or objects and normalized progress. `progressBar(ctx, x, y, w, pct, opts)` takes a fraction.
+- Use deterministic Canvas draws. Keep motion, captions, timing, and sound native to Minimalism. The renderer handles production mastering and Gateway staging. See the [Normal runner](../pipeline/README.md).

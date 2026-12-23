@@ -8,7 +8,7 @@ from shared.render_inputs import digest, read, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 ENGINES = ("minimalism", "neubrutalism", "echo")
-ROTATED_ENGINES = ("minimalism", "neubrutalism")
+ROTATED_ENGINES = ("neubrutalism",)
 FIXTURES = {"demo", "library-showcase"}
 ARCHIVE = ROOT / "pipeline/source-retention-archive.json"
 LEDGER = ROOT / "pipeline/source-retention.json"

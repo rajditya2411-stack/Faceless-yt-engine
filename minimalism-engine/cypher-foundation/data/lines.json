@@ -1,0 +1,13 @@
+{
+ "duration": 5.372,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Before I try a new tool, I want to see one thing. What did it actually produce?",
+   "start": 0.1,
+   "end": 4.992
+  }
+ ]
+}

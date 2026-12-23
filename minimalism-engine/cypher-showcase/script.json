@@ -1,0 +1,18 @@
+{
+  "title": "DEXON — Python setup, from source to result",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.08,
+  "outro": 0.1,
+  "gap": 0.16,
+  "quality": {"format": "dexon-editorial-v1"},
+  "lines": [
+    {"text": "Need a new Python version? Here's what U V actually does."},
+    {"text": "Astral added project tools and Python installs to U V."},
+    {"text": "The GitHub readme lists the part I care about: Python versions."},
+    {"text": "For a speed comparison, first check whether both runs use the same setup."},
+    {"text": "Start with your project. Run the install command, then check the version."},
+    {"text": "Before, the version is missing. After, it's available to the project."},
+    {"text": "My take? Use it when your project needs a different Python version."}
+  ]
+}

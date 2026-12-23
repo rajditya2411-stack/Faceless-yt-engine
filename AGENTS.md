@@ -32,12 +32,12 @@ Regenerate audio/word timings if narration changes; preserve existing approved a
 
 ## Visual, caption & kinetic typography rule
 
-- **Stylised captions only over visuals:** Show captions **only** when a visual element is on screen (silhouette, widgets, B-roll, or screenshots), and render them **stylised** for the chosen engine (e.g., CYPHER `editorial` / `focus` / `paper`; ECHO Ink/Paper/Signal styled phrases; never plain unstyled fallback subtitles).
+- **Stylised captions only over visuals:** Show captions **only** when a visual element is on screen (silhouette, widgets, B-roll, or screenshots), and render them **stylised** for the chosen engine (e.g., DEXON `editorial` / `focus` / `paper`; ECHO Ink/Paper/Signal styled phrases; never plain unstyled fallback subtitles).
 - **Kinetic typography on open lines:** When nothing else is on screen, do **not** add filler visuals, boxes, or B-roll just to cover empty space. Use **kinetic typography** (`captionOwner: 'motion'`) to carry all spoken words directly with no duplicate caption bar underneath.
 - **Decide per line:** In `production/shot-plan.md`, explicitly choose which lines need B-roll/silhouette/widget/screenshot coverage (with stylised captions) and which stay open with kinetic typography alone.
 
 ## Ownership, output folders & GitHub push rule
 
 - **Solo agent:** Antigravity owns all work in this repository going forward (Codex subscription ended).
-- **Active output folders only:** `clipping vids`, `cypher vids`, `echo vids`, `trial vids`, and `roblox vids`. (`inhuman_humans` and `YT-videos/` are retired and removed.)
+- **Active output folders only:** `clipping vids`, `dexon vids`, `echo vids`, `trial vids`, and `roblox vids`. (`inhuman_humans` and `YT-videos/` are retired and removed.)
 - **Push code to GitHub after every output:** After every completed output, commit and push **code only** (never videos, audio, large binaries, archives, `renders/` caches, or secrets) to `origin` (`main`).

@@ -1,9 +1,11 @@
 // Minimalism Engine — Unified Deterministic Runner & Safe-Zone QA Overlay
 import { clamp, seg } from './math.js';
 import { W, H, evalCamera } from './camera.js';
-import { PAL, FONT, setPalette, getPaletteName } from './draw.js';
+import { PAL, FONT, setProjectPalette } from './draw.js';
+import { loadScreenshotEvidence } from './screenshots.js';
 import { T, loadTiming } from './timing.js';
-import { buildCaptions, drawCaption, captionList, captionOwnership, setCaptionStyle } from './captions.js';
+import { CAP_SAFE, buildCaptions, drawCaption, captionList, captionOwnership, setCaptionStyle, validateCaptions } from './captions.js';
+import { CAPTION_SIZE, DEXON_ACCENTS, DEXON_STYLES, captionLayout } from './dexon-captions.js';
 import { hasMotionCaptionShots, isMotionCaptionShot } from '../../shared/caption_ownership.js';
 import { transition } from './motion_graphics.js';
 import { SFX } from './sfx.js';
@@ -62,34 +64,94 @@ export function normalizeQualityCues(raw) {
   return out;
 }
 
+async function loadDexonFonts() {
+  const faces = [
+    new FontFace('Geist', `url(${new URL('../assets/fonts/Geist.ttf', import.meta.url)})`, {
+      weight: '100 900',
+    }),
+    new FontFace('IBM Plex Mono', `url(${new URL('../assets/fonts/IBMPlexMono-Bold.woff2', import.meta.url)})`, {
+      weight: '700',
+    }),
+  ];
+  for (const face of await Promise.all(faces.map(face => face.load()))) {
+    document.fonts.add(face);
+  }
+  await document.fonts.ready;
+}
+
+function checkDexon(ctx, script, story, shots, cues, top, mode, accent) {
+  const issues = validateCaptions(script);
+  if (!shots.length) issues.push('Supply at least one shot');
+  if (!DEXON_STYLES.includes(mode)) issues.push(`Choose captionStyle from ${DEXON_STYLES.join(', ')}`);
+  if (accent != null && !DEXON_ACCENTS.includes(accent)) issues.push(`Choose captionAccent from ${DEXON_ACCENTS.join(', ')}`);
+  for (const shot of shots) {
+    if (shot.captionOwner != null && !['ordinary', 'motion'].includes(shot.captionOwner)) {
+      issues.push(`${shot.id}: captionOwner must be ordinary or motion`);
+    }
+    if (shot.captionStyle != null && !DEXON_STYLES.includes(shot.captionStyle)) {
+      issues.push(`${shot.id}: unknown captionStyle "${shot.captionStyle}"`);
+    }
+    if (shot.captionAccent != null && !DEXON_ACCENTS.includes(shot.captionAccent)) {
+      issues.push(`${shot.id}: unknown captionAccent "${shot.captionAccent}"`);
+    }
+    if (shot.captions != null && !['ordinary', 'motion'].includes(shot.captions)) {
+      issues.push(`${shot.id}: captions must be ordinary or motion`);
+    }
+    if (shot.hideCaptions && !isMotionCaptionShot(shot)) {
+      issues.push(`${shot.id}: remove hideCaptions or typeset the spoken line with captionOwner 'motion'`);
+    }
+  }
+  for (const page of captionList()) {
+    const { scale } = captionLayout(ctx, page.words, CAP_SAFE.maxW);
+    if (CAPTION_SIZE * scale < 40) {
+      issues.push(`Line ${page.line} at ${page.s.toFixed(2)}s: caption below 40px. Split caps with | before "${page.words.at(-1).txt}" or at a phrase break.`);
+    }
+  }
+  if (script.picture === '16:9') {
+    if (!Array.isArray(story.qualityCues) || !cues.length || cues.length !== story.qualityCues.length) {
+      issues.push('Supply qualityCues with at, by and [x,y,w,h] for the visible change');
+    }
+    for (const {id, at, by, bounds: [x,y,w,h]} of cues) {
+      if (at < 0 || by <= at || by > T.dur || w <= 0 || h <= 0 ||
+          x < 0 || x + w > W || y < top || y + h > H - top) {
+        issues.push(`${id}: check cue timing and output bounds. Add ${top} to local y and keep the region inside the picture.`);
+      }
+    }
+  }
+  if (issues.length) throw new Error('DEXON preflight:\n' + issues.join('\n'));
+}
+
 /**
  * Boot a Minimalism Engine story module:
  * storyModule exports buildStory() -> { shots: [{ id, at, cam, trans, transDur, draw(ctx, lt, dur, t, cam) }], cues: [...] }
  */
-export async function bootEngine(buildStory) {
+export async function bootEngine(buildStory, { screenshots = false } = {}) {
   const cv = document.getElementById('cv');
   const ctx = cv.getContext('2d');
   const OP = (window.OP = { ready: false, safeZone: false });
 
   try {
-    await Promise.all([
-      document.fonts.load(`700 40px ${FONT.display}`),
-      document.fonts.load(`800 40px ${FONT.display}`),
-      document.fonts.load(`900 40px ${FONT.display}`),
-      document.fonts.load(`700 24px ${FONT.mono}`),
-    ]);
-    await document.fonts.ready;
+    await loadDexonFonts();
 
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
+    const dexon = script.quality?.format === 'dexon-editorial-v1';
+    setProjectPalette(dexon);
     await loadTiming();
     buildCaptions(script);
 
-    const story = buildStory();
+    const evidence = await loadScreenshotEvidence(screenshots);
+    const story = buildStory(evidence.get);
+    // Existing portrait projects retain their coordinates. New DEXON shots
+    // draw in local 1080 × 607.5 units. Gateway always measures output pixels.
+    const wide = script.picture === '16:9';
+    const pictureHeight = W * 9 / 16;
+    const top = (H - pictureHeight) / 2;
     globalThis.__STATIC_FRAME_MODE__ = story.staticFrameMode === true;
-    if (story.palette) setPalette(story.palette);
-    if (story.captionStyle) setCaptionStyle(story.captionStyle);
-    const basePalette = getPaletteName();
+    const style = story.captionStyle ?? script.captionStyle ?? (dexon ? 'editorial' : 'karaoke');
+    const accent = story.captionAccent ?? script.captionAccent ?? 'beige';
+    setCaptionStyle(typeof style === 'string' ? { mode: style, accent } : { accent, ...style });
     const shots = (story.shots || []).slice().sort((a, b) => a.at - b.at);
+    evidence.checkShots(shots);
     if (hasMotionCaptionShots(shots)) {
       buildCaptions(script, { shots, duration: T.dur });
     }
@@ -99,18 +161,24 @@ export async function bootEngine(buildStory) {
       .map((c) => ({ ...c, t: +c.t }))
       .sort((a, b) => a.t - b.t);
     const qualityCues = normalizeQualityCues(story.qualityCues);
+    if (dexon) checkDexon(ctx, script, story, shots, qualityCues, top, style?.mode ?? style, accent);
 
     const drawShotAt = (c, sh, t, end) => {
-      if (sh.palette) setPalette(sh.palette);
-      else if (getPaletteName() !== basePalette && basePalette !== 'custom') setPalette(basePalette);
       const dur = Math.max(0.001, end - sh.at);
       const lt = clamp(t - sh.at, 0, dur);
       const camSpec = typeof sh.cam === 'function' ? sh.cam(lt, dur, t) : (sh.cam || {});
       const cam = evalCamera(camSpec, lt, dur, t);
+      if (!wide) return sh.draw(c, lt, dur, t, cam);
+      c.save();
+      c.translate(0, top);
+      c.beginPath();
+      c.rect(0, 0, W, pictureHeight);
+      c.clip();
       sh.draw(c, lt, dur, t, cam);
+      c.restore();
     };
 
-    const draw = (t) => {
+    const draw = (t, previewStyle) => {
       t = clamp(t, 0, Math.max(0.01, T.dur - 1e-4));
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.globalAlpha = 1;
@@ -129,37 +197,58 @@ export async function bootEngine(buildStory) {
       const sh = shots[i];
       const end = i < shots.length - 1 ? shots[i + 1].at : T.dur;
 
-      // Smooth transition from previous shot if sh.trans is configured
-      const transDur = sh.transDur ?? 0.35;
-      if (i > 0 && sh.trans && sh.trans !== 'cut' && (t - sh.at) < transDur) {
+      // Smooth transition from previous shot if sh.trans / sh.transition is configured
+      const transType = sh.trans || (sh.transition && sh.transition.type);
+      const transDur = sh.transDur ?? (sh.transition && sh.transition.dur) ?? 0.35;
+      if (i > 0 && transType && transType !== 'cut' && (t - sh.at) < transDur) {
         const prev = shots[i - 1];
         const p = seg(t - sh.at, 0, transDur);
         transition(
           ctx,
-          sh.trans,
+          transType,
           p,
           (c) => drawShotAt(c, prev, t, sh.at),
           (c) => drawShotAt(c, sh, t, end),
+          wide ? { x: 0, y: top, w: W, h: pictureHeight } : undefined,
         );
       } else {
         drawShotAt(ctx, sh, t, end);
       }
 
-      // Seamless loop fade edge (ultra brief 0.12s polish)
-      const fade = Math.min(clamp(t / 0.12), clamp((T.dur - t) / 0.18));
-      if (fade < 1) {
-        ctx.fillStyle = PAL.ink;
-        ctx.globalAlpha = (1 - fade) * 0.35;
-        ctx.fillRect(0, 0, W, H);
-        ctx.globalAlpha = 1;
+      // Preserve crisp black/white editorial contrast on DEXON entry & end frames.
+      if (!dexon) {
+        const fade = Math.min(clamp(t / 0.12), clamp((T.dur - t) / 0.18));
+        if (fade < 1) {
+          ctx.fillStyle = PAL.ink;
+          ctx.globalAlpha = (1 - fade) * 0.35;
+          ctx.fillRect(0, 0, W, H);
+          ctx.globalAlpha = 1;
+        }
       }
 
-      if (!sh.hideCaptions && !isMotionCaptionShot(sh)) drawCaption(ctx, t);
+      if (!sh.hideCaptions && !isMotionCaptionShot(sh)) {
+        drawCaption(ctx, t, {
+          mode: previewStyle ?? sh.captionStyle,
+          accent: sh.captionAccent ?? accent,
+          y: wide ? top + pictureHeight - 65 : CAP_SAFE.y,
+        });
+      }
+      if (wide) {
+        ctx.fillStyle = '#000';
+        ctx.fillRect(0, 0, W, top);
+        ctx.fillRect(0, H - top, W, top);
+      }
       if (OP.safeZone) drawSafeZoneOverlay(ctx);
     };
 
     OP.duration = () => T.dur;
-    OP.draw = draw;
+    OP.draw = t => draw(t);
+    if (dexon && wide) {
+      OP.previewCaptions = (t, mode) => {
+        if (!DEXON_STYLES.includes(mode)) throw new Error('Unknown caption preview style');
+        draw(t, mode);
+      };
+    }
     OP.frame = (t, q = 0.92, safe = false) => {
       OP.safeZone = !!safe;
       draw(t);
@@ -191,6 +280,78 @@ export async function bootEngine(buildStory) {
     OP.cues = () => cues;
     OP.foleyTypes = () => script.foley === true ? [...new Set(cues.map(cue => cue.type))] : [];
     OP.qualityCues = () => qualityCues;
+    if (dexon && wide) {
+      OP.gatewayTrace = () => {
+        const prevSafe = OP.safeZone;
+        OP.safeZone = false;
+        const shotRows = OP.shots();
+        const methods = ['fillText', 'fillRect'];
+        const originals = Object.fromEntries(methods.map(m => [m, ctx[m]]));
+        const previous = Object.fromEntries(methods.map(m => [m, Object.getOwnPropertyDescriptor(ctx, m)]));
+        let curLabels = [], curPanels = [];
+        const addRect = (x, y, w, h) => {
+          if (curPanels.length >= 96 || ctx.globalAlpha < 0.65) return;
+          const m = ctx.getTransform();
+          const px = m.a * x + m.e, py = m.d * y + m.f;
+          const pw = Math.abs(m.a * w), ph = Math.abs(m.d * h);
+          // Skip full-bleed background fills and tiny accent rules/dots.
+          if (pw >= 160 && ph >= 70 && !(pw >= W - 20 && ph >= pictureHeight - 20)) {
+            curPanels.push([Math.round(px), Math.round(py), Math.round(pw), Math.round(ph)]);
+          }
+        };
+        ctx.fillRect = function (x, y, w, h) {
+          addRect(x, y, w, h);
+          return originals.fillRect.call(this, x, y, w, h);
+        };
+        ctx.fillText = function (text, x, y, maxW) {
+          if (curLabels.length < 180 && ctx.globalAlpha >= 0.65 && String(text).trim()) {
+            const m = ctx.getTransform();
+            if (m.b === 0 && m.c === 0 && m.a > 0 && m.d > 0) {
+              const metrics = ctx.measureText(text);
+              const wScale = Number.isFinite(maxW) && metrics.width > maxW ? maxW / metrics.width : 1;
+              const left = m.a * (x - metrics.actualBoundingBoxLeft * wScale) + m.e;
+              const right = m.a * (x + metrics.actualBoundingBoxRight * wScale) + m.e;
+              const topY = m.d * (y - metrics.actualBoundingBoxAscent) + m.f;
+              const botY = m.d * (y + metrics.actualBoundingBoxDescent) + m.f;
+              if (right - left >= 4 && botY - topY >= 4 && topY < H - top && botY > top) {
+                curLabels.push({
+                  text: String(text).slice(0, 120),
+                  bounds: [Math.round(left), Math.round(topY), Math.round(right - left), Math.round(botY - topY)],
+                });
+              }
+            }
+          }
+          return originals.fillText.call(this, text, x, y, maxW);
+        };
+        let frames = [];
+        try {
+          frames = shotRows.map(shot => [0.30, 0.55, 0.80].map(f => {
+            const t = shot.at + (shot.end - shot.at) * f;
+            curLabels = [];
+            curPanels = [];
+            draw(t);
+            return { t: +t.toFixed(3), labels: curLabels, panels: curPanels };
+          }));
+        } finally {
+          for (const m of methods) {
+            if (previous[m]) Object.defineProperty(ctx, m, previous[m]);
+            else delete ctx[m];
+          }
+          OP.safeZone = prevSafe;
+        }
+        return {
+          version: 'dexon-trace-v1',
+          renderer: 'canvas2d',
+          active_rect: [0, top, W, pictureHeight],
+          shots: shotRows,
+          cameras: OP.gatewayCameras(),
+          quality_cues: qualityCues,
+          caption_ownership: captionOwnership(),
+          caption_issues: validateCaptions(script),
+          frames,
+        };
+      };
+    }
     OP.qualityTuning = story.qualityTuning || {};
     OP.applyQualityTuning = (shot, action) =>
       Object.hasOwn(OP.qualityTuning, shot) && OP.qualityTuning[shot].includes(action) &&

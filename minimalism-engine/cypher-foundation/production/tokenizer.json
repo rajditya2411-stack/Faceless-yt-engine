@@ -1,0 +1,159 @@
+{
+  "title": "DEXON Foundation",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14",
+      "video-32"
+    ],
+    "editorialcard": [
+      "video-32"
+    ],
+    "card": [
+      "video-32"
+    ],
+    "hatchedbarcard": [
+      "video-32"
+    ],
+    "checklistgrid": [
+      "video-32"
+    ],
+    "checklist_progress": [
+      "video-32"
+    ],
+    "nodegraph": [
+      "video-32"
+    ],
+    "network_hub": [
+      "video-32"
+    ],
+    "bezierconnector": [
+      "video-32"
+    ],
+    "system_wiring_connector": [
+      "video-32"
+    ],
+    "swisstickerstrip": [
+      "video-32"
+    ],
+    "action_cta_band": [
+      "video-32"
+    ],
+    "drawcityworld": [
+      "video-32"
+    ],
+    "grid_state": [
+      "video-32"
+    ],
+    "bounded_progress": [
+      "video-32"
+    ]
+  },
+  "summary": {
+    "total_beats": 1,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "try",
+      "tool",
+      "actually",
+      "produce"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Before I try a new tool, I want to see one thing. What did it actually produce?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "try",
+          "stem": "try",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            12
+          ]
+        },
+        {
+          "token": "tool",
+          "stem": "tool",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "actually",
+          "stem": "actually",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            70
+          ]
+        },
+        {
+          "token": "produce",
+          "stem": "produce",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            78
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "reason": "stem:actually",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.1,
+        "end": 4.992,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 0,
+    "reviewed_risks": [],
+    "findings": [],
+    "visual_demand": []
+  }
+}

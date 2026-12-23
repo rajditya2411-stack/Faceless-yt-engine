@@ -1,0 +1,49 @@
+{
+ "duration": 29.223,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Need a new Python version? Here's what U V actually does.",
+   "start": 0.08,
+   "end": 3.672
+  },
+  {
+   "i": 1,
+   "text": "Astral added project tools and Python installs to U V.",
+   "start": 3.832,
+   "end": 7.665
+  },
+  {
+   "i": 2,
+   "text": "The GitHub readme lists the part I care about: Python versions.",
+   "start": 7.825,
+   "end": 11.673
+  },
+  {
+   "i": 3,
+   "text": "For a speed comparison, first check whether both runs use the same setup.",
+   "start": 11.833,
+   "end": 16.07
+  },
+  {
+   "i": 4,
+   "text": "Start with your project. Run the install command, then check the version.",
+   "start": 16.23,
+   "end": 20.447
+  },
+  {
+   "i": 5,
+   "text": "Before, the version is missing. After, it's available to the project.",
+   "start": 20.607,
+   "end": 24.885
+  },
+  {
+   "i": 6,
+   "text": "My take? Use it when your project needs a different Python version.",
+   "start": 25.045,
+   "end": 28.963
+  }
+ ]
+}

@@ -45,8 +45,8 @@ def measure(video, shots, *, sfx=None, profile="default"):
     frames = np.frombuffer(pixels, dtype=np.uint8).reshape(-1, HEIGHT, WIDTH)
     if len(frames) < 2:
         raise ValueError("Too few frames for edit diagnostics")
-    is_echo = profile == "echo-v1"
-    if is_echo:
+    is_wide = profile in {"echo-v1", "dexon-v1"}
+    if is_wide:
         # 16:9 active picture occupies rows 33..63 on a 54x96 thumbnail; exclude rows 58..63 ordinary captions.
         luma = frames[:, 33:58, :].astype(np.int16)
         active = frames[:, 33:63, :]
@@ -81,12 +81,12 @@ def measure(video, shots, *, sfx=None, profile="default"):
         "long_end_hold": end_hold > 1.4,
         "mean_luma_change": round(float(differences.mean()), 3),
         "audio_onsets": len(onsets),
-        "black_frames": blank_active if is_echo else np.flatnonzero(frames.mean(axis=(1, 2)) < 19).astype(int).tolist(),
+        "black_frames": blank_active if is_wide else np.flatnonzero(frames.mean(axis=(1, 2)) < 19).astype(int).tolist(),
         "cuts_with_onset": hits,
         "cut_sync_percent": round(100 * hits / len(cuts), 1) if cuts else None,
         "cuts": cuts,
     }
-    if is_echo:
+    if is_wide:
         result["bar_leak_frames"] = bar_leaks
         result["dark_ink_frames"] = np.flatnonzero(
             (active.mean(axis=(1, 2)) < 24.0) & (active.std(axis=(1, 2)) >= 1.5)

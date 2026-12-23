@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED_MEDIA_ROOTS = ("trial vids", "echo vids", "YT-videos")
+ALLOWED_MEDIA_ROOTS = ("trial vids", "echo vids", "dexon vids", "clipping vids", "roblox vids")
 VIDEO_EXTENSIONS = frozenset({".mp4", ".mov", ".mkv", ".webm", ".avi", ".mts", ".ogv"})
 
 
@@ -74,13 +74,19 @@ def validate_delivery_target(
     allow_trial: bool = True,
     repo_root: Path = ROOT,
 ) -> Path:
-    """Validate that a delivery/staging target is an MP4 directly inside a permitted root."""
+    """Validate an MP4 destination, including episode/job subfolders for clipping."""
     resolved = target.resolve()
     if resolved.suffix.lower() != ".mp4":
         raise ForbiddenDestinationError(f"Delivery target must be an .mp4 file: {target}")
+    if engine == "clipping":
+        root = (repo_root / "clipping vids").resolve()
+        if resolved.parents[2:3] != (root,) or not is_within_root(root, repo_root):
+            raise ForbiddenDestinationError("Expected clipping vids/<episode>/<job>/<reel>.mp4")
+        return resolved
     allowed_parents = {
-        "YT-videos": (repo_root / "YT-videos").resolve(),
+        "dexon vids": (repo_root / "dexon vids").resolve(),
         "echo vids": (repo_root / "echo vids").resolve(),
+        "roblox vids": (repo_root / "roblox vids").resolve(),
         "trial vids": (repo_root / "trial vids").resolve(),
     }
     matched_name = None
@@ -96,6 +102,10 @@ def validate_delivery_target(
         raise ForbiddenDestinationError("Trial staging folder is not an approved final delivery destination")
     if matched_name == "echo vids" and engine is not None and engine != "echo":
         raise ForbiddenDestinationError(f"Engine '{engine}' cannot deliver to 'echo vids'")
+    if matched_name == "dexon vids" and engine is not None and engine != "minimalism":
+        raise ForbiddenDestinationError(f"Engine '{engine}' cannot deliver to 'dexon vids'")
+    if matched_name == "roblox vids" and engine is not None and engine != "roblox":
+        raise ForbiddenDestinationError(f"Engine '{engine}' cannot deliver to 'roblox vids'")
     return resolved
 
 

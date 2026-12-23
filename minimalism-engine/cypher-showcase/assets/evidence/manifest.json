@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "file": "repo.png",
+      "url": "https://github.com/astral-sh/uv",
+      "captured_at": "2026-12-22T20:23:17.432298+05:30",
+      "sha256": "d5ea004004c4db1609eaac8c1ba438f997f0ac8913225c87dd65cab044463935",
+      "crop_rect": [
+        0,
+        0,
+        405,
+        106
+      ],
+      "source_dims": [
+        405,
+        106
+      ],
+      "shot": "repo",
+      "purpose": "GitHub README lists Python version management",
+      "redactions": []
+    }
+  ]
+}

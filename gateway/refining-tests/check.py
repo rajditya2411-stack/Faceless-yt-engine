@@ -9,8 +9,11 @@ from shared.render_inputs import write_json
 
 
 ECHO_PROFILE = "echo-v1"
+DEXON_PROFILE = "dexon-v1"
 CHARACTER_PROFILE = "character-stills-v1"
 ECHO_ACTIVE_RECT = [0, 656.25, 1080, 607.5]
+DEXON_ACTIVE_RECT = [0, 656.25, 1080, 607.5]
+WIDE_PROFILES = frozenset({ECHO_PROFILE, DEXON_PROFILE})
 
 
 class GateError(ValueError):
@@ -18,12 +21,24 @@ class GateError(ValueError):
 
 
 def resolve_profile(project, profile=None):
-    if profile in {"default", ECHO_PROFILE, CHARACTER_PROFILE}:
+    if profile in {"default", ECHO_PROFILE, DEXON_PROFILE, CHARACTER_PROFILE}:
         return profile
-    if project is not None and Path(project).resolve().parent.name == "echo-engine":
-        return ECHO_PROFILE
-    if project is not None and Path(project).resolve().parent.name == "character-engine":
-        return CHARACTER_PROFILE
+    if project is not None:
+        p = Path(project).resolve()
+        if p.parent.name == "echo-engine":
+            return ECHO_PROFILE
+        if p.parent.name == "character-engine":
+            return CHARACTER_PROFILE
+        if p.parent.name == "minimalism-engine":
+            script_path = p / "script.json"
+            if script_path.is_file():
+                try:
+                    sc = read_json(script_path)
+                    fmt = (sc.get("quality") or {}).get("format")
+                    if sc.get("picture") == "16:9" or fmt in {"dexon-editorial-v1", "cypher-editorial-v1"}:
+                        return DEXON_PROFILE
+                except (OSError, ValueError, GateError):
+                    pass
     return "default"
 
 
@@ -50,10 +65,31 @@ def shallow_span(sample):
     return None
 
 
-def lint_canvas(trace):
+def lint_canvas(trace, *, profile="default"):
     """Flag recurring page chrome using settled Canvas samples as review leads."""
     if not trace:
         return {"sampled_shots": 0, "warnings": []}
+    is_wide = profile in WIDE_PROFILES or trace.get("version") in {"dexon-trace-v1", "echo-trace-v1"}
+    if is_wide:
+        ax, ay, aw, ah = trace.get("active_rect") or DEXON_ACTIVE_RECT
+        warnings = []
+        for shot, samples in zip(trace.get("shots", []), trace.get("frames", [])):
+            if not samples:
+                continue
+            sample = samples[len(samples) // 2]
+            overflow = {
+                label["text"] for label in sample.get("labels", []) if label.get("bounds")
+                and (
+                    label["bounds"][0] < ax - 1
+                    or label["bounds"][1] < ay - 1
+                    or label["bounds"][0] + label["bounds"][2] > ax + aw + 1
+                    or label["bounds"][1] + label["bounds"][3] > ay + ah + 1
+                )
+            } if trace.get("version") in {"dexon-trace-v1", "echo-trace-v1"} else set()
+            if overflow:
+                warnings.append({"check": "text_outside_active_picture", "shot": shot["id"],
+                                 "at": sample["t"], "labels": sorted(overflow)})
+        return {"sampled_shots": len(trace.get("frames", [])), "warnings": warnings}
     warnings, corners, tracks = [], {}, {}
     for shot, samples in zip(trace["shots"], trace["frames"]):
         sample = samples[len(samples) // 2]
@@ -105,14 +141,16 @@ def check_timeline(duration, shots, captions, cameras, *, profile="default", tra
         if index and abs(shots[index - 1]["end"] - shot["at"]) > 0.002:
             problems.append(f'{shot["id"]}: gap or overlap in shot timing')
 
-    if profile == ECHO_PROFILE:
-        if not isinstance(trace, dict) or trace.get("active_rect") != ECHO_ACTIVE_RECT:
-            raise GateError(f"ECHO trace missing or invalid active_rect (expected {ECHO_ACTIVE_RECT})")
+    if profile in WIDE_PROFILES:
+        expected_rect = DEXON_ACTIVE_RECT if profile == DEXON_PROFILE else ECHO_ACTIVE_RECT
+        label_name = "DEXON" if profile == DEXON_PROFILE else "ECHO"
+        if not isinstance(trace, dict) or trace.get("active_rect") != expected_rect:
+            raise GateError(f"{label_name} trace missing or invalid active_rect (expected {expected_rect})")
         own = trace.get("caption_ownership") or {}
         if not own or own.get("totalWords", 0) <= 0:
-            problems.append("ECHO trace missing caption_ownership coverage")
+            problems.append(f"{label_name} trace missing caption_ownership coverage")
         if own.get("duplicatedWords", 0) > 0 or own.get("uncoveredWords", 0) > 0:
-            problems.append(f"ECHO caption ownership violation: {own}")
+            problems.append(f"{label_name} caption ownership violation: {own}")
         problems.extend(trace.get("caption_issues") or [])
         if not captions and own.get("motionCount", 0) != own.get("totalWords", -1):
             problems.append("No ordinary captions and motion captions do not cover all spoken words")
@@ -212,15 +250,16 @@ def check_timeline(duration, shots, captions, cameras, *, profile="default", tra
         if not 0 <= caption["s"] < caption["e"] <= duration + 0.08 or not caption["text"].strip():
             problems.append(f"Empty or invalid caption near {caption['s']:.2f}s")
 
-    if profile == ECHO_PROFILE:
-        def echo_staged(samples):
+    if profile in WIDE_PROFILES:
+        def wide_staged(samples):
             if not samples:
                 return False
             first = samples[0]
             if trace.get("renderer") == "canvas2d":
                 return any(abs(s["zoom"] - first["zoom"]) >= .025
                            or abs(s["x"] - first["x"]) >= 18 or abs(s["y"] - first["y"]) >= 18
-                           for s in samples[1:])
+                           or abs(s["zoom"] - 1) >= .035
+                           for s in samples)
             if first.get("mode") in {"push", "pullback", "detailInsert", "twoPoint"}:
                 return any(
                     sum(abs(a - b) for a, b in zip(s.get("pos", []), first.get("pos", []))) >= 0.15
@@ -230,7 +269,7 @@ def check_timeline(duration, shots, captions, cameras, *, profile="default", tra
                 )
             return False
 
-        staged = [key for key, samples in zip(ids, cameras) if echo_staged(samples)]
+        staged = [key for key, samples in zip(ids, cameras) if wide_staged(samples)]
     else:
         # Require actual evaluated framing, not a search for the word 'zoom' in source code.
         staged = [key for key, samples in zip(ids, cameras) if any(

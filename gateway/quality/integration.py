@@ -4,6 +4,8 @@ import json
 import sys
 import uuid
 
+from shared.media_paths import resolve_candidate_media
+
 from .analysis import build_report
 from .history import baselines, digest, now, project_metadata, save
 from .learning import ENGINES, authoring_context
@@ -57,6 +59,15 @@ class Attempt:
                   if (own.uncoveredWords > 0) issues.push(`uncoveredWords=${own.uncoveredWords}`);
                   return {...trace, caption_issues: issues, tuning: OP.qualityTuning || {}};
                 }""")
+            elif self.meta.get("engine") == "minimalism" and await page.evaluate("() => typeof OP.gatewayTrace === 'function'"):
+                self.trace = await page.evaluate("""() => {
+                  const trace = OP.gatewayTrace();
+                  const own = trace.caption_ownership || {};
+                  const issues = [...(trace.caption_issues || [])];
+                  if (own.duplicatedWords > 0) issues.push(`duplicatedWords=${own.duplicatedWords}`);
+                  if (own.uncoveredWords > 0) issues.push(`uncoveredWords=${own.uncoveredWords}`);
+                  return {...trace, caption_issues: issues, tuning: OP.qualityTuning || {}};
+                }""")
             else:
                 self.trace = await page.evaluate("""async () => {
                   const {captureQuality}=await import('/shared/quality-probe.js');
@@ -80,6 +91,10 @@ class Attempt:
         for key in ("title", "format", "refinement_enabled", "story_sha256", "narration_sha256",
                     "timing_inputs", "render_inputs", "hook_lead", "loop_silence"):
             self.meta[key] = pinned[key]
+        for key in ("fixture", "revision_id", "story_family_id"):
+            self.meta.pop(key, None)
+            if key in pinned:
+                self.meta[key] = pinned[key]
         from tokenizer.tokenize import analyze_script, visual_gaps
         try:
             tokenized = None
@@ -127,9 +142,15 @@ class Attempt:
         if failure is not None:
             metadata["failure"] = failure
         video = self.candidate if self.candidate and self.candidate.is_file() else None
-        if video and (rp_path := video.parent / "refining-pass.json").is_file():
+        folder = self.candidate.parent if self.candidate else None
+        metadata["engine"] = self.meta["engine"]
+        expected = None
+        if folder and (rp_path := folder / "refining-pass.json").is_file():
+            manifest = json.loads(rp_path.read_text(encoding="utf-8"))
+            expected = manifest["sha256"]
+            video = resolve_candidate_media(folder, expected_sha256=expected).path
             try:
-                rp_tech = json.loads(rp_path.read_text(encoding="utf-8")).get("technical", {})
+                rp_tech = manifest.get("technical", {})
                 if "lufs" in rp_tech and "true_peak" in rp_tech and "duration" in rp_tech:
                     metadata["_known_media"] = {
                         "duration": rp_tech["duration"],
@@ -148,6 +169,8 @@ class Attempt:
             report["media_analysis_error"] = str(exc)
         try:
             identity = digest(video) if video else None
+            if expected and identity != expected:
+                raise ValueError("Candidate changed during analysis")
             report.update({**self.meta, "attempt": self.id, "sha256": identity, "at": now(),
                            "path": str(video.resolve()) if video else None,
                            "status": "failed" if failure is not None else "candidate",
@@ -188,16 +211,16 @@ class Attempt:
                 warn(exc)
                 report["history_error"] = str(exc)
             if video:
-                destination = video.parent / "quality-report.json"
+                destination = folder / "quality-report.json"
                 write_json(destination, report)
-                if failure is None and (video.parent / "refining-pass.json").is_file():
+                if failure is None and (folder / "refining-pass.json").is_file():
                     try:
                         from .guidance import write_candidate_guidance
-                        write_candidate_guidance(video.parent, report)
+                        write_candidate_guidance(folder)
                     except Exception as exc:
                         warn(exc)
                 if self.trace:
-                    write_json(video.parent / "quality-trace.json", {"sha256": identity, "trace": self.trace})
+                    write_json(folder / "quality-trace.json", {"sha256": identity, "trace": self.trace})
                 print(f"QUALITY REPORT: {destination}", flush=True)
             else:
                 print(f"QUALITY HISTORY: attempt {self.id}", flush=True)

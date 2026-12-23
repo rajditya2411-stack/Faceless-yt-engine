@@ -26,7 +26,7 @@ REPO_ROOT = ENGINE_DIR.parent
 sys.path.insert(0, str(REPO_ROOT))
 from gateway.review import check as gateway  # noqa: E402
 from shared.earshot_sfx import load_samples  # noqa: E402
-from shared import render_inputs, frame_encoder  # noqa: E402
+from shared import evidence_intake, render_inputs, frame_encoder  # noqa: E402
 VENV_PY = Path(r"C:\Users\inatel\.faceless-shorts\venv\Scripts\python.exe")
 
 
@@ -89,9 +89,14 @@ class RootHandler(SimpleHTTPRequestHandler):
         pass
 
 
+class PreviewServer(ThreadingHTTPServer):
+    # Chromium opens parallel module/font connections during a cold boot.
+    request_queue_size = 64
+
+
 def start_server(root_dir: Path, inputs=None):
     handler = lambda *args, **kwargs: RootHandler(*args, root_dir=root_dir, inputs=inputs, **kwargs)
-    srv = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    srv = PreviewServer(("127.0.0.1", 0), handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv, srv.server_address[1]
 
@@ -128,6 +133,30 @@ def build_audio(project: Path):
     render_inputs.prepare_audio(project, py, render_inputs.VOICE_SCRIPT, render_inputs.WORDS_SCRIPT)
 
 
+def parse_times(raw: str, dur: float, shots=None):
+    """Parse comma-separated timestamps, 'a-b' time ranges, or 'shots' midpoints."""
+    token_str = (raw or "").strip()
+    if not token_str:
+        return [0.5, dur * 0.25, dur * 0.50, dur * 0.75, max(0.5, dur * 0.95)]
+    if token_str.lower() == "shots" and shots:
+        return [max(0.0, min(dur - 0.01, (s["at"] + s["end"]) * 0.5)) for s in shots]
+    out = []
+    for part in token_str.split(","):
+        p = part.strip()
+        if not p:
+            continue
+        if "-" in p and not p.startswith("-"):
+            a_str, b_str = p.split("-", 1)
+            a, b = float(a_str.strip()), float(b_str.strip())
+            lo, hi = min(a, b), max(a, b)
+            steps = 4
+            for k in range(steps):
+                out.append(lo + (hi - lo) * (k / max(1, steps - 1)))
+        else:
+            out.append(float(p))
+    return out
+
+
 def ffprobe_info(path: Path):
     out = subprocess.check_output([
         "ffprobe", "-v", "error", "-show_entries",
@@ -153,10 +182,25 @@ async def run_browser(project: Path, args, quality_attempt=None):
 
 async def render_browser(project, args, quality_attempt, inputs=None, timing=None):
     from playwright.async_api import async_playwright
+    try:
+        evidence = evidence_intake.verify_evidence_manifest(project)
+    except evidence_intake.EvidenceIntakeError as exc:
+        raise gateway.refining.GateError(f"Screenshot evidence for {project.name}: {exc}") from exc
+    entries = [{key: value for key, value in entry.items() if key != "resolved_path"}
+               for entry in evidence["entries"]]
     rel_proj = project.resolve().relative_to(ENGINE_DIR.resolve()).as_posix()
     overrides = {f"/{rel_proj}/{name}": inputs / name
                  for name in ("index.html", "script.json", "story.js", "data/lines.json", "data/words.json")
                  if inputs and (inputs / name).is_file()}
+    if inputs:
+        for entry in evidence["entries"]:
+            relative = f"assets/evidence/{entry['file']}"
+            snapshot = inputs / relative
+            snapshot.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(entry["resolved_path"], snapshot)
+            if evidence_intake.sha256_file(snapshot) != entry["sha256"]:
+                raise gateway.refining.GateError(f"Screenshot changed while staging {entry['shot']} / {entry['file']}")
+            overrides[f"/{rel_proj}/{relative}"] = snapshot
     srv, port = start_server(ENGINE_DIR, overrides)
     started = time.perf_counter()
     profile = {}
@@ -171,12 +215,28 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
                 "--disable-renderer-backgrounding",
             ])
             ctx = await browser.new_context(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
+            if evidence["present"]:
+                # Evidence projects use captured files even when their sources are online.
+                origin = f"http://127.0.0.1:{port}/"
+
+                async def offline_route(route):
+                    if route.request.url.startswith(origin):
+                        await route.continue_()
+                    else:
+                        await route.abort()
+
+                await ctx.route("**/*", offline_route)
             page = await ctx.new_page()
+            await page.add_init_script(f"window.__minimalismEvidence = {json.dumps(entries)};")
             page.on("pageerror", lambda e: errors.append("pageerror: " + str(e)))
             page.on("console", lambda m: errors.append("console.error: " + m.text) if m.type == "error" else None)
 
-            await page.goto(url, wait_until="networkidle")
-            await page.wait_for_function("window.OP && (window.OP.ready === true || window.OP.bootError)", timeout=30000)
+            await page.goto(url, wait_until="domcontentloaded")
+            try:
+                await page.wait_for_function("window.OP && (window.OP.ready === true || window.OP.bootError)", timeout=60000)
+            except Exception as exc:
+                state = await page.evaluate("window.OP ? {ready: !!window.OP.ready, bootError: window.OP.bootError || null} : null")
+                raise SystemExit(f"Engine boot timed out ({exc}); state={state}; errors={errors}") from exc
             boot_err = await page.evaluate("window.OP.bootError || null")
             if boot_err or errors:
                 raise SystemExit("Boot/Page errors:\n" + str(boot_err or "") + "\n" + "\n".join(errors))
@@ -192,13 +252,43 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
                     t += 0.25
                 if errors:
                     raise SystemExit("Runtime errors during sweep:\n" + "\n".join(errors))
-                print(json.dumps({
+                cams = await page.evaluate("window.OP.gatewayCameras?.() ?? []")
+                gateway.preflight(dur, shots, caps, cams, inputs or project)
+                unstable = await page.evaluate("""(shots) => {
+                    const anchors = shots.map(s => (s.at + s.end) / 2);
+                    const before = anchors.map(t => OP.frame(t, 0.8));
+                    for (let i = shots.length - 1; i >= 0; i--) OP.draw(anchors[i]);
+                    return shots.filter((s, i) => OP.frame(anchors[i], 0.8) !== before[i]).map(s => s.id);
+                }""", shots)
+                if unstable:
+                    raise SystemExit(f"Non-deterministic shots detected in --check: {unstable}")
+                warnings = []
+                tok_file = project / "production" / "tokenizer.json"
+                story_file = project / "story.js"
+                if tok_file.is_file() and story_file.is_file():
+                    import re as _re
+                    tok_doc = read_json_no_bom(tok_file)
+                    story_src = story_file.read_text(encoding="utf-8-sig")
+                    cd_map = tok_doc.get("cooldown_active_archetypes") or {}
+                    matched_ids = set(tok_doc.get("summary", {}).get("library_archetypes_matched") or [])
+                    for key in ("drawCityWorld", "statCard", "nodeGraph", "swissSplitCompare", "checklistGrid", "miniTelemetry"):
+                        if _re.search(rf"\b{_re.escape(key)}\b", story_src):
+                            if key.casefold() in cd_map:
+                                warnings.append(f"COOLDOWN REUSE: {key} used in {', '.join(cd_map[key.casefold()])}")
+                            elif key in {"statCard", "nodeGraph", "swissSplitCompare", "checklistGrid"} and not (
+                                {"finance_money_kpi", "network_hub", "comparison_split", "checklist_progress"} & matched_ids
+                            ):
+                                warnings.append(f"UNMATCHED GENERIC WIDGET: {key} not matched by tokenizer; verify storyline fit vs bespoke registerEntity")
+                out_check = {
                     "ok": True,
                     "duration": round(dur, 3),
                     "shots": len(shots),
                     "captions": len(caps),
                     "errors": 0,
-                }, indent=2))
+                }
+                if warnings:
+                    out_check["warnings"] = warnings
+                print(json.dumps(out_check, indent=2))
                 if not args.stills:
                     await browser.close()
                     return
@@ -206,10 +296,7 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
             if args.stills:
                 stills_dir = project / "stills"
                 stills_dir.mkdir(parents=True, exist_ok=True)
-                if args.times:
-                    times = [float(x.strip()) for x in args.times.split(",") if x.strip()]
-                else:
-                    times = [0.5, dur * 0.25, dur * 0.50, dur * 0.75, max(0.5, dur * 0.95)]
+                times = parse_times(args.times, dur, shots)
                 saved = []
                 for idx, st in enumerate(times):
                     st = max(0.0, min(dur - 0.01, st))
@@ -238,7 +325,17 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
                     draw.text((x, th + 24), f"t = {st:.2f}s ({int(round(st / dur * 100))}%)", fill=(244, 241, 234))
                 contact_path = stills_dir / "contact.png"
                 sheet.save(contact_path)
-                print(json.dumps({"stills": [str(p) for _, p in saved], "contact": str(contact_path)}, indent=2))
+                report = {"stills": [str(p) for _, p in saved], "contact": str(contact_path)}
+                proof = await page.evaluate("""async times => {
+                    if (!window.OP.previewCaptions) return null;
+                    const {captionProof} = await import('/core/dexon-proof.js');
+                    return captionProof(times);
+                }""", [st for st, _ in saved])
+                if proof:
+                    proof_path = stills_dir / "caption-proof.png"
+                    proof_path.write_bytes(base64.b64decode(proof.split(",", 1)[1]))
+                    report["caption_proof"] = str(proof_path)
+                print(json.dumps(report, indent=2))
                 await browser.close()
                 return
 

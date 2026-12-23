@@ -1,9 +1,9 @@
 // Minimalism Engine — Style-Native Motion Graphics & UI Widgets
 // 100% locked to Minimalist Swiss Design Sheet:
 // Warm off-white #F4F1EA / #FAF8F2, 1px hairline grids, 1.5-2.5px #232528 borders,
-// muted sage #8AA08B & terracotta #B86B52 accents, masked kinetic typography, clean cursor ripples.
+// DEXON Editorial palette accents, masked kinetic typography, clean cursor ripples.
 import { clamp, lerp, ez, SWISS_EASE, TAU, DEG } from './math.js';
-import { PAL, FONT, rr, circle, ell, poly, line, swissGrid, fitText, setPalette } from './draw.js';
+import { PAL, FONT, rr, circle, ell, poly, line, swissGrid, fitText } from './draw.js';
 import { W, H } from './camera.js';
 import { drawAmbientDepth, lerpColor, rgba, cubicPoint } from '../../shared/stage-details.js';
 
@@ -84,7 +84,6 @@ export function repeatCountMatrix(ctx, b, opts = {}) {
  * Full-screen Swiss editorial canvas with 1px grid, mono index header, ambient depth, and registration ticks.
  */
 export function swissCanvas(ctx, t = 0, opts = {}) {
-  if (opts.palette) setPalette(opts.palette);
   const isDark = opts.theme === 'dark' || PAL.mode === 'dark';
 
   ctx.save();
@@ -206,11 +205,13 @@ export function kineticHeadline(ctx, lines, x, y, p, opts = {}) {
   ctx.textAlign = align;
   ctx.textBaseline = 'alphabetic';
 
-  lines.forEach((txt, i) => {
+  lines.forEach((rawLine, i) => {
+    const itemObj = (rawLine && typeof rawLine === 'object') ? rawLine : { text: String(rawLine ?? '') };
+    const txt = String(itemObj.text ?? '');
     const lp = SWISS_EASE(clamp((p - i * 0.14) / 0.58));
     if (lp <= 0.001) return;
     const ly = y + i * lineH;
-    const isHi = i === hiIdx;
+    const isHi = itemObj.highlight ?? (i === hiIdx);
 
     if (isHi) {
       const mw = Math.min(maxW, ctx.measureText(txt).width);
@@ -224,7 +225,7 @@ export function kineticHeadline(ctx, lines, x, y, p, opts = {}) {
       ctx.globalAlpha *= lp;
       const revealW = boxW * lp;
       rr(ctx, align === 'right' ? bx + (boxW - revealW) : bx, by, revealW, boxH, opts.highlightRadius ?? 12);
-      ctx.fillStyle = hiBg;
+      ctx.fillStyle = itemObj.bg || hiBg;
       ctx.fill();
       ctx.strokeStyle = PAL.border || PAL.gridLine;
       ctx.lineWidth = 1;
@@ -244,7 +245,7 @@ export function kineticHeadline(ctx, lines, x, y, p, opts = {}) {
     ctx.rect(0, ly - size * 0.98, W, lineH * 1.1);
     ctx.clip();
     ctx.globalAlpha *= lp;
-    const textCol = isHi ? hiFg : (i === accentIdx ? accentColor : color);
+    const textCol = itemObj.fg || itemObj.color || (isHi ? hiFg : (i === accentIdx ? accentColor : color));
     const dy = (1 - lp) * size * 0.9;
     fitText(ctx, txt, x, ly + dy, maxW, `800 ${size}px ${FONT.display}`, textCol, align, 'alphabetic');
     ctx.restore();
@@ -324,8 +325,15 @@ export function statCard(ctx, x, y, w, h, p, opts = {}) {
     bg: opts.bg,
     border: opts.border,
   }, (c, cw, ch, u) => {
-    const val = Math.round(lerp(opts.from ?? 0, opts.to ?? 100, ez.out3(u)));
-    const text = `${opts.prefix || ''}${val.toLocaleString()}${opts.suffix || ''}`;
+    const rawVal = opts.valueText ?? opts.value ?? opts.text ?? opts.kpiText;
+    let text;
+    if (rawVal !== undefined && typeof rawVal !== 'number') {
+      text = String(rawVal);
+    } else {
+      const target = typeof rawVal === 'number' ? rawVal : (opts.to ?? 100);
+      const val = Math.round(lerp(opts.from ?? 0, target, ez.out3(u)));
+      text = `${opts.prefix || ''}${val.toLocaleString()}${opts.suffix || ''}`;
+    }
     c.font = `700 22px ${FONT.mono}`;
     c.fillStyle = PAL.slate;
     c.textAlign = 'left';
@@ -567,12 +575,17 @@ export function cursor(ctx, x, y, clickP = 0) {
  * type: 'curtain' | 'slide' | 'iris' | 'gridWipe'
  */
 let TRANS_BUF = null;
-export function transition(ctx, type, p, drawFrom, drawTo) {
+export function transition(ctx, type, p, drawFrom, drawTo, bounds) {
   const u = SWISS_EASE(clamp(p));
   const hasFrom = typeof drawFrom === 'function';
   const hasTo = typeof drawTo === 'function';
   if (u <= 0 || !hasTo) { if (hasFrom) drawFrom(ctx); return; }
   if (u >= 1) { drawTo(ctx); return; }
+
+  const bx = bounds?.x ?? 0;
+  const by = bounds?.y ?? 0;
+  const bw = bounds?.w ?? W;
+  const bh = bounds?.h ?? H;
 
   if (!TRANS_BUF) {
     TRANS_BUF = document.createElement('canvas');
@@ -588,12 +601,13 @@ export function transition(ctx, type, p, drawFrom, drawTo) {
 
   if (type === 'slide') {
     ctx.save();
-    ctx.drawImage(TRANS_BUF, (1 - u) * W, 0);
+    ctx.drawImage(TRANS_BUF, (1 - u) * bw, 0);
     ctx.restore();
   } else if (type === 'iris') {
+    const r = Math.hypot(bw, bh) * 0.52 * u;
     ctx.save();
     ctx.beginPath();
-    ctx.arc(W * 0.5, H * 0.5, u * 1250, 0, TAU);
+    ctx.arc(bx + bw * 0.5, by + bh * 0.5, r, 0, TAU);
     ctx.clip();
     ctx.drawImage(TRANS_BUF, 0, 0);
     ctx.strokeStyle = PAL.ink;
@@ -602,28 +616,28 @@ export function transition(ctx, type, p, drawFrom, drawTo) {
     ctx.restore();
   } else if (type === 'gridWipe') {
     const cols = 4, rows = 6;
-    const cw = W / cols, ch = H / rows;
+    const cw = bw / cols, ch = bh / rows;
     ctx.save();
     ctx.beginPath();
     for (let r = 0; r < rows; r++) {
       for (let c = 0; c < cols; c++) {
         const d = (r + c) / (cols + rows);
         const lu = clamp((u - d * 0.45) / 0.55);
-        if (lu > 0) ctx.rect(c * cw, r * ch, cw * lu + 1, ch + 1);
+        if (lu > 0) ctx.rect(bx + c * cw, by + r * ch, cw * lu + 1, ch + 1);
       }
     }
     ctx.clip();
     ctx.drawImage(TRANS_BUF, 0, 0);
     ctx.restore();
   } else {
-    // 'curtain': clean Swiss vertical shutter wipe
+    // 'curtain': clean Swiss vertical shutter wipe across the active picture bounds
     ctx.save();
     ctx.beginPath();
-    ctx.rect(0, 0, W, H * u);
+    ctx.rect(bx, by, bw, bh * u);
     ctx.clip();
     ctx.drawImage(TRANS_BUF, 0, 0);
     ctx.restore();
-    line(ctx, [[0, H * u], [W, H * u]], PAL.ink, 4);
+    line(ctx, [[bx, by + bh * u], [bx + bw, by + bh * u]], PAL.ink, 4);
   }
 }
 
@@ -723,7 +737,7 @@ export function bezierConnector(ctx, from, to, p = 1, opts = {}) {
   const c2 = toPoint(opts.c2) || (vertical ? [p3[0], p3[1] - dy * bend] : [p3[0] - dx * bend, p3[1]]);
 
   const chaosCol = opts.chaosColor || '#D94E41';
-  const resolvedCol = opts.resolvedColor || (PAL.mode === 'dark' ? PAL.accent : '#16A34A');
+  const resolvedCol = opts.resolvedColor || PAL.cobalt || PAL.accent;
   const col = opts.color || opts.fill
     ? (opts.color || opts.fill)
     : opts.stateProgress !== undefined
@@ -1009,7 +1023,8 @@ export function nodeGraph(ctx, cx, cy, r = 240, nodes = ['1', '2', '3', '4', '5'
   ctx.translate(cx, cy);
   ctx.scale(hp, hp);
   circle(ctx, 0, 0, hubR, hubCol, PAL.border || PAL.gridLine, 1.5);
-  fitText(ctx, opts.centerLabel || 'YOU', 0, 2, hubR * 1.5, `800 ${opts.hubFontSize ?? 34}px ${FONT.display}`, hubFg, 'center', 'middle');
+  const hubText = opts.centerLabel ?? opts.hubLabel ?? opts.hubText ?? opts.hub ?? opts.center ?? opts.title ?? 'YOU';
+  fitText(ctx, String(hubText), 0, 2, hubR * 1.5, `800 ${opts.hubFontSize ?? 34}px ${FONT.display}`, hubFg, 'center', 'middle');
   ctx.restore();
 
   ctx.restore();
@@ -1038,8 +1053,8 @@ export function trendPill(ctx, x, y, text, p = 1, opts = {}) {
   if (u <= 0.01) return 0;
   const s = String(text || '+0.0%');
   const isNeg = opts.negative ?? s.trim().startsWith('-');
-  const bg = opts.bg || (isNeg ? (PAL.roseBg || '#FEE2E2') : (PAL.tint || '#DCFCE7'));
-  const fg = opts.fg || (isNeg ? (PAL.roseInk || '#B91C1C') : (PAL.tintInk || '#15803D'));
+  const bg = opts.bg || (isNeg ? (PAL.vermilion || PAL.roseBg) : (PAL.tint || PAL.evidenceSurface));
+  const fg = opts.fg || (isNeg ? PAL.white : PAL.evidenceInk);
   const sz = opts.size ?? 16;
   ctx.save();
   ctx.globalAlpha *= u;

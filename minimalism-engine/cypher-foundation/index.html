@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DEXON Foundation</title>
+  <style>
+    body { margin: 0; background: #111110; }
+    canvas { display: block; height: 100vh; margin: auto; }
+    body.capture canvas { height: auto; }
+    button { position: fixed; top: 1rem; left: 1rem; }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <button id="play" hidden>Play preview</button>
+  <script>
+    document.body.classList.toggle('capture', new URLSearchParams(location.search).has('capture'));
+  </script>
+  <script type="module" src="./story.js"></script>
+</body>
+</html>

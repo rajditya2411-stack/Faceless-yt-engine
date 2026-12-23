@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "file": "repo.png",
+      "url": "https://github.com/astral-sh/uv",
+      "captured_at": "2026-12-22T14:53:17.432298+00:00",
+      "sha256": "d5ea004004c4db1609eaac8c1ba438f997f0ac8913225c87dd65cab044463935",
+      "crop_rect": [
+        0,
+        0,
+        405,
+        106
+      ],
+      "source_dims": [
+        405,
+        106
+      ],
+      "shot": "repo",
+      "purpose": "GitHub README lists Python version management",
+      "redactions": []
+    },
+    {
+      "file": "blog.png",
+      "url": "https://astral.sh/blog/uv-unified-python-packaging",
+      "captured_at": "2026-12-22T14:53:20.526292+00:00",
+      "sha256": "f23aeb76aa823f4e259d5830000d5fd091a33a8b7e1c678083228054547ae99c",
+      "crop_rect": [
+        0,
+        0,
+        567,
+        181
+      ],
+      "source_dims": [
+        567,
+        181
+      ],
+      "shot": "blog",
+      "purpose": "Astral explains that uv can install Python",
+      "redactions": []
+    }
+  ]
+}

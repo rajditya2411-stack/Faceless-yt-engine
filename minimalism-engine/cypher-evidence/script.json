@@ -1,0 +1,21 @@
+{
+  "title": "DEXON — Who installs Python?",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.1,
+  "outro": 0.08,
+  "gap": 0.16,
+  "quality": {
+    "format": "dexon-editorial-v1"
+  },
+  "lines": [
+    {
+      "text": "The GitHub readme says U V can manage Python versions.",
+      "caps": "The GitHub *readme | says U V can | manage Python *versions."
+    },
+    {
+      "text": "Astral's blog shows the command. U V Python install.",
+      "caps": "Astral's *blog | shows the *command. | U V Python *install."
+    }
+  ]
+}

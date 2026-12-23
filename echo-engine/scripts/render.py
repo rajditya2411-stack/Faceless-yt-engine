@@ -342,13 +342,30 @@ async def render_browser(project: Path, args, quality_attempt=None, inputs=None,
                 await gateway.inspect_project(page, project, dur, shots, caps)
                 if errors:
                     raise SystemExit("Runtime errors during sweep:\n" + "\n".join(errors))
-                print(json.dumps({
+                advisories = []
+                own = await page.evaluate("window.OP.captionOwnership ? window.OP.captionOwnership() : null")
+                if own and own.get("totalWords", 0) > 0 and dur >= 15.0:
+                    words_n = own["totalWords"]
+                    wpm = words_n / (dur / 60.0)
+                    motion_pct = 100.0 * own.get("motionCount", 0) / words_n
+                    if words_n > 90:
+                        advisories.append(f"word_count={words_n} (>90; top ECHO target is 70-82 words)")
+                    if dur > 39.0 or dur < 26.0:
+                        advisories.append(f"duration={dur:.1f}s (top ECHO sweet spot is 33-37s)")
+                    if wpm > 152.0:
+                        advisories.append(f"wpm={wpm:.1f} (fast read; top ECHO target is 120-138 WPM)")
+                    if motion_pct < 20.0:
+                        advisories.append(f"kinetic_pct={motion_pct:.0f}% (<20%; top ECHO target is 40-50% open kinetic type)")
+                payload = {
                     "ok": True,
                     "duration": round(dur, 3),
                     "shots": len(shots),
                     "captions": len(caps),
                     "errors": 0,
-                }, indent=2))
+                }
+                if advisories:
+                    payload["echo_advisories"] = advisories
+                print(json.dumps(payload, indent=2))
                 if not args.stills:
                     await browser.close()
                     return
@@ -357,7 +374,18 @@ async def render_browser(project: Path, args, quality_attempt=None, inputs=None,
                 stills_dir = project / "stills"
                 stills_dir.mkdir(parents=True, exist_ok=True)
                 if args.times:
-                    times = [float(x.strip()) for x in args.times.split(",") if x.strip()]
+                    toks = [x.strip() for x in args.times.split(",") if x.strip()]
+                    if len(toks) == 1 and toks[0].lower() == "shots" and shots:
+                        times = [max(0.0, min(dur - 0.01, (s["at"] + s["end"]) * 0.5)) for s in shots]
+                    else:
+                        times = []
+                        for p in toks:
+                            if "-" in p and not p.startswith("-"):
+                                a_s, b_s = p.split("-", 1)
+                                lo, hi = sorted((float(a_s), float(b_s)))
+                                times.extend(lo + (hi - lo) * (k / 3.0) for k in range(4))
+                            else:
+                                times.append(float(p))
                 else:
                     times = [0.5, dur * 0.25, dur * 0.50, dur * 0.75, max(0.5, dur * 0.95)]
                 saved = []
@@ -386,6 +414,14 @@ async def render_browser(project: Path, args, quality_attempt=None, inputs=None,
                     draw.text((x, th + 24), f"t = {st:.2f}s ({int(round(st / dur * 100))}%)", fill=(240, 120, 74))
                 contact_path = stills_dir / "contact.png"
                 sheet.save(contact_path)
+                try:
+                    from gateway.quality.history import project_metadata
+                    from gateway.quality.return_path import echo_preview_trace, preview
+                    trace = await echo_preview_trace(page, dur)
+                    render_inputs.write_json(stills_dir / "sie-trace.json", trace)
+                    preview(project, project_metadata(project), trace)
+                except Exception as exc:
+                    print(f"QUALITY INCOMPLETE: {exc}", file=sys.stderr)
                 print(json.dumps({"stills": [str(p) for _, p in saved], "contact": str(contact_path)}, indent=2))
                 await browser.close()
                 return

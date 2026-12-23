@@ -1,6 +1,50 @@
 # Directing a Brutalist ECHO short
 
-Use the [ECHO profile](../profiles/ECHO.md), [quality boundary](boundary.md) and [nine-sheet library index](core/library.js). Choose a new scene arrangement from the brief and inspect the closest different story before repeating an explanation layout.
+## Applied psychology lane: Spot & Build (mandatory)
+
+ECHO spots hidden psychology running in everyday life and hands viewers a clean leverage move to **build, decide, focus, or communicate better**. **Do NOT make a dating/relationship/crush/ex/texting-anxiety channel** — keep the sharp self-recognition and micro-moment pacing learned from top-performing episodes, applied to non-relationship arenas:
+- **Building & execution:** starting resistance, perfectionism traps, sunk effort on dead projects, planning fallacy, shiny-object switching.
+- **Focus & self-control:** attention residue, notification loops, friction defaults, willpower depletion, decision fatigue.
+- **Communication & rooms:** spotlight anxiety in meetings/presentations, status framing, persuasion/reciprocity, saying no without guilt, active listening.
+- **Learning & judgment:** illusion of competence, confirmation bias in work/ideas, framing effects, anchoring, loss aversion in career/money choices.
+
+### Proven 6-beat Spot-to-Build formula
+- **Target envelope:** **6 lines · 70–82 words · 33–37 s · 120–138 WPM** (user's ElevenLabs Nishi voicenote). Avoid tutorial openings (*"Turn off X"*, *"Check your cart"*), bloated 41–54 s runtimes, and rushed 175–204 WPM reads.
+- **Beat 0 (Catch):** 10–14 word 2nd-person everyday reversal you caught yourself doing (*"You spent forty minutes picking a font before writing one line."*).
+- **Beat 1 (Micro-moment):** Hyper-specific time, prop, or physical action (`2:14 PM`, `tab #17`, `cursor blinking`).
+- **Beat 2–3 (Proof):** One real, verified named/controlled study or observable mechanism — zero fabricated numbers.
+- **Beat 4 (Name it):** *"Psychologists call this [Effect]."* + 1 crisp sentence explaining the brain's shortcut.
+- **Beat 5 (Reframe + Build patch):** *"You weren't [flaw]. You were running a [system metaphor]."* + a tight practical override the viewer can actually use today (*"Spot the stall. Ship the ugly draft."*).
+
+### Visual rhythm & motion floor (learned from ECHO data)
+- **40–50% open kinetic typography** (`captionOwner: 'motion'`) — cuts that dropped to 0% kinetic lagged dramatically.
+- **Crisp 3-color Ink / Paper / Signal alternation** — alternate high-contrast Ink and Paper beats; never lock an entire episode onto heavy all-dark slabs or noisy 9–41 color palettes.
+- **Sustained active motion:** aim for `mean_luma_change >= 1.2`, `end_hold_s <= 1.0`, zero `echo_text_outside_active_picture`, and clean `caption_ownership` (`duplicatedWords: 0`, `uncoveredWords: 0`).
+
+## Choose the action
+
+Start with the viewer’s question. For every hard beat record **visible start → action → changed state → exact cue → next cut** alongside the question. During pitching, mark timing provisional. Replace it with a verified word and occurrence or a frame on the agreed clock before animating. Draw the strongest silent frame first.
+
+| What must a viewer infer? | Try this first | Failure signal |
+| --- | --- | --- |
+| Why did it move? | Open the casing. Follow the force through one connected silhouette. | The effect precedes contact or disappears under a label. |
+| Which choice works? | Establish a common origin. Change one constraint and follow the chosen path. | A camera move changes the apparent distance. |
+| What went missing? | Establish the occupied space and its contour. Remove the object, preserve the witness mark. | A caption is the only evidence. |
+| Why does a word matter? | Give the verb its physical direction. Hold the rest of the sentence still. | A striking word disrupts reading order. |
+
+Only now decide whether to reuse a callable behavior, adapt its geometry or draw the action locally. A zero-match tokenizer report is a normal reason to draw. Check the [profile](../profiles/ECHO.md) and [boundary](boundary.md). For continuity compare the closest different story after the pitch.
+
+Before writing a custom comparison, connector, cut, or caption, check the tokenizer's `library_matches` and `choreography` for Sheet 01–09 and Kinetic Sheet 01 candidates. Read the match reason and check the actual signature and data fields in the [Sheet quick picker](MOTION.md#sheet-quick-picker).
+
+### Three worked briefs
+
+**Science • Can a push become a lift?** Two equal pistons start level. On line 0 “push” at .08 s, displace a single orange liquid volume. At 2.40 s the caps sit 140 logical pixels either side of the reference. Hold through frame 93. Match the raised piston into the return at frame 94. Read the [working shot plan](fluid-link/production/shot-plan.md) for the rejected close-up and opposite stroke.
+
+**Sport • Is the near passing lane still open?** At frame 0 a puck and two teammates form a triangle on a rink. From frames 12–30 a defender crosses the short lane. On the frame-30 decision, erase only the blocked projection. Slide the puck off the boards into the far receiver’s reach by frame 72. Cut on the catching stick at 73. Lock the overhead view so the obstruction and bank angle remain comparable. An alternate insert could show the stick closing the gap but loses the far option.
+
+**Original mystery • Which print left the archive?** Three prints hang from a line. The lights cut at frame 18. At frame 24 restore the same view with the center print gone. Its two empty clips swing inward through frame 42 while a torn paper corner remains trapped. Follow the corner’s diagonal into the matching tear in a folded envelope at frame 54. The gap holds the viewer's eye. A close shot of the envelope alone would conceal the missing print.
+
+**Weak version** of the mystery shows three cards reading “missing”, “clue”, “found”. Muting or covering the words removes the entire deduction. **Repair** by keeping the clips, torn corner and matching contour in view across the cut. Test whether someone can point to the evidence without reading.
 
 Start with the [shared director](../tokenizer/DIRECTOR.md) and the user's brief. ECHO supplies a stage, typography, props, and editing tools. Hook, bridge, reveal and Mirror are optional compositional approaches. The story can start on a prop insert, build around one sustained conversation, leave the mechanism unnamed until later, or end on another image when the approved narration calls for it. A narration line, a visual shot, and a subtitle page are three independently chosen units.
 

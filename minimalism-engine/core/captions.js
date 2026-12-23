@@ -1,9 +1,10 @@
-// Minimalism Engine — Safe-Zone-Compliant Swiss Karaoke Captions
+// Minimalism Engine — DEXON portrait captions
 // Kept cleanly inside 9:16 Safe Zone: above bottom 22% (y <= 1497) and left of right 12% (x <= 950).
-import { clamp, seg, SWISS_EASE } from './math.js';
+import { seg, SWISS_EASE } from './math.js';
 import { PAL, FONT, rr } from './draw.js';
 import { T, lineWords } from './timing.js';
 import { captionPages, pageEnd } from '../../shared/caption-pages.js';
+import { DEXON_STYLES, drawDexonCaption, phrasePages } from './dexon-captions.js';
 import {
   hasMotionCaptionShots,
   getMotionIntervals,
@@ -102,7 +103,17 @@ export function buildCaptions(script, opts = {}) {
   activeMotionIntervals = optInMotion ? getMotionIntervals(shots, totalDuration) : [];
 
   const nm = (w) => String(w).toLowerCase().replace(/[^a-z0-9']+/g, '');
-  const pauseAware = script.captionPaging === 'pause-aware';
+  const dexon = script.quality?.format === 'dexon-editorial-v1';
+  const pauseAware = script.captionPaging === 'pause-aware' || (dexon && !script.captionPaging);
+  function pages(text, words) {
+    const tokens = text.trim().split(/\s+/);
+    if (dexon && !script.captionPaging && tokens.length === words.length &&
+        words.every((word, i) => nm(word.w) === nm(tokens[i]))) {
+      return phrasePages(words.map((word, i) => ({ ...word, w: tokens[i] })))
+        .map(group => group.map(word => word.w).join(' '));
+    }
+    return autoChunks(text, pauseAware ? words : [], nm);
+  }
   let boundarySplits = 0;
 
   (script.lines || []).forEach((ln, i) => {
@@ -110,7 +121,7 @@ export function buildCaptions(script, opts = {}) {
     if (!ws.length) return;
 
     if (!optInMotion) {
-      const chunks = (ln.caps ? ln.caps.split('|') : autoChunks(ln.text, pauseAware ? ws : [], nm))
+      const chunks = (ln.caps ? ln.caps.split('|') : pages(ln.text, ws))
         .map((s) => s.trim()).filter(Boolean);
       for (const page of matchChunksToWords(i, chunks, ws, nm)) {
         caps.push({
@@ -128,7 +139,7 @@ export function buildCaptions(script, opts = {}) {
       motionWords.push(...part.motionWords);
       for (const run of part.ordinaryRuns) {
         const runText = run.words.map((w) => w.w).join(' ');
-        const chunks = autoChunks(runText, pauseAware ? run.words : [], nm)
+        const chunks = pages(runText, run.words)
           .map((s) => s.trim()).filter(Boolean);
         for (const page of matchChunksToWords(i, chunks, run.words, nm)) {
           caps.push({
@@ -256,10 +267,13 @@ export function drawCaption(ctx, t, opts = {}) {
   if (isTimeInMotionInterval(t, activeMotionIntervals)) return;
   const c = caps.find((it) => t >= it.s && t < it.e);
   if (!c) return;
+  const mode = opts.mode || captionStyle.mode || 'karaoke';
+  if (DEXON_STYLES.includes(mode)) {
+    return drawDexonCaption(ctx, c, t, mode, { ...CAP_SAFE, y: opts.y ?? CAP_SAFE.y, accent: opts.accent ?? captionStyle.accent ?? 'beige' });
+  }
   const lt = t - c.s;
   const u = SWISS_EASE(seg(lt, 0, 0.14));
   const dy = (1 - u) * 16;
-  const mode = opts.mode || captionStyle.mode || 'karaoke';
   const karaoke = mode !== 'static';
 
   ctx.save();
@@ -275,16 +289,11 @@ export function drawCaption(ctx, t, opts = {}) {
   const pillW = tw + padX * 2;
   const fit = Math.min(1, CAP_SAFE.maxW / Math.max(1, pillW));
 
-  ctx.translate(CAP_SAFE.x, CAP_SAFE.y + dy);
+  ctx.translate(CAP_SAFE.x, (opts.y ?? CAP_SAFE.y) + dy);
   ctx.scale(fit, fit);
 
-  const isDarkTheme = PAL.mode === 'dark';
-  const pillFill = karaoke
-    ? (PAL.tooltipBg || (isDarkTheme ? '#1F262E' : '#18181B'))
-    : PAL.ink;
-  const pillBorder = karaoke
-    ? (isDarkTheme ? 'rgba(255, 255, 255, 0.14)' : 'rgba(255, 255, 255, 0.10)')
-    : PAL.bgCard;
+  const pillFill = PAL.tooltipBg;
+  const pillBorder = PAL.border;
 
   if (!karaoke) {
     rr(ctx, -pillW * 0.5 + 4, -44 + 4, pillW, 88, 16);
@@ -301,33 +310,29 @@ export function drawCaption(ctx, t, opts = {}) {
     ctx.restore();
   }
 
-  rr(ctx, -pillW * 0.5, -44, pillW, 88, karaoke ? 16 : 16);
+  rr(ctx, -pillW * 0.5, -44, pillW, 88, 16);
   ctx.fillStyle = pillFill;
   ctx.fill();
   ctx.strokeStyle = pillBorder;
   ctx.lineWidth = karaoke ? 1 : 2.5;
   ctx.stroke();
 
-  // Understated refined active highlight (never neon)
-  const refinedHi = isDarkTheme ? (PAL.accent || '#34D399') : '#93C5FD';
-  const mutedCol = PAL.tooltipMuted || 'rgba(255, 255, 255, 0.52)';
-
   let cx = -tw * 0.5;
   c.words.forEach((w, i) => {
     const isActive = karaoke && t >= w.s && t < w.e;
     if (!karaoke) {
-      ctx.fillStyle = w.hi ? '#E5A35D' : PAL.bgCard;
+      ctx.fillStyle = w.hi ? PAL.accent : PAL.tooltipInk;
       ctx.fillText(w.txt, cx, 2);
     } else if (isActive) {
       const pop = 1 + 0.05 * SWISS_EASE(seg(t - w.s, 0, 0.12));
       ctx.save();
       ctx.translate(cx + ws[i] * 0.5, 2);
       ctx.scale(pop, pop);
-      ctx.fillStyle = w.hi ? refinedHi : (PAL.tooltipInk || '#FFFFFF');
+      ctx.fillStyle = w.hi ? PAL.accent : PAL.tooltipInk;
       ctx.fillText(w.txt, -ws[i] * 0.5, 0);
       ctx.restore();
     } else {
-      ctx.fillStyle = mutedCol;
+      ctx.fillStyle = PAL.tooltipMuted;
       ctx.fillText(w.txt, cx, 2);
     }
     cx += ws[i] + sp;

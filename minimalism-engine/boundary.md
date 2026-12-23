@@ -1,10 +1,19 @@
-# Minimalism quality boundary
+# DEXON quality boundary
 
-Apply the [shared quality floor](../boundary.md) and select the [channel profile](../profiles/README.md). Use precise alignment, generous readable spacing, quiet layered depth, and restrained semantic color. Establish the primary evidence at entry. Supporting panels should reveal an actual fact, state or relation. Separate the evidence from optional decoration and preserve clear caption and platform margins.
+Apply the [shared quality floor](../boundary.md) and [DEXON profile](../profiles/DEXON.md). Use pure Near-Black `#111110` and Pure White `#FFFFFF` with Warm Beige `#E6D3B5` (baseline, 2 px dark keyline on white), **Signal Cobalt `#1F5EFF`** (verified wins, live demos, code additions, specs), and **Newsroom Vermilion `#E03A24`** (breaking labels, caveats, `"The catch?"`, gated/invite-only). Never mix Cobalt and Vermilion on the same element. All peat/greenish legacy palettes (`#142A26`, `#D9F24F`, `#DFE5CD`, `#8AA08B`, green world trees) are retired and removed from the engine core. Preserve original source colors. Geist carries editorial text and IBM Plex Mono carries short technical labels.
+
+**Mandatory caption & kinetic typography rule:** Show stylised captions (`editorial` / `focus` / `paper` with `captionAccent`) **only** over visual elements (silhouette, widgets, B-roll, or screenshots). On open lines with nothing else on screen, do **not** add filler covers — use kinetic typography (`captionOwner: 'motion'`) directly with zero duplicate caption bar.
 
 Show a consequential change on cue. Use a detail insert, object handoff or meaningful reframe when it clarifies the change. Check the start, cue, and settled frame at phone size. Review the exact candidate with sound. The [benchmark tracker](../BENCHMARK/BENCHMARK_TRACKER.md) supplies channel-specific references and proof expectations.
 
-## Observed boundary notes
+## Active DEXON boundary / benchmark reference (`dexon-editorial-v1`)
+
+- **`dexon vids/gpt-ada-voyager.mp4`** (`minimalism-engine/gpt-ada-voyager/renders/gateway/render-ct3r_rq3/candidate.mp4`, SHA-256 `96aab75875e955f20256ebe9427e9425ba8871fae89cfb246d755d16d7e3ffcc`, `57.000 s`, `1080×1920 @ 30 fps`, `-13.9 LUFS / -2.6 dBTP`, **`motion: 100.0` [16/16 cues], `editing: 100.0`, `backgrounds: 100.0` [8/8 shots], `rounded_paths_observed: 0`, `findings: []`**):
+  - **Voice:** ElevenLabs **Habib - Crisp, Energetic Tech Narrator** (`B38bnACm3cY51Va1UYDR`), imported & Whisper-aligned (`136` words).
+  - **Proof timestamps:** `0.60 s` (`releaseBrief` v2), `9.80 s` (`FILM → TO PLAYABLE 3D GAME` Cobalt sweep), `12.40 s` (open `Look deeper.`), `16.50–20.10 s` (pixel-exact Cobalt underlines on `toms-90-linux.png`), `22.50–31.00 s` (`90%` → 3-step `workflowTrace` → `shutterWipe16x9` → 3-bar `benchmarkComparison` → `5.0×` Cobalt hero + Cobalt `focus` captions), `37.20 s` (open Vermilion `why isn't it / inside your [ChatGPT?]`), `43.00 s` (fresh OpenAI System Card `2.1.2` `Critical threshold for` Vermilion underline), `45.80 s` (`sourceVerdict`), `50.50 s` (`AMD, Epic Games, Shopify`), `56.20 s` (open Vermilion strike `It's invite-only.`).
+  - **Deferred note:** Wiring the updated Minimalism / DEXON Stitch engine directly into automated **SIE** scoring/rules (`graphics`/`widgets` coverage, widescreen `x < 60` lint, dark-stage `black_frames` exemption) is intentionally deferred to a later pass.
+
+## Historical Minimalism observations
 
 - **`YT-videos/23-the-122m-fake-invoice-scam.mp4` (`minimalism-engine/fake-invoice-scam/renders/gateway/render-zi0eh3f4`, SHA-256 `11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b`):** Clean Minimalism editorial surfaces and framing, but **too little within-shot motion and too few transitions** (hard cuts only between shots, with panels sitting mostly static after initial settle). Future Minimalism shorts must pair editorial clarity with sustained cue-driven motion and deliberate transitions between beats.
 - **Post-20 template regression (`#26`–`#30`):** Copy-pasting `page()` + static `editorialCard(..., 1)` stacks with flat `1.04` zooms, mis-called APIs (`bezierConnector` / `progressBar` / `repeatCountMatrix` / `sfx` / `qualityCues`), and offloading camera energy to external Remotion wrappers degrades craft and misses Gateway motion evidence. Author bespoke scenes, animated entrances, and dynamic `camera.js` `drift`/`punches`/`shakes` natively in `story.js`.

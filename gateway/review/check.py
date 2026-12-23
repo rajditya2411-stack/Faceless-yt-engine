@@ -27,6 +27,18 @@ LESSONS = ROOT / "gateway/lessons.md"
 LAYOUTS = {"establishing", "close-up", "split", "network", "timeline", "grid",
            "centered-card", "asymmetric", "map", "full-bleed"}
 ECHO_LAYOUTS = LAYOUTS | {"editorial", "mirror"}
+DEXON_LAYOUTS = LAYOUTS | {
+    "editorial", "release-brief", "full-bleed-evidence", "evidence-zoom",
+    "workflow-trace", "benchmark", "kinetic-type", "kinetic-verdict",
+    "kinetic-strike", "presenter", "source-verdict",
+}
+DEXON_PARADIGMS = {
+    "hero", "comparison", "living-metric", "sourceTag", "releaseBrief",
+    "screenshot", "newsLabel", "workflowTrace", "benchmarkComparison",
+    "resultType", "sourceVerdict", "shutterWipe16x9", "kineticType",
+    "kineticVerdictSplit", "kineticStrikeReplace", "editorial-caption",
+    "focus-caption", "paper-caption",
+}
 CHARACTER_LAYOUTS = LAYOUTS | {"insert", "reaction", "character-action"}
 CHECKS = ("framing", "safe_zones", "story_evidence", "visual_change", "continuity")
 WHOLE_CLIP = ("hook", "pacing", "caption_sync", "audio", "payoff_and_loop")
@@ -44,11 +56,12 @@ def preflight(duration, shots, captions, cameras, project, *, profile="default",
 async def inspect_project(page, project, duration, shots, captions, *, trace=None, profile=None):
     profile = refining.resolve_profile(project, profile)
     cameras = await page.evaluate("OP.gatewayCameras()")
-    if profile == refining.ECHO_PROFILE:
+    if profile in refining.WIDE_PROFILES:
+        is_dexon = profile == refining.DEXON_PROFILE
         if trace is None:
             trace = await page.evaluate("OP.gatewayTrace ? OP.gatewayTrace() : null")
         if not trace or trace.get("renderer") != "canvas2d":
-            raise refining.GateError("ECHO requires the Canvas 2D stage")
+            raise refining.GateError(f"{'DEXON' if is_dexon else 'ECHO'} requires the Canvas 2D stage")
         result = preflight(duration, shots, captions, cameras, project, profile=profile, trace=trace)
         report = await page.evaluate("""async (shots) => {
           const anchors = shots.flatMap(shot => [
@@ -65,9 +78,10 @@ async def inspect_project(page, project, duration, shots, captions, *, trace=Non
           return {unstable, count};
         }""", shots)
         if report["unstable"]:
-            raise refining.GateError(f"Non-deterministic ECHO shots: {report['unstable']}")
-        return {**result, "profile": profile, "echo_trace": trace,
-                "browser_sample_count": report["count"], "canvas_lint": {"sampled_shots": 0, "warnings": []}}
+            raise refining.GateError(f"Non-deterministic {'DEXON' if is_dexon else 'ECHO'} shots: {report['unstable']}")
+        key = "dexon_trace" if is_dexon else "echo_trace"
+        return {**result, "profile": profile, key: trace,
+                "browser_sample_count": report["count"], "canvas_lint": refining.lint_canvas(trace, profile=profile)}
 
     result = preflight(duration, shots, captions, cameras, project, profile=profile)
     report = await page.evaluate("""async (shots) => {
@@ -120,7 +134,7 @@ def new_candidate(project, target):
     return Path(tempfile.mkdtemp(prefix="render-", dir=base)) / "candidate.mp4"
 
 
-def proof_sheet(candidate, shots, duration, *, profile="default"):
+def proof_sheet(candidate, shots, duration, *, profile="default", wide=False):
     from PIL import Image, ImageDraw
 
     last = max(0, math.floor(duration * 30) - 1)
@@ -151,8 +165,8 @@ def proof_sheet(candidate, shots, duration, *, profile="default"):
                     sheet.paste(image, (x, 26))
                     sheet.paste(image, (x, 540))
                 draw.text((x, 513), f"{number / 30:.2f}s", fill="white")
-                if profile == refining.ECHO_PROFILE:
-                    draw.rectangle((x, 540 + 164, x + 270, 540 + 316), outline="#f0784a", width=2)
+                if profile == refining.ECHO_PROFILE or wide:
+                    draw.rectangle((x, 540 + 164, x + 270, 540 + 316), outline="#f0784a" if profile == refining.ECHO_PROFILE else "#e6d3b5", width=2)
                     draw.rectangle((x + 12, 540 + 292, x + 258, 540 + 314), outline="#5b8db8", width=2)
                     draw.rectangle((x + 15, 540 + 168, x + 255, 540 + 312), outline="#ff5369", width=1)
                 else:
@@ -175,13 +189,22 @@ def prepare(candidate, target, project, duration, shots, probe, technical, *, sf
     except (FileNotFoundError, ImportError, ValueError, subprocess.SubprocessError) as exc:
         diagnostics = {"unavailable": str(exc)}
     metrics["edit_diagnostics"] = diagnostics
-    samples = proof_sheet(candidate, shots, metrics["duration"], profile=profile)
+    wide = False
+    script_file = Path(project) / "script.json"
+    if script_file.is_file():
+        try:
+            wide = refining.read_json(script_file).get("picture") == "16:9"
+        except (OSError, ValueError):
+            wide = False
+    samples = proof_sheet(candidate, shots, metrics["duration"], profile=profile, wide=wide)
     capture_id = refining.digest(candidate)
     is_echo = profile == refining.ECHO_PROFILE
-    if is_echo:
+    is_dexon = profile == refining.DEXON_PROFILE
+    if is_echo or is_dexon:
         if diagnostics.get("bar_leak_frames"):
-            raise refining.GateError("ECHO active picture leaked into the black bars")
-        canvas_status = "pass" if "bar_leak_frames" in diagnostics else "needs_review"
+            raise refining.GateError(f"{'DEXON' if is_dexon else 'ECHO'} active picture leaked into the black bars")
+        lint = technical.get("canvas_lint") or {"warnings": []}
+        canvas_status = "needs_review" if lint.get("warnings") else ("pass" if "bar_leak_frames" in diagnostics else "needs_review")
     elif profile == refining.CHARACTER_PROFILE:
         canvas_status = "pass" if technical.get("renderer") == "remotion-stills" else "needs_review"
     else:
@@ -258,13 +281,20 @@ def load_capture(folder, *, explicit_path=None):
 def review_checks(review, manifest):
     profile = manifest.get("profile", "default")
     is_echo = profile == refining.ECHO_PROFILE
-    allowed_layouts = {
+    is_dexon = profile == refining.DEXON_PROFILE
+    webgl = manifest.get("technical", {}).get("renderer") == "roblox-webgl"
+    allowed_layouts = CHARACTER_LAYOUTS if webgl else {
         refining.ECHO_PROFILE: ECHO_LAYOUTS,
+        refining.DEXON_PROFILE: DEXON_LAYOUTS,
         refining.CHARACTER_PROFILE: CHARACTER_LAYOUTS,
     }.get(profile, LAYOUTS)
+    allowed_paradigms = DEXON_PARADIGMS if is_dexon else {"hero", "comparison", "living-metric"}
     if (review.get("sha256") != manifest["sha256"] or review.get("decision") != "pass"
             or not str(review.get("reviewer", "")).strip() or review.get("full_playback_with_audio") is not True):
-        raise refining.GateError("Approve this exact candidate and attest full playback with audio")
+        raise refining.GateError(
+            "Approve this exact candidate and attest full playback with audio "
+            '(set "decision": "pass", non-empty "reviewer", and "full_playback_with_audio": true)'
+        )
     problems = [f"Whole clip: describe observed {key}" for key in WHOLE_CLIP
                 if not observation(review.get("whole_clip", {}).get(key))]
     flat_echo = is_echo and manifest.get("technical", {}).get("echo_trace", {}).get("renderer") == "canvas2d"
@@ -281,7 +311,7 @@ def review_checks(review, manifest):
         shot_id = shot["id"]
         layout = row.get("layout")
         if layout not in allowed_layouts:
-            problems.append(f"{shot_id}: assign a supported dominant composition")
+            problems.append(f"{shot_id}: assign a supported dominant composition (allowed: {', '.join(sorted(allowed_layouts))})")
         streak = streak + 1 if (previous == layout and layout is not None) else 1
         if (is_echo and previous == layout and layout is not None) or (not is_echo and streak >= 3):
             problems.append(f"{shot_id}: repeats preceding {layout} layout; restage the beat")
@@ -293,10 +323,10 @@ def review_checks(review, manifest):
         span = row.get("focal_span_px", [])
         if (not isinstance(span, list) or len(span) != 2
                 or not all(type(x) is int for x in span) or not 0 <= span[0] < span[1] <= 1080):
-            problems.append(f"{shot_id}: give measured x bounds of the focal group")
-        elif not is_echo and row.get("isolated_card") is True and span[1] - span[0] < 420:
+            problems.append(f"{shot_id}: give measured x bounds [minX, maxX] of the focal group (2 ints, 0..1080)")
+        elif not (is_echo or is_dexon or webgl) and row.get("isolated_card") is True and span[1] - span[0] < 420:
             problems.append(f"{shot_id}: isolated {span[1]-span[0]}px card; widen it or stage a supporting group")
-        if type(row.get("isolated_card")) is not bool:
+        if not webgl and type(row.get("isolated_card")) is not bool:
             problems.append(f"{shot_id}: indicate whether the focal group is an isolated card")
         for key in CHECKS:
             if not observation(row.get("observations", {}).get(key)):
@@ -304,8 +334,8 @@ def review_checks(review, manifest):
         if flat_echo and not observation(row.get("observations", {}).get("entry_and_depth")):
             problems.append(f"{shot_id}: record the entry focal evidence and the flat layer separation")
         tags = row.get("paradigms", [])
-        if not isinstance(tags, list) or any(tag not in {"hero", "comparison", "living-metric"} for tag in tags):
-            problems.append(f"{shot_id}: use only documented paradigm tags")
+        if not isinstance(tags, list) or any(tag not in allowed_paradigms for tag in tags):
+            problems.append(f"{shot_id}: use only documented paradigm tags ({', '.join(sorted(allowed_paradigms))})")
     min_layouts = min(3 if is_echo else 2, len(expected))
     if len(layouts & allowed_layouts) < min_layouts:
         problems.append(f"Use at least {min_layouts} visibly distinct layouts across the edit")
@@ -376,7 +406,18 @@ def release(folder, *, explicit_path=None):
             raise refining.GateError(f"Add timestamped prevention evidence for {item}")
     target = Path(manifest["target"])
     if is_within_root(folder, ROOT):
-        engine = {refining.ECHO_PROFILE: "echo", refining.CHARACTER_PROFILE: "character"}.get(profile)
+        engine = {
+            refining.ECHO_PROFILE: "echo",
+            refining.DEXON_PROFILE: "minimalism",
+            refining.CHARACTER_PROFILE: "character",
+        }.get(profile)
+        if manifest["technical"].get("renderer") in {"podcast-remotion", "podcast-ffmpeg"}:
+            engine = "clipping"
+            approval = folder / "sie-approval.json"
+            expected = {"sha256": manifest["sha256"], "review_sha256": current["review_sha256"],
+                        "feedback_sha256": refining.digest(folder / "sie-feedback.json")}
+            if not approval.exists() or refining.read_json(approval) != expected:
+                raise refining.GateError("Clipping release requires matching user-approved SIE feedback")
         try:
             target = validate_delivery_target(target, engine=engine, allow_trial=False, repo_root=ROOT)
         except MediaResolutionError as exc:

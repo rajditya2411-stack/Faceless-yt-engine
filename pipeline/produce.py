@@ -1,4 +1,4 @@
-"""Resume the Normal production workflow with the existing Min or Neu renderer."""
+"""Run native graphics, painted Character or Roblox WebGL through Normal."""
 
 import argparse
 import hashlib
@@ -72,6 +72,8 @@ def review_packet(folder_or_candidate, manifest, project, build_inputs, *, narra
     review = read(folder / "review.json")
     if review["sha256"] != manifest["sha256"]:
         raise ValueError("The review points to different candidate bytes")
+    from pipeline.shot_match import on_video
+    on_video(project, candidate)
     if (folder / "quality-report.json").is_file() and not (folder / "sie-guidance.json").is_file():
         try:
             from gateway.quality.guidance import write_candidate_guidance
@@ -90,9 +92,9 @@ def review_packet(folder_or_candidate, manifest, project, build_inputs, *, narra
         "playback_with_sound": review["full_playback_with_audio"],
         "shot_sheets": [p.name for p in sorted(folder.glob("shot-*.jpg"))],
         "duration": technical["duration"],
-        **({"active_rect": technical["echo_trace"]["active_rect"],
-            "caption_ownership": technical["echo_trace"].get("caption_ownership")}
-           if "echo_trace" in technical else {}),
+        **({"active_rect": technical[trace_key]["active_rect"],
+            "caption_ownership": technical[trace_key].get("caption_ownership")}
+           if (trace_key := ("dexon_trace" if "dexon_trace" in technical else ("echo_trace" if "echo_trace" in technical else None))) else {}),
         "script_sha256": build_inputs[(project / "script.json").relative_to(ROOT).as_posix()],
         "narration_sha256": build_inputs[(narration or project / "data/narration.wav").relative_to(ROOT).as_posix()],
         "boundary_sha256": digest(ROOT / "boundary.md"),
@@ -175,7 +177,8 @@ def produce(args, project, target):
     write_json(production / "tokenizer.json", tok_data)
     fingerprint = inputs(project)
     preview_key = [fingerprint, args.times]
-    if state.get("preview") != preview_key or not (project / "stills/contact.png").is_file():
+    echo_trace = project / "stills/sie-trace.json"
+    if (args.engine == "echo" and not echo_trace.exists()) or state.get("preview") != preview_key or not (project / "stills/contact.png").is_file():
         options = ["--times", args.times] if args.times else []
         print(run_script(renderer, project, "--check", "--stills", *options), end="")
         if inputs(project) != fingerprint:
@@ -184,6 +187,13 @@ def produce(args, project, target):
         write_json(state_path, state)
     else:
         print("Reusing the completed browser check and contact sheet.")
+        if args.engine == "echo":
+            from gateway.quality.history import project_metadata
+            from gateway.quality.return_path import preview
+            try:
+                preview(project, project_metadata(project), read(echo_trace))
+            except (ValueError, OSError, sqlite3.Error) as exc:
+                print(f"SIE preview unavailable: {exc}", file=sys.stderr)
     if args.stage == "preview":
         return
 
@@ -246,18 +256,25 @@ def produce(args, project, target):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("engine", choices=(*ENGINES, "character"))
+    parser.add_argument("engine", choices=(*ENGINES, "character", "roblox"))
     parser.add_argument("project", help="Direct project folder name inside the selected engine")
-    parser.add_argument("--stage", choices=("preview", "build"), default="build")
-    parser.add_argument("--out", type=Path, help="Gateway destination MP4 inside YT-videos, echo vids, or trial vids")
+    parser.add_argument("--stage", choices=("preview", "preflight", "build"), default="build")
+    parser.add_argument("--out", type=Path, help="Gateway destination MP4 inside dexon vids, echo vids, roblox vids, clipping vids, or trial vids")
     parser.add_argument("--times", help="Existing renderer still times in seconds, comma separated")
     parser.add_argument("--draft", action="store_true")
     parser.add_argument("--rebuild", action="store_true", help="Encode a fresh candidate from matching inputs")
     parser.add_argument("--keep-source", action="store_true", help="Skip rotation for this build")
     parser.add_argument("--reuse-legacy-audio", action="store_true", help="Allow validated audio with no voice hash")
     args = parser.parse_args()
+    if args.stage=="preflight" and args.engine!="roblox":
+        parser.error("The preflight stage is available for Three.js Roblox projects")
     project = ROOT / f"{args.engine}-engine" / args.project
     entry = "production/remotion.json" if args.engine == "character" else "story.js"
+    if args.engine == "roblox":
+        project = ROOT / "character-engine" / "roblox" / args.project
+        entry = "scene.js"
+        if args.times or args.draft or args.reuse_legacy_audio:
+            parser.error("Roblox uses script.json samples and project-local audio")
     if project.name != args.project or project.resolve() != project or not (project / entry).is_file():
         parser.error(f"Use a direct project folder containing {entry}")
     default_out = default_staging_path(args.engine, args.project, "staging", repo_root=ROOT)
@@ -270,7 +287,10 @@ def main():
     lock = Path(tempfile.gettempdir()) / f"faceless-normal-{lock_name}.sqlite"
     try:
         with workspace_lock(lock):
-            if args.engine == "character":
+            if args.engine == "roblox":
+                from pipeline.roblox import produce as produce_roblox
+                produce_roblox(args, project, target, review_packet)
+            elif args.engine == "character":
                 from pipeline.character import produce as produce_character
                 result = produce_character(args, project, target, candidate_manifest)
                 if result is not None:
