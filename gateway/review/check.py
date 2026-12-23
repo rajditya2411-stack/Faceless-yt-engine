@@ -231,6 +231,11 @@ def prepare(candidate, target, project, duration, shots, probe, technical, *, sf
             shutil.move(str(candidate), str(staged))
             persisted = staged
         report["media_path"] = persisted.relative_to(ROOT).as_posix()
+        # Zero-.mp4 rule: remove scratch work/video_raw.mp4 and any stray MP4s inside engine packet folders.
+        from pipeline.retention import cleanup_scratch_mp4s
+        cleaned = cleanup_scratch_mp4s(candidate.parent)
+        if cleaned:
+            report["scratch_mp4s_removed"] = cleaned
     else:
         report["media_path"] = str(persisted.resolve())
     refining.write_json(candidate.parent / "refining-pass.json", report)

@@ -37,6 +37,7 @@ echo vids/
 *.mp3
 *.flac
 *.part
+*.sqlite
 
 # Archives & large local bundles
 *.zip

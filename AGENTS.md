@@ -24,11 +24,11 @@ Keep `brief.md`, `tokenizer.json`, `shot-plan.md`, and `learning.md` inside `pro
 
 Regenerate audio/word timings if narration changes; preserve existing approved assets until replacement clears Gateway. Publishing occurs only on user request.
 
-## User approval rule (`uploaded`)
+## User approval rule (`uploaded`) & 10-video reminder
 
-- For any generated video, if the user replies **`uploaded`**, treat that exact candidate as **good and approved** — mark it approved in `review.json`, record verdicts in `sie-feedback.json`, and run `sie approve` for that packet.
+- For any generated video, if the user replies **`uploaded`**, treat that exact candidate as **good and approved** — mark it approved in `review.json`, record verdicts in `sie-feedback.json`, run `sie approve` for that packet to feed it into SIE, and mark it approved in `pipeline/approval-queue.json`.
 - If the user reports a mistake or requests changes (instead of replying `uploaded`), the candidate is **not approved**.
-- If the user has not replied yet, you may **remind them once** (do not repeatedly nag).
+- **10-unapproved reminder:** Every newly built video is tracked in `pipeline/approval-queue.json`. Whenever the unapproved count hits a **multiple of 10** (sitting in `trial vids/` or delivered without `uploaded`), remind the user with the list so they decide which to feed to SIE and which to discard.
 
 ## Visual, caption & kinetic typography rule
 
@@ -36,8 +36,10 @@ Regenerate audio/word timings if narration changes; preserve existing approved a
 - **Kinetic typography on open lines:** When nothing else is on screen, do **not** add filler visuals, boxes, or B-roll just to cover empty space. Use **kinetic typography** (`captionOwner: 'motion'`) to carry all spoken words directly with no duplicate caption bar underneath.
 - **Decide per line:** In `production/shot-plan.md`, explicitly choose which lines need B-roll/silhouette/widget/screenshot coverage (with stylised captions) and which stay open with kinetic typography alone.
 
-## Ownership, output folders & GitHub push rule
+## Storage, retention, ownership & GitHub push rules
 
 - **Solo agent:** Antigravity owns all work in this repository going forward (Codex subscription ended).
 - **Active output folders only:** `clipping vids`, `dexon vids`, `echo vids`, `trial vids`, and `roblox vids`. (`inhuman_humans` and `YT-videos/` are retired and removed.)
-- **Push code to GitHub after every output:** After every completed output, commit and push **code only** (never videos, audio, large binaries, archives, `renders/` caches, or secrets) to `origin` (`main`).
+- **Zero `.mp4` files inside `*-engine/` folders:** Final videos live only in their channel folder (`clipping vids`, `dexon vids`, `echo vids`, `roblox vids`); pending-approval candidates live only in `trial vids`. Delete scratch `work/video_raw.mp4` and any intermediate `.mp4` inside engines immediately after staging.
+- **Rolling `5`-project window across ALL active engines:** Keep only the **5 most recent projects** inside each engine (`minimalism-engine`, `echo-engine`, `character-engine/roblox`, `clipping-engine`). As soon as the **6th** project is built, append a compact summary entry to `<engine>/ARCHIVE.md` and delete the oldest project subfolder (permanent numeric/review history stays in `gateway/quality/history.sqlite3`).
+- **Push code to GitHub after every output:** After every completed output, commit and push **code only** (never videos, audio, large binaries, archives, `renders/` caches, `.sqlite` locks, or secrets) to `origin` (`main`).

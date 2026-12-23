@@ -240,6 +240,15 @@ def produce(args, project, target):
     review_packet(packet_folder, manifest, project, fingerprint)
     if not args.draft and project.name not in FIXTURES:
         try:
+            from pipeline.approval_queue import record_video
+            vid_rel = candidate.relative_to(ROOT).as_posix() if is_within_root(candidate, ROOT) else str(candidate)
+            pkt_rel = packet_folder.relative_to(ROOT).as_posix() if is_within_root(packet_folder, ROOT) else str(packet_folder)
+            _, reminder = record_video(args.engine, project.name, vid_rel, manifest["sha256"], packet=pkt_rel)
+            if reminder:
+                print(reminder, file=sys.stderr)
+        except (OSError, ValueError) as exc:
+            print(f"Approval queue update skipped: {exc}", file=sys.stderr)
+        try:
             from tokenizer.tokenize import extract_used_archetypes, record_project_usage
             prefix = re.match(r"^(\d+)[-_]", target.stem)
             video_id = f"video-{int(prefix[1])}" if prefix else project.name
@@ -250,8 +259,8 @@ def produce(args, project, target):
         except (OSError, ValueError, ImportError) as exc:
             print(f"Tokenizer usage history update skipped: {exc}", file=sys.stderr)
     if not (args.draft or args.keep_source or project.name in FIXTURES):
-        for retired in record_build(project, packet_folder, target):
-            print(f"Retired authored source: {retired}")
+        for retired in record_build(project, packet_folder, target, delete_retired_folder=True):
+            print(f"Archived & retired project: {retired}")
 
 
 def main():

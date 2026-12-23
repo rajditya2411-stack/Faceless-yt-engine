@@ -1,0 +1,96 @@
+# MINIMALISM — Retired Episodes Archive
+
+Compact log of projects rotated out of the rolling `5`-project window. Permanent numeric/review history also lives in `gateway/quality/history.sqlite3`.
+
+## `ada-cypher-acceptance` — CYPHER | GPT-Ada and the chip test (2026-12-23, `retired`)
+- **Meta:** 6 lines / 57w · 20.00s · voice:am_michael (1.06x) · sha:a1dfff14d360 | **Output:** `—`
+- **Hook:** Open AI just unveiled G P T Ada.
+- **SIE:** motion:100.0, editing:100.0, backgrounds:100.0 | **Findings:** none
+- **Lesson:** - **Pure `#111110` entry/end frames (`minimalism-engine/core/engine.js`):** Skipping the legacy `PAL.ink` fog wash when `cypher` is enabled eliminated the 35% white haze at frame 0…
+
+## `air-canada-chatbot` — The Airline Sued Over Its Rogue AI Chatbot (2026-12-23, `retired`)
+- **Meta:** 6 lines / 90w · 39.60s · voice:am_michael (1.13x) · sha:71e50b71be62 | **Output:** `—`
+- **Hook:** This airline claimed its own AI chatbot was legally independent.
+- **SIE:** graphics:100.0, widgets:100.0, editing:100.0, backgrounds:100.0 | **Findings:** long_low_change_hold
+
+## `fake-invoice-scam` — The $122 Million Fake Invoice Scam (2026-12-23, `retired`)
+- **Meta:** 6 lines / 85w · 40.05s · voice:am_michael (1.12x) · sha:11d382ee8b2a | **Output:** `—`
+- **Hook:** This scammer billed Google and Facebook $122 million.
+- **SIE:** graphics:100.0, motion:80.0, widgets:90.91, editing:100.0, backgrounds:100.0 | **Findings:** cue_without_visible_change, panel_safe_zone_risk, repeated_panel_placement
+- **Lesson:** - **Candidate:** `minimalism-engine/fake-invoice-scam/renders/gateway/render-zi0eh3f4` (SHA-256 `11d382ee8b2ac0ef776b6c952d6eb2cf8e2a5a85368509ba02015b17ba6fff3b`)
+
+## `fake-traffic-jam-min` — The 99-Phone Fake Google Maps Traffic Jam (2026-12-23, `retired`)
+- **Meta:** 6 lines / 86w · 38.10s · voice:am_michael (1.13x) · sha:edc8b12a9022 | **Output:** `—`
+- **Hook:** This artist faked a Berlin traffic jam using 99 phones.
+- **SIE:** graphics:100.0, widgets:90.91, editing:100.0, backgrounds:100.0 | **Findings:** repeated_panel_placement
+
+## `farmer-shrunk-france` — The Farmer Who Shrunk France (2026-12-23, `retired`)
+- **Meta:** 6 lines / 79w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This farmer accidentally invaded France to park his tractor.
+
+## `free-lounge-meals-300` — 300 Free Meals on One Plane Ticket (2026-12-23, `retired`)
+- **Meta:** 6 lines / 85w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This guy ate free luxury meals 300 times without ever flying.
+
+## `free-lounge-meals-300-fresh` — 300 Free Meals on One Plane Ticket (2026-12-23, `retired`)
+- **Meta:** 6 lines / 85w · 33.35s · voice:am_michael (1.15x) · sha:f3b395586beb | **Output:** `—`
+- **Hook:** This guy ate free luxury meals 300 times without ever flying.
+- **SIE:** graphics:100.0, motion:33.33, widgets:72.73, editing:100.0, backgrounds:100.0 | **Findings:** cue_without_visible_change, long_low_change_hold, panel_safe_zone_risk, repeated_panel_placement
+- **Lesson:** - **Engine & Format:** `minimalism` / `characterless`
+
+## `ghost-worker-spain` — The Worker Caught Skipping Work for Six Years (2026-12-23, `retired`)
+- **Meta:** 6 lines / 87w · 36.44s · voice:am_michael (1.14x) · sha:b23d29536abd | **Output:** `—`
+- **Hook:** This employee skipped work six years until winning an award.
+- **SIE:** graphics:100.0, motion:33.33, widgets:100.0, editing:100.0, backgrounds:100.0 | **Findings:** cue_without_visible_change, panel_safe_zone_risk
+- **Lesson:** - **Production:** `minimalism-engine/ghost-worker-spain/` (`inhuman_humans × minimalism`, `characterless`)
+
+## `junk-mail-check` — The ,000 Junk Mail Check (2026-12-23, `retired`)
+- **Meta:** 6 lines / 94w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This guy cashed a ninety five thousand dollar junk mail check for fun.
+
+## `lottery-rolldown-loophole` — The Retirees 26M Lottery Loophole (2026-12-23, `retired`)
+- **Meta:** 6 lines / 94w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This retired couple beat the lottery using sixth grade math.
+
+## `mars-climate-orbiter` — The $125 Million Metric Conversion Mistake (2026-12-23, `retired`)
+- **Meta:** 6 lines / 82w · 38.28s · voice:am_michael (1.12x) · sha:f952802fc019 | **Output:** `—`
+- **Hook:** This unit mix-up destroyed a $125 million Mars spacecraft.
+- **SIE:** graphics:100.0, widgets:100.0, editing:100.0, backgrounds:100.0 | **Findings:** panel_safe_zone_risk
+- **Lesson:** - **Camera Zoom vs. Safe-Zone Margin:** When using `withCamera` zoom (`1.05+`) around `x = 540`, left-aligned headlines at `x = 76` can drift past the `x = 60` safe-zone edge at en…
+
+## `million-dollar-homepage` — The Million Dollar Homepage (2026-12-23, `retired`)
+- **Meta:** 6 lines / 88w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This broke student sold empty pixels for over one million dollars.
+
+## `million-dollar-homepage-fresh` — The Million Dollar Homepage (2026-12-23, `retired`)
+- **Meta:** 6 lines / 88w · 29.33s · voice:am_adam (1.12x) · sha:c1ed41965439 | **Output:** `—`
+- **Hook:** This broke student sold empty pixels for over one million dollars.
+- **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0, backgrounds:100.0 | **Findings:** none
+- **Lesson:** In a characterless Minimalism shot, moving a tiny prop may be visible without making its consequence clear. Use a stable destination and a stronger state change on arrival. The rev…
+
+## `newag-train-lock` — The Train Maker Caught Bricking Its Own Trains (2026-12-23, `retired`)
+- **Meta:** 6 lines / 83w · 39.77s · voice:am_michael (1.13x) · sha:daa4abbde378 | **Output:** `—`
+- **Hook:** This train maker secretly coded its trains to brick themselves.
+- **SIE:** graphics:100.0, widgets:100.0, editing:75.0, backgrounds:100.0 | **Findings:** audio_mastering, pipeline_failure
+
+## `press-your-luck-hack` — Outsmarting Press Your Luck (2026-12-23, `retired`)
+- **Meta:** 6 lines / 90w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This ice cream truck driver broke a game show legally.
+
+## `roblox-pizza-trap` — The 3AM One-Dollar Pizza Trap (2026-12-23, `retired`)
+- **Meta:** 7 lines / 89w · voice:am_michael (1.14x) | **Output:** `—`
+- **Hook:** At three a.m., Leo ordered a one-dollar pizza and got trapped in a giant toaster.
+
+## `vulcan-ussr-bridge` — The Town That Asked the USSR for Aid (2026-12-23, `retired`)
+- **Meta:** 7 lines / 85w · voice:am_michael (1.12x) | **Output:** `—`
+- **Hook:** This American town asked the Soviet Union to fix their bridge.
+
+## `winston-pigeon` — The Carrier Pigeon Faster Than Broadband (2026-12-23, `retired`)
+- **Meta:** 6 lines / 81w · 30.74s · voice:am_michael (1.1x) · sha:5a6fb0efb72e | **Output:** `—`
+- **Hook:** This carrier pigeon beat South Africa's biggest broadband provider.
+- **SIE:** graphics:100.0, motion:33.33, widgets:80.0, editing:100.0, backgrounds:100.0 | **Findings:** cue_without_visible_change, long_low_change_hold, panel_safe_zone_risk, repeated_panel_placement
+- **Lesson:** Minimalism, characterless. The key visual continuity is the blue four-gigabyte memory card from leg attachment through destination transfer. Keep schematic progress bars qualitativ…
+
+## `zoning-board-finger` — The Zoning Board Middle Finger (2026-12-23, `retired`)
+- **Meta:** 6 lines / 85w · voice:am_michael (1.15x) | **Output:** `—`
+- **Hook:** This man built a giant middle finger to spite his town.

@@ -1,19 +1,94 @@
 {
   "kept": [
     {
-      "video": "23",
-      "project": "minimalism-engine/fake-invoice-scam",
-      "candidate": "minimalism-engine/fake-invoice-scam/renders/gateway/render-zi0eh3f4"
+      "engine": "echo",
+      "video": "default-effect",
+      "project": "echo-engine/default-effect",
+      "candidate": ""
     },
     {
-      "video": "24",
-      "project": "neubrutalism-engine/myspace-samy-worm",
-      "candidate": "neubrutalism-engine/myspace-samy-worm/renders/gateway/render-9j_azkqo"
+      "engine": "echo",
+      "video": "default-effect-autoplay",
+      "project": "echo-engine/default-effect-autoplay",
+      "candidate": ""
     },
     {
-      "video": "25",
-      "project": "neubrutalism-engine/maple-syrup-heist",
-      "candidate": "neubrutalism-engine/maple-syrup-heist/renders/gateway/render-19wghwbi"
+      "engine": "echo",
+      "video": "psychological-reactance",
+      "project": "echo-engine/psychological-reactance",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "rejection-sensitivity",
+      "project": "echo-engine/rejection-sensitivity",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "rosy-retrospection",
+      "project": "echo-engine/rosy-retrospection",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "ada-cypher-stitch",
+      "project": "minimalism-engine/ada-cypher-stitch",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "ada-launch",
+      "project": "minimalism-engine/ada-launch",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "cypher-pilot",
+      "project": "minimalism-engine/cypher-pilot",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "gpt-ada-voyager",
+      "project": "minimalism-engine/gpt-ada-voyager",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "opus56",
+      "project": "minimalism-engine/opus56",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "part2-rigid-preflight",
+      "project": "character-engine/roblox/part2-rigid-preflight",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "phase10-rehearsal",
+      "project": "character-engine/roblox/phase10-rehearsal",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "the-dry-footprint-p2-threejs",
+      "project": "character-engine/roblox/the-dry-footprint-p2-threejs",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "the-dry-footprint-p2-threejs-action-checked",
+      "project": "character-engine/roblox/the-dry-footprint-p2-threejs-action-checked",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "the-dry-footprint-p2-threejs-rigid",
+      "project": "character-engine/roblox/the-dry-footprint-p2-threejs-rigid",
+      "candidate": ""
     }
   ],
   "retiring": []
