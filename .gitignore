@@ -20,6 +20,13 @@ __pycache__/
 # Rendered videos & media outputs
 YT-videos/
 trial vids/
+clipping vids/
+cypher vids/
+Cypher vns/
+roblox vids/
+echo vns/
+/-clipping temp data/*
+!/-clipping temp data/README.md
 echo vids/
 *.mp4
 *.mov
