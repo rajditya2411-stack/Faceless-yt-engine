@@ -278,7 +278,7 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
       });
     });
     OP.cues = () => cues;
-    OP.foleyTypes = () => script.foley === true ? [...new Set(cues.map(cue => cue.type))] : [];
+    OP.foleyTypes = () => (script.foley === true || Boolean(script.bgm)) ? [...new Set(cues.map(cue => cue.type))] : [];
     OP.qualityCues = () => qualityCues;
     if (dexon && wide) {
       OP.gatewayTrace = () => {
@@ -358,7 +358,7 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
       story.applyQualityTuning?.(shot, action) === true;
     OP.renderSfx = async (sr = 48000, samples) => {
       const score = (k) => {
-        const mus = script.music || 'minimal';
+        const mus = script.bgm ? 'none' : (script.music || 'minimal');
         if (mus !== 'none') k.music(0.15, Math.max(0.5, T.dur - 0.25), { gain: 0.45 });
         for (const c of cues) k.play(c.type, c.t, c);
       };

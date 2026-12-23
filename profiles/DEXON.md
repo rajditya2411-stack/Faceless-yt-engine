@@ -8,6 +8,8 @@ Set `"picture": "16:9"` for new work. Center the active picture between black ba
 
 **Caption & kinetic typography rule (mandatory):** Use stylised captions (`editorial`, `focus`, or `paper`) **only** when a visual is on screen (silhouette, widgets, B-roll, or screenshots). When nothing else is on screen, do **not** add filler covers or B-roll — use kinetic typography (`captionOwner: 'motion'`) to carry the spoken words without a duplicate caption bar. Decide explicitly in `production/shot-plan.md` which lines need B-roll/visuals and which stay open with kinetic type.
 
+**Audio / BGM rule (mandatory):** Use [`bgm-engine`](../bgm-engine/SKILL.md) on every new DEXON video. Pick a **Type 1 full-reel bed** (`script.json` `"bgm": { "bed": "dexon_newsroom" | "dexon_benchmark" | "dexon_verdict" | "dexon_signal", "segments": [...] }`) and **Type 2 targeted cues** (`story.js` `cues: [{ t, type, gain }]`). Zero comedy/cartoon SFX.
+
 Use saved browser captures for source-driven shots. The [screenshot workflow](../minimalism-engine/cypher-evidence/README.md) covers local intake, source-pixel crops, and the cue-driven reveal. The [widget showcase](../minimalism-engine/cypher-showcase/README.md) documents the six components, caption ownership, and the reserved silhouette area. Older Minimalism source may need visual migration before re-encoding. Use the retained deliveries for previously approved cuts.
 
 [Minimalism quality boundary](../minimalism-engine/boundary.md)

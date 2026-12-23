@@ -11,6 +11,8 @@ Use the [canonical skill](../echo-engine/SKILL.md) for picture and type identity
 
 **Voiceover rule (mandatory):** Always use the user's **ElevenLabs voicenote** placed in `echo vns/` for ECHO videos — never silently default to Kokoro TTS. Before generating audio or rendering, check `echo vns/` for the matching episode voiceover; if it is missing, share the exact narration script and ask the user to generate and drop the ElevenLabs MP3 in `echo vns/` (only fall back to Kokoro if the user explicitly asks).
 
+**Audio / BGM rule (mandatory):** Use [`bgm-engine`](../bgm-engine/SKILL.md) on every new ECHO video. Pick a **Type 1 full-reel bed** (`script.json` `"bgm": { "bed": "echo_pulse" | "echo_drift" | "echo_tension" | "echo_clarity", "segments": [...] }`) and **Type 2 targeted cues** (`story.js` `cues: [{ t, type, gain }]`). Zero comedy/cartoon SFX.
+
 **Caption & kinetic typography rule (mandatory):** Use **stylised** captions **only** when a visual element is on screen (silhouette, widgets, B-roll, or screenshots). When nothing else is on screen, do **not** add filler visuals or B-roll just to cover empty space — use kinetic typography (`captionOwner: 'motion'`) to carry the spoken line directly without a duplicate caption bar. Explicitly decide per line in `production/shot-plan.md` which lines need visuals/B-roll and which stay open with kinetic type.
 
 Use the [director](../echo-engine/DIRECTOR.md) to choose an action, [motion guide](../echo-engine/MOTION.md) to build it and [boundary](../echo-engine/boundary.md) to review it against [provisional benchmarks](../BENCHMARK/BENCHMARK_TRACKER.md#echo--brutalist). Compare the hardest explanation and next major beat to a different recent ECHO story.

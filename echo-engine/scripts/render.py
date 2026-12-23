@@ -477,19 +477,44 @@ async def render_browser(project: Path, args, quality_attempt=None, inputs=None,
         mix_started = time.perf_counter()
         nar_wav = inputs / "data" / "narration.wav"
         mix_wav = scratch / "mix.wav"
+        bgm_wav = None
+        try:
+            script_cfg = read_json_no_bom(inputs / "script.json")
+            if script_cfg.get("bgm"):
+                from shared.earshot_sfx import _load_bgm_engine
+                bgm_mod = _load_bgm_engine()
+                if bgm_mod is not None:
+                    bgm_wav = bgm_mod.render_bgm_from_script(script_cfg, dur, scratch / "bgm_bed.wav", engine="echo")
+        except Exception as exc:
+            print(f"BGM engine bed skipped: {exc}", file=sys.stderr)
         if nar_wav.exists():
-            duck_flt = (
-                "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[va][sc];"
-                "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.85[sx];"
-                "[sx][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=240[sxd];"
-                "[va][sxd]amix=inputs=2:normalize=0:duration=first[mix]"
-            )
             pre_mix = scratch / "pre_mix.wav"
-            subprocess.run([
-                "ffmpeg", "-v", "error", "-y",
-                "-i", str(nar_wav), "-i", str(sfx_wav),
-                "-filter_complex", duck_flt, "-map", "[mix]", str(pre_mix)
-            ], check=True)
+            if bgm_wav is not None and bgm_wav.is_file():
+                duck_flt = (
+                    "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[va][sc];"
+                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.85[sx];"
+                    "[2:a]aresample=48000,aformat=channel_layouts=stereo[bg];"
+                    "[sx][bg]amix=inputs=2:normalize=0:duration=first[fxbg];"
+                    "[fxbg][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=260[fxd];"
+                    "[va][fxd]amix=inputs=2:normalize=0:duration=first[mix]"
+                )
+                subprocess.run([
+                    "ffmpeg", "-v", "error", "-y",
+                    "-i", str(nar_wav), "-i", str(sfx_wav), "-i", str(bgm_wav),
+                    "-filter_complex", duck_flt, "-map", "[mix]", str(pre_mix)
+                ], check=True)
+            else:
+                duck_flt = (
+                    "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[va][sc];"
+                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.85[sx];"
+                    "[sx][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=240[sxd];"
+                    "[va][sxd]amix=inputs=2:normalize=0:duration=first[mix]"
+                )
+                subprocess.run([
+                    "ffmpeg", "-v", "error", "-y",
+                    "-i", str(nar_wav), "-i", str(sfx_wav),
+                    "-filter_complex", duck_flt, "-map", "[mix]", str(pre_mix)
+                ], check=True)
         else:
             pre_mix = sfx_wav
 
