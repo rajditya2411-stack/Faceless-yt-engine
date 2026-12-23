@@ -19,6 +19,30 @@ PROVENANCE = "audio-provenance.json"
 AUDIO_FIELDS = ("voice", "speed", "lead", "outro", "gap")
 
 
+def build_atempo_filter(speed):
+    """Build a pitch-preserving FFmpeg atempo filter chain for imported audio."""
+    try:
+        factor = float(speed)
+    except (TypeError, ValueError):
+        return []
+    if not math.isfinite(factor) or factor <= 0:
+        raise ValueError(f"Invalid audio speed factor: {speed}")
+    if abs(factor - 1.0) < 1e-3:
+        return []
+    if not 0.5 <= factor <= 2.5:
+        raise ValueError(f"Audio speed {factor}x is outside safe range [0.5, 2.5]")
+    stages = []
+    remaining = factor
+    while remaining > 2.0:
+        stages.append("atempo=2.0")
+        remaining /= 2.0
+    while remaining < 0.5:
+        stages.append("atempo=0.5")
+        remaining /= 0.5
+    stages.append(f"atempo={remaining:.4f}")
+    return ["-af", ",".join(stages)]
+
+
 def digest(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()

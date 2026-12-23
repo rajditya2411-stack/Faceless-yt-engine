@@ -230,8 +230,11 @@ def build_audio(project: Path, import_audio: str = ""):
         (root / "data").mkdir()
         shutil.copyfile(project / "script.json", root / "script.json")
         norm_wav = root / "data" / "narration.wav"
+        speed = float(script.get("speed", 1.0) or 1.0)
+        tempo_args = render_inputs.build_atempo_filter(speed)
         subprocess.run([
             "ffmpeg", "-v", "error", "-y", "-i", str(src_path),
+            *tempo_args,
             "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", str(norm_wav)
         ], check=True)
         subprocess.run([py, str(render_inputs.WORDS_SCRIPT), str(root)], check=True)

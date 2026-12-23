@@ -127,10 +127,51 @@ def build_norm_af(measured=None):
     return f"loudnorm=I=-14:TP=-1.5:LRA=11,{limiter}"
 
 
-def build_audio(project: Path):
+def build_audio(project: Path, import_audio: str = ""):
     py = str(VENV_PY) if VENV_PY.exists() else sys.executable
-    read_json_no_bom(project / "script.json")
-    render_inputs.prepare_audio(project, py, render_inputs.VOICE_SCRIPT, render_inputs.WORDS_SCRIPT)
+    script = read_json_no_bom(project / "script.json")
+    src_arg = import_audio or script.get("audioSource", "")
+    if not src_arg:
+        render_inputs.prepare_audio(project, py, render_inputs.VOICE_SCRIPT, render_inputs.WORDS_SCRIPT)
+        return
+    src_path = Path(src_arg) if Path(src_arg).is_absolute() else (project / src_arg)
+    if not src_path.is_file():
+        raise SystemExit(f"Imported audio source not found: {src_path}")
+    src_sha = render_inputs.digest(src_path)
+    speed = float(script.get("speed", 1.0) or 1.0)
+    tempo_args = render_inputs.build_atempo_filter(speed)
+    data = project / "data"
+    data.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="dexon-import-audio-") as folder:
+        root = Path(folder)
+        (root / "data").mkdir()
+        shutil.copyfile(project / "script.json", root / "script.json")
+        norm_wav = root / "data" / "narration.wav"
+        subprocess.run([
+            "ffmpeg", "-v", "error", "-y", "-i", str(src_path),
+            *tempo_args,
+            "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", str(norm_wav)
+        ], check=True)
+        subprocess.run([py, str(render_inputs.WORDS_SCRIPT), str(root)], check=True)
+        staged = root / "data"
+        prov_path = staged / render_inputs.PROVENANCE
+        prov = render_inputs.read(prov_path) if prov_path.is_file() else {"method": "imported_whisper"}
+        prov.update({
+            "mode": "imported",
+            "voice": script.get("voice", "elevenlabs"),
+            "speed": speed,
+            "source_path": str(src_arg),
+            "source_sha256": src_sha,
+            "voice_sha256": render_inputs.voice_identity(script),
+            "files": {name: render_inputs.digest(staged / name) for name in render_inputs.DATA_FILES},
+        })
+        render_inputs.write_json(prov_path, prov)
+        render_inputs.verify_bundle(root)
+        with render_inputs.workspace_lock(data / ".audio.sqlite"):
+            render_inputs.write_json(data / render_inputs.PROVENANCE, {"pending": True})
+            for name in (*render_inputs.DATA_FILES, "words.txt", render_inputs.PROVENANCE):
+                if (staged / name).is_file():
+                    render_inputs.atomic_copy(staged / name, data / name)
 
 
 def parse_times(raw: str, dur: float, shots=None):
@@ -473,6 +514,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project", help="Project folder inside minimalism-engine (e.g. demo)")
     ap.add_argument("--audio", action="store_true", help="Generate voiceover + word timings first")
+    ap.add_argument("--import-audio", default="", help="Import an ElevenLabs voicenote MP3/WAV (applies script.json speed via pitch-preserved atempo)")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--stills", action="store_true")
     ap.add_argument("--times", help="Comma-separated still times in seconds")
@@ -488,8 +530,8 @@ def main():
     proj = Path(args.project)
     if not proj.is_absolute():
         proj = (ENGINE_DIR / proj).resolve()
-    if args.audio:
-        build_audio(proj)
+    if args.audio or args.import_audio:
+        build_audio(proj, args.import_audio)
         if not (args.check or args.stills or args.out or args.refine):
             return
     try:
