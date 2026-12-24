@@ -1,0 +1,17 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    35
+  ],
+  "mode": "imported",
+  "voice": "elevenlabs",
+  "source_path": "../../echo vns/ElevenLabs_2026-12-24T05_30_50_Nishi - Hindi-English & Storytelling _pvc_s50_sim75_v4.mp3",
+  "source_sha256": "270f69aa636e4f67f51cecb267b03cdb30df167657eb5814fdad6bf28c6731b0",
+  "voice_sha256": "bf77fa926d7d53557f1104c3a95a0a183bcf61cefee911bdcd11e7ed770b423e",
+  "echo_reuse_sha256": "39dd1305e923355e5fdd42e4effaade5c83a866bb9f3d33a80f9a9f57e43c941",
+  "files": {
+    "narration.wav": "656fbca3b7e97cefa62aacc5d4098e9fcabd21a8d4dd2713004c060095f2527b",
+    "lines.json": "05b5877f86e1ee6a48f113d5ec1e054fbd6115eaf34dfba5483b3d8db22f11af",
+    "words.json": "53f51292d7bf3167269c3ce70aec05ecf1b827520747d4f9454e0514c620b5f8"
+  }
+}

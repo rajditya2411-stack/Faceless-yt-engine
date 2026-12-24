@@ -1,0 +1,52 @@
+{
+  "advisory": true,
+  "engine": "echo",
+  "revision_id": "v1",
+  "checks": [
+    {
+      "code": "long_low_change_hold",
+      "check": "Review long holds and time meaningful state changes to the narration.",
+      "at": 11.848,
+      "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+      "project": "sunk-cost-fallacy",
+      "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+      "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47",
+      "result": "clear_at_samples",
+      "examples": []
+    }
+  ],
+  "findings": [
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 0.5,
+      "evidence": {
+        "cue": "voice_shook",
+        "bounds": [
+          101.25,
+          825,
+          877.5,
+          270
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 20.91,
+      "evidence": {
+        "cue": "illusion_stamp",
+        "bounds": [
+          101.25,
+          780,
+          877.5,
+          360
+        ]
+      }
+    }
+  ]
+}

@@ -1,66 +1,6 @@
 {
   "kept": [
     {
-      "engine": "echo",
-      "video": "default-effect",
-      "project": "echo-engine/default-effect",
-      "candidate": ""
-    },
-    {
-      "engine": "echo",
-      "video": "default-effect-autoplay",
-      "project": "echo-engine/default-effect-autoplay",
-      "candidate": ""
-    },
-    {
-      "engine": "echo",
-      "video": "psychological-reactance",
-      "project": "echo-engine/psychological-reactance",
-      "candidate": ""
-    },
-    {
-      "engine": "echo",
-      "video": "rejection-sensitivity",
-      "project": "echo-engine/rejection-sensitivity",
-      "candidate": ""
-    },
-    {
-      "engine": "echo",
-      "video": "rosy-retrospection",
-      "project": "echo-engine/rosy-retrospection",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
-      "video": "ada-cypher-stitch",
-      "project": "minimalism-engine/ada-cypher-stitch",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
-      "video": "ada-launch",
-      "project": "minimalism-engine/ada-launch",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
-      "video": "cypher-pilot",
-      "project": "minimalism-engine/cypher-pilot",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
-      "video": "gpt-ada-voyager",
-      "project": "minimalism-engine/gpt-ada-voyager",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
-      "video": "opus56",
-      "project": "minimalism-engine/opus56",
-      "candidate": ""
-    },
-    {
       "engine": "roblox",
       "video": "part2-rigid-preflight",
       "project": "character-engine/roblox/part2-rigid-preflight",
@@ -89,6 +29,66 @@
       "video": "the-dry-footprint-p2-threejs-rigid",
       "project": "character-engine/roblox/the-dry-footprint-p2-threejs-rigid",
       "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "default-effect-autoplay",
+      "project": "echo-engine/default-effect-autoplay",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "psychological-reactance",
+      "project": "echo-engine/psychological-reactance",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "rejection-sensitivity",
+      "project": "echo-engine/rejection-sensitivity",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "rosy-retrospection",
+      "project": "echo-engine/rosy-retrospection",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "trial vids/echo--illusion-of-transparency--v1.mp4",
+      "project": "echo-engine/illusion-of-transparency",
+      "candidate": "echo-engine/illusion-of-transparency/renders/gateway/render-zlak5s2i"
+    },
+    {
+      "engine": "minimalism",
+      "video": "ada-launch",
+      "project": "minimalism-engine/ada-launch",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "cypher-pilot",
+      "project": "minimalism-engine/cypher-pilot",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "gpt-ada-voyager",
+      "project": "minimalism-engine/gpt-ada-voyager",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "opus56",
+      "project": "minimalism-engine/opus56",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/dexon--opus-5-6-launch--v1.mp4",
+      "project": "minimalism-engine/opus-5-6-launch",
+      "candidate": "minimalism-engine/opus-5-6-launch/renders/gateway/render-s_c80ejs"
     }
   ],
   "retiring": []

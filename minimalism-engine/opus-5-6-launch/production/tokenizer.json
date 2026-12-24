@@ -1,0 +1,978 @@
+{
+  "title": "DEXON | Claude Opus 5.6 — Same Price, Smarter Default, Hidden Catch",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "ada-cypher-stitch"
+    ],
+    "stat_growth_chart": [
+      "gpt-ada-voyager"
+    ]
+  },
+  "summary": {
+    "total_beats": 7,
+    "library_archetypes_matched": [
+      "finance_money_kpi",
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "Anthropic",
+      "Claude",
+      "Opus",
+      "point",
+      "tokens",
+      "context",
+      "window",
+      "output",
+      "Everyone's",
+      "posting",
+      "builds",
+      "simulations",
+      "Look",
+      "deeper",
+      "scores",
+      "Artificial",
+      "Analysis",
+      "Index",
+      "point",
+      "FrontierCode",
+      "medium",
+      "effort",
+      "Anthropic",
+      "says",
+      "beats",
+      "max",
+      "burning",
+      "fewer",
+      "tokens",
+      "catch",
+      "things",
+      "Mode",
+      "doubles",
+      "bill",
+      "Second",
+      "high",
+      "risk",
+      "cyber",
+      "bio",
+      "prompts",
+      "silently",
+      "redirected",
+      "older",
+      "safer",
+      "models",
+      "Unlike",
+      "GPT",
+      "Ada",
+      "isn't",
+      "invite",
+      "live",
+      "Claude",
+      "AWS",
+      "Google",
+      "Cloud",
+      "Microsoft",
+      "sticker",
+      "Smarter",
+      "default",
+      "Read",
+      "fine",
+      "turn"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Anthropic just dropped Claude Opus five point six at the exact same price as Opus five point five.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:price",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": [
+            68,
+            73
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Anthropic",
+          "stem": "anthropic",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            9
+          ]
+        },
+        {
+          "token": "Claude",
+          "stem": "claude",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            29
+          ]
+        },
+        {
+          "token": "Opus",
+          "stem": "opu",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        },
+        {
+          "token": "point",
+          "stem": "point",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            45
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "dropped",
+          "action": "show change in magnitude",
+          "span": [
+            15,
+            22
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 5.056,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Four dollars in. Twenty dollars out per million tokens. With a one-million-token context window and one hundred twenty-eight K output.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "four dollars",
+          "span": [
+            0,
+            12
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "twenty dollars",
+          "span": [
+            17,
+            31
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "tokens",
+          "stem": "token",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            54
+          ]
+        },
+        {
+          "token": "context",
+          "stem": "context",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            88
+          ]
+        },
+        {
+          "token": "window",
+          "stem": "window",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            95
+          ]
+        },
+        {
+          "token": "output",
+          "stem": "output",
+          "status": "ONLINE / NEW",
+          "span": [
+            127,
+            133
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.08,
+        "end": 11.76,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Everyone's posting the 3D builds and simulations. Look deeper.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Everyone's",
+          "stem": "everyone",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            10
+          ]
+        },
+        {
+          "token": "posting",
+          "stem": "post",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            18
+          ]
+        },
+        {
+          "token": "builds",
+          "stem": "build",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ]
+        },
+        {
+          "token": "simulations",
+          "stem": "simulation",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            48
+          ]
+        },
+        {
+          "token": "Look",
+          "stem": "look",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        },
+        {
+          "token": "deeper",
+          "stem": "deeper",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            61
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.24,
+        "end": 15.12,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It scores sixty-five on the Artificial Analysis Index and fifty-seven point six percent on FrontierCode two point zero. Even at medium effort, Anthropic says it beats five point five max while burning fewer tokens.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "six percent",
+          "span": [
+            76,
+            87
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "scores",
+          "stem": "score",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            9
+          ]
+        },
+        {
+          "token": "Artificial",
+          "stem": "artificial",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            38
+          ]
+        },
+        {
+          "token": "Analysis",
+          "stem": "analysi",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            47
+          ]
+        },
+        {
+          "token": "Index",
+          "stem": "index",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            53
+          ]
+        },
+        {
+          "token": "point",
+          "stem": "point",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            75
+          ]
+        },
+        {
+          "token": "FrontierCode",
+          "stem": "frontiercode",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            103
+          ]
+        },
+        {
+          "token": "medium",
+          "stem": "medium",
+          "status": "ONLINE / NEW",
+          "span": [
+            128,
+            134
+          ]
+        },
+        {
+          "token": "effort",
+          "stem": "effort",
+          "status": "ONLINE / NEW",
+          "span": [
+            135,
+            141
+          ]
+        },
+        {
+          "token": "Anthropic",
+          "stem": "anthropic",
+          "status": "ONLINE / NEW",
+          "span": [
+            143,
+            152
+          ]
+        },
+        {
+          "token": "says",
+          "stem": "say",
+          "status": "ONLINE / NEW",
+          "span": [
+            153,
+            157
+          ]
+        },
+        {
+          "token": "beats",
+          "stem": "beat",
+          "status": "ONLINE / NEW",
+          "span": [
+            161,
+            166
+          ]
+        },
+        {
+          "token": "max",
+          "stem": "max",
+          "status": "ONLINE / NEW",
+          "span": [
+            183,
+            186
+          ]
+        },
+        {
+          "token": "burning",
+          "stem": "burn",
+          "status": "ONLINE / NEW",
+          "span": [
+            193,
+            200
+          ]
+        },
+        {
+          "token": "fewer",
+          "stem": "fewer",
+          "status": "ONLINE / NEW",
+          "span": [
+            201,
+            206
+          ]
+        },
+        {
+          "token": "tokens",
+          "stem": "token",
+          "status": "ONLINE / NEW",
+          "span": [
+            207,
+            213
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.52,
+        "end": 25.98,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So what's the catch?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "catch",
+          "stem": "catch",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.68,
+        "end": 27.44,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Two things. First, Fast Mode doubles the bill to eight and forty dollars per million. Second, high-risk cyber and bio prompts get silently redirected to older, safer models.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "eight and forty dollars",
+          "span": [
+            49,
+            72
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "things",
+          "stem": "thing",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ]
+        },
+        {
+          "token": "Mode",
+          "stem": "mode",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            28
+          ]
+        },
+        {
+          "token": "doubles",
+          "stem": "double",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            36
+          ]
+        },
+        {
+          "token": "bill",
+          "stem": "bill",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            45
+          ]
+        },
+        {
+          "token": "Second",
+          "stem": "second",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            92
+          ]
+        },
+        {
+          "token": "high",
+          "stem": "high",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            98
+          ]
+        },
+        {
+          "token": "risk",
+          "stem": "risk",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            103
+          ]
+        },
+        {
+          "token": "cyber",
+          "stem": "cyber",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            109
+          ]
+        },
+        {
+          "token": "bio",
+          "stem": "bio",
+          "status": "ONLINE / NEW",
+          "span": [
+            114,
+            117
+          ]
+        },
+        {
+          "token": "prompts",
+          "stem": "prompt",
+          "status": "ONLINE / NEW",
+          "span": [
+            118,
+            125
+          ]
+        },
+        {
+          "token": "silently",
+          "stem": "silently",
+          "status": "ONLINE / NEW",
+          "span": [
+            130,
+            138
+          ]
+        },
+        {
+          "token": "redirected",
+          "stem": "redirect",
+          "status": "ONLINE / NEW",
+          "span": [
+            139,
+            149
+          ]
+        },
+        {
+          "token": "older",
+          "stem": "older",
+          "status": "ONLINE / NEW",
+          "span": [
+            153,
+            158
+          ]
+        },
+        {
+          "token": "safer",
+          "stem": "safer",
+          "status": "ONLINE / NEW",
+          "span": [
+            160,
+            165
+          ]
+        },
+        {
+          "token": "models",
+          "stem": "model",
+          "status": "ONLINE / NEW",
+          "span": [
+            166,
+            172
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "reason": "stem:seconds",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.94,
+        "end": 37.24,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Unlike GPT-Ada, this one isn't invite-only. It's live today on Claude, AWS, Google Cloud, and Microsoft. Same sticker price. Smarter default. Read the fine print before you turn on Fast.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:price",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": [
+            118,
+            123
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Unlike",
+          "stem": "unlike",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "GPT",
+          "stem": "gpt",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            10
+          ]
+        },
+        {
+          "token": "Ada",
+          "stem": "ada",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            14
+          ]
+        },
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ]
+        },
+        {
+          "token": "invite",
+          "stem": "invite",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ]
+        },
+        {
+          "token": "live",
+          "stem": "live",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ]
+        },
+        {
+          "token": "Claude",
+          "stem": "claude",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ]
+        },
+        {
+          "token": "AWS",
+          "stem": "aws",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            74
+          ]
+        },
+        {
+          "token": "Google",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            82
+          ]
+        },
+        {
+          "token": "Cloud",
+          "stem": "cloud",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            88
+          ]
+        },
+        {
+          "token": "Microsoft",
+          "stem": "microsoft",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            103
+          ]
+        },
+        {
+          "token": "sticker",
+          "stem": "sticker",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            117
+          ]
+        },
+        {
+          "token": "Smarter",
+          "stem": "smarter",
+          "status": "ONLINE / NEW",
+          "span": [
+            125,
+            132
+          ]
+        },
+        {
+          "token": "default",
+          "stem": "default",
+          "status": "ONLINE / NEW",
+          "span": [
+            133,
+            140
+          ]
+        },
+        {
+          "token": "Read",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            142,
+            146
+          ]
+        },
+        {
+          "token": "fine",
+          "stem": "fine",
+          "status": "ONLINE / NEW",
+          "span": [
+            151,
+            155
+          ]
+        },
+        {
+          "token": "turn",
+          "stem": "turn",
+          "status": "ONLINE / NEW",
+          "span": [
+            173,
+            177
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "print",
+          "action": "show the physical action",
+          "span": [
+            156,
+            161
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 37.74,
+        "end": 47.92,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 0,
+    "reviewed_risks": [],
+    "findings": [],
+    "visual_demand": []
+  }
+}

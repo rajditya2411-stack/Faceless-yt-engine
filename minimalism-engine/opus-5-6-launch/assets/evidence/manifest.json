@@ -1,0 +1,175 @@
+{
+  "entries": [
+    {
+      "file": "broll-same-price.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "38b8f4b55fb5fdd27fd6150f6fdc4969bb79778c1063dc425a2276a10b7fdbc8",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "hook",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): twin compute monoliths representing unchanged price tier",
+      "redactions": []
+    },
+    {
+      "file": "release.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-22T21:20:40.216255+05:30",
+      "sha256": "998b54935e0b07e065b8ab0f7b863413a9142de71770681105993af7626a8303",
+      "source_dims": [
+        1152,
+        648
+      ],
+      "crop_rect": [
+        180,
+        120,
+        780,
+        340
+      ],
+      "shot": "hook",
+      "purpose": "Anthropic announcement page confirming Opus 5.6 launch at same price as Opus 5.5",
+      "redactions": []
+    },
+    {
+      "file": "anthropic-pricing.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "fb9c1d645e816f2fd3893e1271dd5700ac267babb3dd8121996c043974760f4d",
+      "source_dims": [
+        1920,
+        1080
+      ],
+      "crop_rect": [
+        500,
+        240,
+        900,
+        260
+      ],
+      "shot": "specs",
+      "purpose": "Anthropic Availability section confirming $4/M input and $20/M output pricing on Claude Platform",
+      "redactions": []
+    },
+    {
+      "file": "broll-3d-lattice.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "91ebf367ff5e67d37be822a9a71b78c2a1bec75078f810df7cd5d651a8478fbe",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "builds",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): architectural wireframe-to-solid cube lattice for 3D builds & simulations",
+      "redactions": []
+    },
+    {
+      "file": "anthropic-effort.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "f96d98539d2da63643760ac6a0a4990bb67acc062dbf8a04cc30d040e52131e9",
+      "source_dims": [
+        1920,
+        1080
+      ],
+      "crop_rect": [
+        360,
+        290,
+        1060,
+        90
+      ],
+      "shot": "proof",
+      "purpose": "Anthropic first-party benchmark caption stating Medium effort 56% vs Opus 5.5 31% at lower cost per rollout",
+      "redactions": []
+    },
+    {
+      "file": "broll-fast-dial.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "9ad88507d9aa3ab202947f7f28d1491043266fe3cbfe49ce404ed81e6fdf92b4",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "catch_detail",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): matte-black rotary dial with vermilion indicator representing Fast Mode 2x multiplier",
+      "redactions": []
+    },
+    {
+      "file": "broll-redirect-gate.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "1c7dd08341ff93f642dd3368817189d24d58932ad47863f099e84999b67bb0ae",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "catch_detail",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): routing channel gated by vermilion bar diverting requests to parallel dark lane",
+      "redactions": []
+    },
+    {
+      "file": "anthropic-safeguards.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "4bfea4b2f5c3bedc6fe7a715244b75cf4a336c5d442c8255ca2a8e83cee3a933",
+      "source_dims": [
+        1920,
+        1080
+      ],
+      "crop_rect": [
+        500,
+        240,
+        900,
+        320
+      ],
+      "shot": "catch_detail",
+      "purpose": "Anthropic safeguards paragraph confirming high-risk bio/cyber requests redirect to an earlier model",
+      "redactions": []
+    },
+    {
+      "file": "anthropic-availability.png",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "captured_at": "2026-12-24T11:16:14.587776+05:30",
+      "sha256": "1432e0432663ccfbcbeb14c9f201beb4267cc3822f1f94dedd77f47eb794c028",
+      "source_dims": [
+        1920,
+        1080
+      ],
+      "crop_rect": [
+        500,
+        240,
+        900,
+        190
+      ],
+      "shot": "ending",
+      "purpose": "Anthropic Availability section confirming launch today on AWS, Google Cloud, and Microsoft Foundry",
+      "redactions": []
+    }
+  ]
+}

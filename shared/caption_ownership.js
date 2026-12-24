@@ -107,9 +107,11 @@ export function buildOwnedCaptions(words, shots = [], script = {}, opts = {}) {
 
   const flush = () => {
     if (!cur.length) return;
+    const s = cur[0].s;
+    const rawE = cur[cur.length - 1].e;
     pages.push({
-      s: cur[0].s,
-      e: cur[cur.length - 1].e,
+      s,
+      e: rawE > s ? rawE : +(s + 0.18).toFixed(3),
       text: cur.map((w) => w.w).join(' '),
       words: cur.slice(),
       layer: 'ordinary',

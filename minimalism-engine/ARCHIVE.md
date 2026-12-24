@@ -94,3 +94,9 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 ## `zoning-board-finger` — The Zoning Board Middle Finger (2026-12-23, `retired`)
 - **Meta:** 6 lines / 85w · voice:am_michael (1.15x) | **Output:** `—`
 - **Hook:** This man built a giant middle finger to spite his town.
+
+## `ada-cypher-stitch` — CYPHER | GPT-Ada and the chip test (2026-12-24, `rotated`)
+- **Meta:** 6 lines / 57w · 20.00s · voice:am_michael (1.06x) · sha:ac3796e6e8e2 | **Output:** `—`
+- **Hook:** Open AI just unveiled G P T Ada.
+- **SIE:** motion:100.0, editing:100.0, backgrounds:100.0 | **Findings:** none
+- **Lesson:** - **Open-line kinetic rule (`pivot`, `catch`):** Cutting away from evidence to pure `#111110` with `kineticScaleSnap` (Cobalt `chip`) and `kineticVerdictSplit` (Vermilion `The catc…

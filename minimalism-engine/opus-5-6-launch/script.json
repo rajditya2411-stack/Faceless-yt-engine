@@ -1,0 +1,46 @@
+{
+  "title": "DEXON | Claude Opus 5.6 — Same Price, Smarter Default, Hidden Catch",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-24T05_35_22_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.18,
+  "lead": 0.0,
+  "outro": 0.28,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "dexon_newsroom",
+    "bed_gain_db": -21.5,
+    "segments": [
+      { "id": "dexon_verdict", "at": 27.5, "end": 41.0, "gain_db": -21.5, "fade": 0.35 }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-opus-5-6-launch",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "Anthropic just dropped Claude Opus five point six at the exact same price as Opus five point five."
+    },
+    {
+      "text": "Four dollars in. Twenty dollars out per million tokens. With a one-million-token context window and one hundred twenty-eight K output."
+    },
+    {
+      "text": "Everyone's posting the 3D builds and simulations. Look deeper."
+    },
+    {
+      "text": "It scores sixty-five on the Artificial Analysis Index and fifty-seven point six percent on FrontierCode two point zero. Even at medium effort, Anthropic says it beats five point five max while burning fewer tokens."
+    },
+    {
+      "text": "So what's the catch?"
+    },
+    {
+      "text": "Two things. First, Fast Mode doubles the bill to eight and forty dollars per million. Second, high-risk cyber and bio prompts get silently redirected to older, safer models."
+    },
+    {
+      "text": "Unlike GPT-Ada, this one isn't invite-only. It's live today on Claude, AWS, Google Cloud, and Microsoft. Same sticker price. Smarter default. Read the fine print before you turn on Fast."
+    }
+  ]
+}

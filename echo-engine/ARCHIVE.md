@@ -70,3 +70,9 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 7 lines / 105w · 34.07s · voice:am_puck (1.12x) · sha:374aadab3ab2 | **Output:** `—`
 - **Hook:** You forgot what you ate for lunch. But you still remember that one text you never sent.
 - **SIE:** graphics:100.0, editing:100.0 | **Findings:** long_low_change_hold, pipeline_failure
+
+## `default-effect` — ECHO — Default Effect (Who Ticked That Box?) (2026-12-24, `rotated`)
+- **Meta:** 7 lines / 105w · 38.77s · voice:elevenlabs (1.0x) · sha:12a3d73bb7fb | **Output:** `—`
+- **Hook:** Want to pay for just the phone case? Check who ticked that box.
+- **SIE:** graphics:100.0, motion:88.89, editing:100.0 | **Findings:** cue_without_visible_change
+- **Lesson:** - **Project:** `echo-engine/default-effect`

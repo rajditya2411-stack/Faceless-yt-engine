@@ -1,5 +1,24 @@
 {
   "remind_every": 10,
   "last_reminded_count": 0,
-  "items": []
+  "items": [
+    {
+      "engine": "echo",
+      "slug": "illusion-of-transparency",
+      "video": "trial vids/echo--illusion-of-transparency--v1.mp4",
+      "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+      "packet": "echo-engine/illusion-of-transparency/renders/gateway/render-zlak5s2i",
+      "status": "unapproved",
+      "created_at": "2026-12-24T05:53:59+00:00"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "opus-5-6-launch",
+      "video": "trial vids/dexon--opus-5-6-launch--v1.mp4",
+      "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+      "packet": "minimalism-engine/opus-5-6-launch/renders/gateway/render-s_c80ejs",
+      "status": "unapproved",
+      "created_at": "2026-12-24T05:56:49+00:00"
+    }
+  ]
 }

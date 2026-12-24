@@ -1,0 +1,274 @@
+[
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard"
+    ],
+    "text": "We\u2019re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas."
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "same price",
+      "available"
+    ],
+    "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It\u2019s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular impr"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "availability"
+    ],
+    "text": "For the holidays, we\u2019re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details."
+  },
+  {
+    "tag": "FIGCAPTION",
+    "hit": [
+      "safeguard",
+      "cyber",
+      "bio"
+    ],
+    "text": "Unless otherwise noted, scores are at each model\u2019s highest effort setting where reported. For more information, see the system card. \u2020 RoboDojo Sim: All scores are from our own runs. See the system card for methodology a"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard",
+      "cyber",
+      "bio"
+    ],
+    "text": "Unless otherwise noted, scores are at each model\u2019s highest effort setting where reported. For more information, see the system card. \u2020 RoboDojo Sim: All scores are from our own runs. See the system card for methodology a"
+  },
+  {
+    "tag": "FIGCAPTION",
+    "hit": [
+      "safeguard",
+      "cyber",
+      "bio"
+    ],
+    "text": "Unless otherwise noted, scores are at each model\u2019s highest effort setting where reported. For more information, see the system card. \u2020 RoboDojo Sim: All scores are from our own runs. See the system card for methodology a"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard",
+      "cyber",
+      "bio"
+    ],
+    "text": "Unless otherwise noted, scores are at each model\u2019s highest effort setting where reported. For more information, see the system card. \u2020 RoboDojo Sim: All scores are from our own runs. See the system card for methodology a"
+  },
+  {
+    "tag": "FIGCAPTION",
+    "hit": [
+      "safeguard",
+      "cyber",
+      "bio"
+    ],
+    "text": "Unless otherwise noted, scores are at each model\u2019s highest effort setting where reported. For more information, see the system card. \u2020 RoboDojo Sim: All scores are from our own runs. See the system card for methodology a"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard",
+      "cyber",
+      "bio"
+    ],
+    "text": "Unless otherwise noted, scores are at each model\u2019s highest effort setting where reported. For more information, see the system card. \u2020 RoboDojo Sim: All scores are from our own runs. See the system card for methodology a"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "medium effort"
+    ],
+    "text": "At Medium effort, Opus 5.6 scores 56% to Opus 5.5\u2019s 31% at a lower cost per rollout. Sonnet 5.6 scores 47% to Sonnet 5.5\u2019s 15% but at a higher cost ($0.59 vs. $0.37); at Low effort it scores 42% for $0.48. Both models sc"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "medium effort"
+    ],
+    "text": "At Medium effort, Opus 5.6 scores 59 to Opus 5.5\u2019s 45, and Sonnet 5.6 scores 49 to Sonnet 5.5\u2019s 28, both at a lower cost per task. Opus 5.6 tops the chart at Max effort (65), and at High effort it matches GPT-6.3 Astra\u2019s"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "medium effort"
+    ],
+    "text": "An internal benchmark on computational materials science. At Medium effort, Opus 5.6 scores 46, above Opus 5.5\u2019s 33, at about two-thirds of the cost per task. Sonnet 5.6 at Medium scores 37, above Sonnet 5.5\u2019s 30 at High"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "cyber"
+    ],
+    "text": "For customers in our Cyber Verification Program, Opus 5.6 is also better at practical cybersecurity tasks. They found that it was on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vul"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "medium effort"
+    ],
+    "text": "I replayed nine past production investigations with Claude Opus 5.6, debugging and root-cause analysis across our purchase-flow systems. Each run was blind. At Medium effort it beat Opus 5.5 on all nine cases, with about"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "available"
+    ],
+    "text": "I\u2019ve been running Claude Opus 5.6 nonstop in Claude Code, and it\u2019s nailing hard, intricate problems. While working on Harbor, our internal prototyping tool, it reworked how prototypes compile, bundle, and cache code, so "
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "earlier"
+    ],
+    "text": "I gave Claude Opus 5.6 a detailed spec for a data analyst tool I\u2019d built myself the week before, and asked for the whole thing in one go. As it built, it tested its work on different screen sizes and checked what happene"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "medium effort",
+      "fast"
+    ],
+    "text": "When I have Droids working through bugs in the backlog in parallel, I\u2019d default to Claude Sonnet 5.6 at medium effort so I\u2019m not burning extra reasoning where it doesn\u2019t pay off. On a mix of code fixes and regression tes"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard"
+    ],
+    "text": "Below, we discuss the safeguards we\u2019re launching with Claude Opus 5.6 and Claude Sonnet 5.6, and also what we learned about the models\u2019 behavior in our prerelease safety testing."
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "redirect",
+      "safeguard"
+    ],
+    "text": "To prevent Opus 5.6 and Sonnet 5.6 from being used for harmful purposes, our safety mechanisms block certain categories of activity. In most cases, a classifier (an automated screening system) will redirect a potentially"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard",
+      "bio"
+    ],
+    "text": "Opus 5.6 has stronger biological research skills than any model we\u2019ve released so far. To prevent misuse in biology, we\u2019ve been applying safeguards to our most capable models since we released Claude Opus 4 in May 2025. "
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard",
+      "available"
+    ],
+    "text": "Opus 5.5 and Sonnet 5.5 remain available with their existing classifiers, so there is no regression in capability for existing Claude users. But since a single successful jailbreak could compromise privacy across the int"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "safeguard"
+    ],
+    "text": "We\u2019re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models. We don\u2019t want to hold back capabilities from our users without good reason, and we want to explain clearly why we\u2019"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "fast",
+      "available"
+    ],
+    "text": "AI models are getting better at finding ways to improve future AI models, by researching algorithmic improvements. If models with powerful AI research capabilities were widely available, we would expect to see much more "
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "redirect"
+    ],
+    "text": "We\u2019ve launched both models with a classifier in our apps that blocks images that include adult content, nonconsensual intimate imagery, and images that sexualize children. When a block occurs, this classifier does not re"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "fast",
+      "cyber"
+    ],
+    "text": "Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity capabilities. We\u2019ve therefore applied the same classifiers as we did to previous models (including Opus 5.5 and Sonnet 5.5), designed to preven"
+  },
+  {
+    "tag": "H3",
+    "hit": [
+      "safeguard"
+    ],
+    "text": "Enterprise Frontier Safeguards and Opus 5.6"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "available"
+    ],
+    "text": "Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners."
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "available"
+    ],
+    "text": "For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases. Companies that do not curr"
+  },
+  {
+    "tag": "H2",
+    "hit": [
+      "availability"
+    ],
+    "text": "Availability and features"
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "foundry",
+      "microsoft",
+      "google cloud",
+      "available"
+    ],
+    "text": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude"
+  },
+  {
+    "tag": "LI",
+    "hit": [
+      "$4"
+    ],
+    "text": "Claude Platform: Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million outpu"
+  },
+  {
+    "tag": "LI",
+    "hit": [
+      "available"
+    ],
+    "text": "Shareable guest passes: We\u2019re also giving eligible Max and Ultra subscribers extra guest passes to share (one on Max and two on Ultra). This applies to customers who have been subscribed for 31 or more days. Note that ex"
+  },
+  {
+    "tag": "LI",
+    "hit": [
+      "fast mode",
+      "fast",
+      "google cloud",
+      "$4",
+      "$8",
+      "available"
+    ],
+    "text": "Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens."
+  },
+  {
+    "tag": "LI",
+    "hit": [
+      "available"
+    ],
+    "text": "01 Computer use is available on Pro, Max, and Ultra plans in the Claude desktop app and in Claude Code. It is available in beta on Team and Enterprise plans (where the organization owner needs to turn it on)."
+  },
+  {
+    "tag": "P",
+    "hit": [
+      "available"
+    ],
+    "text": "Computer use is available on Pro, Max, and Ultra plans in the Claude desktop app and in Claude Code. It is available in beta on Team and Enterprise plans (where the organization owner needs to turn it on)."
+  }
+]

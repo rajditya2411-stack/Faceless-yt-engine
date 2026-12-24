@@ -264,8 +264,7 @@ export function beforeAfter(ctx, { x, y, w }, { before, after, beforeSub = '', a
   }
   if (delta) {
     fill(ctx, x, y + h + 16, w, 1, PAL.border);
-    fitText(ctx, 'HIGHLIGHT EDGE ON CHANGED HALF ONLY', x, y + h + 44, w * 0.65, mono(18), PAL.inkSoft);
-    fitText(ctx, delta, x + w, y + h + 44, w * 0.35, mono(20), PAL.ink, 'right');
+    fitText(ctx, delta, x + w, y + h + 44, w * 0.65, mono(22), PAL.ink, 'right');
   }
 }
 

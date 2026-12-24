@@ -1,0 +1,41 @@
+{
+ "duration": 34.895,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your voice shook for one second. You thought the whole room broke.",
+   "start": 0.04,
+   "end": 4.28
+  },
+  {
+   "i": 1,
+   "text": "Ten minutes after the meeting, you're still replaying that single paused sentence.",
+   "start": 4.96,
+   "end": 9.6
+  },
+  {
+   "i": 2,
+   "text": "Cornell researchers asked speakers how nervous they looked in front of strangers.",
+   "start": 10.46,
+   "end": 14.7
+  },
+  {
+   "i": 3,
+   "text": "Observers missed almost all the panic speakers felt inside.",
+   "start": 15.54,
+   "end": 18.92
+  },
+  {
+   "i": 4,
+   "text": "Psychologists call this the Illusion of Transparency. Your brain assumes what feels loud inside looks obvious outside.",
+   "start": 19.72,
+   "end": 27.66
+  },
+  {
+   "i": 5,
+   "text": "You weren't exposed. You were running an internal leak alarm. Speak slower than your pulse.",
+   "start": 28.32,
+   "end": 34.44
+  }
+ ]
+}

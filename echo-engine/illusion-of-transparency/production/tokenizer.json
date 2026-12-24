@@ -1,0 +1,926 @@
+{
+  "title": "ECHO — Illusion of Transparency (Nobody Heard Your Voice Shake)",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "kineticvelocitypop": [
+      "psychological-reactance"
+    ],
+    "kineticsnaptrail": [
+      "psychological-reactance"
+    ],
+    "kineticcontrastslam": [
+      "psychological-reactance"
+    ],
+    "kineticstrikereplace": [
+      "psychological-reactance"
+    ],
+    "kineticstampreframe": [
+      "psychological-reactance"
+    ],
+    "kineticmaskedwipe": [
+      "psychological-reactance"
+    ],
+    "kineticopposinglockup": [
+      "psychological-reactance"
+    ],
+    "echo_kinetic_04b_wiper_underline": [
+      "rejection-sensitivity"
+    ],
+    "echo_sheet03_dual_track_chrono_ruler": [
+      "rejection-sensitivity"
+    ],
+    "echo_kinetic_01b_snap_trail": [
+      "rejection-sensitivity"
+    ],
+    "echo_kinetic_03b_stamp_reframe": [
+      "rejection-sensitivity"
+    ],
+    "echo_sheet08_two_thought_reveal_caption": [
+      "rejection-sensitivity"
+    ],
+    "echo_kinetic_03a_strike_replace": [
+      "rejection-sensitivity"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "echo_kinetic_04a_masked_wipe",
+      "echo_kinetic_04b_wiper_underline",
+      "echo_sheet03_dual_track_chrono_ruler",
+      "echo_sheet05_staggered_parsing",
+      "echo_brain_replay",
+      "echo_kinetic_03a_strike_replace",
+      "echo_kinetic_03b_stamp_reframe",
+      "echo_sheet08_two_thought_reveal_caption"
+    ],
+    "cooldown_warnings": [
+      "echo_sheet03_dual_track_chrono_ruler"
+    ],
+    "online_new_tokens": [
+      "voice",
+      "shook",
+      "thought",
+      "whole",
+      "room",
+      "meeting",
+      "you're",
+      "single",
+      "sentence",
+      "Cornell",
+      "researchers",
+      "asked",
+      "speakers",
+      "nervous",
+      "looked",
+      "front",
+      "strangers",
+      "Observers",
+      "panic",
+      "speakers",
+      "felt",
+      "Illusion",
+      "Transparency",
+      "brain",
+      "assumes",
+      "feels",
+      "loud",
+      "looks",
+      "obvious",
+      "outside",
+      "running",
+      "internal",
+      "leak",
+      "alarm",
+      "Speak",
+      "slower",
+      "pulse"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Your voice shook for one second. You thought the whole room broke.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "one second",
+          "span": [
+            21,
+            31
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:one",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "rejection-sensitivity"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "voice",
+          "stem": "voice",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "shook",
+          "stem": "shook",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ]
+        },
+        {
+          "token": "thought",
+          "stem": "thought",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            44
+          ]
+        },
+        {
+          "token": "whole",
+          "stem": "whole",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            54
+          ]
+        },
+        {
+          "token": "room",
+          "stem": "room",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Ten minutes after the meeting, you're still replaying that single paused sentence.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "ten minutes",
+          "span": [
+            0,
+            11
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet05_staggered_parsing",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:still replaying",
+          "signals": [
+            "stem:still replaying",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "staggeredParsingStudy"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 05 (echo-engine/core/motion_sheet5_6_7.js): 3-frame 1 -> 2 -> 3 staggered reading-order sequence study.",
+          "span": null,
+          "score": 30,
+          "role": "study"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "rejection-sensitivity"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_brain_replay",
+          "category": "psychology",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:replaying",
+          "recommended_widgets": [
+            "createBrainProp",
+            "recallFilter",
+            "attentionWeighting"
+          ],
+          "widget_cooldowns": {},
+          "note": "Label brainProp as a conceptual model when the scene could otherwise imply anatomy.",
+          "span": [
+            44,
+            53
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "meeting",
+          "stem": "meet",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            29
+          ]
+        },
+        {
+          "token": "you're",
+          "stem": "youre",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ]
+        },
+        {
+          "token": "single",
+          "stem": "single",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            65
+          ]
+        },
+        {
+          "token": "sentence",
+          "stem": "sentence",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            81
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "still replaying",
+          "concept": "still replaying",
+          "category": "staging intent",
+          "span": [
+            38,
+            53
+          ],
+          "status": "LIBRARY",
+          "component": "staggeredParsingStudy",
+          "options": {}
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "paused",
+          "action": "show state changing",
+          "span": [
+            66,
+            72
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "echo_sheet07_cognitive_hard_cut",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "action:show state changing",
+          "signals": [
+            "action:show state changing",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "cognitiveHardCut"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 07 (echo-engine/core/motion_sheet5_6_7.js): Instant 0ms outgoing prompt question to dark forensic macro inversion.",
+          "span": null,
+          "score": 24,
+          "role": "choreography",
+          "timing": {
+            "start": 4.96,
+            "end": 9.6,
+            "precision": "line"
+          }
+        }
+      ],
+      "asset_recommendations": [
+        {
+          "object": "still replaying",
+          "span": [
+            38,
+            53
+          ],
+          "component": "staggeredParsingStudy",
+          "fit": "literal_object",
+          "options": {},
+          "source": "echo-engine/core/motion_sheet5_6_7.js",
+          "fit_rank": 3,
+          "timing": {
+            "start": 6.86,
+            "end": 7.6,
+            "precision": "word"
+          }
+        }
+      ],
+      "timing": {
+        "start": 4.96,
+        "end": 9.6,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Cornell researchers asked speakers how nervous they looked in front of strangers.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Cornell",
+          "stem": "cornell",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "researchers",
+          "stem": "researcher",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            19
+          ]
+        },
+        {
+          "token": "asked",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "speakers",
+          "stem": "speaker",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ]
+        },
+        {
+          "token": "nervous",
+          "stem": "nervou",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            46
+          ]
+        },
+        {
+          "token": "looked",
+          "stem": "look",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            58
+          ]
+        },
+        {
+          "token": "front",
+          "stem": "front",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            67
+          ]
+        },
+        {
+          "token": "strangers",
+          "stem": "stranger",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            80
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.46,
+        "end": 14.7,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Observers missed almost all the panic speakers felt inside.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_03a_strike_replace",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:missing",
+          "signals": [
+            "stem:missing"
+          ],
+          "recommended_widgets": [
+            "kineticStrikeReplace"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (03A): Horizontal accent strike bar across struck word with clipped rising replacement below.",
+          "span": [
+            10,
+            16
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Observers",
+          "stem": "observer",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            9
+          ]
+        },
+        {
+          "token": "panic",
+          "stem": "panic",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ]
+        },
+        {
+          "token": "speakers",
+          "stem": "speaker",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            46
+          ]
+        },
+        {
+          "token": "felt",
+          "stem": "felt",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            51
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.54,
+        "end": 18.92,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Psychologists call this the Illusion of Transparency. Your brain assumes what feels loud inside looks obvious outside.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_03b_stamp_reframe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:psychologists+call",
+          "signals": [
+            "stem:psychologists call",
+            "pair:psychologists+call"
+          ],
+          "recommended_widgets": [
+            "kineticStampReframe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (03B): Struck-out lead phrase paired with a -2° tilted accent stamp block.",
+          "span": [
+            0,
+            18
+          ],
+          "score": 40,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Illusion",
+          "stem": "illusion",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            36
+          ]
+        },
+        {
+          "token": "Transparency",
+          "stem": "transparency",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            52
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            64
+          ]
+        },
+        {
+          "token": "assumes",
+          "stem": "assume",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            72
+          ]
+        },
+        {
+          "token": "feels",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            83
+          ]
+        },
+        {
+          "token": "loud",
+          "stem": "loud",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            88
+          ]
+        },
+        {
+          "token": "looks",
+          "stem": "look",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            101
+          ]
+        },
+        {
+          "token": "obvious",
+          "stem": "obviou",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            109
+          ]
+        },
+        {
+          "token": "outside",
+          "stem": "outside",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            117
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.72,
+        "end": 27.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "You weren't exposed. You were running an internal leak alarm. Speak slower than your pulse.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_sheet08_two_thought_reveal_caption",
+          "category": "typography",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:you weren't",
+          "signals": [
+            "stem:you weren't"
+          ],
+          "recommended_widgets": [
+            "twoThoughtRevealCaption"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 08 (echo-engine/core/captions_proofs_sheet8_9.js): Static anchor lead line paired with clipped rising resolution line.",
+          "span": [
+            0,
+            11
+          ],
+          "score": 30,
+          "role": "caption"
+        },
+        {
+          "id": "echo_kinetic_03a_strike_replace",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:weren't",
+          "signals": [
+            "stem:weren't",
+            "stem:exposed"
+          ],
+          "recommended_widgets": [
+            "kineticStrikeReplace"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (03A): Horizontal accent strike bar across struck word with clipped rising replacement below.",
+          "span": [
+            12,
+            19
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "running",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            37
+          ]
+        },
+        {
+          "token": "internal",
+          "stem": "internal",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            49
+          ]
+        },
+        {
+          "token": "leak",
+          "stem": "leak",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        },
+        {
+          "token": "alarm",
+          "stem": "alarm",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            60
+          ]
+        },
+        {
+          "token": "Speak",
+          "stem": "speak",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            67
+          ]
+        },
+        {
+          "token": "slower",
+          "stem": "slower",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            74
+          ]
+        },
+        {
+          "token": "pulse",
+          "stem": "pulse",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            90
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "You weren't",
+          "concept": "you weren't",
+          "category": "staging intent",
+          "span": [
+            0,
+            11
+          ],
+          "status": "LIBRARY",
+          "component": "twoThoughtRevealCaption",
+          "options": {}
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "You weren't",
+          "span": [
+            0,
+            11
+          ],
+          "component": "twoThoughtRevealCaption",
+          "fit": "literal_object",
+          "options": {},
+          "source": "echo-engine/core/captions_proofs_sheet8_9.js",
+          "fit_rank": 3,
+          "timing": {
+            "start": 28.32,
+            "end": 28.74,
+            "precision": "word"
+          }
+        }
+      ],
+      "timing": {
+        "start": 28.32,
+        "end": 34.44,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 18,
+    "reviewed_risks": [
+      {
+        "code": "long_low_change_hold",
+        "check": "Review long holds and time meaningful state changes to the narration.",
+        "at": 11.848,
+        "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+        "project": "sunk-cost-fallacy",
+        "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+        "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47"
+      }
+    ],
+    "findings": [
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 11,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 9,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}
