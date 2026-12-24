@@ -148,3 +148,14 @@ Every 30–35s video MUST contain at least:
 - **Leftover widget spec strings (`minimalism-engine/core/dexon-widgets.js`):** `beforeAfter` previously printed `"HIGHLIGHT EDGE ON CHANGED HALF ONLY"` verbatim inside the rendered frame. Removed during still review.
 - **Sequential `pipeline.produce` runs:** `pipeline.produce` holds a single global SQLite `workspace_lock`; queue dual builds sequentially instead of in parallel.
 - **ECHO kinetic cue timing & cross-story variety:** Align `qualityCues` directly onto the rising pop/stamp frame (`voice_shook`, `illusion_stamp`) and rotate opening/closing kinetic pairings so consecutive shorts don't repeat `psychological-reactance`.
+
+---
+
+## Lesson #07: Unnecessary Generated B-Roll & Stacked Mini-Widgets (2026-12-24 — `eim1-wedding`)
+
+- **Symptom / User Feedback:** In `eim1-wedding` (`render-t8gbqnlc`), generated B-roll was used for *"they built a video game"* even though real screenshots of the actual game exist online, and *"and held a wedding"* put a small widget on top of the previous B-roll instead of showing another real SS of that game or switching to open kinetic typography.
+- **Root Cause:** B-roll generation ran before a per-line keyword search confirmed which beats had real screenshots/assets (`ss`) and which beats kinetic typography could carry cleanly.
+- **Prevention (Mandatory `Real SS → Kinetic Type → Generated B-roll` order):** Before building any video, read the full script, search keywords online to verify whether real SS exist for every concrete subject/event, and classify every beat in `production/shot-plan.md`:
+  1. **`real_ss` first:** Use the real screenshot/asset (and a second real SS for follow-up beats of the same subject). Never generate B-roll when a real SS exists.
+  2. **`kinetic_type` second:** When no real SS fits, use open kinetic typography (`captionOwner: 'motion'`) — do not float a small filler widget over the previous beat's B-roll.
+  3. **`generated_broll` last resort only:** Generate AI B-roll solely for beats where nothing real exists to capture **and** kinetic typography cannot carry that line.

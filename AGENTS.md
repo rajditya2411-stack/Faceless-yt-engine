@@ -32,9 +32,13 @@ Regenerate audio/word timings if narration changes; preserve existing approved a
 
 ## Visual, caption & kinetic typography rule
 
+- **Strict visual source priority (`Real SS → Kinetic Type → Generated B-roll`):** Before building a video, read the whole script and **search key terms online** to check which beats have **real screenshots/assets (`ss`)** (e.g., actual game, demo, tweet, UI, hardware, event). Plan every line in `production/shot-plan.md`:
+  1. **`real_ss` first:** Capture/use the real screenshot (including a second SS of the same subject for follow-up beats). Never generate AI B-roll when a real SS exists.
+  2. **`kinetic_type` second:** If no real SS fits, carry the line with open kinetic typography (`captionOwner: 'motion'`) instead of adding filler visuals or sticking a small widget over the previous B-roll.
+  3. **`generated_broll` last resort only:** Generate AI B-roll **only** when nothing real exists to capture **and** kinetic typography cannot carry that part (batch related generated panels into one sheet when possible).
 - **Stylised captions only over visuals:** Show captions **only** when a visual element is on screen (silhouette, widgets, B-roll, or screenshots), and render them **stylised** for the chosen engine (e.g., DEXON `editorial` / `focus` / `paper`; ECHO Ink/Paper/Signal styled phrases; never plain unstyled fallback subtitles).
 - **Kinetic typography on open lines:** When nothing else is on screen, do **not** add filler visuals, boxes, or B-roll just to cover empty space. Use **kinetic typography** (`captionOwner: 'motion'`) to carry all spoken words directly with no duplicate caption bar underneath.
-- **Decide per line:** In `production/shot-plan.md`, explicitly choose which lines need B-roll/silhouette/widget/screenshot coverage (with stylised captions) and which stay open with kinetic typography alone.
+- **Decide per line:** In `production/shot-plan.md`, explicitly classify every line as `real_ss`, `kinetic_type`, or `generated_broll` (with the reason and search check for any generated B-roll).
 
 ## Storage, retention, ownership & GitHub push rules
 

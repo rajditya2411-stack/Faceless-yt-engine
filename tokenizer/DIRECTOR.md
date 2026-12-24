@@ -28,7 +28,7 @@ Bind approximate cues to word timings during production:
 | Field | What to write |
 | --- | --- |
 | Premise and throughline | Opening promise, payoff, recurring visual, engine, format, factual caveats. |
-| Per-shot rows | Narration range, viewer question, focal object/composition, camera purpose, start -> end state, spoken cue, transition/SFX, library or custom `registerEntity` art, review check. |
+| Per-shot rows | Narration range, viewer question, **visual source class (`real_ss` / `kinetic_type` / `generated_broll` — keyword-check for real SS first; `generated_broll` only when no real SS exists and kinetic type cannot carry it)**, focal object/composition, camera purpose, start -> end state, spoken cue, transition/SFX, library or custom `registerEntity` art, review check. |
 | Alternatives | Two openings + two treatments for the hardest beat, and why the winner reads best. |
 | Lessons | Relevant prior failure and the concrete preventive choice in this plan. |
 
@@ -39,4 +39,4 @@ Open the [production playbook](../shared/PRODUCTION_PLAYBOOK.md) and the chosen 
 1. **Premise:** *Anchoring Bias* — Promise: *"They texted back. You still read it as rejection."* Payoff: *"You didn't compare them. You compared a random anchor."*
 2. **Timed tokenizer:** `python -B tokenizer/tokenize.py echo-engine/<project>/script.json --engine echo --timed --json`.
 3. **Shot mapping:** `S01` (`motion` captions): `brutalTypographicHook` + `createPhoneProp` (`unread`, `"Hey, free later?"`); `S02` (`ordinary`): `oneLineBridge` -> `shutterWipe` -> `phenomenonReveal` + `impressionTiles` / `routedConnector` / `assumptionSwap` holding `MSG-01` fixed; `S03` (`motion`): `motionCaptionBeat` into `mirrorCard` with `1.5–2.0s` hold.
-4. **Caption ownership:** Mark text-only beats with `captionOwner: 'motion'` so ordinary subtitles do not duplicate spoken words.
+4. **Caption ownership (mandatory rule):** Explicitly decide per line which beats need a visual (silhouette, widget, B-roll, or screenshot) and which do not. Show **stylised** captions only over those visual beats; when nothing else is on screen, do **not** add filler covers — mark the beat `captionOwner: 'motion'` and carry all spoken words with kinetic typography (no duplicate caption bar).
