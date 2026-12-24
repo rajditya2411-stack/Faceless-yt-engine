@@ -457,11 +457,10 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
             if bgm_wav is not None and bgm_wav.is_file():
                 duck_flt = (
                     "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[va][sc];"
-                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.85[sx];"
+                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=1.0[sx];"
                     "[2:a]aresample=48000,aformat=channel_layouts=stereo[bg];"
-                    "[sx][bg]amix=inputs=2:normalize=0:duration=first[fxbg];"
-                    "[fxbg][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=260[fxd];"
-                    "[va][fxd]amix=inputs=2:normalize=0:duration=first[mix]"
+                    "[bg][sc]sidechaincompress=threshold=0.03:ratio=2.8:attack=20:release=320[bgd];"
+                    "[va][sx][bgd]amix=inputs=3:normalize=0:duration=first[mix]"
                 )
                 subprocess.run([
                     "ffmpeg", "-v", "error", "-y",
@@ -470,10 +469,9 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
                 ], check=True)
             else:
                 duck_flt = (
-                    "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[va][sc];"
-                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.85[sx];"
-                    "[sx][sc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=240[sxd];"
-                    "[va][sxd]amix=inputs=2:normalize=0:duration=first[mix]"
+                    "[0:a]aresample=48000,aformat=channel_layouts=stereo[va];"
+                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=1.0[sx];"
+                    "[va][sx]amix=inputs=2:normalize=0:duration=first[mix]"
                 )
                 subprocess.run([
                     "ffmpeg", "-v", "error", "-y",

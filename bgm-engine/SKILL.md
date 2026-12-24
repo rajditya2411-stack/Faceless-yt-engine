@@ -60,8 +60,8 @@ Both `echo-engine/scripts/render.py` and `minimalism-engine/scripts/render.py` a
 ---
 
 ## Mixing Rules
-1. **Voice is always king:** Beds stay `-21` to `-24 dB` before sidechain ducking. Never boost a bed to compete with speech.
-2. **Restraint over noise:** Place `cue` hits only on meaningful state changes (~`1` cue every `2–4 s`, never every caption pop).
+1. **Voice is always king, but BGM must stay listenable:** Beds sit around **`-16` to `-18 dB`** RMS before gentle sidechain ducking (`threshold=0.03:ratio=2.8`), never buried past `-24 dB` + heavy `ratio=6` ducking.
+2. **Keep Type-2 cues un-ducked and audible:** Place `cue` hits only on meaningful state changes (~`1` cue every `2–4 s`, never every caption pop), peaking roughly `-10` to `-14 dB` (never crushed under the BGM sidechain compressor).
 3. **Zero comedy SFX:** Never add boings, laugh tracks, vine booms, airhorns, cartoon pops, or slapstick sounds.
 4. **No `.mp4` or `.wav` clutter in Git:** Synthesized WAV caches live only in `bgm-engine/.cache/` (gitignored).
 5. **CLI preview:**

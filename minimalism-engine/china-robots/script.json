@@ -10,13 +10,13 @@
   "picture": "16:9",
   "bgm": {
     "bed": "library:dexon_the_complex",
-    "bed_gain_db": -22.0,
+    "bed_gain_db": -16.0,
     "segments": [
       {
         "id": "dexon_verdict",
         "at": 24.0,
         "end": 32.0,
-        "gain_db": -21.5,
+        "gain_db": -15.5,
         "fade": 0.3
       }
     ]

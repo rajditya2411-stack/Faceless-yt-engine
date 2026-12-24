@@ -10,13 +10,13 @@
   "picture": "16:9",
   "bgm": {
     "bed": "library:dexon_crypto",
-    "bed_gain_db": -22.5,
+    "bed_gain_db": -16.5,
     "segments": [
       {
         "id": "dexon_verdict",
         "at": 42.3,
         "end": 54.0,
-        "gain_db": -22.0,
+        "gain_db": -16.0,
         "fade": 0.35
       }
     ]

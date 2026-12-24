@@ -1,6 +1,6 @@
 # DEXON news desk
 
-Antigravity owns the cut. DEXON is the recurring host, a curious, slightly skeptical builder who reads beyond the announcement. Give him one specific reaction that changes the order of the story. If another presenter could read the script unchanged, find the detail he would argue matters most. Keep the name and news in the first breath. Save prompts, lessons and long tests for separately requested explainers.
+Antigravity owns the cut. DEXON is the recurring host, a curious, slightly skeptical builder who reads beyond the announcement. **Tone check (mandatory):** Explicitly decide per story whether the cut should be **`serious`** or **`normal`** — lessen funny/playful humor across DEXON as AI updates grow higher-stakes and scarier. Give him one specific reaction that changes the order of the story. If another presenter could read the script unchanged, find the detail he would argue matters most. Keep the name and news in the first breath. Save prompts, lessons and long tests for separately requested explainers.
 
 ## What the reference edits actually do
 
