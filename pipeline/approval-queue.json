@@ -39,6 +39,48 @@
       "packet": "minimalism-engine/eim1-wedding/renders/gateway/render-t8gbqnlc",
       "status": "unapproved",
       "created_at": "2026-12-24T12:04:11+00:00"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "eim1-wedding",
+      "video": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc/candidate.mp4",
+      "sha256": "14ba0fbdf61da0ecb6af591aac94e668ff3f2c5a490ecf3377266f4cca593d8d",
+      "packet": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc",
+      "status": "unapproved",
+      "created_at": "2026-12-24T12:59:39+00:00"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "china-robots",
+      "video": "minimalism-engine/china-robots/renders/gateway/render-95hz4wp2/candidate.mp4",
+      "sha256": "3c9741d784d202c4fa575ddb8fa5faefc2db2ef8d2d3f0148873d9e1775bb669",
+      "packet": "minimalism-engine/china-robots/renders/gateway/render-95hz4wp2",
+      "status": "unapproved",
+      "created_at": "2026-12-24T13:01:44+00:00"
+    },
+    {
+      "project": "eim1-wedding",
+      "engine": "minimalism",
+      "packet": "render-n08vcbcc",
+      "revision": "v2",
+      "file": "trial vids/eim1-wedding--render-n08vcbcc--v2.mp4",
+      "sha256": "14ba0fbdf61da0ecb6af591aac94e668ff3f2c5a490ecf3377266f4cca593d8d",
+      "sie_feedback_sha256": "6df3524c9c66623bf9862e773228f7d0fc76e0e820e5875cbc3dde685789b4a0",
+      "approved": false,
+      "status": "unapproved",
+      "notes": "v2 Real SS -> Kinetic Type -> Generated B-roll + audible BGM & un-ducked SFX"
+    },
+    {
+      "project": "china-robots",
+      "engine": "minimalism",
+      "packet": "render-95hz4wp2",
+      "revision": "v2",
+      "file": "trial vids/china-robots--render-95hz4wp2--v2.mp4",
+      "sha256": "3c9741d784d202c4fa575ddb8fa5faefc2db2ef8d2d3f0148873d9e1775bb669",
+      "sie_feedback_sha256": "0d795c87364b6545c1d66fd2f1ec35bcd2349464a5efcf18cd2e3ed5dfdae951",
+      "approved": false,
+      "status": "unapproved",
+      "notes": "v2 Real SS -> Kinetic Type -> Generated B-roll + audible BGM & un-ducked SFX"
     }
   ]
 }

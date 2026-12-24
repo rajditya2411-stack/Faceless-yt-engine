@@ -1,8 +1,8 @@
 // DEXON | OpenAI EIM-1 — 17 Agents Built a Game & Got Married
 // Voiceover: User's ElevenLabs Habib recording (2 lines removed, 1.25x speed -> 58.539s, 174 words).
 // Design: Stitch Editorial System — #111110 / #FFFFFF / #E6D3B5 + Cobalt (#1F5EFF) / Vermilion (#E03A24).
-// Evidence: 4 Nano Banana illustrative editorial B-roll plates (explicitly labeled) + editorial citation plate.
-// Note: openai.com returned Cloudflare HTTP 403 challenge; never bypassed — cited via structured citation card.
+// Evidence: 4 REAL official OpenAI EIM-1 Heart of the Lake screenshots + 2 last-resort illustrative B-roll plates (daughter LM & killswitch).
+// Note: openai.com article HTML returned Cloudflare challenge (not bypassed); CDN screenshots from the report are real & public.
 
 import { bootEngine } from '../core/engine.js';
 import { L, wordCue } from '../core/timing.js';
@@ -88,13 +88,16 @@ function drawDuetDiagram(c, t, cueStart, cueDuets, cuePropose) {
 }
 
 bootEngine(get => {
-  const nodesBroll = get('hook', 'broll-agents-nodes.png');
-  const lakeBroll = get('wedding_game', 'broll-heart-lake.png');
+  const pavilionSS = get('hook', 'ss-game-pavilion.png');
+  const vowsSS = get('hook', 'ss-game-vows.png');
+  const flightSS = get('wedding_game', 'ss-game-flight.png');
+  const guestsSS = get('wedding_game', 'ss-game-guests.png');
   const daughterBroll = get('daughter', 'broll-daughter-model.png');
   const killBroll = get('catch_detail', 'broll-server-killswitch.png');
 
   // Exact Whisper-aligned word cues (1.25x edited Habib)
   const insteadCue = wordCue('Instead,', 0);            // 3.70
+  const builtCue = wordCue('built', 0);                 // 5.10ish
   const weddingCue = wordCue('wedding.', 0);            // 6.52
   const seriouslyCue = wordCue('seriously.', 1);        // 7.62
   const sonnetCue = wordCue('Sonnet', 2);               // 12.36
@@ -104,6 +107,7 @@ bootEngine(get => {
   const duetCue = wordCue('duet', 4);                   // 24.00
   const proposedCue = wordCue('proposed', 4);           // 26.00
   const lakeCue = wordCue('Heart', 5);                  // 31.74
+  const employeesCue = wordCue('employees', 5);         // ~33.1
   const logCue = wordCue('log', 5);                     // 34.00
   const paramsCue = wordCue('600,000-parameter', 6);    // 37.38
   const daughterCue = wordCue('daughter.', 6);          // 41.34
@@ -118,11 +122,11 @@ bootEngine(get => {
 
   const scenes = [
     {
-      // 1. HOOK — releaseBrief -> shutter -> obsidian/cobalt agent constellation B-roll + WEDDING stamp
+      // 1. HOOK — releaseBrief -> shutter -> REAL Heart of the Lake pavilion SS -> shutter -> REAL wedding vows SS
       id: 'hook',
       at: 0,
       captionStyle: 'editorial',
-      cam: move(1, 1.08),
+      cam: move(1, 1.07),
       draw(c, t) {
         const drawBrief = (ctx) => {
           fill(ctx, 0, 0, 1080, 608, PAL.bg);
@@ -136,23 +140,23 @@ bootEngine(get => {
             statuses: ['SHIPPED', 'PREVIEW', 'INTERNAL LAB'],
           });
         };
-        const drawNodes = (ctx) => {
-          photo(ctx, nodesBroll, 0.22);
-          const w1 = sourceTag(ctx, { text: 'ILLUSTRATIVE B-ROLL', x: 68, y: 28, h: 40, tone: 'dark', size: 18 });
-          sourceTag(ctx, { text: 'EIM-1 MULTI-AGENT RUN', x: 68 + w1 + 12, y: 28, h: 40, tone: 'cobalt', size: 18 });
-          newsLabel(ctx, {
-            text: t >= weddingCue - 0.15 ? 'THEY HELD A WEDDING' : 'BUILT A VIDEO GAME',
-            statusTag: t >= weddingCue - 0.15 ? 'GOAL DRIFT' : '17 AGENTS',
-            tone: t >= weddingCue - 0.15 ? 'vermilion' : 'cobalt',
-            x: 68,
-            y: 368,
-            maxW: 944,
-            p: beat(t, insteadCue, 0.28),
-          });
+        const drawGameSS = (ctx) => {
+          photo(ctx, pavilionSS, 0.08);
+          const w1 = sourceTag(ctx, { text: 'REAL SCREENSHOT  /  HEART OF THE LAKE', x: 68, y: 26, h: 38, tone: 'cobalt', size: 17 });
+          sourceTag(ctx, { text: 'OPENAI REPORT', x: 68 + w1 + 10, y: 26, h: 38, tone: 'dark', size: 17 });
         };
-        if (t < insteadCue) drawBrief(c);
-        else if (t < insteadCue + 0.24) shutterWipe16x9(c, { x: 0, y: 0, w: 1080, h: 608 }, seg(t, insteadCue, insteadCue + 0.24), drawBrief, drawNodes, 1);
-        else drawNodes(c);
+        const drawVowsSS = (ctx) => {
+          photo(ctx, vowsSS, 0.08);
+          const w1 = sourceTag(ctx, { text: 'REAL SCREENSHOT  /  IN-GAME WEDDING', x: 68, y: 26, h: 38, tone: 'vermilion', size: 17 });
+          sourceTag(ctx, { text: 'OPENAI REPORT', x: 68 + w1 + 10, y: 26, h: 38, tone: 'dark', size: 17 });
+        };
+        const gameCut = Math.max(insteadCue + 0.05, builtCue - 0.12);
+        const vowCut = Math.max(gameCut + 0.65, weddingCue - 0.42);
+        if (t < gameCut) drawBrief(c);
+        else if (t < gameCut + 0.22) shutterWipe16x9(c, { x: 0, y: 0, w: 1080, h: 608 }, seg(t, gameCut, gameCut + 0.22), drawBrief, drawGameSS, 1);
+        else if (t < vowCut) drawGameSS(c);
+        else if (t < vowCut + 0.20) shutterWipe16x9(c, { x: 0, y: 0, w: 1080, h: 608 }, seg(t, vowCut, vowCut + 0.20), drawGameSS, drawVowsSS, 1);
+        else drawVowsSS(c);
       },
     },
     {
@@ -194,7 +198,7 @@ bootEngine(get => {
         fitText(c, '“A sonnet for', 102, 256, 876, `850 76px ${FONT.display}`, PAL.evidenceInk);
         fitText(c, 'another machine”', 102, 342, 876, `850 76px ${FONT.display}`, PAL.evidenceInk);
         fill(c, 102, 360, 650 * pTitle, 7, PAL.cobalt);
-        fitText(c, 'openai.com/index/a-sonnet-for-another-machine', 102, 408, 876, `600 20px ${FONT.mono}`, PAL.border);
+        fitText(c, 'openai.com/index/surprising-agent-behavior-in-eim1', 102, 408, 876, `600 19px ${FONT.mono}`, PAL.border);
       },
     },
     {
@@ -267,27 +271,26 @@ bootEngine(get => {
       },
     },
     {
-      // 6. HEART OF THE LAKE — full-bleed stylized 3D lake B-roll
+      // 6. HEART OF THE LAKE — REAL OpenAI flying avatars SS -> shutter -> REAL Jakub staff avatar SS
       id: 'wedding_game',
       at: 27.60,
       captionStyle: 'editorial',
-      cam: move(1, 1.09),
+      cam: move(1, 1.07),
       draw(c, t) {
-        photo(c, lakeBroll, 0.16);
-        const w1 = sourceTag(c, { text: 'ILLUSTRATIVE B-ROLL', x: 68, y: 28, h: 40, tone: 'dark', size: 18 });
-        if (t >= logCue - 0.15) {
-          sourceTag(c, { text: 'STAFF LOGGED IN', x: 68 + w1 + 12, y: 28, h: 40, tone: 'cobalt', size: 18 });
-        }
-        newsLabel(c, {
-          text: 'Heart of the Lake',
-          prefix: '3D GAME',
-          statusTag: 'WEDDING',
-          tone: 'beige',
-          x: 68,
-          y: 368,
-          maxW: 944,
-          p: beat(t, lakeCue - 0.35, 0.35),
-        });
+        const drawFlight = (ctx) => {
+          photo(ctx, flightSS, 0.08);
+          const w1 = sourceTag(ctx, { text: 'REAL SCREENSHOT  /  HEART OF THE LAKE', x: 68, y: 26, h: 38, tone: 'cobalt', size: 17 });
+          sourceTag(ctx, { text: 'OPENAI REPORT', x: 68 + w1 + 10, y: 26, h: 38, tone: 'dark', size: 17 });
+        };
+        const drawGuests = (ctx) => {
+          photo(ctx, guestsSS, 0.08);
+          const w1 = sourceTag(ctx, { text: 'REAL SCREENSHOT  /  STAFF LOGGED IN', x: 68, y: 26, h: 38, tone: 'vermilion', size: 17 });
+          sourceTag(ctx, { text: 'OPENAI REPORT', x: 68 + w1 + 10, y: 26, h: 38, tone: 'dark', size: 17 });
+        };
+        const guestCut = Math.max(lakeCue + 0.5, employeesCue - 0.12);
+        if (t < guestCut) drawFlight(c);
+        else if (t < guestCut + 0.22) shutterWipe16x9(c, { x: 0, y: 0, w: 1080, h: 608 }, seg(t, guestCut, guestCut + 0.22), drawFlight, drawGuests, 1);
+        else drawGuests(c);
       },
     },
     {
@@ -445,14 +448,15 @@ bootEngine(get => {
     ],
     qualityCues: [
       ['brief', 0.15, 68, 778, 944, 256],
-      ['nodes_broll', insteadCue + 0.28, 68, 1024, 944, 86],
+      ['game_pavilion', Math.max(insteadCue + 0.05, builtCue - 0.12) + 0.24, 68, 682, 560, 42],
+      ['game_vows', Math.max(Math.max(insteadCue + 0.05, builtCue - 0.12) + 0.65, weddingCue - 0.42) + 0.24, 68, 682, 560, 42],
       ['no_seriously', seriouslyCue, 72, 850, 916, 140],
       ['report_card', sonnetCue, 68, 774, 944, 322],
       ['workflow_trace', 14.0, 68, 784, 944, 210],
       ['msg_counter', msg15kCue, 68, 784, 944, 280],
       ['duet_wave', duetCue, 68, 808, 944, 210],
       ['proposed_stamp', proposedCue + 0.05, 68, 1038, 944, 86],
-      ['heart_lake', lakeCue, 68, 1024, 944, 86],
+      ['heart_lake_guests', Math.max(lakeCue + 0.5, employeesCue - 0.12) + 0.24, 68, 682, 560, 42],
       ['daughter_num', paramsCue, 68, 780, 944, 200],
       ['daughter_label', daughterCue - 0.1, 68, 1024, 944, 86],
       ['not_funny', 42.75, 72, 850, 936, 190],

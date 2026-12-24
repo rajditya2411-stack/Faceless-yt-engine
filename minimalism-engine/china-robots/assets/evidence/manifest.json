@@ -1,67 +1,67 @@
 {
   "entries": [
     {
-      "file": "broll-emotion-switch.png",
-      "url": "https://www.thenextweb.com/news/china-wants-humanoid-robots-to-have-a-one-click-off-switch-for-emotions",
-      "captured_at": "2026-12-24T17:14:56.877683+05:30",
-      "sha256": "f94a38adce1fdcdb53405ec64afffbc19e8834005bf3dd77022fed1bad15a571",
+      "file": "ss-guardian-humanoid.png",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "captured_at": "2026-12-24T18:26:19.238361+05:30",
+      "sha256": "6622591485d5b84a01dfe4b551a1e4d00f1c05bb85efe1ea6552a77df6487287",
       "source_dims": [
-        1280,
-        720
+        1200,
+        960
       ],
       "crop_rect": [
         0,
-        0,
-        1280,
-        720
+        190,
+        1200,
+        675
       ],
       "shot": "hook",
-      "purpose": "Illustrative editorial B-roll (Nano Banana): matte-black humanoid chest plate with vermilion toggle switch in warm-beige recess",
+      "purpose": "Real press photo (The Guardian, Dec 3 2026): visitor touching face of a Chinese NOETIX humanoid robot at World Robot Conference",
       "redactions": []
     },
     {
-      "file": "broll-humanoid-factory.png",
-      "url": "https://www.globaltimes.cn/",
-      "captured_at": "2026-12-24T17:14:56.877683+05:30",
-      "sha256": "90a5fe72dbae5a829d1ee2269b450ecaff62c880a507ddbb7f56df4c522c96d8",
+      "file": "ss-bbc-humanoid.png",
+      "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+      "captured_at": "2026-12-24T18:26:19.238361+05:30",
+      "sha256": "2c07fe8d69b62bb6d227d33ca0f87671c426b17fb4106363a96452648d248b1f",
       "source_dims": [
-        1280,
-        720
+        1024,
+        576
       ],
       "crop_rect": [
         0,
         0,
-        1280,
-        720
+        1024,
+        576
       ],
       "shot": "scale",
-      "purpose": "Illustrative editorial B-roll (Nano Banana): symmetrical robotics assembly corridor representing 40,000+ H1 2026 Chinese humanoids",
+      "purpose": "Real press photo (BBC News, Dec 3 2026): close-up of humanoid robot with blue smart glasses",
       "redactions": []
     },
     {
-      "file": "broll-robot-hand-consent.png",
-      "url": "https://www.thenextweb.com/news/china-wants-humanoid-robots-to-have-a-one-click-off-switch-for-emotions",
-      "captured_at": "2026-12-24T17:14:56.877683+05:30",
-      "sha256": "a8b452c0a87ce00f71c7b0febb525aa24699e9458325d9290254f45ab296c523",
+      "file": "ss-bbc-article.png",
+      "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+      "captured_at": "2026-12-24T18:26:19.238361+05:30",
+      "sha256": "2c6f6e4dc6a554a29031ff8443725ef92bab76e8e38ba4f1f1f95cebeb35e132",
       "source_dims": [
         1280,
         720
       ],
       "crop_rect": [
-        0,
-        0,
-        1280,
-        720
+        275,
+        382,
+        665,
+        190
       ],
       "shot": "rules",
-      "purpose": "Illustrative editorial B-roll (Nano Banana): matte-white mechanical hand pausing inches from open human palm representing explicit consent rule",
+      "purpose": "Real browser screenshot (BBC News, Dec 3 2026): headline 'China seeks to regulate relationships between humans and robots'",
       "redactions": []
     },
     {
-      "file": "broll-runner-gate.png",
-      "url": "https://www.therobotreport.com/",
-      "captured_at": "2026-12-24T17:14:56.877683+05:30",
-      "sha256": "3c64510f276a064d263306fae990d497ce8e02b7426c7fd86ed69512230fb97b",
+      "file": "ss-aibriefing-article.png",
+      "url": "https://aibriefing.io/robotics/china-announcement-63-legged-robot-export-licences-december-29-200-nm-joints-software-what-importers-must-do/",
+      "captured_at": "2026-12-24T18:26:19.238361+05:30",
+      "sha256": "bdb18f2fa7488d8f45b83927a2245fc969d716afa998c6b4df2c6557ce9b6a7a",
       "source_dims": [
         1280,
         720
@@ -73,7 +73,26 @@
         720
       ],
       "shot": "export_rule",
-      "purpose": "Illustrative editorial B-roll (Nano Banana): bipedal humanoid sprinting through vermilion laser gate representing 20 km/h export control threshold",
+      "purpose": "Real browser screenshot (AI Briefing, Dec 1 2026): headline 'China puts legged robots under export licenses from Dec. 29'",
+      "redactions": []
+    },
+    {
+      "file": "ss-aibriefing-go2.png",
+      "url": "https://aibriefing.io/img/photos/2026-12-01-china-announcement-63-legged-robot-export-licences-december-29-200-nm-joints-software-what-importers-must-do.webp",
+      "captured_at": "2026-12-24T18:26:19.238361+05:30",
+      "sha256": "9f838f150ff8a5c8e0115d02321139f7ebf4da5135b6c342004b9ea0401652d3",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "export_rule",
+      "purpose": "Real photo (CC BY 3.0, HotNews Romania / Adi Iacob, Ovidiu Popica / Wikimedia Commons via AI Briefing): Unitree Go2 quadruped robot",
       "redactions": []
     }
   ]

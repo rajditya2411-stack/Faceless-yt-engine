@@ -1,7 +1,7 @@
 // DEXON | China's One-Click Emotion Off Robot Rule & 20 km/h Export Gate
 // Voiceover: User's ElevenLabs Habib recording (1.18x speed -> 35.979s, 90 words).
 // Design: Stitch Editorial System — #111110 / #FFFFFF / #E6D3B5 + Cobalt (#1F5EFF) / Vermilion (#E03A24).
-// Evidence: 4 Nano Banana illustrative editorial B-roll plates (explicitly labeled).
+// Evidence: 100% REAL photos & article screenshots (The Guardian, BBC News, AI Briefing, CC BY 3.0 Unitree Go2). Zero generated B-roll.
 
 import { bootEngine } from '../core/engine.js';
 import { wordCue } from '../core/timing.js';
@@ -22,25 +22,26 @@ const photo = (c, a, dim = 0) => {
   }
 };
 
-function drawRuleRow(c, x, y, w, idx, title, sub, activeP, accent) {
-  fill(c, x, y, w, 104, PAL.bgCard);
+function drawRuleCol(c, x, y, w, h, idx, title, sub, activeP, accent) {
+  fill(c, x, y, w, h, PAL.bgCard);
   c.strokeStyle = activeP > 0.05 ? accent : PAL.border;
   c.lineWidth = activeP > 0.05 ? 2 : 1;
-  c.strokeRect(x, y, w, 104);
-  if (activeP > 0.02) fill(c, x, y, 8, 104 * activeP, accent);
-  fitText(c, idx, x + 26, y + 36, 120, `700 18px ${FONT.mono}`, activeP > 0.05 ? accent : PAL.inkSoft);
+  c.strokeRect(x, y, w, h);
+  if (activeP > 0.02) fill(c, x, y, w * activeP, 6, accent);
+  fitText(c, idx, x + 20, y + 38, w - 40, `700 18px ${FONT.mono}`, activeP > 0.05 ? accent : PAL.inkSoft);
   c.save();
   c.globalAlpha = Math.max(0.42, activeP);
-  fitText(c, title, x + 26, y + 68, w - 52, `850 32px ${FONT.display}`, PAL.ink);
-  fitText(c, sub, x + 26, y + 92, w - 52, `700 16px ${FONT.mono}`, activeP > 0.05 ? accent : PAL.inkSoft);
+  fitText(c, title, x + 20, y + 96, w - 40, `850 30px ${FONT.display}`, PAL.ink);
+  fitText(c, sub, x + 20, y + 136, w - 40, `700 16px ${FONT.mono}`, activeP > 0.05 ? accent : PAL.inkSoft);
   c.restore();
 }
 
 bootEngine(get => {
-  const switchBroll = get('hook', 'broll-emotion-switch.png');
-  const factoryBroll = get('scale', 'broll-humanoid-factory.png');
-  const handBroll = get('rules', 'broll-robot-hand-consent.png');
-  const runnerBroll = get('export_rule', 'broll-runner-gate.png');
+  const guardianPhoto = get('hook', 'ss-guardian-humanoid.png');
+  const bbcPhoto = get('scale', 'ss-bbc-humanoid.png');
+  const bbcArticle = get('rules', 'ss-bbc-article.png');
+  const exportArticle = get('export_rule', 'ss-aibriefing-article.png');
+  const go2Photo = get('export_rule', 'ss-aibriefing-go2.png');
 
   // Exact Whisper-aligned word cues (1.18x Habib)
   const oneClickCue = wordCue('one-click', 0);      // 2.06
@@ -60,15 +61,15 @@ bootEngine(get => {
 
   const scenes = [
     {
-      // 1. HOOK — full-bleed matte-black chest plate + vermilion toggle switch
+      // 1. HOOK — REAL press photo (NOETIX humanoid at World Robot Conference, The Guardian Dec 3 2026)
       id: 'hook',
       at: 0,
       captionStyle: 'editorial',
-      cam: move(1, 1.09),
+      cam: move(1, 1.07),
       draw(c, t) {
-        photo(c, switchBroll, 0.14);
-        const w1 = sourceTag(c, { text: 'DEXON / BREAKING', x: 68, y: 28, h: 40, tone: 'cobalt', size: 19 });
-        sourceTag(c, { text: 'ILLUSTRATIVE B-ROLL', x: 68 + w1 + 12, y: 28, h: 40, tone: 'dark', size: 18 });
+        photo(c, guardianPhoto, 0.14);
+        const w1 = sourceTag(c, { text: 'DEXON / BREAKING', x: 68, y: 26, h: 38, tone: 'cobalt', size: 18 });
+        sourceTag(c, { text: 'PHOTO: THE GUARDIAN  /  NOETIX HUMANOID', x: 68 + w1 + 10, y: 26, h: 38, tone: 'dark', size: 16 });
         newsLabel(c, {
           text: 'One-click emotion off',
           statusTag: t >= offCue - 0.12 ? 'OFF' : 'RULE',
@@ -106,9 +107,9 @@ bootEngine(get => {
       cam: move(1.08, 1),
       draw(c, t) {
         const drawHall = (ctx) => {
-          photo(ctx, factoryBroll, 0.16);
-          const w1 = sourceTag(ctx, { text: 'ILLUSTRATIVE B-ROLL', x: 68, y: 28, h: 40, tone: 'dark', size: 18 });
-          sourceTag(ctx, { text: 'H1 2026  /  MIIT DATA', x: 68 + w1 + 12, y: 28, h: 40, tone: 'cobalt', size: 18 });
+          photo(ctx, bbcPhoto, 0.14);
+          const w1 = sourceTag(ctx, { text: 'PHOTO: BBC NEWS  /  DEC 3, 2026', x: 68, y: 26, h: 38, tone: 'dark', size: 17 });
+          sourceTag(ctx, { text: 'H1 2026  /  MIIT DATA', x: 68 + w1 + 10, y: 26, h: 38, tone: 'cobalt', size: 17 });
           newsLabel(ctx, {
             text: 'China built 40,000+ humanoids',
             statusTag: 'H1 2026',
@@ -164,27 +165,30 @@ bootEngine(get => {
       },
     },
     {
-      // 5. RULES — split photo (robotic hand / human palm) + 3-row live ethics checklist
+      // 5. RULES — REAL BBC headline crop above 3-column live ethics rules
       id: 'rules',
       at: 18.15,
       captionStyle: 'editorial',
-      cam: move(1, 1.05),
+      cam: move(1, 1.04),
       draw(c, t) {
         fill(c, 0, 0, 1080, 608, PAL.bg);
-        sourceTag(c, { text: 'MIIT DRAFT ETHICS STANDARD  /  DEC 2026', x: 68, y: 24, h: 38, tone: 'dark', size: 17 });
-        // Left editorial photo plate (cropped cleanly)
-        const { x, y, w, h } = handBroll.crop;
-        c.drawImage(handBroll.image, x + w * 0.14, y, w * 0.72, h, 68, 86, 408, 368);
+        const w1 = sourceTag(c, { text: 'REAL SCREENSHOT  /  BBC NEWS', x: 68, y: 22, h: 36, tone: 'cobalt', size: 17 });
+        sourceTag(c, { text: 'MIIT DRAFT STANDARD  /  DEC 3, 2026', x: 68 + w1 + 10, y: 22, h: 36, tone: 'dark', size: 16 });
+        // Pure pixel crop of BBC headline card
+        const { x, y, w, h } = bbcArticle.crop;
+        fill(c, 68, 72, 944, 182, PAL.white);
+        const scale = Math.min(932 / w, 174 / h);
+        const dw = w * scale, dh = h * scale;
+        c.drawImage(bbcArticle.image, x, y, w, h, 68 + (944 - dw) / 2, 72 + (182 - dh) / 2, dw, dh);
         c.strokeStyle = PAL.border;
-        c.lineWidth = 1;
-        c.strokeRect(68, 86, 408, 368);
-        sourceTag(c, { text: 'ILLUSTRATIVE B-ROLL', x: 82, y: 408, h: 32, tone: 'dark', size: 15 });
+        c.lineWidth = 2;
+        c.strokeRect(68, 72, 944, 182);
 
-        // Right 3-row live checklist locking on spoken words
-        const rx = 508, rw = 504;
-        drawRuleRow(c, rx, 86, rw, 'RULE 01', 'Self-identify as machines', 'ALWAYS-ON DISCLOSURE', beat(t, machinesCue - 0.25, 0.28), PAL.cobalt);
-        drawRuleRow(c, rx, 218, rw, 'RULE 02', 'Explicit touch consent', 'BEFORE INTIMATE CONTACT', beat(t, consentCue - 0.15, 0.28), PAL.cobalt);
-        drawRuleRow(c, rx, 350, rw, 'RULE 03', 'Emotion kill-switch', 'ONE-CLICK DISABLE', beat(t, killCue - 0.45, 0.28), PAL.vermilion);
+        // Bottom 3-column live ethics rules locking on spoken words
+        const colW = 300, gap = 22, ry = 278, rh = 178;
+        drawRuleCol(c, 68, ry, colW, rh, 'RULE 01', 'Say "machine"', 'ALWAYS-ON ID', beat(t, machinesCue - 0.25, 0.28), PAL.cobalt);
+        drawRuleCol(c, 68 + colW + gap, ry, colW, rh, 'RULE 02', 'Ask consent', 'INTIMATE TOUCH', beat(t, consentCue - 0.15, 0.28), PAL.cobalt);
+        drawRuleCol(c, 68 + (colW + gap) * 2, ry, colW, rh, 'RULE 03', 'Kill-switch', 'ONE-CLICK OFF', beat(t, killCue - 0.45, 0.28), PAL.vermilion);
       },
     },
     {
@@ -209,26 +213,36 @@ bootEngine(get => {
       },
     },
     {
-      // 7. EXPORT RULE — full-bleed bipedal robot sprinting through vermilion laser gate
+      // 7. EXPORT RULE — REAL AI Briefing article SS -> shutter -> REAL Unitree Go2 photo (CC BY 3.0)
       id: 'export_rule',
       at: 25.48,
       captionStyle: 'focus',
       captionAccent: 'vermilion',
-      cam: move(1, 1.10),
+      cam: move(1, 1.07),
       draw(c, t) {
-        photo(c, runnerBroll, 0.16);
-        const w1 = sourceTag(c, { text: 'MOFCOM + CUSTOMS  /  NO. 63', x: 68, y: 28, h: 40, tone: 'vermilion', size: 18 });
-        sourceTag(c, { text: 'ILLUSTRATIVE B-ROLL', x: 68 + w1 + 12, y: 28, h: 40, tone: 'dark', size: 17 });
-        newsLabel(c, {
-          text: t >= licenseCue - 0.6 ? 'Export license required' : 'Legged bots ≥ 20 km/h',
-          prefix: 'DEC 29',
-          statusTag: '≥ 20 KM/H',
-          tone: 'vermilion',
-          x: 68,
-          y: 368,
-          maxW: 944,
-          p: beat(t, dec29Cue - 0.15, 0.34),
-        });
+        const drawArticle = (ctx) => {
+          photo(ctx, exportArticle, 0.04);
+          sourceTag(ctx, { text: 'REAL SCREENSHOT  /  AI BRIEFING (DEC 1, 2026)', x: 68, y: 386, h: 38, tone: 'vermilion', size: 17 });
+        };
+        const drawGo2 = (ctx) => {
+          photo(ctx, go2Photo, 0.14);
+          const w1 = sourceTag(ctx, { text: 'MOFCOM + CUSTOMS  /  NO. 63', x: 68, y: 26, h: 38, tone: 'vermilion', size: 18 });
+          sourceTag(ctx, { text: 'UNITREE GO2  /  CC BY 3.0', x: 68 + w1 + 10, y: 26, h: 38, tone: 'dark', size: 16 });
+          newsLabel(ctx, {
+            text: t >= licenseCue - 0.6 ? 'Export license required' : 'Legged bots ≥ 20 km/h',
+            prefix: 'DEC 29',
+            statusTag: '≥ 20 KM/H',
+            tone: 'vermilion',
+            x: 68,
+            y: 368,
+            maxW: 944,
+            p: beat(t, km20Cue - 0.22, 0.30),
+          });
+        };
+        const cutAt = Math.max(dec29Cue + 1.0, km20Cue - 0.18);
+        if (t < cutAt) drawArticle(c);
+        else if (t < cutAt + 0.22) shutterWipe16x9(c, { x: 0, y: 0, w: 1080, h: 608 }, seg(t, cutAt, cutAt + 0.22), drawArticle, drawGo2, 1);
+        else drawGo2(c);
       },
     },
     {
@@ -281,11 +295,11 @@ bootEngine(get => {
       ['hall_banner', 7.80, 68, 1024, 944, 86],
       ['share_bars', pct90Cue - 0.1, 68, 896, 944, 240],
       ['three_rules', threeCue, 72, 850, 936, 190],
-      ['rule_01', machinesCue - 0.1, 508, 742, 504, 104],
-      ['rule_02', consentCue - 0.05, 508, 874, 504, 104],
-      ['rule_03', killCue - 0.35, 508, 1006, 504, 104],
+      ['rule_01', machinesCue - 0.1, 68, 934, 300, 178],
+      ['rule_02', consentCue - 0.05, 390, 934, 300, 178],
+      ['rule_03', killCue - 0.35, 712, 934, 300, 178],
       ['real_move', realCue - 0.2, 72, 850, 936, 190],
-      ['export_gate', dec29Cue, 68, 1024, 944, 86],
+      ['export_gate', km20Cue + 0.1, 68, 1024, 944, 86],
       ['close_abroad', hwCue + 0.05, 72, 960, 936, 125],
     ].map(([id, at, ...bounds]) => ({ id, at, by: at + 0.48, bounds })),
   };
