@@ -1,0 +1,821 @@
+{
+  "title": "DEXON | China's One-Click Emotion Off Robot Rule & 20 km/h Export Gate",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "stat_growth_chart": [
+      "gpt-ada-voyager",
+      "opus-5-6-launch"
+    ],
+    "finance_money_kpi": [
+      "opus-5-6-launch"
+    ]
+  },
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [
+      "stat_growth_chart",
+      "timeline_span",
+      "document_permit"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "China",
+      "ordered",
+      "robot",
+      "makers",
+      "add",
+      "click",
+      "button",
+      "turn",
+      "emotions",
+      "Sounds",
+      "crazy",
+      "half",
+      "China",
+      "built",
+      "humanoid",
+      "robots",
+      "global",
+      "output",
+      "month",
+      "regulators",
+      "drafted",
+      "rules",
+      "Bots",
+      "they're",
+      "machines",
+      "ask",
+      "consent",
+      "intimate",
+      "touch",
+      "ship",
+      "click",
+      "emotion",
+      "kill",
+      "switch",
+      "came",
+      "real",
+      "move",
+      "Starting",
+      "December",
+      "29th",
+      "legged",
+      "robot",
+      "hour",
+      "needs",
+      "export",
+      "Psychology",
+      "locked",
+      "home",
+      "Hardware",
+      "licensed",
+      "abroad"
+    ]
+  },
+  "beats": [
+    {
+      "text": "China just ordered robot makers to add a one-click button to turn emotions off.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "China",
+          "stem": "china",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "ordered",
+          "stem": "order",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            18
+          ]
+        },
+        {
+          "token": "robot",
+          "stem": "robot",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        },
+        {
+          "token": "makers",
+          "stem": "maker",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ]
+        },
+        {
+          "token": "add",
+          "stem": "add",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            38
+          ]
+        },
+        {
+          "token": "click",
+          "stem": "click",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            50
+          ]
+        },
+        {
+          "token": "button",
+          "stem": "button",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            57
+          ]
+        },
+        {
+          "token": "turn",
+          "stem": "turn",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            65
+          ]
+        },
+        {
+          "token": "emotions",
+          "stem": "emotion",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            74
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.02,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Sounds crazy, until you see why.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Sounds",
+          "stem": "sound",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "crazy",
+          "stem": "crazy",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            12
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_02a_contrast_slam",
+          "reason": "stem:until",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.32,
+        "end": 7.14,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In the first half of 2026 alone, China built over 40,000 humanoid robots, over 90% of global output.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2026",
+          "span": [
+            21,
+            25
+          ]
+        },
+        {
+          "kind": "percentage",
+          "value": "90%",
+          "span": [
+            79,
+            82
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "half",
+          "stem": "half",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            17
+          ]
+        },
+        {
+          "token": "China",
+          "stem": "china",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            38
+          ]
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            44
+          ]
+        },
+        {
+          "token": "humanoid",
+          "stem": "humanoid",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            65
+          ]
+        },
+        {
+          "token": "robots",
+          "stem": "robot",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            72
+          ]
+        },
+        {
+          "token": "global",
+          "stem": "global",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            92
+          ]
+        },
+        {
+          "token": "output",
+          "stem": "output",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            99
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_02b_split_compare",
+          "reason": "stem:half",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.68,
+        "end": 14.22,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So this month, regulators drafted three rules.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "month",
+          "stem": "month",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ]
+        },
+        {
+          "token": "regulators",
+          "stem": "regulator",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            25
+          ]
+        },
+        {
+          "token": "drafted",
+          "stem": "draft",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            33
+          ]
+        },
+        {
+          "token": "rules",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            45
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.62,
+        "end": 17.84,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Bots must say they're machines, ask consent before intimate touch, and ship with a one-click emotion kill-switch.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Bots",
+          "stem": "bot",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "they're",
+          "stem": "theyre",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            21
+          ]
+        },
+        {
+          "token": "machines",
+          "stem": "machine",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            30
+          ]
+        },
+        {
+          "token": "ask",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            35
+          ]
+        },
+        {
+          "token": "consent",
+          "stem": "consent",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "intimate",
+          "stem": "intimate",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            59
+          ]
+        },
+        {
+          "token": "touch",
+          "stem": "touch",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            65
+          ]
+        },
+        {
+          "token": "ship",
+          "stem": "ship",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            75
+          ]
+        },
+        {
+          "token": "click",
+          "stem": "click",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            92
+          ]
+        },
+        {
+          "token": "emotion",
+          "stem": "emotion",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            100
+          ]
+        },
+        {
+          "token": "kill",
+          "stem": "kill",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            105
+          ]
+        },
+        {
+          "token": "switch",
+          "stem": "switch",
+          "status": "ONLINE / NEW",
+          "span": [
+            106,
+            112
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 18.46,
+        "end": 24.292,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then came the real move.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "came",
+          "stem": "came",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "token": "move",
+          "stem": "move",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 24.42,
+        "end": 25.62,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Starting December 29th, any legged robot hitting 20 kilometers per hour needs an export license.",
+      "metrics": [
+        {
+          "kind": "dimensions",
+          "value": "20 kilometers",
+          "span": [
+            49,
+            62
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "document_permit",
+          "category": "files",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:license",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Document/legal/bureaucracy object insert.",
+          "span": [
+            88,
+            95
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Starting",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            17
+          ]
+        },
+        {
+          "token": "29th",
+          "stem": "29th",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ]
+        },
+        {
+          "token": "legged",
+          "stem": "leg",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            34
+          ]
+        },
+        {
+          "token": "robot",
+          "stem": "robot",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ]
+        },
+        {
+          "token": "hour",
+          "stem": "hour",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            71
+          ]
+        },
+        {
+          "token": "needs",
+          "stem": "need",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            77
+          ]
+        },
+        {
+          "token": "export",
+          "stem": "export",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            87
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "hitting",
+          "action": "show the physical action",
+          "span": [
+            41,
+            48
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.66,
+        "end": 31.16,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Psychology locked down at home. Hardware, licensed abroad.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Psychology",
+          "stem": "psychology",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            10
+          ]
+        },
+        {
+          "token": "locked",
+          "stem": "lock",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            17
+          ]
+        },
+        {
+          "token": "home",
+          "stem": "home",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ]
+        },
+        {
+          "token": "Hardware",
+          "stem": "hardware",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            40
+          ]
+        },
+        {
+          "token": "licensed",
+          "stem": "licens",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            50
+          ]
+        },
+        {
+          "token": "abroad",
+          "stem": "abroad",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            57
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 32.86,
+        "end": 35.62,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 1,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [],
+    "visual_demand": []
+  }
+}

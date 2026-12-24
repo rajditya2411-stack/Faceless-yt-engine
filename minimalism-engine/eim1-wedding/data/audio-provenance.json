@@ -1,0 +1,24 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    49,
+    55,
+    58,
+    62,
+    73,
+    112,
+    160,
+    34
+  ],
+  "mode": "imported",
+  "voice": "elevenlabs_habib",
+  "speed": 1.25,
+  "source_path": "audio/source_cut_1x.wav",
+  "source_sha256": "34f9b98408e0201688e315f1ed443736598ea550b970acd6b3883f77bd37626c",
+  "voice_sha256": "787083a4f83c0f7f45d760f1d8f892061b9b274bac747886bd5f4e3576becf20",
+  "files": {
+    "narration.wav": "309e0a46692ac8bcc6a00cdcd7d5a7459f09295d20721fa094bd15c7ec56f470",
+    "lines.json": "033feb068b4fab88e7c98490ba0cc608e344402df67f7d2ef18b062c96f7c263",
+    "words.json": "d1f7df03fd7817ca0a7d7fc8193f4fe6d6fa43374e0edca7be64c1cfa78b7b8e"
+  }
+}

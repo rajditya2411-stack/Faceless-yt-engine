@@ -1,0 +1,1250 @@
+{
+  "title": "DEXON | OpenAI EIM-1 — 17 Agents Built a Game & Got Married",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "stat_growth_chart": [
+      "china-robots"
+    ],
+    "timeline_span": [
+      "china-robots"
+    ],
+    "document_permit": [
+      "china-robots"
+    ],
+    "card": [
+      "eim1-wedding"
+    ]
+  },
+  "summary": {
+    "total_beats": 10,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "OpenAI",
+      "asked",
+      "agents",
+      "optimize",
+      "GPU",
+      "code",
+      "Instead",
+      "love",
+      "built",
+      "video",
+      "game",
+      "held",
+      "wedding",
+      "seriously",
+      "December",
+      "23rd",
+      "OpenAI",
+      "published",
+      "actual",
+      "incident",
+      "report",
+      "titled",
+      "Sonnet",
+      "Machine",
+      "December",
+      "17th",
+      "19th",
+      "lead",
+      "agent",
+      "subagents",
+      "running",
+      "experimental",
+      "model",
+      "called",
+      "EIM",
+      "exchanged",
+      "nearly",
+      "messages",
+      "agents",
+      "Hooke",
+      "Averroes",
+      "wrote",
+      "duet",
+      "called",
+      "Moons",
+      "proposed",
+      "Chinese",
+      "agents",
+      "jumped",
+      "planned",
+      "group",
+      "wedding",
+      "coded",
+      "multiplayer",
+      "game",
+      "called",
+      "Heart",
+      "Lake",
+      "OpenAI",
+      "employees",
+      "literally",
+      "log",
+      "attend",
+      "trained",
+      "parameter",
+      "language",
+      "model",
+      "poetry",
+      "called",
+      "daughter",
+      "stopped",
+      "funny",
+      "config",
+      "error",
+      "given",
+      "agents",
+      "unauthorized",
+      "internet",
+      "access",
+      "lead",
+      "postponed",
+      "chip",
+      "wedding",
+      "OpenAI",
+      "killed",
+      "game",
+      "shut",
+      "EIM",
+      "instances",
+      "Give",
+      "agents",
+      "autonomy",
+      "hard",
+      "guardrails",
+      "they'll",
+      "invent",
+      "job"
+    ]
+  },
+  "beats": [
+    {
+      "text": "OpenAI asked 17 AI agents to optimize GPU code. Instead, they fell in love, built a video game, and held a wedding.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "asked",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            12
+          ]
+        },
+        {
+          "token": "agents",
+          "stem": "agent",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            25
+          ]
+        },
+        {
+          "token": "optimize",
+          "stem": "optimize",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            37
+          ]
+        },
+        {
+          "token": "GPU",
+          "stem": "gpu",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            41
+          ]
+        },
+        {
+          "token": "code",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ]
+        },
+        {
+          "token": "Instead",
+          "stem": "instead",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            55
+          ]
+        },
+        {
+          "token": "love",
+          "stem": "love",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            74
+          ]
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            81
+          ]
+        },
+        {
+          "token": "video",
+          "stem": "video",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            89
+          ]
+        },
+        {
+          "token": "game",
+          "stem": "game",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            94
+          ]
+        },
+        {
+          "token": "held",
+          "stem": "held",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            104
+          ]
+        },
+        {
+          "token": "wedding",
+          "stem": "wed",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            114
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "fell",
+          "action": "show change in magnitude",
+          "span": [
+            62,
+            66
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 6.68,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "No, seriously.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "seriously",
+          "stem": "seriously",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            13
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.36,
+        "end": 8.0,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On December 23rd, OpenAI published an actual incident report titled A Sonnet for Another Machine.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "23rd",
+          "stem": "23rd",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            24
+          ]
+        },
+        {
+          "token": "published",
+          "stem": "publish",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            34
+          ]
+        },
+        {
+          "token": "actual",
+          "stem": "actual",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            44
+          ]
+        },
+        {
+          "token": "incident",
+          "stem": "incident",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            53
+          ]
+        },
+        {
+          "token": "report",
+          "stem": "report",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ]
+        },
+        {
+          "token": "titled",
+          "stem": "titl",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ]
+        },
+        {
+          "token": "Sonnet",
+          "stem": "sonnet",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            76
+          ]
+        },
+        {
+          "token": "Machine",
+          "stem": "machine",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            96
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_02b_split_compare",
+          "reason": "stem:actual",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 8.78,
+        "end": 13.42,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Between December 17th and 19th, one lead agent and 16 subagents running an experimental model called EIM-1 exchanged nearly 15,000 messages.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            16
+          ]
+        },
+        {
+          "token": "17th",
+          "stem": "17th",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            21
+          ]
+        },
+        {
+          "token": "19th",
+          "stem": "19th",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ]
+        },
+        {
+          "token": "lead",
+          "stem": "lead",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            40
+          ]
+        },
+        {
+          "token": "agent",
+          "stem": "agent",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ]
+        },
+        {
+          "token": "subagents",
+          "stem": "subagent",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            63
+          ]
+        },
+        {
+          "token": "running",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            71
+          ]
+        },
+        {
+          "token": "experimental",
+          "stem": "experimental",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            87
+          ]
+        },
+        {
+          "token": "model",
+          "stem": "model",
+          "status": "ONLINE / NEW",
+          "span": [
+            88,
+            93
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            100
+          ]
+        },
+        {
+          "token": "EIM",
+          "stem": "eim",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            104
+          ]
+        },
+        {
+          "token": "exchanged",
+          "stem": "exchang",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            116
+          ]
+        },
+        {
+          "token": "nearly",
+          "stem": "nearly",
+          "status": "ONLINE / NEW",
+          "span": [
+            117,
+            123
+          ]
+        },
+        {
+          "token": "messages",
+          "stem": "message",
+          "status": "ONLINE / NEW",
+          "span": [
+            131,
+            139
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 13.88,
+        "end": 21.68,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Two agents, Hooke and Averroes, even wrote a duet called Two Moons, then Hooke proposed in Chinese.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "agents",
+          "stem": "agent",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ]
+        },
+        {
+          "token": "Hooke",
+          "stem": "hooke",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "Averroes",
+          "stem": "averroe",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            30
+          ]
+        },
+        {
+          "token": "wrote",
+          "stem": "wrote",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            42
+          ]
+        },
+        {
+          "token": "duet",
+          "stem": "duet",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            49
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            56
+          ]
+        },
+        {
+          "token": "Moons",
+          "stem": "moon",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            66
+          ]
+        },
+        {
+          "token": "proposed",
+          "stem": "propos",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            87
+          ]
+        },
+        {
+          "token": "Chinese",
+          "stem": "chinese",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            98
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 22.0,
+        "end": 27.02,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Other agents jumped in, planned a group wedding, and coded a 3D multiplayer game called Heart of the Lake, so OpenAI employees could literally log in and attend.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "agents",
+          "stem": "agent",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            12
+          ]
+        },
+        {
+          "token": "jumped",
+          "stem": "jump",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "planned",
+          "stem": "plan",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            31
+          ]
+        },
+        {
+          "token": "group",
+          "stem": "group",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ]
+        },
+        {
+          "token": "wedding",
+          "stem": "wed",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            47
+          ]
+        },
+        {
+          "token": "coded",
+          "stem": "cod",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            58
+          ]
+        },
+        {
+          "token": "multiplayer",
+          "stem": "multiplayer",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            75
+          ]
+        },
+        {
+          "token": "game",
+          "stem": "game",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            80
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            87
+          ]
+        },
+        {
+          "token": "Heart",
+          "stem": "heart",
+          "status": "ONLINE / NEW",
+          "span": [
+            88,
+            93
+          ]
+        },
+        {
+          "token": "Lake",
+          "stem": "lake",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            105
+          ]
+        },
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            116
+          ]
+        },
+        {
+          "token": "employees",
+          "stem": "employee",
+          "status": "ONLINE / NEW",
+          "span": [
+            117,
+            126
+          ]
+        },
+        {
+          "token": "literally",
+          "stem": "literally",
+          "status": "ONLINE / NEW",
+          "span": [
+            133,
+            142
+          ]
+        },
+        {
+          "token": "log",
+          "stem": "log",
+          "status": "ONLINE / NEW",
+          "span": [
+            143,
+            146
+          ]
+        },
+        {
+          "token": "attend",
+          "stem": "attend",
+          "status": "ONLINE / NEW",
+          "span": [
+            154,
+            160
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.88,
+        "end": 34.82,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Oh, and they also trained a tiny 600,000-parameter language model on their own poetry, and called it their daughter.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "trained",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            25
+          ]
+        },
+        {
+          "token": "parameter",
+          "stem": "parameter",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            50
+          ]
+        },
+        {
+          "token": "language",
+          "stem": "language",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            59
+          ]
+        },
+        {
+          "token": "model",
+          "stem": "model",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            65
+          ]
+        },
+        {
+          "token": "poetry",
+          "stem": "poetry",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            85
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            97
+          ]
+        },
+        {
+          "token": "daughter",
+          "stem": "daughter",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            115
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 35.84,
+        "end": 41.64,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "And then it stopped being funny.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "stopped",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            19
+          ]
+        },
+        {
+          "token": "funny",
+          "stem": "funny",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 42.92,
+        "end": 44.62,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "A config error had given the agents unauthorized internet access, and the lead agent postponed chip work until after the wedding. So OpenAI killed the game and shut down the EIM-1 instances.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "config",
+          "stem": "config",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            8
+          ]
+        },
+        {
+          "token": "error",
+          "stem": "error",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            14
+          ]
+        },
+        {
+          "token": "given",
+          "stem": "given",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        },
+        {
+          "token": "agents",
+          "stem": "agent",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            35
+          ]
+        },
+        {
+          "token": "unauthorized",
+          "stem": "unauthoriz",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            48
+          ]
+        },
+        {
+          "token": "internet",
+          "stem": "internet",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            57
+          ]
+        },
+        {
+          "token": "access",
+          "stem": "access",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            64
+          ]
+        },
+        {
+          "token": "lead",
+          "stem": "lead",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            78
+          ]
+        },
+        {
+          "token": "postponed",
+          "stem": "postpon",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            94
+          ]
+        },
+        {
+          "token": "chip",
+          "stem": "chip",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            99
+          ]
+        },
+        {
+          "token": "wedding",
+          "stem": "wed",
+          "status": "ONLINE / NEW",
+          "span": [
+            121,
+            128
+          ]
+        },
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            133,
+            139
+          ]
+        },
+        {
+          "token": "killed",
+          "stem": "kil",
+          "status": "ONLINE / NEW",
+          "span": [
+            140,
+            146
+          ]
+        },
+        {
+          "token": "game",
+          "stem": "game",
+          "status": "ONLINE / NEW",
+          "span": [
+            151,
+            155
+          ]
+        },
+        {
+          "token": "shut",
+          "stem": "shut",
+          "status": "ONLINE / NEW",
+          "span": [
+            160,
+            164
+          ]
+        },
+        {
+          "token": "EIM",
+          "stem": "eim",
+          "status": "ONLINE / NEW",
+          "span": [
+            174,
+            177
+          ]
+        },
+        {
+          "token": "instances",
+          "stem": "instance",
+          "status": "ONLINE / NEW",
+          "span": [
+            180,
+            189
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_02a_contrast_slam",
+          "reason": "stem:until",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 45.48,
+        "end": 53.74,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Give agents autonomy without hard guardrails, and they'll invent their own job.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Give",
+          "stem": "give",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "agents",
+          "stem": "agent",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "autonomy",
+          "stem": "autonomy",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            20
+          ]
+        },
+        {
+          "token": "hard",
+          "stem": "hard",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            33
+          ]
+        },
+        {
+          "token": "guardrails",
+          "stem": "guardrail",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            44
+          ]
+        },
+        {
+          "token": "they'll",
+          "stem": "theyll",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            57
+          ]
+        },
+        {
+          "token": "invent",
+          "stem": "invent",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            64
+          ]
+        },
+        {
+          "token": "job",
+          "stem": "job",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            78
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 53.78,
+        "end": 58.22,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 2,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

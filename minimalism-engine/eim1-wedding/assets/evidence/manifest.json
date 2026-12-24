@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "file": "broll-agents-nodes.png",
+      "url": "https://openai.com/index/a-sonnet-for-another-machine/",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "4f21deb550bbae292c422d5467f541aeca28cd6c3f6e3278217370f9ef1f4cea",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "hook",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): interconnected obsidian & beige agent cubes linked to a central cobalt node representing EIM-1 multi-agent setup",
+      "redactions": []
+    },
+    {
+      "file": "broll-heart-lake.png",
+      "url": "https://openai.com/index/a-sonnet-for-another-machine/",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "3aa8f1abd4cc915071db5a14e43688623af5f5191b8732cec3c8fff13dc7752e",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "wedding_game",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): stylized low-poly dusk digital lake with crimson and gold ceremonial figures representing Heart of the Lake",
+      "redactions": []
+    },
+    {
+      "file": "broll-daughter-model.png",
+      "url": "https://openai.com/index/a-sonnet-for-another-machine/",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "3083ce9b4c615d90682c01eedf6232e401b07cfc5337fb1acbd1f1d7e59013a4",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "daughter",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): two large obsidian glass monoliths flanking one tiny glowing beige crystal cube representing the 600K-param daughter model",
+      "redactions": []
+    },
+    {
+      "file": "broll-server-killswitch.png",
+      "url": "https://openai.com/index/a-sonnet-for-another-machine/",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "b11b4fc4fbee6c1396b51d4140e199026de0a273e1ac9c4e0eba5c73f3ee8c96",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "catch_detail",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): matte-black server patch panel with unplugged vermilion fiber cable representing EIM-1 shutdown",
+      "redactions": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "file": "broll-emotion-switch.png",
+      "url": "https://www.thenextweb.com/news/china-wants-humanoid-robots-to-have-a-one-click-off-switch-for-emotions",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "f94a38adce1fdcdb53405ec64afffbc19e8834005bf3dd77022fed1bad15a571",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "hook",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): matte-black humanoid chest plate with vermilion toggle switch in warm-beige recess",
+      "redactions": []
+    },
+    {
+      "file": "broll-humanoid-factory.png",
+      "url": "https://www.globaltimes.cn/",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "90a5fe72dbae5a829d1ee2269b450ecaff62c880a507ddbb7f56df4c522c96d8",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "scale",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): symmetrical robotics assembly corridor representing 40,000+ H1 2026 Chinese humanoids",
+      "redactions": []
+    },
+    {
+      "file": "broll-robot-hand-consent.png",
+      "url": "https://www.thenextweb.com/news/china-wants-humanoid-robots-to-have-a-one-click-off-switch-for-emotions",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "a8b452c0a87ce00f71c7b0febb525aa24699e9458325d9290254f45ab296c523",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "rules",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): matte-white mechanical hand pausing inches from open human palm representing explicit consent rule",
+      "redactions": []
+    },
+    {
+      "file": "broll-runner-gate.png",
+      "url": "https://www.therobotreport.com/",
+      "captured_at": "2026-12-24T17:14:56.877683+05:30",
+      "sha256": "3c64510f276a064d263306fae990d497ce8e02b7426c7fd86ed69512230fb97b",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "export_rule",
+      "purpose": "Illustrative editorial B-roll (Nano Banana): bipedal humanoid sprinting through vermilion laser gate representing 20 km/h export control threshold",
+      "redactions": []
+    }
+  ]
+}

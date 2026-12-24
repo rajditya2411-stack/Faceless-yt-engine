@@ -100,3 +100,15 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Hook:** Open AI just unveiled G P T Ada.
 - **SIE:** motion:100.0, editing:100.0, backgrounds:100.0 | **Findings:** none
 - **Lesson:** - **Open-line kinetic rule (`pivot`, `catch`):** Cutting away from evidence to pure `#111110` with `kineticScaleSnap` (Cobalt `chip`) and `kineticVerdictSplit` (Vermilion `The catc…
+
+## `ada-launch` — CYPHER | GPT-Ada and the chip test (2026-12-24, `rotated`)
+- **Meta:** 6 lines / 57w · 20.00s · voice:am_michael (1.06x) · sha:dcfd7dc65dfb | **Output:** `—`
+- **Hook:** Open AI just unveiled G P T Ada.
+- **SIE:** motion:100.0, editing:100.0, backgrounds:100.0 | **Findings:** none
+- **Lesson:** Keep the seated center free only on presenter beats. The cut to article evidence works at 8.31 and 10.44 because the source detail and the cue align. The opening headline is too br…
+
+## `cypher-pilot` — CYPHER — Track one line through Git history (2026-12-24, `rotated`)
+- **Meta:** 5 lines / 76w · 23.21s · voice:am_michael (1.04x) · sha:ac19ff306412 | **Output:** `—`
+- **Hook:** This timeout used to be five seconds. Git found the commit where it changed to thirty.
+- **SIE:** motion:83.33, editing:100.0, backgrounds:100.0 | **Findings:** cue_without_visible_change, long_low_change_hold
+- **Lesson:** Engine `minimalism`, format `cypher-editorial-v1`. Revised candidate `trial vids/minimalism--cypher-pilot--render-g_82oxxh--git-line-history.mp4`, SHA-256 `ac19ff306412cec23f7f5be4…

@@ -1,0 +1,55 @@
+{
+  "title": "DEXON | China's One-Click Emotion Off Robot Rule & 20 km/h Export Gate",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-24T11_34_59_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.18,
+  "lead": 0.0,
+  "outro": 0.3,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "library:dexon_the_complex",
+    "bed_gain_db": -22.0,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 24.0,
+        "end": 32.0,
+        "gain_db": -21.5,
+        "fade": 0.3
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-china-robots",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "China just ordered robot makers to add a one-click button to turn emotions off."
+    },
+    {
+      "text": "Sounds crazy, until you see why."
+    },
+    {
+      "text": "In the first half of 2026 alone, China built over 40,000 humanoid robots, over 90% of global output."
+    },
+    {
+      "text": "So this month, regulators drafted three rules."
+    },
+    {
+      "text": "Bots must say they're machines, ask consent before intimate touch, and ship with a one-click emotion kill-switch."
+    },
+    {
+      "text": "Then came the real move."
+    },
+    {
+      "text": "Starting December 29th, any legged robot hitting 20 kilometers per hour needs an export license."
+    },
+    {
+      "text": "Psychology locked down at home. Hardware, licensed abroad."
+    }
+  ]
+}
