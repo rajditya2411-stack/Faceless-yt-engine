@@ -26,7 +26,7 @@ Regenerate audio/word timings if narration changes; preserve existing approved a
 
 ## User approval rule (`uploaded`) & 10-video reminder
 
-- For any generated video, if the user replies **`uploaded`**, treat that exact candidate as **good and approved** — mark it approved in `review.json`, record verdicts in `sie-feedback.json`, run `sie approve` for that packet to feed it into SIE, and mark it approved in `pipeline/approval-queue.json`.
+- For any generated video, if the user replies **`uploaded`**, treat that exact candidate as **good and approved** — promote it to its channel folder (`dexon vids/`, `echo vids/`, `roblox vids/`, `clipping vids/`), **automatically delete it from `trial vids/`**, mark it approved in `review.json`, record verdicts in `sie-feedback.json`, run `sie approve` for that packet to feed it into SIE, and mark it approved in `pipeline/approval-queue.json`.
 - If the user reports a mistake or requests changes (instead of replying `uploaded`), the candidate is **not approved**.
 - **10-unapproved reminder:** Every newly built video is tracked in `pipeline/approval-queue.json`. Whenever the unapproved count hits a **multiple of 10** (sitting in `trial vids/` or delivered without `uploaded`), remind the user with the list so they decide which to feed to SIE and which to discard.
 

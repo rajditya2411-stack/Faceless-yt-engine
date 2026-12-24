@@ -66,9 +66,10 @@
       "file": "trial vids/eim1-wedding--render-n08vcbcc--v2.mp4",
       "sha256": "14ba0fbdf61da0ecb6af591aac94e668ff3f2c5a490ecf3377266f4cca593d8d",
       "sie_feedback_sha256": "6df3524c9c66623bf9862e773228f7d0fc76e0e820e5875cbc3dde685789b4a0",
-      "approved": false,
-      "status": "unapproved",
-      "notes": "v2 Real SS -> Kinetic Type -> Generated B-roll + audible BGM & un-ducked SFX"
+      "approved": true,
+      "status": "approved",
+      "notes": "v2 Real SS -> Kinetic Type -> Generated B-roll + audible BGM & un-ducked SFX",
+      "promoted_path": "dexon vids/eim1-wedding.mp4"
     },
     {
       "project": "china-robots",
@@ -78,9 +79,10 @@
       "file": "trial vids/china-robots--render-95hz4wp2--v2.mp4",
       "sha256": "3c9741d784d202c4fa575ddb8fa5faefc2db2ef8d2d3f0148873d9e1775bb669",
       "sie_feedback_sha256": "0d795c87364b6545c1d66fd2f1ec35bcd2349464a5efcf18cd2e3ed5dfdae951",
-      "approved": false,
-      "status": "unapproved",
-      "notes": "v2 Real SS -> Kinetic Type -> Generated B-roll + audible BGM & un-ducked SFX"
+      "approved": true,
+      "status": "approved",
+      "notes": "v2 Real SS -> Kinetic Type -> Generated B-roll + audible BGM & un-ducked SFX",
+      "promoted_path": "dexon vids/china-robots.mp4"
     }
   ]
 }
