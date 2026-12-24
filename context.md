@@ -1,11 +1,193 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2026-12-24 — Dual Ship (`illusion-of-transparency` + `opus-5-6-launch`), `bgm-engine`, DEXON Rebrand & Retention
+
+- **Promoted & Uploaded (removed from `trial vids/`, fed into SIE via `sie approve`):**
+  - **ECHO — *Illusion of Transparency*:** [echo vids/illusion-of-transparency.mp4](echo%20vids/illusion-of-transparency.mp4) (`34.90 s`, `4.93 MB`, `1.06×` Nishi VO → `132.4 WPM`, `77` words, `-14.0 LUFS / -1.5 dBTP`, SHA-256 `3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5`). `8` Ink/Paper/Signal shots, **`43.8%` open kinetic typography** (`captionOwner: 'motion'`), bespoke Canvas 2D props (replay console, Cornell ring, split readout, glass filter, pulse override). `graphics: 100.0 (24)`, `editing: 100.0 (4)`, `motion: 33.33 (3, +33.33 vs spotlight-effect)`, `caption_ownership: 77/77`, `blackdetect: ZERO`. SIE feedback SHA `ab56a21b...` (`5` resolved: `3` dismissed reading holds, `2` confirmed kinetic cue windows).
+  - **DEXON — *Claude Opus 5.6 Launch*:** [dexon vids/opus-5-6-launch.mp4](dexon%20vids/opus-5-6-launch.mp4) (`48.24 s`, `6.46 MB`, `1.18×` Habib VO → `177.8 WPM`, `143` words, `-13.9 LUFS / -2.6 dBTP`, SHA-256 `efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955`). `5` live Anthropic announcement captures (`anthropic.com/claude-opus-5-6-and-sonnet-5-6`) + `4` sliced 16:9 Nano Banana editorial B-roll plates (twin monoliths, cube lattice, Fast Mode rotary dial, travertine redirect gate). `graphics: 100.0 (27)`, `motion: 93.75 (16)`, `widgets: 100.0 (6)`, `editing: 100.0 (4)`, `blackdetect: ZERO`. SIE feedback SHA `640ed7ad...` (`1` confirmed `effort_shot` cue timing).
+- **SIE state after today:** `training_stories: 8`, `holdout_stories: 3`, `checks: 28` (`echo/echo-editorial` scope eligible; `rules_retained`). `pipeline/approval-queue.json`: **`0` unapproved** pending.
+- **Rebrand & Workspace Hygiene (2026-12-23 → 2026-12-24):**
+  - Rebranded `CYPHER` → **`DEXON`** (`dexon vids/`, `Dexon vns/`, `profiles/DEXON.md`, `dexon-*.js`), wired **`dexon-v1`** into pipeline/Gateway/SIE, generated merged `DX` avatar + brand bio + fixed caption.
+  - Deleted retired `YT-videos/` and old engine MP4s; enforced **zero `.mp4`s inside `*-engine/`**, **rolling `5`-project window** (`<engine>/ARCHIVE.md` rotated `echo-engine/default-effect` and `minimalism-engine/ada-cypher-stitch` today), **`pipeline/approval-queue.json`** (10-unapproved reminder), and **mandatory code-only push to `origin/main`**.
+  - Built **`bgm-engine/`** (`8` voice-carved stereo Type-1 beds + `31` targeted Type-2 cues, zero comedy SFX) wired into both ECHO and DEXON renderers; added pitch-preserved FFmpeg `atempo` `speed` control in `shared/render_inputs.py`.
+  - ECHO pivoted to **Applied Everyday Psychology (`Spot + Build`)** with zero dating/relationship tropes, applying lessons from top 4 videos (`spotlight-effect` 810, `psychological-reactance` 712, `ben-franklin-effect` 300, `rejection-sensitivity` 200).
+- **Shared fixes shipped:** Clamped lone zero-duration Whisper caption pages (`0.18s` min) in `shared/caption_ownership.js`; removed leftover spec text from `minimalism-engine/core/dexon-widgets.js:beforeAfter`. Commits pushed: `cd2f411`, `70bd225`.
+
+## 2026-12-23 (Evening) — CYPHER Stitch Upgrade, Caption Rule, Habib Voice & `gpt-ada-voyager` Boundary
+
+- **Mandatory visual, caption & kinetic typography rule saved** across [AGENTS.md](AGENTS.md), [profiles/CYPHER.md](profiles/CYPHER.md), [profiles/ECHO.md](profiles/ECHO.md), [minimalism-engine/NEWS.md](minimalism-engine/NEWS.md), [minimalism-engine/SKILL.md](minimalism-engine/SKILL.md), [minimalism-engine/EDITORIAL.md](minimalism-engine/EDITORIAL.md), [echo-engine/SKILL.md](echo-engine/SKILL.md), [echo-engine/MOTION.md](echo-engine/MOTION.md), and [tokenizer/DIRECTOR.md](tokenizer/DIRECTOR.md): **stylised captions ONLY when a visual element (silhouette, widgets, B-roll, or screenshots) is on screen**; **open lines use pure kinetic typography (`captionOwner: 'motion'`) with zero filler covers and zero duplicate caption bars.**
+- **Stitch Project `16620435312342537442` applied & peat/greenish palettes removed:** All 6 Stitch sheets saved/rendered under `out/cypher-style/stitch-sheets/`; live Canvas 2D proof at [out/cypher-style/stitch-applied-proof.png](out/cypher-style/stitch-applied-proof.png). Removed `#142A26` / `#D9F24F` / `#DFE5CD` / `#8AA08B` and green world trees from `minimalism-engine/core/{draw,motion_graphics,world}.js` and all 6 CYPHER `index.html` files. Added `PAL.cobalt` (`#1F5EFF`), `PAL.vermilion` (`#E03A24`), `PAL.beige` (`#E6D3B5`), `PAL.mid`, `sourceTag`, upgraded `newsLabel` (`prefix`/`statusTag`), `codeDiffStrip`, 3-step horizontal `workflowTrace`, `releaseBrief` v2, `beforeAfter` delta, `evidenceInsertHost`, `verdictReturn`, `core/cypher-motion.js` (`SNAP_EASE`, `SHUTTER_EASE`, `orthogonalSignalRoute`, `shutterWipe16x9`), `captionAccent`, and open-frame `kineticStrikeReplace` / `kineticScaleSnap` / `kineticVerdictSplit`. `minimalism-engine/scripts/test_engine.py` passed 5/5.
+- **CYPHER voice chosen:** **Habib - Crisp, Energetic Tech Narrator** (`B38bnACm3cY51Va1UYDR`, no creator surcharge) on ElevenLabs; user dropped first VN into `Cypher vns/`.
+- **First full CYPHER uploadable video built & marked as Boundary / Benchmark:** [cypher vids/gpt-ada-voyager.mp4](cypher%20vids/gpt-ada-voyager.mp4) (`minimalism-engine/gpt-ada-voyager/`, `render-ct3r_rq3`, `57.000 s`, `8,319,353` B, `1080×1920 @ 30 fps`, `-13.9 LUFS / -2.6 dBTP`, SHA-256 `96aab75875e955f20256ebe9427e9425ba8871fae89cfb246d755d16d7e3ffcc`, staged `sie-feedback.json` `ca0ef8f7d13f60c0223ca8d08cb78a4120381d213ae71ae1f2c725ba41320278`, `motion: 100.0` [16/16], `editing: 100.0`, `backgrounds: 100.0` [8/8], `rounded_paths_observed: 0`, `findings: []`). Includes fresh verified captures from OpenAI System Card (`syscard-cyber.png` section 2.1.2 `Critical threshold for`) and Tom's Hardware (`toms-90-linux.png`, `toms-partners.png`). Recorded in [minimalism-engine/boundary.md](minimalism-engine/boundary.md), [BENCHMARK/BENCHMARK_TRACKER.md](BENCHMARK/BENCHMARK_TRACKER.md), and [gateway/lessons.md](gateway/lessons.md). Also preserved `ada-launch/`, `ada-cypher-acceptance/` (`render-814n2lev`), and `ada-cypher-stitch/` (`render-ane03qp2`).
+- **Deferred:** Wiring the updated Minimalism / CYPHER Stitch engine into automated **SIE** scoring/rules is deferred to a later session.
+
+## 2026-12-23 — CYPHER after the Ada launch
+
+New CYPHER edits use white, beige and near-black. Read [the caption and cut review](minimalism-engine/NEWS.md#caption-and-cut-review) before choosing type. Widescreen Normal previews include `stills/caption-proof.png` when ordinary captions are present. Editorial is the default. Focus follows the spoken word and Paper carries a phrase on beige.
+
+The [Ada comparison](out/cypher-style/caption-comparison.png) uses the new measured game label in memory at 4.40 s. The [type and widget sheet](out/cypher-style/widgets.png) shows sample components together for inspection. The original Ada project, candidate, review and delivery remain unchanged.
+
+## 2026-12-21 — Instagram Reel Analysis, Gemini Neon Skill & Standing Rules
+
+- **Scriptwriting research & skill:** Analyzed 5 Instagram Reels and wrote [writing.md](writing.md) (`9,513` B — per-reel breakdown, stats, formulas, visual notes, and unified 6-step playbook) plus the paste-ready Task-Mode skill [gemini-neon-scriptwriter-skill.md](gemini-neon-scriptwriter-skill.md) (`5,495` B). Reels covered: `@jimmy.tensor` (`Dfqf2zsOa8X` — Format Supply & Demand), `@kallawaymarketing` (`Dfc59rPsETD` — Desire Hook Method; `DgKyckoxQfg` — Comprehension Maxxing; `DejjIUPxIQ3` — Hourglass Effect / Rehooks), and `@seo.bros` (`Dgv6I7KR4gw` — Retention & Narrative Structure; public metadata had no spoken transcript, so analysis strictly used verified metadata, opening frame, and comments). Temporary `ig_tmp` scratch folder deleted.
+- **ECHO Week 1 #5 — *Rejection Sensitivity*:** Built in `echo-engine/rejection-sensitivity/` using the user's ElevenLabs Nishi voicenote from `echo vns/`. Delivered to [echo vids/rejection-sensitivity.mp4](echo%20vids/rejection-sensitivity.mp4) (`5,193,663` B) and cleared temporary copies from `trial vids/`.
+- **Podcast clipping (`FO602` — Raj Shamani × Vaibhav Sisinty):** Upgraded `clipping-engine/` with smart pause removal and subtle punch-in zooms (`editing.py`), stylised Remotion captions (`REMOTION/src/PodcastReel.tsx`), and audible music mixing (`ffmpeg_reel.py`). Staged four reels in `trial vids/`: `fo602--reel-1--ai-bloody-reset.mp4` (`53.07 s`), `fo602--reel-2--1-lakh-service.mp4` (`30.77 s`), `fo602--reel-3--side-hustle.mp4` (`41.63 s`), and `fo602--16yo-10-lakh-signal.mp4` (`59.33 s`, FFmpeg `signal` + audible `sincerely` bed).
+- **Standing user rules added:**
+  - **ECHO voiceovers:** Always check `echo vns/` for an ElevenLabs voicenote first; never silently default to Kokoro ([profiles/ECHO.md](profiles/ECHO.md), [echo-engine/SKILL.md](echo-engine/SKILL.md)).
+  - **ECHO output folder:** Finished ECHO videos go directly in `echo vids/`; keep `trial vids/` strictly for test/trial reels.
+  - **Podcast clipping music:** Keep bundled `.ogg` beds (~`-28 LUFS`) audible at roughly **15–18 dB under dialogue** during speech ([.agents/skills/podcast-reel-editing/SKILL.md](.agents/skills/podcast-reel-editing/SKILL.md)).
+- **Other active context:** `supoclip/` is cloned with `.env` and intentionally left as-is (Docker Desktop stopped). Roblox characters currently use raw custom WebGL2 (`character-engine/roblox/runtime.js`) while Sculta handles `.glb` city/street sets (`character-engine/roblox/sculta.js`); Codex is working on a full Roblox engine upgrade.
+
+## 2026-12-20 — Podcast reel caption styles and music
+
+Use the [podcast reel editing skill](.agents/skills/podcast-reel-editing/SKILL.md) to choose Signal, Newsprint, Field Notes or Afterglow and a local instrumental bed for each ranked pick. FFmpeg now renders the ordinary edit with libass, tracked portrait layouts and ducking under source dialogue. Use Remotion for custom graphics. Music credits travel with the approved delivery manifest.
+
+## 2026-12-20 — Caption-first podcast intake
+
+New YouTube jobs use matching timed captions or local Whisper on an audio-only download. Rendering fetches and caches selected video ranges with source dialogue. Store working data, transcripts, picks and previews under [the clipping temp folder](-clipping%20temp%20data/README.md). The local-file route and older job IDs remain available.
+
+## 2026-12-20 — Podcast clipping through selection
+
+Use the [podcast clipping skill](.agents/skills/podcast-clipping/SKILL.md) for existing footage. The local Zeigarnik pilot passed intake, ranked selection, preview and technical checks on the 998-frame [Remotion candidate](trial%20vids/clipping--rank-1--render-nx_ftw5c.mp4). This source contains captions. Keep playback and release pending. The next pilot needs clean podcast footage, live YouTube intake and an actual Antigravity caption export. See [review and delivery](clipping-engine/README.md#review-and-release).
+
+## 2026-12-19 (Late Evening) — Astra Engine Upgrade & *The Dry Footprint — Part 1 (Improved)*
+
+- **Deleted Neon build:** Removed `roblox vids/the-dry-footprint-p1-neon.mp4` and `character-engine/roblox/the-dry-footprint-p1-neon/` (confirmed absent). Both `the-dry-footprint-p1-og.mp4` and `the-dry-footprint-p1-codex.mp4` remain untouched.
+- **New Astra Skill & Rule:**
+  - Created [.agents/skills/astra-roblox-craft/SKILL.md](.agents/skills/astra-roblox-craft/SKILL.md) (distilled from the 3-way frame audit of Codex's `115 MB / 17.2 Mbps` master vs `OG` and `Neon`) and updated [.agents/skills/roblox-reels/SKILL.md](.agents/skills/roblox-reels/SKILL.md).
+  - Saved permanent rule [.agents/rules/shot-sheets.md](.agents/rules/shot-sheets.md): **max 1–2 compiled multi-panel shot-sheet images per episode** (never 1 separate image per shot).
+  - Generated and updated [ARCHITECT_CONTEXT.md](ARCHITECT_CONTEXT.md) for external architect AIs with the new engine modules and APIs.
+- **Roblox Engine Upgrades Completed (Points 1, 2, 4, 5, 6; Point 3 shared prop/set library deferred for Codex):**
+  - **[character-engine/roblox/materials.js](character-engine/roblox/materials.js):** Promoted shared `createMaterialsRenderer()` with 3×3 PCF shadow map, procedural micro-grain & brushed graze noise, wet horizontal puddle roughness mask, GPU rain streak lines, 8-stage `layer` debug support, and opt-in ACES Filmic post-FX (`filmic`, `grain`, `vignette`, `grade`, `frameSeed`).
+  - **[character-engine/roblox/weather.js](character-engine/roblox/weather.js):** Promoted shared 2D composite stack (`drawLampBloom`, `drawFrostedGlass`, `drawSteam`, `drawImpactSpray`, `drawParallaxRain`, `drawVignette`, `applyWeather`).
+  - **[character-engine/roblox/runtime.js](character-engine/roblox/runtime.js):** `blend()` supports scalars and arrays; `play()` accepts `{start,end,text}` and `[start,end,text]` captions; added `walkCycle(start, end, steps, progress, stride, liftHeight)`, smooth-normal `cylinder(...)`, and `torus(...)`; exposed `id` and `actors` telemetry on `window.qualityFrame(f)`.
+  - **[pipeline/roblox.py](pipeline/roblox.py):** Added `ray_aabb_hit`, `audit_frame_data`, `audit_frames` (`camera_clip < 0.65m`, `expression_unverified`, `occlusion` -> `qa-warnings.json` + `--strict-checks`), `materials.js`/`weather.js` input fingerprinting, real 0.1s FFmpeg `detect_encoder()` probe (selects `libx264` on this Windows host where `nvcuda.dll` is missing), `video_codec_args(high_quality=True)` (`crf 16`, `-maxrate 16M`, `-bufsize 32M`), and runtime NVENC->`libx264` fallback. Verified `8/8` unit tests in `pipeline/test_roblox.py` and live `starter --check --stills` (`warnings: []`).
+- **Delivered *The Dry Footprint — Part 1 (Improved)* (`character-engine/roblox/the-dry-footprint-p1-improved/`):**
+  - Built 18-cut reel (`55.00 s`, `1650` frames, `POST` ACES filmic grading, smooth `32×16` brass ring knocker + strike-stud droplet spray, sculpted boot-shaped dry footprints + wet boot contrast, dedicated `PORT DEBTS` / centered red `VOID` / 22-thread frayed oilskin swatch macro clue insert, hooded yellow raincoat with 4 gloved fingers behind clearing frosted glass, unobstructed hand-on-rail macro, and worried-face close-ups on `C05`/`C09`/`C16`).
+  - Pre-encode QA: [`stills/qa-warnings.json`](character-engine/roblox/the-dry-footprint-p1-improved/stills/qa-warnings.json) = `37` checked frames, `0` warnings.
+  - Encoded MP4: [`roblox vids/the-dry-footprint-p1-improved.mp4`](roblox%20vids/the-dry-footprint-p1-improved.mp4) (`106,332,346` B, `15.47 Mbps`, `1080×1920`, `30 fps`, `h264 yuv420p`, `aac 96 kHz mono`, `55.00 s`, `SHA-256: 1B958D1B6003E10A839A11E053C0E41C89DAB0DA123CECA70515F47E5996366B`).
+  - Preserved side-by-side in `roblox vids/`: [`the-dry-footprint-p1-codex.mp4`](roblox%20vids/the-dry-footprint-p1-codex.mp4) (`115,402,906` B, `53.60 s`, `17.22 Mbps`, `SHA-256: 0AE4DECC99A2A7CAABE3D72C66367CF7A69CB044A1893A0A25494E37AC251A02`) and [`the-dry-footprint-p1-og.mp4`](roblox%20vids/the-dry-footprint-p1-og.mp4) (`17,897,998` B, `55.83 s`, `2.56 Mbps`, `SHA-256: 64DEE0650C7584000A3FEFDF571E72A8B7CAE4906337D6BC45A4AAA8F1E67826`).
+  - Comparison verdict (`Codex | OG | Improved`): major leap over `OG` on hardware, clue inserts, frosted glass clearing, and worried close-ups; Codex still slightly edges out on warm/cool brightness, stone micro-speckling, and brass/wood specular contrast.
+- **Earlier 2026-12-19 Milestones (also active in workspace):**
+  - **ECHO Week 1 re-voiced with ElevenLabs (`echo vns/` — 4 Nishi MP3s):** All 4 Week 1 shorts rebuilt/aligned VN-first into `echo vids/`: `ben-franklin-effect.mp4` (`36.27 s`, `4,309,363` B), `pratfall-effect.mp4` (`38.58 s`, `4,730,642` B — pure Brutalist), `spotlight-effect.mp4` (`35.33 s`, `3,506,490` B), and `psychological-reactance.mp4` (`36.37 s`, `2,813,976` B — includes diegetic AI buffer-stutter glitch on `"wanted-ted"`). **Permanent ECHO preferences:** pure Brutalist (no Paper/Ink alternation), **VN first -> align -> build vid**.
+  - **Selwick *The Lantern Rule* Ep 03 (`lantern-03`):** Rebuilt with Codex's upgrades into [`YT-videos/the-lantern-03.mp4`](YT-videos/the-lantern-03.mp4) (`47.70 s`, `28,266,415` B, `4.74 Mbps`, `SHA-256: EDCB3B495AAFC69996103BAE03B394967C0E0C89B3CC61DDADCA169298119382`); deleted `character-engine/roblox/lantern-02` (kept `lantern-02-cut`).
+  - **Unlimited-SVG note:** `pipeline/unlimited_svg.py` requires external Linux + NVIDIA GPU for Baidu inference; `--import-svg` works locally when SVGs are supplied.
+- **Next Up / Deferred:**
+  - Tomorrow: Codex adds shared props & set library (**Point 3** — intentionally left unbuilt here).
+  - After that, wire shared prop/set library + tune practical key intensity/specularity to close the remaining gap to Codex's master.
+
+## VoiceStudio Narration · Phase 1 complete
+
+On 19 December 2026, the user confirmed there is no rush to continue. Phase 2 is deferred, along with ZIP verification and storage cleanup.
+
+Launch the [desktop editor](narration/VoiceStudio.cmd) for local speech generation and existing ECHO imports. Kokoro af_heart is the fast default. The saved Nishi profile uses OmniVoice. The 18.991-second Nishi MP3 import and a three-line Kokoro retry passed Remotion playback checks. [Instructions](narration/README.md)
+
+## 2026-12-19 — ECHO Kinetic Typography Sheet 01, Sheet 02 Color Groups & Vid 2 Rebuild
+
+- **Instagram Channel Inspection (`@human_algorithmm`):** Inspected top 2 performing Reels (`Da41L0LPfax` Idealization–Devaluation Cycle, `236` views; `Da7fCgnP9au` Zeigarnik Effect, `215` views) — both open on a dramatic warm-vs-dark `"BEHAVIORAL SPECIMEN"` cover metaphor with thin callout lines, then switch to fast 2–4 word high-contrast typography beats with a single accent highlight word.
+- **Stitch Project `7777792204299648439` Audit & Additions:**
+  - Confirmed all **67** components from Stitch Sheets 01–09 are implemented across `echo-engine/core/{props_sheet1,staging_sheet2,comparison_sheet3,source_evidence_sheet4,motion_sheet5_6_7,captions_proofs_sheet8_9}.js`, re-exported in [library.js](echo-engine/core/library.js), and registered in [library_registry.json](tokenizer/library_registry.json) / [visual_dictionary.json](tokenizer/visual_dictionary.json). Codex subsequently updated tokenizer matching & `ECHO_LIBRARY_CATALOG` / [MOTION.md](echo-engine/MOTION.md#sheet-quick-picker) so psychology scripts surface Sheet 03/08/kinetic widgets automatically.
+  - **Sheet 02 Color Groups Added (Signal Orange untouched):** Added `clinicalBlue` (`#4A8FE7` / `#111110`), `cortisolCrimson` (`#B92B27` / `#F1EFE8`), and `neuralViolet` (`#9D8DF1` / `#111110`) plus `ECHO_ACCENT_GROUPS` to [theme.js](echo-engine/core/theme.js) and [stylised_captions.js](echo-engine/core/stylised_captions.js), preserving `PAL.signal` (`#F0784A`) and all existing defaults.
+  - **Sheet 01 Kinetic Typography Library (`Batch 17`, 10 widgets):** Implemented all 5 types × Ink/Paper variants (`kineticVelocityPop`, `kineticSnapTrail`, `kineticContrastSlam`, `kineticSplitCompare`, `kineticStrikeReplace`, `kineticStampReframe`, `kineticMaskedWipe`, `kineticWiperUnderline`, `kineticCascade`, `kineticOpposingLockup`) in [kinetic_typography.js](echo-engine/core/kinetic_typography.js), exported in [library.js](echo-engine/core/library.js), registered in `tokenizer/`, and verified via `test_engine.py`, `test_stylised_captions.py`, and `test_visual_tokenizer.py` (`13/13 OK`, `77` total Sheet exports).
+- **ECHO Week 1 Vid 2 Rebuilt & Delivered (`psychological-reactance`):** Rebuilt [story.js](echo-engine/psychological-reactance/story.js) using the new Kinetic Typography widgets, Sheet 02 color groups, mechanical deadbolt, ECG defensive arousal telemetry, and shrinking exit corridor (`34.634 s`, `1080×1920`, `30 fps`, `-14.3 LUFS`, `-1.5 dBTP`, `graphics: 100.0`, `caption_issues: []` in `render-is3l9xgw`). Replaced [psychological-reactance.mp4](echo%20vids/psychological-reactance.mp4) (`2,601,341` bytes) and removed superseded `render-mtogketr`.
+
+## 2026-12-18 - ECHO Brutalist kinetic captions
+
+Before authoring an ECHO comparison, handoff, cut, or caption, inspect the tokenizer's match reason and the Sheet catalog. Retokenize older projects to see the expanded suggestions. [Sheet quick picker](echo-engine/MOTION.md#sheet-quick-picker)
+
+The channel owner supplied descriptions of their Idealization–Devaluation and Zeigarnik Reels. Use a specimen setup, centered phrase replacement on selected type-led beats, and one Signal accent for emphasis. The second Spotlight preview shows this cadence. [Updated preview](trial%20vids/echo--spotlight-effect--reel-rhythm-preview.mp4)
+
+For @human_algorithmm, direct selected narration beats as typography when the phrase can carry the picture. Use the canonical ECHO skill, the existing Ink, Paper and Signal palette, and ordinary captions on evidence-heavy beats. Spotlight Effect S02 demonstrates the handoff in a 5.1s local preview. Instagram was inaccessible during the review. [ECHO recipe](echo-engine/MOTION.md#kinetic-caption-direction) · [Spotlight Effect preview](trial%20vids/echo--spotlight-effect--kinetic-caption-preview.mp4)
+
+## 2026-12-17 - Phase 5 complete, rules retained
+
+Read the [Phase 5 log](guide.md#phase-5) and [review queue](phase5/README.md#provenance-and-next-review). Rules remain active. Missing Floor is the next general review and Intermittent Reinforcement is the ECHO lead. Confirm rights and complete playback with sound before recording any verdict. Keep the deferred trial separate and require explicit approval of both frozen hashes. No new playback, training, approval or deployment. Stop before Phase 6.
+
+## 2026-12-17 - Phase 4 SIE complete
+
+Read the [Phase 4 log](guide.md#phase-4-sie) and [author instructions](gateway/quality/README.md#reviewed-checks-before-planning). After setting script.json quality.format, run `python -m gateway.quality sie brief <project-directory>` before the shot plan. Use roblox for new WebGL tokenization and keep character-roblox-3d-v1. ECHO and WebGL previews record checks in production/sie-preview.json. Review the exact staged video with sound and keep the SHA in critique.md. Preserve explicit feedback approval.
+
+The history snapshot contains no approved Roblox examples. Its first real checks will require reviewed work. Rules remain active. The earlier ECHO trial remains unreviewed here. No release, external agent run or Phase 5 work.
+
+## 2026-12-17 - Phase 3 Roblox complete
+
+Read the [chronological log](guide.md#phase-3-roblox) and [eight-second preview evidence](phase3/README.md). Start new block performances from the clean starter and the [performance guide](.agents/skills/roblox-reels/references/performance.md). Legacy episode renderers and the painted Character route remain available. The user reported disappointing ECHO output and asked to defer its review. Do not infer approval of that trial. Phase 4 has not started.
+
+## 2026-12-16 - Phase 2 ECHO implementation and verification
+
+Read the [chronological log and replay](guide.md#phase-2-echo). Use the [ECHO skill](echo-engine/SKILL.md) for characterless motion across subjects. The [proof index](phase2/README.md) links the editable hydraulic example, muted mechanism, type and sound cut, and portable ZIP. Both previews are 5.700 seconds. Keep delivery and review status unchanged. Codex built the study. Hydrogen could not start because ANTIGRAVITY_LS_ADDRESS was unset. The independent model test, muted viewer explanation and human listening checks remain open. Resume Phase 2 at step 43 in a confirmed Hydrogen host. Phase 3 has not started.
+
+## 2026-12-16 - Phase 1 complete
+
+Read the [chronological log and replay](guide.md#phase-1-baseline). Start at the [route table](PRODUCTION_HANDOFF.md#choose-a-route). The two fresh Codex plans are in [responses](phase1/responses.md). Hydrogen remains unmeasured. All five reference candidates resolve. Preserve pending reviews and the unseen test. Stop here until Phase 2 is explicitly requested.
+
+## 2026-12-16 — Next chat starts Phase 1
+
+The user wants Antigravity Hydrogen to direct original work across niches, using assets as optional tools. Prioritize ECHO and Roblox, then SIE, hybrid work and transfer to Neu and Min. Read [guide.md](guide.md) and its latest work log first. Only Phase 0 inspection is complete. Phase 1 covers routing, baseline briefs and evidence integrity. Start it in the next chat on user instruction. Keep training and activation separate.
+
+The guide must document the path actually taken. Append every attempt, error, fix, retry and verification as work proceeds. Preserve failures and include reproducible commands, evidence and next steps for Antigravity. The roadmap is provisional.
+
+## 2026-12-16 — The Size Trap
+
+New ECHO characterless perception test in echo-engine/size-trap. The 30 s candidate is in trial vids under render-t0xnz_3i. Technical checks passed. Full playback review remains open.
+
+## 2026-12-15 — The Line revision
+
+Preserved Antigravity's lantern-02. The independent lantern-02-cut candidate render-vun58smb runs 37 seconds across 24 shots. The matching workspace and portable roblox-reels skills now include a pacing guide and --tight voice check. Full playback review remains pending.
+
+## 2026-12-15 — Roblox reels workspace skill
+
+Installed `.agents/skills/roblox-reels` and packaged the matching skill in `roblox-reels skill/roblox-reels.zip`. The Green Lamp production log and 20-frame sheet document adaptation, performance, scene construction, preview fixes and remaining limitations. Use `roblox-reels skill/Antigravity-kickoff.md` for a discovery check before commissioning another episode. No new film was rendered or approved.
+
+## Selwick Stories • Green Lamp • 2026-12-15
+
+The Lantern Rule episode 1 from the supplied Three Serials PDF is staged at [Green Lamp](trial%20vids/roblox--lantern-01--render-xw7cqsd7.mp4). It uses original catalog Tess and Renn, a synthetic Tess narrator and local WebGL sets. Technical refining passed. The dark end title triggered review. Continuous playback and approval remain pending.
+
 > **AGENT INSTRUCTION (MANDATORY):**
 > 1. Read this file at the start of every session to restore full project context.
 > 2. **Update this diary after substantive work or a changed handoff.** Follow the [documentation policy](PRODUCTION_HANDOFF.md#documentation-policy).
 
-## Latest handoff · Character Engine, Antigravity, and VoiceStudio
+## Full Repo Audit, Bug Fixes & Video 34 Rebuild (`shed-at-dulwich-neu`) · 2026-12-14
 
+- **Root-Cause Audit & Fixes (Quality, APIs, Quota):**
+  - **Silent Widget & Engine API Bugs Fixed:** `MG.bentoStat` / `MG.statBadge` (`neubrutalism-engine/core/motion_graphics.js`) and `MG.statCard` (`minimalism-engine/core/motion_graphics.js`) now accept `value` / `text` / `kpiText` aliases instead of silently defaulting to `100`; `MG.nodeGraph` accepts `hubLabel` / `hubText` / `hub` / `center` / `title` instead of silently printing `'YOU'`; `MG.kineticSlam` & `MG.kineticHeadline` accept `color` / object items; `drawIllustratedMap` (`Min`/`Neu` `cinematography.js`) safely clips/scales when called with boxed `(x, y, w, h, opts, t)` args; `bootEngine` (`Min`/`Neu` `engine.js`) supports both `sh.trans`/`sh.transDur` and `sh.transition: { type, dur }`; and `neubrutalism-engine/core/motion_graphics.js` exports `resetCanvasTheme()` called by `engine.js` to prevent `_canvasDark` state leaks across scrambled seeks.
+  - **Broken Foley, VoiceStudio Path, True-Peak Limiter & REMOTION TS Fixed:** [shared/earshot_sfx.py](shared/earshot_sfx.py) synthesizes deterministic 48 kHz mono PCM16 WAV foley via NumPy when `earshot` is absent; [shared/voice.py](shared/voice.py) resolves `VoiceStudio-main` inside the repo root first; [neubrutalism-engine/scripts/render.py](neubrutalism-engine/scripts/render.py) now uses the 4x oversampled `-1.5 dBTP` limiter (`aresample=192000,alimiter=limit=0.84:level=false,aresample=48000`); and all 4 TypeScript errors in `REMOTION/src/{AirCanada,Newag,TrafficJam}CinematicEdit.tsx` (`noise({ amount: 0.03 })`) + `REMOTION/src/ZeigarnikCinematic.tsx` were fixed (`npx tsc --noEmit` exits `0`).
+  - **Anti-Recycling & Quota-Waste Guards:** Min/Neu `render.py --check` now runs `gateway.preflight(...)`, backward/forward shot determinism, and surfaces `COOLDOWN REUSE` / `UNMATCHED GENERIC WIDGET` warnings against `production/tokenizer.json`; `--times` across `Min`/`Neu`/`ECHO` supports `a-b` ranges and `shots`; `gateway/quality/analysis.py` catches repeated `100`, `'YOU'`, and `[object Object]` placeholders; and `gateway/review/check.py` prints exact schema requirements (`decision: "pass"`, `LAYOUTS`, `[minX, maxX]`, `paradigms`).
+  - **External Service Status:** `VoiceStudio-main\.local\models\models--k2-fsa--OmniVoice` has complete `.safetensors` files (`2.45 GB` + `805.7 MB`) and `omnivoice` imports cleanly from `VoiceStudio-main\.venv`; `pipeline/n8n/faceless-shorts-pipeline.json` remains inactive (`active: false`) pending local Docker `n8n` + user YouTube OAuth2.
+- **Video 34 (`week4list.json` `story_01`, `neubrutalism`) — *The Garden Shed Ranked London's #1 Restaurant* (`shed-at-dulwich-neu` rebuilt):** Replaced unrelated `drawCityWorld` skyscrapers, broken `100` `bentoStat` boxes, and `nodeGraph` circles with bespoke `gardenBackyard` (South London terraced houses, fence, fairy lights, grass lawn), `rankClimbBoard` (`#18,149 -> #1`), and `openingNightTable` (10 blindfolded guests + ready-meal trays + `5★ "SO GOURMET!"`), passing full rebuild encode (`render-djxhtalv`, `1080x1920`, `30 fps`, `34.33 s`, `12.99 MB`, `-14.1 LUFS`, `-1.4 dBTP`, `findings: []`, `100.0` across all 5 quality dimensions, full `ffplay` playback + `check.py review` `REVIEW PASS`). Candidate staged at [trial vids/34-shed-at-dulwich-neu--render-djxhtalv--candidate.mp4](trial%20vids/34-shed-at-dulwich-neu--render-djxhtalv--candidate.mp4) (`SHA-256: 34928714ea93bee5218c425a082525802ed3aaac8875d03aea2dc9ef90178c9e`); awaiting user `sie approve` (`sie-feedback.json` `SHA-256: 8c0c5abcff74e0f6c1e5e171ace6270c9431e85e4aea92f226c51e4454a96889`).
+
+## Selwick Stories · 2026-12-14
+
+The recurring anthology uses one evolving island. [Claude writing prompt](Selwick-Stories-Claude-Prompt.md) requests three six-part stories and a shared location expansion list. Both city-builder skill copies now include Golden Hour street references and continuity checks. New stories should identify reusable sets and required additions.
+
+## Selwick Phases 0–2 · 2026-12-14
+
+- **Skill setup (`.agents/skills/`):** Installed all 6 core project skills (`minimalism-engine`, `neubrutalism-engine`, `echo-engine`, `refining-tests`, `sculta`, and `sculta-city-builder` from `sculta-city-builder skill/`) plus all 14 `remotion-*` skills into `.agents/skills/`.
+- **Phase 0 & Phase 1 (`out/selwick/pilot-B43/`):** Verified `sculta 0.4.6`, `dronecity/selwick/plan.py`, `city-blueprint.json` (`F044A03B391F269B4B9D745E77D4855F0270349201BCCC2B70FB42BF29555B1C`), and catalog `nell.glb` / `iris.glb` / `suri.glb` / `mara.glb` / `ivo.glb`. Built [B43-pilot.glb](out/selwick/pilot-B43/B43-pilot.glb) (**594 watertight solids**, `NM=0 B=0`, `0.722 s`, `235,136 B`) covering `[480, 280, 600, 360]` (`Co-op` with shutters, `Suri Wash` with transparent glazed door/sidelights, empty `x=538..542` aisle, drums, east stair partition, ceiling opals, dormer, folded/hung/dropped sheet states; `Bakery` with chimney & steam; shallow `M` gates & noticeboard; `Coral` stop & bus; `Pier` westbound sign). Rendered 10 portrait eye-level WebGL 2 proofs ([contact-sheet.png](out/selwick/pilot-B43/proofs/contact-sheet.png)) and an 8.0 s / 192-frame walkthrough ([walkthrough.mp4](out/selwick/pilot-B43/proofs/walkthrough.mp4)), confirming coral belt legibility when clear, zero leak at `±0.5 m` when sheet-hung, Ivo's blue sleeve through front glass, dormer from `W.step`, and `B.board` boarding.
+- **Phase 2 (`out/selwick/phase2-skeleton/`):** Built [selwick-skeleton.glb](out/selwick/phase2-skeleton/selwick-skeleton.glb) (**1,770 watertight solids**, `NM=0 B=0`, `1.044 s`, `594,864 B`) covering all 40 block bounds (`-12..972 × -12..612`), exact piecewise-linear northward grade profile (`z=[2,4,6,6,6,10,14]`), dark stone seawalls, northern sea walk + rail, stepped `Slip End` (`B11`) and `East Mole` (`B61`) water interfaces, all streets/curbs/sidewalks/passages/zebras/raised crossings, all 12 public courts, ~8 m stepped foundation plinths on sloped rows, and signed `Coral` / `Green Pier` bus routes. Verified GLB anchor roundtrips, seam-elevation walk continuity, and swept-path curb clearances for both bus routes ([manifest.json](out/selwick/phase2-skeleton/manifest.json), [contact-sheet.png](out/selwick/phase2-skeleton/proofs/contact-sheet.png)).
+- **Phase 3 (`out/selwick/phase3-districts/`):** Built all 12 district cells (`D00.glb`–`D11.glb`, **5,876 watertight solids**, `NM=0 B=0`, `12.752 s`) covering all **147 ordinary & landmark masses** (varied lot rhythms, corner returns, service yards, 5 named adjacent businesses), all **12 dressed open public courts**, and all **12 skyline landmarks** (`Halo tank 54 m`, `Split stacks 43 m`, `Type case tower 38 m`, `Lyric 32 m`, `Observatory 29 m`, `Diving fan 27 m`, `Sail hall 25 m`, `Butter dome 24 m`, `Cable drum 23 m`, `Ferry comb 18 m`, `Brine wheel 17 m`, `Pear house 16 m`). Rendered 8 golden-hour skyline & district proofs ([contact-sheet.png](out/selwick/phase3-districts/proofs/contact-sheet.png)).
+- **Phase 4 (`out/selwick/phase4-film-route/`):** Built complete hero sets (`P_printshop.glb` 120 solids, `M_market.glb` 68 solids, `W_wash_and_B.glb` 259 solids, `Butter_corridor.glb` 36 solids — **483 watertight solids** total) with all story props, shared-transform photo halves (`gap = 1e-6 m`), `P.ledger` 6 tabs, `P.cutter` + `ORIGINALS` drawer, `M` 30 m produce interior & torn poster, `W` drum fabric/dial + sheet states + Coral/Green buses, and late-afternoon → dusk → shop-closing lighting progression. Rendered 12 screenplay beat proofs ([contact-sheet.png](out/selwick/phase4-film-route/proofs/contact-sheet.png)) and 240-frame [route_walk.mp4](out/selwick/phase4-film-route/proofs/route_walk.mp4) (`manifest.json` verified).
+- **Phase 5 (`out/selwick/phase5-assembly/`):** Assembled all cells into unified [selwick-assembled.glb](out/selwick/phase5-assembly/selwick-assembled.glb) (**7,616 unique meshes**, `188,446` verts, `98,748` tris, `2,511,404 B`, `0` duplicate names, hero overrides cleanly applied). Verified all hero anchors (`P`, `M`, `W`, `B`), skyline extremes (`Halo tank` `z=64.87 m`), door clearances (`M=4.0 m`, `W_front=2.2 m`, `W_rear=1.84 m`), catalog cast ground contact (`1–2 mm`), and routes (`post=250 m`, `home=264 m`, `iris=24 m`, `escape=31 m`). Shipped [cell-index.json](out/selwick/phase5-assembly/cell-index.json), [LIGHTING_AND_MATERIALS.md](out/selwick/phase5-assembly/LIGHTING_AND_MATERIALS.md), [strict-logs.txt](out/selwick/phase5-assembly/strict-logs.txt), [README.md](out/selwick/phase5-assembly/README.md), and 6 assembled skyline/street proofs ([contact-sheet.png](out/selwick/phase5-assembly/proofs/contact-sheet.png)).
+- **Selwick status:** All Selwick city-building phases (Phases 0–5) are complete and ready for *Half a Photo* film production.
+
+## Selwick graphics · 2026-12-14
+
+Antigravity delivered the Phase 5 island. [Golden Hour](out/selwick/golden-hour/Selwick.html) previews the enhanced static assembly with nine selectable views, directional shadows and atmospheric lighting. [Matched views](out/selwick/golden-hour/comparison.jpg) compare the original with the new geometry and renderer. Run build.py then preview.py in that folder with the production Python environment. The film's animated Phase 4 states still use the earlier cells.
+
+## Selwick review · 2026-12-14
+
+Prepared [Selwick-build.md](Selwick-build.md), the [Antigravity kickoff](Antigravity-Selwick-kickoff.md), and the portable [sculta-city-builder skill](sculta-city-builder%20skill/sculta-city-builder/SKILL.md). The small reference washhouse slice has strict Sculta source and GLB, an overview and two rendered street views including catalog Nell. Antigravity's full B43 pilot remains the first commissioned phase and stops for user review.
+
+[Half a Photo](character-engine/roblox/half-a-photo/screenplay.md) and the [Selwick city plan](dronecity/selwick/README.md) are ready for story and blueprint review. The earlier request for the first Astra prompt has progressed to a fresh six-part script and measured survey. Antigravity should wait for review before building B43. The reusable skill, recording and film remain future work.
+
+## Previous handoff · Character Engine, Antigravity, and VoiceStudio
+
+- **Next Astra chat.** The user wants two prompts before further implementation. First have Astra write an original Roblox-style film in six parts, six minutes maximum total, and design the blueprint for its entire city. Then have Astra turn the chosen blueprint into a reusable Sculta city-building skill for Antigravity. Antigravity should build one representative film block for street-level review before expanding citywide. The user will judge that pilot and decide what to improve in the skill.
+- **Creative direction from the Roblox short review.** Lift the lighting a little. Use a single expressive narrator who reports what the characters say while the avatars act silently. Record connected passages with emotional direction and conversational rhythm. The first short's isolated Kokoro line reads sounded like a child reciting a poem to the user.
+- **Optional draft reference.** The interrupted turn left [The Last Stop Is Tomorrow](character-engine/roblox/last-stop-tomorrow/film-script.md), the [Rookwater blueprint](dronecity/rookwater/city-blueprint.json), a strict-exported Lantern Steps example and a [draft Sculta skill](dronecity/rookwater/sculta-city-builder/SKILL.md). The user redirected the work to prompts for a fresh Astra chat. Treat these as optional examples. Story choice, blueprint approval and the Antigravity pilot remain open.
+- **First voiced Roblox short.** [The House Counted Three](character-engine/roblox/house-counted-three/README.md) is staged as a 50-second 3D short with Nell cast as a boy. It uses a new Sculta house and cellar, the block cast, WebGL motion and local Kokoro dialogue. The staged candidate passed video and audio refining. Playback approval is pending.
+- **Character Engine lanes.** [Normal](character-engine/normal/README.md) routes the original cast, Stitch sets and Vey Cut opening. [Roblox](character-engine/roblox/README.md) routes the block cast and the new 50-second *The House Counted Three* production plan.
+- **Block avatar library.** [Roblox Characters](character-engine/roblox-characters/README.md) holds 16 original Sculta GLBs, a cast sheet and shared limb pivots. The [white-background motion test](trial%20vids/block-avatar--forward-lean.mp4) uses a forward running lean. The block avatar renderer can load any catalog ID.
 - **Sculta exterior blockout.** The bundled Sculta 0.4.6 CLI runs locally with Node. The [DroneCity annex trial](dronecity/sculta-annex/README.md) produced a 22-part GLB with an isometric PNG and technical SVG. The measured strict build and export took 0.78 s and peaked at 73.5 MiB of process RAM. The result is a geometry-authoring trial for the proposed camera editor.
 - **Stitch scene motion test.** A 10-second portrait [Dry Footprint preview](trial%20vids/dry-footprint--stitch-scene--10s-preview.mp4) uses code-rendered Stitch SVGs, the existing pose crops, and an excerpt of the pilot mix. The MP4 decoded cleanly at 1080 × 1920 with 300 frames and AAC. It is a separate trial preview.
 - **Next Character Engine step.** Use Stitch to design a reusable Brutalist environment component sheet and a Dry Footprint basement prop/state sheet. Use their layouts and code exports to author the Remotion scene. Keep the dry tread, sprinkler and loose grille tied to the same room geometry across the wide shots and inserts.
@@ -579,3 +761,89 @@ Resume from [the locked world and cast](character-engine/design/README.md). The 
 Four cast pose sheets and two six-panel district environment sheets are in character-engine/design. The exteriors and interiors cover one Brutalist district at rainy dusk. Individual tiles are square reference views. The existing Dry Footprint basement is a separate portrait plate. The new artwork is ready for review.
 
 The first district sheets looked too realistic. Use district-exteriors-02.png and district-interiors-02.png for review. These revise the same 12 locations to a hand-painted 2D look with simplified silhouettes, matte surfaces and flat shadows.
+
+### Sculta stable orbit proof
+
+The separate [Sculta v0.4.7 proof](sculta-upgrade/README.md) contains the fetched release, original test block and reproduction commands. The [integration plan](sculta-upgrade/INTEGRATION-PLAN.md) defines the Sculta set export, WebGL rendering and eight-stage review workflow for Selwick.
+
+### Selwick Sculta Phase 1 verified
+
+The film-set builder defaults to the pinned Sculta 0.4.7 Windows CLI and retains an explicit 0.4.6 option. Four production set exports matched geometrically and the two matched WebGL views were pixel-identical. [Verification and reproduction](sculta-upgrade/README.md) records the isolated results and import limitations.
+
+### Phase 2 Selwick B22 shop builder
+
+[Builder and validation](dronecity/selwick/builder/README.md) · [Reviewed cluster](sculta-upgrade/phase-two/9377d1a8251041338282a48cc1867eb1/manifest.json). The isolated B22 proof implements incremental Sculta cells, trim overrides, two detail levels and a parented print shop door. Phase 3 consumes the named GLB and manifest in Roblox WebGL. Load one generation and account for overlapping original city parts.
+
+### Phase 3 Selwick WebGL integration
+
+The [street rehearsal and benchmark](sculta-upgrade/README.md#phase-3-street-integration) verified the B22 door, seven catalog actors and adjustable lighting through a Normal preview. Use the [set API](character-engine/roblox/README.md#sculta-street-sets) for new shots. Phase 4 begins with the eight stages and a readable story clue.
+
+
+### Lantern 03 visual audit
+
+[Findings and preview scope](character-engine/roblox/lantern-03/production/learning.md). The installed and portable Roblox Reels skill now describe the matched stages and phone-size face probes in pipeline.roblox_visuals.
+
+### Shared Unlimited-SVG artwork
+
+Minimalism, Neubrutalism, ECHO and Roblox can use project-local vector assets through the [Unlimited-SVG workflow](pipeline/UNLIMITED_SVG.md). Convert through an official model runner or import the model output. Preload and fingerprint the SVG for rendering. Browser smoke checks loaded the same artwork in all four project layouts. The smoke test used the existing VTracer demo artwork and the inference tests used stubs.
+
+
+### Shot matching for Helium
+
+Use the [local shot matcher](pipeline/README.md#match-a-shot-sheet) with a reference sheet, a baseline MP4 and an optional revision. The [Tess pilot](character-engine/roblox/lantern-03/production/shot-match.json) covers frames 132, 156 and 180 of the kitchen preview.
+
+## Experimental Three.js authoring handoff
+
+The [master skill](.agents/skills/threejs-roblox-cinematic/SKILL.md) installs a project-local authoring module, five silent examples and opt-in direction guides. Start with the [Antigravity kickoff](.agents/skills/threejs-roblox-cinematic/Antigravity-kickoff.md). All five rehearsals passed forward and reverse sample checks and the acting audit after correcting gaze timing on the token transfer. The [reference library](character-engine/roblox/three/evidence/skill/library.jpg) awaits user approval. The Normal token-rehearsal preview is an internal example.
+
+The [matched test](character-engine/roblox/three/evidence/local/summary.json) used Intel HD 520 integrated graphics. Three.js median total time was 22.39 s versus WebGL 25.35 s on Selwick and 27.86 s versus 31.53 s on platform-transfer. Both paired comparisons passed timing, frame difference and decoded audio checks. Keep the original production default pending explicit user approval.
+
+## Phase 10 completed — Normal production integration
+
+The user supplied the original phase 10 scope. See the [production guide](character-engine/roblox/three/PRODUCTION.md). The opt-in Three.js build validates the full pose and camera trace, verifies face features, checks configured budgets, validates audio and output, records fingerprinted reports and resumes interrupted shots. The camera-study Normal preview and build produced identical bytes, with 156 verified frames reused in the build. Gateway packet render-cqzzkiwz is a pending technical test candidate. It has no creative approval or release receipt. The platform-transfer preview retained WebGL without a renderer selection. The 23 regression tests passed, including software browser coverage. No adoption decision was made. Phase 11 is explicitly deferred.
+
+## Three.js project handoff through Phase 10
+
+**Next step** — When the user supplies the full original plan, audit Phases 1–10 against it. For each requirement, cite implementation and test evidence, flag partial or missing work and identify what still needs user review. The user explicitly deferred Phase 11. Keep WebGL as the default and preserve each existing project's renderer.
+
+| Build | Where to resume |
+| --- | --- |
+| 1 · Phases 1–2 | [Renderer, profiles, caching and paired benchmarks](character-engine/roblox/three/README.md) |
+| 2 · Phases 3–4 | [Cast, expressions, gait and contact](character-engine/roblox/three/acting/README.md) |
+| 3 · Phases 5–6 | [Sculta locations, lighting and materials](character-engine/roblox/three/world/README.md) |
+| 4 · Phases 7–8 | [Cameras, focus and effects](character-engine/roblox/three/CINEMATOGRAPHY.md) |
+| 5 · Phases 9–10 | [Antigravity skill](.agents/skills/threejs-roblox-cinematic/SKILL.md) and [Normal production checks](character-engine/roblox/three/PRODUCTION.md) |
+
+Use the [Phase 10 report](character-engine/roblox/three/evidence/phase-10.json) to distinguish technical verification from approval. The five-shot study reused all 156 frames. Its budget was unset. The earlier paired tests measured integrated graphics. SwiftShader checks established compatibility only. The final rainy-shop comparison and the user's adoption decision remain open.
+
+## Roblox reel style decision
+
+After reviewing The Dry Footprint Part 2 candidate `render-wgb5jc9w`, the user required straight block arms and legs for Roblox reels. Use the [straight-limb rule](.agents/skills/roblox-reels/SKILL.md#required-straight-limbs) on either renderer. Choose a rigid performer before blocking, then check the silhouette at gait extremes and prop contact. Existing articulated studies can still serve as timing references. The Part 2 export remains pending review.
+
+## CYPHER Minimalism foundation
+
+New Minimalism work uses the CYPHER profile and cypher-editorial-v1 quality format. Petrol & Citron is the native palette and Geist and IBM Plex Mono load locally before the browser reports ready. The previous palette registry was retired and the existing stories that selected those palettes were migrated to the single visual system. Historical renders retain their original picture.
+
+Use minimalism-engine/cypher-foundation for the Normal portrait check. Phase 2 starts with browser capture and local screenshot intake. Update the full persona and production skill after the pilot.
+
+## CYPHER screenshot evidence
+
+The Minimalism renderer now verifies screenshots with the shared evidence manifest, preloads them by shot, and blocks external requests in evidence previews. The cypher-evidence project proves a real GitHub README and Astral blog capture through Normal. Its contact sheet records entry, mid-motion, and settled frames for both excerpts. The screenshot workflow is documented beside the fixture. The seated persona and Stitch component implementation are next.
+
+## CYPHER widget and motion showcase
+
+Phase 3 implements six native Petrol & Citron widgets in minimalism-engine/core/cypher-widgets.js and the empty host stage and kinetic captions in minimalism-engine/core/cypher-stage.js. The cypher-showcase Normal preview passed with seven shots and zero runtime errors. Chromium reported 11 motion-owned words and 69 ordinarily captioned words with zero duplicate or uncovered words. The phone-check still sheet is under the showcase stills. The seated silhouette asset remains pending and its reusable framing is reserved. Phase 4 is the pilot and exact candidate review.
+
+## CYPHER Phase 4
+
+The canonical Minimalism skill now routes to EDITORIAL.md for creator reference observations, evidence selection, screenshot editing, and worked formats. The Git line-history pilot passed native Normal and refining checks. Its revised candidate is staged under trial vids and resolves to render-g_82oxxh by hash. The exact encoded picture and machine audio checks are documented in the packet. Listening and Gateway approval remain pending. The original candidate is retained for comparison.
+
+## 2026-12-23 — CYPHER news direction and current handoff
+
+CYPHER covers breaking AI and tech news. ECHO covers everyday psychology. NEO is reserved for finance later. Antigravity produces CYPHER shorts using the [Minimalism skill](minimalism-engine/SKILL.md) and [news guide](minimalism-engine/NEWS.md). Lead with the release, show what changed, give CYPHER one specific opinion and explain who gets access. Save longer tutorials for separate requests. The user found the [Opus 5.6 experiment](minimalism-engine/opus56/production/brief.md) too focused on its chart. The GPT-Ada launch is the current review candidate.
+
+Keep Petrol & Citron and ECHO-style framing. Center the 16:9 picture on black 1080 × 1920 video. Leave the middle empty for the future seated silhouette on presenter beats. Fill cutaways with real web stills, demonstrations or publisher screenshots. Choose a full viewport, tight crop or timed zoom for each claim. Use a single comparison when it adds context. The [reference notes](minimalism-engine/NEWS.md) cover Varun Mayya’s launch edits, Mayank Shah’s access story and Fireship’s visual pacing.
+
+[Watch the GPT-Ada candidate](trial%20vids/minimalism--ada-launch--render-76ff60u8--cypher-ada.mp4) or resume from the [review packet](minimalism-engine/ada-launch/renders/gateway/render-76ff60u8/critique.md). OpenAI calls the model GPT-Ada. The 5.0× figure is average estimated throughput of passing CPU designs against a reference core. It does not measure overall model speed. See the [brief and sources](minimalism-engine/ada-launch/production/brief.md).
+
+Full listening and user approval remain pending. Check the pronunciation of Ada by ear because transcription returned “Eta.” Third-party image rights remain unverified. No release or publication occurred.
