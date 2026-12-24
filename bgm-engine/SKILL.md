@@ -67,6 +67,10 @@ Both `echo-engine/scripts/render.py` and `minimalism-engine/scripts/render.py` a
 5. **CLI preview:**
    ```powershell
    python bgm-engine/engine.py list --channel dexon
+   python bgm-engine/engine.py library-list --channel echo
    python bgm-engine/engine.py bed echo_pulse --duration 35 --out bgm-engine/.cache/test_bed.wav
    python bgm-engine/engine.py cue hit_verdict --out bgm-engine/.cache/test_cue.wav
+   python bgm-engine/engine.py cue hit_verdict --backend earshot --out bgm-engine/.cache/test_cue_es.wav
    ```
+
+See [EARSHOT.md](EARSHOT.md) for the embedded `Leonxlnx/earshot` 1.0.0 integration (`earshot-doctor`, `earshot-make`, `earshot-sfx`, `earshot-kit`).

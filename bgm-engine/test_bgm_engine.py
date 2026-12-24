@@ -109,6 +109,18 @@ class TestBGMEngine(unittest.TestCase):
         self.assertEqual(len(rows), 4)
         self.assertTrue(all(r["type"] == "bed" for r in rows))
 
+    def test_earshot_bridge_and_cue_mapping(self):
+        bridge = bgm._load_earshot_bridge()
+        self.assertIsNotNone(bridge)
+        self.assertTrue(bridge.is_available())
+        reg = bgm.load_registry()
+        cue_ids = {c["id"] for c in reg["cues"]}
+        # Every bgm-engine Type-2 cue has a curated earshot mapping
+        self.assertEqual(cue_ids, set(bridge.CUE_TO_EARSHOT.keys()))
+        wav = bgm.render_cue_wav_bytes("shutter_snap", use_cache=False, backend="earshot")
+        self.assertTrue(wav.startswith(b"RIFF"))
+        self.assertGreater(len(wav), 2000)
+
 
 if __name__ == "__main__":
     unittest.main()

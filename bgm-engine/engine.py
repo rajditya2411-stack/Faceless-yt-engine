@@ -24,7 +24,33 @@ import numpy as np
 ENGINE_DIR = Path(__file__).resolve().parent
 REGISTRY_PATH = ENGINE_DIR / "registry.json"
 CACHE_DIR = ENGINE_DIR / ".cache"
+LIBRARY_DIR = ENGINE_DIR / "library"
+LIBRARY_MANIFEST_PATH = LIBRARY_DIR / "manifest.json"
 DEFAULT_SR = 48000
+
+
+def load_library_manifest() -> dict:
+    if not LIBRARY_MANIFEST_PATH.is_file():
+        return {"tracks": []}
+    return json.loads(LIBRARY_MANIFEST_PATH.read_text(encoding="utf-8"))
+
+
+def list_library_tracks(channel: str | None = None) -> list[dict]:
+    tracks = load_library_manifest().get("tracks", [])
+    if channel:
+        ch = channel.lower()
+        tracks = [t for t in tracks if ch in [c.lower() for c in t.get("channels", [])]]
+    return tracks
+
+
+def _resolve_library_track(name: str) -> dict | None:
+    key = (name or "").strip().lower()
+    if key.startswith("library:"):
+        key = key[len("library:"):].strip()
+    for tr in load_library_manifest().get("tracks", []):
+        if tr.get("id", "").lower() == key:
+            return tr
+    return None
 
 
 def load_registry() -> dict:
@@ -60,7 +86,12 @@ def resolve_bed_id(name: str) -> str | None:
     reg = load_registry()
     key = (name or "").strip().lower()
     bed_ids = {b["id"] for b in reg["beds"]}
-    return key if key in bed_ids else None
+    if key in bed_ids:
+        return key
+    tr = _resolve_library_track(key)
+    if tr is not None:
+        return f"library:{tr['id']}"
+    return None
 
 
 def _rng(tag: str) -> np.random.Generator:
@@ -535,12 +566,83 @@ def synthesize_bed(bed_id: str, duration_s: float, *, sr: int = DEFAULT_SR, gain
     return buf
 
 
+def _decode_audio_to_stereo(path: Path, sr: int = DEFAULT_SR) -> np.ndarray:
+    """Decode any audio file (mp3/wav/flac/m4a/ogg) to float64 (N, 2) stereo via ffmpeg."""
+    import shutil
+    import subprocess
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError("ffmpeg is required on PATH to decode library audio files")
+    cmd = [
+        ffmpeg, "-v", "error", "-i", str(path),
+        "-f", "f32le", "-acodec", "pcm_f32le", "-ac", "2", "-ar", str(sr), "pipe:1",
+    ]
+    res = subprocess.run(cmd, capture_output=True, check=True)
+    pcm = np.frombuffer(res.stdout, dtype="<f4").astype(np.float64)
+    return pcm.reshape(-1, 2)
+
+
+def _fit_loop_duration(stereo: np.ndarray, target_n: int, sr: int = DEFAULT_SR, xfade_s: float = 1.5) -> np.ndarray:
+    """Trim or crossfade-loop stereo audio to exactly target_n samples."""
+    if stereo.shape[0] >= target_n:
+        return stereo[:target_n].copy()
+    if stereo.shape[0] < 16:
+        return np.zeros((target_n, 2), dtype=np.float64)
+    xf = min(int(round(xfade_s * sr)), stereo.shape[0] // 4)
+    out = stereo.copy()
+    while out.shape[0] < target_n:
+        if xf > 1:
+            ramp = np.linspace(0.0, 1.0, xf)[:, None]
+            overlap = out[-xf:] * (1.0 - ramp) + stereo[:xf] * ramp
+            out = np.concatenate([out[:-xf], overlap, stereo[xf:]], axis=0)
+        else:
+            out = np.concatenate([out, stereo], axis=0)
+    return out[:target_n].copy()
+
+
+def _synthesize_library_bed(track: dict, duration_s: float, *, sr: int = DEFAULT_SR, gain_db: float | None = None, fade_in: float = 0.18, fade_out: float = 0.65) -> np.ndarray:
+    rel = track.get("file", "")
+    audio_path = (LIBRARY_DIR / rel).resolve()
+    if not audio_path.is_file():
+        raise FileNotFoundError(f"Library BGM file not found: {audio_path}")
+    n = max(1, int(round(duration_s * sr)))
+    raw = _decode_audio_to_stereo(audio_path, sr=sr)
+    start_s = float(track.get("start_s", 0.0) or 0.0)
+    if start_s > 0.0:
+        i0 = min(max(0, int(round(start_s * sr))), max(0, raw.shape[0] - sr))
+        raw = raw[i0:]
+    buf = _fit_loop_duration(raw, n, sr=sr)
+    buf = _fft_filter(buf, sr, low_hz=38, high_hz=9200, notch=(320.0, 2900.0, -5.5))
+    buf = _soft_clip(buf, 1.12)
+    target_db = float(track.get("recommended_gain_db", -22.5) if gain_db is None else gain_db)
+    rms = float(np.sqrt(np.mean(buf ** 2))) or 1.0
+    buf *= _db_to_lin(target_db) / rms
+    peak = float(np.max(np.abs(buf)))
+    if peak > 0.85:
+        buf *= 0.85 / peak
+    fi = min(n // 2, max(1, int(round(fade_in * sr))))
+    fo = min(n // 2, max(1, int(round(fade_out * sr))))
+    if fi > 1:
+        buf[:fi] *= np.linspace(0.0, 1.0, fi)[:, None]
+    if fo > 1:
+        buf[-fo:] *= np.linspace(1.0, 0.0, fo)[:, None]
+    return buf
+
+
 def render_bgm_track(duration_s: float, *, bed_id: str | None = None, bed_gain_db: float | None = None, segments: list[dict] | None = None, sr: int = DEFAULT_SR) -> np.ndarray:
-    """Compose a full-reel Type-1 bed + optional section-specific bed segments."""
+    """Compose a full-reel Type-1 bed (synth or downloaded library track) + optional section segments."""
+    def _build_bed(bid: str, dur_s: float, gdb: float | None, fi: float = 0.18, fo: float = 0.65) -> np.ndarray:
+        resolved = resolve_bed_id(bid)
+        if resolved and resolved.startswith("library:"):
+            tr = _resolve_library_track(resolved)
+            assert tr is not None
+            return _synthesize_library_bed(tr, dur_s, sr=sr, gain_db=gdb, fade_in=fi, fade_out=fo)
+        return synthesize_bed(bid, dur_s, sr=sr, gain_db=gdb, fade_in=fi, fade_out=fo)
+
     n = max(1, int(round(duration_s * sr)))
     mix = np.zeros((n, 2), dtype=np.float64)
     if bed_id and bed_id != "none":
-        mix += synthesize_bed(bed_id, duration_s, sr=sr, gain_db=bed_gain_db)
+        mix += _build_bed(bed_id, duration_s, bed_gain_db)
     for seg in segments or []:
         sid = seg.get("id") or seg.get("bed")
         if not sid or sid == "none":
@@ -551,7 +653,7 @@ def render_bgm_track(duration_s: float, *, bed_id: str | None = None, bed_gain_d
             continue
         fade = float(seg.get("fade", 0.35))
         sg = seg.get("gain_db")
-        chunk = synthesize_bed(sid, end - at, sr=sr, gain_db=float(sg) if sg is not None else None, fade_in=fade, fade_out=fade)
+        chunk = _build_bed(sid, end - at, float(sg) if sg is not None else None, fi=fade, fo=fade)
         i0 = int(round(at * sr))
         i1 = min(n, i0 + chunk.shape[0])
         mix[i0:i1] += chunk[:i1 - i0]
@@ -561,10 +663,45 @@ def render_bgm_track(duration_s: float, *, bed_id: str | None = None, bed_gain_d
     return mix
 
 
-def render_cue_wav_bytes(cue_id: str, *, sr: int = DEFAULT_SR, use_cache: bool = True) -> bytes:
+def _load_earshot_bridge():
+    import importlib.util
+    bridge_path = ENGINE_DIR / "earshot_bridge.py"
+    if not bridge_path.is_file():
+        return None
+    spec = importlib.util.spec_from_file_location("bgm_earshot_bridge", bridge_path)
+    if spec is None or spec.loader is None:
+        return None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def render_cue_wav_bytes(cue_id: str, *, sr: int = DEFAULT_SR, use_cache: bool = True, backend: str = "numpy") -> bytes:
+    """Render a Type-2 cue WAV.
+
+    backend:
+      - "numpy" (default): deterministic pure-NumPy studio synthesis
+      - "earshot": render via Leonxlnx/earshot 1.0.0 curated real/fitted sounds
+      - "auto": prefer earshot when installed, fall back to numpy
+    """
     resolved = resolve_cue_id(cue_id)
     if resolved is None:
         raise ValueError(f"Unknown bgm-engine cue: {cue_id!r}")
+    if backend in ("earshot", "auto"):
+        cache_path = CACHE_DIR / f"cue-earshot-{resolved}-{sr}.wav"
+        if use_cache and cache_path.is_file() and cache_path.stat().st_size > 100:
+            return cache_path.read_bytes()
+        bridge = _load_earshot_bridge()
+        if bridge is not None and bridge.is_available():
+            rendered = bridge.render_cue_via_earshot(resolved, sr=sr, mono=True)
+            if rendered is not None:
+                raw, _meta = rendered
+                if use_cache:
+                    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+                    cache_path.write_bytes(raw)
+                return raw
+        if backend == "earshot":
+            raise RuntimeError(f"earshot backend unavailable for cue {resolved!r}")
     if use_cache:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         path = CACHE_DIR / f"cue-{resolved}-{sr}.wav"
@@ -615,22 +752,88 @@ def main() -> None:
 
     p_cue = sub.add_parser("cue", help="Render a targeted Type-2 SFX cue WAV")
     p_cue.add_argument("id")
+    p_cue.add_argument("--backend", choices=("numpy", "earshot", "auto"), default="numpy")
     p_cue.add_argument("--out", type=Path, required=True)
+
+    p_lib = sub.add_parser("library-list", help="List downloaded real BGM tracks in bgm-engine/library/")
+    p_lib.add_argument("--channel", choices=("echo", "dexon", "minimalism"), default=None)
+
+    sub.add_parser("earshot-doctor", help="Inspect embedded Leonxlnx/earshot 1.0.0 installation")
+
+    p_elist = sub.add_parser("earshot-list", help="List earshot bank sounds or catalogue designs")
+    p_elist.add_argument("--source", choices=("bank", "catalogue"), default="bank")
+    p_elist.add_argument("--category", default=None)
+    p_elist.add_argument("--kind", default=None)
+    p_elist.add_argument("--search", default=None)
+    p_elist.add_argument("--limit", type=int, default=40)
+
+    p_emake = sub.add_parser("earshot-make", help="Generate any SFX via earshot from a natural-language prompt")
+    p_emake.add_argument("prompt")
+    p_emake.add_argument("--sound", default=None)
+    p_emake.add_argument("--dur", type=float, default=None)
+    p_emake.add_argument("--seed", type=int, default=0)
+    p_emake.add_argument("--mono", action="store_true")
+    p_emake.add_argument("--out", type=Path, required=True)
+
+    p_esfx = sub.add_parser("earshot-sfx", help="Render a specific earshot bank SFX ID")
+    p_esfx.add_argument("id")
+    p_esfx.add_argument("--dur", type=float, default=None)
+    p_esfx.add_argument("--apex", type=float, default=None)
+    p_esfx.add_argument("--pitch", default=None)
+    p_esfx.add_argument("--seed", type=int, default=None)
+    p_esfx.add_argument("--mono", action="store_true")
+    p_esfx.add_argument("--out", type=Path, required=True)
+
+    p_ekit = sub.add_parser("earshot-kit", help="Render an earshot kit preset (calm, crisp, minimal, launch)")
+    p_ekit.add_argument("preset", choices=("calm", "crisp", "minimal", "launch"))
+    p_ekit.add_argument("--out-dir", type=Path, required=True)
 
     args = ap.parse_args()
     if args.cmd == "list":
         rows = list_ids(kind=args.type, channel=args.channel)
         print(json.dumps(rows, indent=2))
     elif args.cmd == "bed":
-        audio = synthesize_bed(args.id, args.duration, gain_db=args.gain_db)
+        resolved = resolve_bed_id(args.id)
+        if resolved and resolved.startswith("library:"):
+            tr = _resolve_library_track(resolved)
+            assert tr is not None
+            audio = _synthesize_library_bed(tr, args.duration, gain_db=args.gain_db)
+        else:
+            audio = synthesize_bed(args.id, args.duration, gain_db=args.gain_db)
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_bytes(_to_wav_bytes(audio))
         print(f"Wrote bed {args.id} ({args.duration:.2f}s stereo 48kHz) -> {args.out}")
     elif args.cmd == "cue":
-        raw = render_cue_wav_bytes(args.id, use_cache=False)
+        raw = render_cue_wav_bytes(args.id, use_cache=False, backend=args.backend)
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_bytes(raw)
-        print(f"Wrote cue {args.id} (mono 48kHz) -> {args.out}")
+        print(f"Wrote cue {args.id} (backend={args.backend}, mono 48kHz) -> {args.out}")
+    elif args.cmd == "library-list":
+        print(json.dumps(list_library_tracks(channel=args.channel), indent=2))
+    elif args.cmd == "earshot-doctor":
+        bridge = _load_earshot_bridge()
+        print(json.dumps(bridge.doctor(), indent=2))
+    elif args.cmd == "earshot-list":
+        bridge = _load_earshot_bridge()
+        if args.source == "bank":
+            rows = bridge.list_bank(category=args.category, kind=args.kind)[: args.limit]
+        else:
+            rows = bridge.list_catalogue(search=args.search, limit=args.limit)
+        print(json.dumps(rows, indent=2))
+    elif args.cmd == "earshot-make":
+        bridge = _load_earshot_bridge()
+        meta = bridge.make_sfx(args.prompt, args.out, seed=args.seed, dur=args.dur, sound_id=args.sound, mono=args.mono)
+        print(json.dumps(meta, indent=2, default=str))
+    elif args.cmd == "earshot-sfx":
+        bridge = _load_earshot_bridge()
+        _raw, meta = bridge.render_bank_sfx(
+            args.id, args.out, seed=args.seed, dur=args.dur, apex=args.apex, pitch=args.pitch, mono=args.mono
+        )
+        print(json.dumps(meta, indent=2, default=str))
+    elif args.cmd == "earshot-kit":
+        bridge = _load_earshot_bridge()
+        lock = bridge.render_kit_preset(args.preset, args.out_dir)
+        print(f"Rendered earshot kit {args.preset!r} -> {args.out_dir} ({len(lock.get('roles', {}))} roles)")
 
 
 if __name__ == "__main__":

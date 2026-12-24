@@ -51,6 +51,7 @@ echo vids/
 **/.cache/
 **/.next/
 .local/
+bgm-engine/vendor/
 
 # OS & editor files
 .DS_Store

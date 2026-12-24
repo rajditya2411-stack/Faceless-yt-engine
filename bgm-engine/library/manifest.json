@@ -1,0 +1,453 @@
+{
+  "version": "bgm-library-v1",
+  "tracks": [
+    {
+      "id": "dexon_the_complex",
+      "title": "The Complex",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon"
+      ],
+      "mood": "mechanistic, intense, analytical electronic",
+      "file": "dexon/dexon_the_complex.mp3",
+      "duration_s": 267.69,
+      "size_mb": 10.22,
+      "sha256": "c270fb44a69828f6cae7412e077a38b92d55015d30ced549d0d477f864e7e41e",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Complex.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "The Complex by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -21.5,
+      "start_s": 0.0,
+      "notes": "Driving tech/newsroom pulse; great for breaking AI drops and deep breakdowns."
+    },
+    {
+      "id": "dexon_aitech",
+      "title": "Aitech",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon"
+      ],
+      "mood": "clean, futuristic, sterile synth",
+      "file": "dexon/dexon_aitech.mp3",
+      "duration_s": 150.91,
+      "size_mb": 3.56,
+      "sha256": "0fa79c26b3f2f2ad5f80d7fcb312fc5cba4349f9c94b404cdabf73b98f739d4b",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aitech.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Aitech by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -21.5,
+      "start_s": 0.0,
+      "notes": "Clean AI/software/cybersecurity underscore."
+    },
+    {
+      "id": "dexon_crypto",
+      "title": "Crypto",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon"
+      ],
+      "mood": "sleek, tech-noir, investigative",
+      "file": "dexon/dexon_crypto.mp3",
+      "duration_s": 204.0,
+      "size_mb": 6.23,
+      "sha256": "f09ba8bff00baca85fcdcde3b7f5d6b34a09c2c0b44b007a9123ee42f7d1bcf2",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Crypto by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -22.0,
+      "start_s": 0.0,
+      "notes": "CC-BY alternative to Blade Runner / Synthwave Goose dark-tech vibe (Short LiErJXjGTh0)."
+    },
+    {
+      "id": "dexon_hidden_agenda",
+      "title": "Hidden Agenda",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon"
+      ],
+      "mood": "cold, skeptical, stealthy",
+      "file": "dexon/dexon_hidden_agenda.mp3",
+      "duration_s": 135.0,
+      "size_mb": 5.15,
+      "sha256": "d9ed18f6c79c2bdc2d3c0bbd264dbae40ef435f9f69b4e0e9bb8de7e0a2d7a32",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Agenda.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Hidden Agenda by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -22.0,
+      "start_s": 0.0,
+      "notes": "Ideal for 'The catch?', gated launches, and skeptical verdicts."
+    },
+    {
+      "id": "dexon_cipher",
+      "title": "Cipher",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon"
+      ],
+      "mood": "modern, electronic, forward-moving",
+      "file": "dexon/dexon_cipher.mp3",
+      "duration_s": 231.2,
+      "size_mb": 8.82,
+      "sha256": "d3d0614535a61d748e2fd8d5117fc4d781022a7624794802a2462d8af3fdd522",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Cipher by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -22.0,
+      "start_s": 0.0,
+      "notes": "Classic tech explainer bed (Cipher2.mp3 skipped as identical duplicate)."
+    },
+    {
+      "id": "dexon_catalyst",
+      "title": "Catalyst",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon"
+      ],
+      "mood": "energetic, cinematic, forward momentum",
+      "file": "dexon/dexon_catalyst.mp3",
+      "duration_s": 277.57,
+      "size_mb": 10.59,
+      "sha256": "8dabdc650ed2db00c9b5b685e5c9ddbc9e14e5d9f4a8dcd3f87db3ccf139e41e",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_catalyst.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Catalyst by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -21.5,
+      "start_s": 0.0,
+      "notes": "Punchy launch/benchmark reveal underscore."
+    },
+    {
+      "id": "dexon_signal_to_noise_nomelody",
+      "title": "Signal to Noise (No Melody Stem)",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "dark, driving, voiceover-first underscore",
+      "file": "shared/dexon_signal_to_noise_nomelody.mp3",
+      "duration_s": 354.35,
+      "size_mb": 13.52,
+      "sha256": "8e20b496b0614053565d4f43c80f469c84abd2aefb3ba01e29dfa813f49b9594",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/04/sb_signaltonoise_nomelody.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Signal to Noise (No Melody) by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -22.5,
+      "start_s": 0.0,
+      "notes": "Dedicated no-melody stem that keeps narration crystal clear."
+    },
+    {
+      "id": "echo_the_long_dark",
+      "title": "The Long Dark",
+      "artist": "Scott Buckley",
+      "channels": [
+        "echo"
+      ],
+      "mood": "melancholic, ambient piano, strings",
+      "file": "echo/echo_the_long_dark.mp3",
+      "duration_s": 439.79,
+      "size_mb": 16.78,
+      "sha256": "fa5bfe904dd4902b9eb66d8df518a91adde41fb6d1687aefb5af1a2de7da28da",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/01/TheLongDark.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "The Long Dark by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -23.0,
+      "start_s": 0.0,
+      "notes": "CC-BY match for the introspective mood of Feeling Blue / Kuura (Shorts LiErJXjGTh0, 3qPJhYe7JOc)."
+    },
+    {
+      "id": "echo_meanwhile",
+      "title": "Meanwhile",
+      "artist": "Scott Buckley",
+      "channels": [
+        "echo"
+      ],
+      "mood": "ethereal, introspective piano, atmospheric",
+      "file": "echo/echo_meanwhile.mp3",
+      "duration_s": 325.83,
+      "size_mb": 12.43,
+      "sha256": "39fd49bfb138bcee806fb99d8f2c9b7bf89fc72bb7b730125ef20f0c6b2635b7",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/01/Meanwhile.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Meanwhile by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -23.0,
+      "start_s": 0.0,
+      "notes": "Viral psychology video-essay staple for deep recognition & cognitive biases."
+    },
+    {
+      "id": "echo_in_this_moment",
+      "title": "In This Moment",
+      "artist": "Scott Buckley",
+      "channels": [
+        "echo"
+      ],
+      "mood": "intimate, bittersweet, solo piano",
+      "file": "echo/echo_in_this_moment.mp3",
+      "duration_s": 199.51,
+      "size_mb": 7.61,
+      "sha256": "83cbc46b22660533d814a6dba29d50bc02e0ccb102561017e6533fb2db917b9a",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/08/InThisMoment.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "In This Moment by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -23.5,
+      "start_s": 0.0,
+      "notes": "Calm solo piano for reflective storytelling and gentle reframes."
+    },
+    {
+      "id": "echo_unraveling",
+      "title": "Unraveling",
+      "artist": "Scott Buckley",
+      "channels": [
+        "echo"
+      ],
+      "mood": "ambient, suspended, introspective",
+      "file": "echo/echo_unraveling.mp3",
+      "duration_s": 444.02,
+      "size_mb": 16.94,
+      "sha256": "82ed105724e6ee31d2007615472cb4e3621000edbff9a4aaf6a64789c32bece5",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Unraveling by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -23.0,
+      "start_s": 0.0,
+      "notes": "Strings & synth for unmasking hidden patterns and habits."
+    },
+    {
+      "id": "echo_reverie",
+      "title": "Reverie",
+      "artist": "Scott Buckley",
+      "channels": [
+        "echo"
+      ],
+      "mood": "dreamlike, effected piano, subtle electronics",
+      "file": "echo/echo_reverie.mp3",
+      "duration_s": 223.67,
+      "size_mb": 8.54,
+      "sha256": "ca1e7194d7d6f49127c77ff2f4011d07182525c826bb7ded3d3944e69ca678d2",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/03/sb_reverie.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Reverie by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -23.5,
+      "start_s": 0.0,
+      "notes": "Soft ambient bed for calm self-awareness reels."
+    },
+    {
+      "id": "echo_hiraeth",
+      "title": "Hiraeth",
+      "artist": "Scott Buckley",
+      "channels": [
+        "echo"
+      ],
+      "mood": "reflective, warm, quiet resolve",
+      "file": "echo/echo_hiraeth.mp3",
+      "duration_s": 346.2,
+      "size_mb": 13.21,
+      "sha256": "f790c7d53b8d802981ff7cdd8c59e22cdfe103ea66aba296c6cf1a65fe7fcf01",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_hiraeth.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Hiraeth by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -23.0,
+      "start_s": 0.0,
+      "notes": "Emotional payoff / closing reframe bed."
+    },
+    {
+      "id": "echo_comfortable_mystery",
+      "title": "Comfortable Mystery",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "echo"
+      ],
+      "mood": "noir, curious, minimalist electric piano",
+      "file": "echo/echo_comfortable_mystery.mp3",
+      "duration_s": 236.46,
+      "size_mb": 7.45,
+      "sha256": "43cea2c91a80524d3fdaee00c0823d8e3b001a40332253f8d0b3ea8b36ff73a4",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Comfortable Mystery by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -23.0,
+      "start_s": 0.0,
+      "notes": "Subtle mystery feel for human-behavior curiosities."
+    },
+    {
+      "id": "echo_dark_times",
+      "title": "Dark Times",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "echo"
+      ],
+      "mood": "somber, tense, heavy strings",
+      "file": "echo/echo_dark_times.mp3",
+      "duration_s": 183.63,
+      "size_mb": 7.01,
+      "sha256": "8c05efb338ee645a1f630c7d2aafbb64ac04ad1fee79c6325eafe22f3ad7f15f",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Dark Times by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -22.5,
+      "start_s": 0.0,
+      "notes": "High-tension segment bed for anxiety, traps, or dark-psychology warnings."
+    },
+    {
+      "id": "shared_sanctuary",
+      "title": "Sanctuary",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "suspenseful, mysterious, piano & strings",
+      "file": "shared/shared_sanctuary.mp3",
+      "duration_s": 246.01,
+      "size_mb": 9.39,
+      "sha256": "1119b63d91012466e5ff8486fa2f9ad036eab9ebaf2ebf7f2af2a23dc5769f3c",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/07/sb_sanctuary.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Sanctuary by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -22.5,
+      "start_s": 0.0,
+      "notes": "Investigative tension that stays clean under fast voiceover."
+    },
+    {
+      "id": "shared_beyond_these_walls",
+      "title": "Beyond These Walls",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "mysterious, narrative tension, reveal",
+      "file": "shared/shared_beyond_these_walls.mp3",
+      "duration_s": 417.38,
+      "size_mb": 15.93,
+      "sha256": "a862ae87b926cbf0ef40f8535acad3174f5eec10658893312452c815dcf61866",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/05/sb_beyondthesewalls.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Beyond These Walls by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -22.5,
+      "start_s": 0.0,
+      "notes": "Great for 'Look deeper.' pivots and evidence walkthroughs."
+    },
+    {
+      "id": "shared_shadows_and_dust",
+      "title": "Shadows and Dust",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "dramatic, serious, closing verdict",
+      "file": "shared/shared_shadows_and_dust.mp3",
+      "duration_s": 408.38,
+      "size_mb": 15.58,
+      "sha256": "5ea11efb8df8df8c97f944973dee2203a7b44fa1dbc21026a80035d4619a4ae5",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/11/ShadowsAndDust.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Shadows and Dust by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -22.0,
+      "start_s": 0.0,
+      "notes": "Heavy cinematic authority for high-stakes conclusions."
+    },
+    {
+      "id": "shared_passage_of_time",
+      "title": "Passage of Time",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "clockwork, evolving, documentary build",
+      "file": "shared/shared_passage_of_time.mp3",
+      "duration_s": 271.38,
+      "size_mb": 10.35,
+      "sha256": "0066b940bec49211769790ceaf086289a634c84189bb9131002252d8495997a4",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/01/PassageOfTime.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Passage of Time by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -22.5,
+      "start_s": 0.0,
+      "notes": "Time-pressure / evolution / historical-timeline explainer bed."
+    },
+    {
+      "id": "shared_hitman",
+      "title": "Hitman",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "stealthy, driving, high-retention documentary",
+      "file": "shared/shared_hitman.mp3",
+      "duration_s": 200.76,
+      "size_mb": 7.66,
+      "sha256": "005d6e28345e3c50a0715f5cf887c4cf02c3fa70910cdacc312bf348a3f2a647",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Hitman by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -21.5,
+      "start_s": 0.0,
+      "notes": "Classic investigative groove for tight short-form retention."
+    },
+    {
+      "id": "shared_the_cannery",
+      "title": "The Cannery",
+      "artist": "Kevin MacLeod",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "curious, rhythmic, slightly industrial",
+      "file": "shared/shared_the_cannery.mp3",
+      "duration_s": 181.94,
+      "size_mb": 6.95,
+      "sha256": "d9169be3f95ad4564f03d925e0126c50279bf2da3b0b4287d90785567e31512d",
+      "source": "Incompetech",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Cannery.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "The Cannery by Kevin MacLeod (incompetech.com) | CC BY 4.0",
+      "recommended_gain_db": -22.0,
+      "start_s": 0.0,
+      "notes": "Rhythmic explainer bed for systems, behavior, and technical stories."
+    },
+    {
+      "id": "shared_filaments",
+      "title": "Filaments",
+      "artist": "Scott Buckley",
+      "channels": [
+        "dexon",
+        "echo"
+      ],
+      "mood": "clean, constructive, forward-looking payoff",
+      "file": "shared/shared_filaments.mp3",
+      "duration_s": 339.88,
+      "size_mb": 12.97,
+      "sha256": "880686f9e39b326862b084c9ae4100c9a1c9e2e91bf94a239cd5c1226acada07",
+      "source": "Scott Buckley Library",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/10/sb_filaments.mp3",
+      "license": "CC BY 4.0",
+      "attribution": "Filaments by Scott Buckley (scottbuckley.com.au) | CC BY 4.0",
+      "recommended_gain_db": -22.5,
+      "start_s": 0.0,
+      "notes": "Clean build/override payoff bed for ECHO & positive tech launches for DEXON."
+    }
+  ]
+}
