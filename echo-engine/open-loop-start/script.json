@@ -10,13 +10,13 @@
   "captionPaging": "pause-aware",
   "bgm": {
     "bed": "library:echo_meanwhile",
-    "bed_gain_db": -16.5,
+    "bed_gain_db": -22.5,
     "segments": [
       {
         "id": "library:shared_filaments",
         "at": 21.85,
         "end": 40.5,
-        "gain_db": -15.5,
+        "gain_db": -21.5,
         "fade": 0.55
       }
     ]
@@ -24,7 +24,7 @@
   "quality": {
     "format": "echo-editorial",
     "story_family_id": "echo-open-loop-start",
-    "revision_id": "v1"
+    "revision_id": "v2"
   },
   "lines": [
     {

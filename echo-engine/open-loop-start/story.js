@@ -1,430 +1,553 @@
-// ECHO — The Open-Loop Start (You Don't Have a Discipline Problem)
-// Applied everyday psychology (Spot + Build) + Ralston / Ronny / Kallaway / @bitterbuilds blueprint.
-// Voiceover: ElevenLabs Nishi (1.06x speed -> 39.581s, 88 aligned words).
-// Kinetic share: 18.93s / 39.581s = 47.8% (target: 40-50%).
-// Polarity: Ink -> Paper -> Ink -> Paper -> Ink -> Paper.
-// Zero cooldown reuse vs illusion-of-transparency & rejection-sensitivity.
+// ECHO — The Open-Loop Start v2 (Full Motion-Graphics Overhaul)
+// Applied everyday psychology (Spot + Build) + Ralston / Ronny / Kallaway / @bitterbuilds.
+// Polarity: Ink -> Paper -> Ink -> Paper -> Ink -> Paper (47.8% open kinetic typography).
+// Zero rigid card/table slop — organic spring physics, parabolic arcs, sheared slashes,
+// sweeping chisel highlights, steaming vector coffee cup, concentric radar rings, and horizon slingshot.
 
 import { bootEngine } from '../core/engine.js';
 import { PAL, FONT } from '../core/theme.js';
 
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
-const ease = (t, at, dur) => {
-  const u = clamp((t - at) / Math.max(0.001, dur));
-  return u * u * (3 - 2 * u);
-};
 const easeOut = (t, at, dur) => {
   const u = clamp((t - at) / Math.max(0.001, dur));
   return 1 - Math.pow(1 - u, 3);
 };
+const easeInOut = (t, at, dur) => {
+  const u = clamp((t - at) / Math.max(0.001, dur));
+  return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+};
+const spring = (t, at, dur = 0.65, damp = 6.5, freq = 14) => {
+  const u = clamp((t - at) / Math.max(0.001, dur));
+  if (u <= 0) return 0;
+  if (u >= 1) return 1;
+  return 1 - Math.exp(-damp * u) * Math.cos(freq * u);
+};
 
-function drawGrid(c, dark) {
-  c.strokeStyle = dark ? 'rgba(241,239,232,0.055)' : 'rgba(17,17,16,0.06)';
+// Subtle architectural drafting field with slow drifting parallax
+function drawField(c, t, dark) {
+  const ox = ((t * 14) % 160);
+  c.save();
+  c.strokeStyle = dark ? 'rgba(241,239,232,0.05)' : 'rgba(17,17,16,0.055)';
   c.lineWidth = 2;
-  for (let x = 120; x < 1920; x += 160) {
+  for (let x = -160 + ox; x < 2080; x += 160) {
     c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 1080); c.stroke();
   }
   for (let y = 120; y < 1080; y += 160) {
     c.beginPath(); c.moveTo(0, y); c.lineTo(1920, y); c.stroke();
   }
+  // Corner registration ticks for editorial film look
+  c.strokeStyle = dark ? 'rgba(241,239,232,0.18)' : 'rgba(17,17,16,0.18)';
+  c.lineWidth = 3;
+  for (const [cx, cy, sx, sy] of [[80, 64, 1, 1], [1840, 64, -1, 1], [80, 1016, 1, -1], [1840, 1016, -1, -1]]) {
+    c.beginPath();
+    c.moveTo(cx, cy + sy * 22);
+    c.lineTo(cx, cy);
+    c.lineTo(cx + sx * 22, cy);
+    c.stroke();
+  }
+  c.restore();
 }
 
 function drawHeader(c, text, dark, accent = PAL.signal) {
   c.save();
   c.fillStyle = accent;
-  c.fillRect(140, 96, 10, 34);
+  c.fillRect(140, 92, 10, 32);
   c.fillStyle = dark ? PAL.mutedDark : PAL.mutedLight;
-  c.font = `700 24px ${FONT.mono}`;
+  c.font = `700 22px ${FONT.mono}`;
   c.textAlign = 'left';
   c.textBaseline = 'middle';
-  c.fillText(text, 166, 114);
+  c.fillText(text, 166, 109);
   c.restore();
 }
 
-// Shared recurring visual motif: 270° broken ring (refuses to snap shut)
-function drawOpenRing(c, cx, cy, r, lw, color, bgRingColor, rotRad, gapRad = Math.PI * 0.42, glow = 0) {
+// Reusable kinetic 270° broken-ring motif with orbiting comet bead
+function drawBrokenRing(c, cx, cy, r, lw, color, trackColor, rotRad, gapRad = Math.PI * 0.44, showComet = true, cometPhase = 0) {
   c.save();
   c.translate(cx, cy);
-  c.strokeStyle = bgRingColor;
+
+  // Outer dashed drafting guide ring
+  c.strokeStyle = trackColor;
+  c.lineWidth = 3;
+  c.setLineDash([8, 12]);
+  c.beginPath(); c.arc(0, 0, r + lw * 0.95, 0, Math.PI * 2); c.stroke();
+  c.setLineDash([]);
+
+  // Faint full reference circle
+  c.strokeStyle = trackColor;
   c.lineWidth = lw;
-  c.beginPath();
-  c.arc(0, 0, r, 0, Math.PI * 2);
-  c.stroke();
+  c.beginPath(); c.arc(0, 0, r, 0, Math.PI * 2); c.stroke();
 
   c.rotate(rotRad);
+  const startA = gapRad * 0.5;
+  const endA = Math.PI * 2 - gapRad * 0.5;
   c.strokeStyle = color;
   c.lineWidth = lw;
   c.lineCap = 'butt';
   c.beginPath();
-  c.arc(0, 0, r, gapRad * 0.5, Math.PI * 2 - gapRad * 0.5);
+  c.arc(0, 0, r, startA, endA);
   c.stroke();
 
-  // Sharp glowing gap endpoint caps
-  const a1 = gapRad * 0.5;
-  const a2 = Math.PI * 2 - gapRad * 0.5;
-  const capR = lw * (0.48 + 0.16 * glow);
+  // Sharp gap terminal caps
   c.fillStyle = color;
-  for (const a of [a1, a2]) {
+  for (const a of [startA, endA]) {
     c.beginPath();
-    c.arc(Math.cos(a) * r, Math.sin(a) * r, capR, 0, Math.PI * 2);
+    c.arc(Math.cos(a) * r, Math.sin(a) * r, lw * 0.48, 0, Math.PI * 2);
     c.fill();
+  }
+
+  // Orbiting comet trying to jump the missing gap
+  if (showComet) {
+    const u = ((cometPhase % 1) + 1) % 1;
+    const ca = startA + u * (endA - startA);
+    for (let k = 0; k < 5; k++) {
+      const ta = ca - k * 0.11;
+      if (ta < startA) continue;
+      c.globalAlpha = (1 - k * 0.2) * 0.7;
+      c.fillStyle = PAL.paper;
+      c.beginPath();
+      c.arc(Math.cos(ta) * r, Math.sin(ta) * r, lw * (0.28 - k * 0.04), 0, Math.PI * 2);
+      c.fill();
+    }
+    c.globalAlpha = 1;
   }
   c.restore();
 }
 
-// Bespoke S02: 10-Order Café Kitchen Ticket Rail -> PAID stamp drops all 10 into WIPED slots
-const ORDERS = [
-  ['#01', 'ESPRESSO', 'DBL'],
-  ['#02', 'OAT LATTE', 'HOT'],
-  ['#03', 'CROISSANT', 'WRM'],
-  ['#04', 'MATCHA', 'ICE'],
-  ['#05', 'SOUP', 'BOWL'],
-  ['#06', 'TOAST', 'RYE'],
-  ['#07', 'SALAD', 'GRN'],
-  ['#08', 'PASTA', 'RED'],
-  ['#09', 'JUICE', 'ORG'],
-  ['#10', 'TART', 'FIG'],
-];
-
-function drawWaiterRail(c, t, tStart, tOrders, tBill, tPaid) {
-  const railX = 140;
-  const railW = 1640;
-  const railY = 250;
-
-  // Top metallic/ink kitchen rail bar
-  c.fillStyle = PAL.ink;
-  c.fillRect(railX, railY, railW, 40);
-  c.fillStyle = PAL.signal;
-  const heldFrac = t < tBill
-    ? easeOut(t, tStart + 0.3, Math.max(0.8, tOrders - tStart + 0.8))
-    : 1 - easeOut(t, tBill, 0.45);
-  c.fillRect(railX, railY + 34, railW * clamp(heldFrac), 6);
-
-  // Status counter pill above rail right
-  const count = t < tBill
-    ? Math.min(10, Math.max(1, Math.round(heldFrac * 10)))
-    : Math.max(0, Math.round((1 - easeOut(t, tBill + 0.05, 0.42)) * 10));
-  c.fillStyle = count > 0 ? PAL.ink : PAL.burnt;
-  c.fillRect(1420, 180, 360, 48);
-  c.fillStyle = PAL.paper;
-  c.font = `700 22px ${FONT.mono}`;
-  c.textAlign = 'center';
-  c.textBaseline = 'middle';
-  c.fillText(t >= tBill ? `ACTIVE IN MIND: ${String(count).padStart(2, '0')} / 10` : `HELD UNPAID: ${String(count).padStart(2, '0')} / 10`, 1600, 204);
-
-  c.fillStyle = PAL.mutedLight;
-  c.font = `700 22px ${FONT.mono}`;
-  c.textAlign = 'left';
-  c.fillText('CAFE MEMORY RAIL  //  VIENNA, 1927', railX, 204);
-
-  // 10 ticket slots clipped above counter y=682 so dropped stubs vanish cleanly behind the bar
-  const slotGap = 16;
-  const tw = (railW - slotGap * 9) / 10;
-  const th = 330;
-  const ty0 = railY + 52;
+// Clip-masked sliding headline reveal
+function maskedText(c, text, x, y, font, color, p, align = 'left', offset = 80) {
   c.save();
+  c.font = font;
+  const sizeMatch = font.match(/(\d+(?:\.\d+)?)px/);
+  const fs = sizeMatch ? parseFloat(sizeMatch[1]) : 64;
   c.beginPath();
-  c.rect(railX - 20, ty0 - 90, railW + 40, 682 - (ty0 - 90));
+  c.rect(x - 1600, y - fs * 1.15, 3200, fs * 1.48);
   c.clip();
+  c.fillStyle = color;
+  c.textAlign = align;
+  c.textBaseline = 'alphabetic';
+  c.fillText(text, x, y + (1 - p) * offset);
+  c.restore();
+}
 
-  for (let i = 0; i < 10; i++) {
-    const x = railX + i * (tw + slotGap);
-    const clipIn = easeOut(t, tStart + 0.28 + i * 0.26, 0.30);
-    const dropOut = t >= tBill - 0.05 ? ease(t, tBill - 0.05 + i * 0.032, 0.34) : 0;
+// Minimalist flat vector steaming espresso cup for S02
+function drawEspressoCup(c, cx, cy, t, scale = 1, paid = false) {
+  c.save();
+  c.translate(cx, cy);
+  c.scale(scale, scale);
 
-    // Ghost slot outline behind ticket
-    c.strokeStyle = 'rgba(17,17,16,0.16)';
-    c.lineWidth = 3;
-    c.setLineDash([8, 8]);
-    c.strokeRect(x, ty0, tw, th);
-    c.setLineDash([]);
-
-    if (dropOut > 0.65) {
-      c.fillStyle = 'rgba(17,17,16,0.28)';
-      c.font = `700 18px ${FONT.mono}`;
-      c.textAlign = 'center';
-      c.fillText('WIPED', x + tw / 2, ty0 + th / 2);
+  // Rising fluid steam wisps (3 animated sine plumes)
+  if (!paid) {
+    c.strokeStyle = 'rgba(17,17,16,0.28)';
+    c.lineWidth = 4;
+    for (let i = -1; i <= 1; i++) {
+      c.beginPath();
+      for (let k = 0; k <= 24; k++) {
+        const f = k / 24;
+        const sx = i * 26 + Math.sin(f * 6.5 - t * 4.5 + i * 1.8) * (7 + f * 9);
+        const sy = -68 - f * 78;
+        if (k === 0) c.moveTo(sx, sy);
+        else c.lineTo(sx, sy);
+      }
+      c.stroke();
     }
+  }
 
-    if (clipIn > 0.02 && dropOut < 0.99) {
-      const y = ty0 - (1 - clipIn) * 60 + dropOut * 420;
+  // Handle arc
+  c.strokeStyle = PAL.ink;
+  c.lineWidth = 10;
+  c.beginPath();
+  c.arc(52, 4, 24, -Math.PI * 0.45, Math.PI * 0.45);
+  c.stroke();
+
+  // Cup body (bold Bauhaus silhouette + hard offset shadow)
+  c.fillStyle = PAL.ink;
+  c.fillRect(-48 + 8, -46 + 8, 96, 86);
+  c.fillStyle = paid ? '#E1DDD3' : PAL.ivory;
+  c.fillRect(-48, -46, 96, 86);
+  c.strokeStyle = PAL.ink;
+  c.lineWidth = 6;
+  c.strokeRect(-48, -46, 96, 86);
+
+  // Accent coffee band
+  c.fillStyle = paid ? PAL.clinicalBlue : PAL.signal;
+  c.fillRect(-48, -22, 96, 20);
+
+  // Saucer base
+  c.fillStyle = PAL.ink;
+  c.fillRect(-72, 46, 144, 14);
+  c.restore();
+}
+
+// S02: Orbital Café Order Fan -> Diagonal PAID rubber-stamp shockwave collapses all 10 cards!
+const CAFE_ITEMS = ['ESPRESSO', 'OAT LATTE', 'CROISSANT', 'MATCHA', 'SOUP', 'RYE TOAST', 'SALAD', 'PASTA', 'ORANGE', 'FIG TART'];
+
+function drawCafeOrbital(c, t, s02, tOrders, tBill, tPaid) {
+  const cx = 960;
+  const cy = 540;
+  const paidActive = t >= tBill - 0.08;
+  const stampP = paidActive ? spring(t, tBill - 0.08, 0.42, 7.5, 16) : 0;
+  const collapseP = paidActive ? easeInOut(t, tBill + 0.06, 0.48) : 0;
+  const recoil = paidActive && t < tBill + 0.28 ? Math.sin((t - tBill) * 48) * 10 * Math.exp(-(t - tBill) * 12) : 0;
+
+  c.save();
+  c.translate(recoil, recoil * 0.4);
+
+  // Concentric mind-orbit tracks around central café cup
+  const ringR1 = 240;
+  const ringR2 = 385;
+  c.strokeStyle = paidActive ? 'rgba(74,143,231,0.22)' : 'rgba(17,17,16,0.10)';
+  c.lineWidth = 3;
+  c.setLineDash([12, 12]);
+  c.beginPath(); c.arc(cx, cy + 40, ringR1, Math.PI, Math.PI * 2); c.stroke();
+  c.beginPath(); c.arc(cx, cy + 40, ringR2, Math.PI * 0.94, Math.PI * 2.06); c.stroke();
+  c.setLineDash([]);
+
+  // Shockwave expanding ring on PAID impact
+  if (paidActive) {
+    const sw = clamp((t - tBill + 0.08) / 0.72);
+    if (sw < 1) {
       c.save();
-      c.globalAlpha = clipIn * (1 - dropOut);
-      // Hard offset shadow
-      c.fillStyle = PAL.ink;
-      c.fillRect(x + 6, y + 6, tw, th);
-      // Paper stub body
-      c.fillStyle = PAL.ivory;
-      c.fillRect(x, y, tw, th);
-      c.strokeStyle = PAL.ink;
-      c.lineWidth = 3;
-      c.strokeRect(x, y, tw, th);
-      // Top clip stripe
-      c.fillStyle = t >= tBill ? PAL.clinicalBlue : PAL.signal;
-      c.fillRect(x, y, tw, 14);
-      // Stub index
-      c.fillStyle = PAL.ink;
-      c.font = `900 34px ${FONT.display}`;
-      c.textAlign = 'left';
-      c.textBaseline = 'alphabetic';
-      c.fillText(ORDERS[i][0], x + 16, y + 62);
-      // Item name
-      c.fillStyle = PAL.paperText;
-      c.font = `800 22px ${FONT.display}`;
-      c.fillText(ORDERS[i][1], x + 16, y + 126, tw - 30);
-      // Subtle ticket lines
-      c.fillStyle = '#D5D0C3';
-      c.fillRect(x + 16, y + 154, tw - 32, 4);
-      c.fillRect(x + 16, y + 174, (tw - 32) * 0.72, 4);
-      c.fillRect(x + 16, y + 194, (tw - 32) * 0.85, 4);
-      // Mod chip
-      c.fillStyle = PAL.ink;
-      c.fillRect(x + 16, y + 234, tw - 32, 34);
-      c.fillStyle = PAL.paper;
-      c.font = `700 17px ${FONT.mono}`;
-      c.textAlign = 'center';
-      c.textBaseline = 'middle';
-      c.fillText(ORDERS[i][2], x + tw / 2, y + 251);
-      // Footer tag
-      c.fillStyle = t >= tBill ? PAL.clinicalBlue : PAL.burnt;
-      c.font = `700 16px ${FONT.mono}`;
-      c.fillText(t >= tBill ? 'PAID' : 'OPEN', x + tw / 2, y + 300);
+      c.globalAlpha = (1 - sw) * 0.8;
+      c.strokeStyle = PAL.clinicalBlue;
+      c.lineWidth = 14 * (1 - sw) + 2;
+      c.beginPath();
+      c.arc(cx, cy + 20, 90 + sw * 680, 0, Math.PI * 2);
+      c.stroke();
       c.restore();
     }
   }
-  c.restore();
 
-  // Bottom bar drawn AFTER tickets so dropped stubs vanish cleanly behind the counter
-  const by = 682;
-  c.fillStyle = PAL.ink;
-  c.fillRect(railX, by, railW, 130);
-  if (t < tBill - 0.1) {
-    c.fillStyle = PAL.signal;
-    c.font = `700 22px ${FONT.mono}`;
-    c.textAlign = 'left';
-    c.textBaseline = 'middle';
-    c.fillText('ZERO PAPER. ZERO NOTES.', railX + 44, by + 44);
-    c.fillStyle = PAL.paper;
-    c.font = `900 46px ${FONT.display}`;
-    c.fillText('UNPAID ORDERS STAY PINNED IN WORKING MEMORY.', railX + 44, by + 90);
-  } else {
-    const sp = easeOut(t, tBill - 0.1, 0.30);
-    // Bold stamp slam
+  // 10 Parabolic Floating Order Tokens fanned in an organic semicircle
+  let visibleCount = 0;
+  for (let i = 0; i < 10; i++) {
+    const appear = spring(t, s02 + 0.35 + i * 0.22, 0.55, 6.2, 12);
+    if (appear <= 0.02) continue;
+    const f = i / 9;
+    const ang = Math.PI * (1.06 + f * 0.88); // smooth upper rainbow arc!
+    const radBase = i % 2 === 0 ? ringR2 : ringR1 + 52;
+    const rad = radBase * appear * (1 - collapseP * 0.92);
+    const bob = Math.sin(t * 2.6 + i * 1.1) * 9 * (1 - collapseP);
+    const tx = cx + Math.cos(ang) * (rad * 1.52);
+    const ty = (cy + 85) + Math.sin(ang) * (rad * 0.92) + bob;
+    const rot = (f - 0.5) * 0.26 * (1 - collapseP) + collapseP * (i % 2 === 0 ? 1.1 : -1.1);
+    const alpha = clamp(appear) * (1 - collapseP);
+
+    if (alpha > 0.05) visibleCount++;
+    if (alpha <= 0.01) continue;
+
+    // Hairline tether connecting ticket straight to mind hub
     c.save();
-    c.fillStyle = PAL.clinicalBlue;
-    c.fillRect(railX + 44, by + 26, 260 * sp, 78);
-    c.fillStyle = PAL.ink;
-    c.font = `900 50px ${FONT.display}`;
-    c.textAlign = 'center';
-    c.textBaseline = 'middle';
-    if (sp > 0.4) c.fillText('BILL PAID ✓', railX + 174, by + 66);
+    c.globalAlpha = alpha * 0.25;
+    c.strokeStyle = PAL.ink;
+    c.lineWidth = 2;
+    c.beginPath();
+    c.moveTo(cx, cy + 40);
+    c.lineTo(tx, ty);
+    c.stroke();
     c.restore();
 
-    c.fillStyle = PAL.paper;
-    c.font = `900 48px ${FONT.display}`;
-    c.textAlign = 'left';
+    // Angled tactile order token
+    c.save();
+    c.globalAlpha = alpha;
+    c.translate(tx, ty);
+    c.rotate(rot);
+    const sc = 0.65 + 0.35 * clamp(appear) - collapseP * 0.55;
+    c.scale(sc, sc);
+    // Offset shadow
+    c.fillStyle = PAL.ink;
+    c.fillRect(-74 + 6, -34 + 6, 148, 68);
+    c.fillStyle = PAL.ivory;
+    c.fillRect(-74, -34, 148, 68);
+    c.strokeStyle = PAL.ink;
+    c.lineWidth = 3.5;
+    c.strokeRect(-74, -34, 148, 68);
+    // Signal number tab
+    c.fillStyle = PAL.signal;
+    c.fillRect(-74, -34, 38, 68);
+    c.fillStyle = PAL.ink;
+    c.font = `900 22px ${FONT.mono}`;
+    c.textAlign = 'center';
     c.textBaseline = 'middle';
-    c.fillText('MEMORY CLEARED THE SECOND IT CLOSES.', railX + 340, by + 66);
+    c.fillText(String(i + 1).padStart(2, '0'), -55, 1);
+    // Label
+    c.font = `900 21px ${FONT.display}`;
+    c.textAlign = 'left';
+    c.fillText(CAFE_ITEMS[i], -26, 1);
+    c.restore();
   }
+
+  // Central steaming espresso cup hub
+  drawEspressoCup(c, cx, cy + 50, t, 1.15, paidActive);
+
+  // Live crisp counter badge pinned neatly under saucer
+  c.fillStyle = paidActive ? PAL.clinicalBlue : PAL.ink;
+  c.fillRect(cx - 175, cy + 148, 350, 56);
+  c.fillStyle = paidActive ? PAL.ink : PAL.paper;
+  c.font = `900 28px ${FONT.mono}`;
+  c.textAlign = 'center';
+  c.textBaseline = 'middle';
+  c.fillText(
+    paidActive && collapseP > 0.5 ? 'WIPED:  0 / 10' : `HELD:  ${String(visibleCount).padStart(2, '0')} / 10`,
+    cx,
+    cy + 177
+  );
+
+  // Giant diagonal PAID rubber-stamp slamming onto center on "bill is paid?"
+  if (paidActive) {
+    c.save();
+    c.translate(cx, cy - 115);
+    c.rotate(-0.14);
+    const sc = 1.65 - 0.65 * clamp(stampP);
+    c.scale(sc, sc);
+    c.globalAlpha = clamp(stampP * 1.4);
+    c.strokeStyle = PAL.clinicalBlue;
+    c.lineWidth = 10;
+    c.fillStyle = 'rgba(241,239,232,0.92)';
+    c.fillRect(-195, -62, 390, 124);
+    c.strokeRect(-195, -62, 390, 124);
+    c.fillStyle = PAL.clinicalBlue;
+    c.font = `900 84px ${FONT.display}`;
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.fillText('PAID ✓', 0, 5);
+    c.restore();
+  }
+
+  c.restore();
 }
 
-// Bespoke S03: Side-by-Side RAM Slot Monitor (Closed = Wiped vs Half-Open = Pinned Loop)
-function drawMemorySlots(c, t, tStart, tClosed, tWiped, tHalfOpen, tAlone) {
-  const closedP = ease(t, tClosed - 0.25, 0.85);
-  const wipedP = easeOut(t, tWiped - 0.2, 0.45);
-  const openP = easeOut(t, tHalfOpen - 0.2, 0.55);
-  const pulse = 0.5 + 0.5 * Math.sin(t * 11);
+// S03: Full-Bleed Kinetic Dual-Track Mind Engine (zero plain dark boxes!)
+function drawMindEngineTracks(c, t, s03, tClosed, tWiped, tHalfOpen, tAlone) {
+  const closedMove = easeInOut(t, s03 + 0.25, Math.max(0.8, tClosed - s03 + 0.4));
+  const wipedP = easeOut(t, tWiped - 0.25, 0.50);
+  const openP = easeOut(t, tHalfOpen - 0.35, 0.55);
 
-  // LEFT SLOT: CLOSED TASK -> WIPED
-  const lx = 140;
-  const rx = 985;
-  const w = 795;
-  const y = 185;
-  const h = 640;
+  const leftX = 240;
+  const gateX = 1280;
+  const topY = 355;
+  const botY = 665;
 
-  c.fillStyle = PAL.matte;
-  c.fillRect(lx, y, w, h);
-  c.strokeStyle = wipedP > 0.1 ? PAL.ruleDark : PAL.clinicalBlue;
+  // TOP TRACK: CLOSED TASK -> 360° circle rolls into gate & shatters into quiet dust
+  c.strokeStyle = 'rgba(241,239,232,0.16)';
   c.lineWidth = 4;
-  c.strokeRect(lx, y, w, h);
-  c.fillStyle = wipedP > 0.1 ? PAL.ruleDark : PAL.clinicalBlue;
-  c.fillRect(lx, y, w, 12);
+  c.beginPath(); c.moveTo(leftX - 80, topY); c.lineTo(1760, topY); c.stroke();
 
   c.fillStyle = PAL.mutedDark;
   c.font = `700 22px ${FONT.mono}`;
   c.textAlign = 'left';
   c.textBaseline = 'alphabetic';
-  c.fillText('SLOT A  //  CLOSED TASK', lx + 48, y + 72);
+  c.fillText('CLOSED TASK  //  100% SEALED', leftX - 80, topY - 92);
 
-  c.fillStyle = wipedP > 0.2 ? PAL.mutedDark : PAL.paper;
-  c.font = `900 92px ${FONT.display}`;
-  c.fillText(wipedP > 0.35 ? 'WIPED.' : '100% DONE', lx + 48, y + 178);
+  // Completion gate pillar
+  c.fillStyle = wipedP > 0.2 ? PAL.ruleDark : PAL.clinicalBlue;
+  c.fillRect(gateX, topY - 78, 12, 156);
 
-  // Progress bar that drains to 0 once closed
-  const barX = lx + 48;
-  const barW = w - 96;
-  const barY = y + 250;
-  c.fillStyle = '#252522';
-  c.fillRect(barX, barY, barW, 56);
-  const fillA = t < tClosed ? 1.0 : Math.max(0.0, 1.0 - closedP);
-  c.fillStyle = PAL.clinicalBlue;
-  c.globalAlpha = 1 - wipedP * 0.65;
-  c.fillRect(barX, barY, barW * fillA, 56);
-  c.globalAlpha = 1;
+  if (wipedP < 0.85) {
+    const ballX = leftX + (gateX - 80 - leftX) * closedMove;
+    c.save();
+    c.globalAlpha = 1 - wipedP;
+    c.strokeStyle = PAL.clinicalBlue;
+    c.lineWidth = 18;
+    c.beginPath();
+    c.arc(ballX, topY, 60 * (1 + wipedP * 0.45), 0, Math.PI * 2);
+    c.stroke();
+    c.fillStyle = PAL.paper;
+    c.font = `900 28px ${FONT.mono}`;
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.fillText('100%', ballX, topY + 2);
+    c.restore();
+  }
 
-  // Flat dead line after wiped
-  c.fillStyle = '#171715';
-  c.fillRect(barX, y + 360, barW, 132);
-  c.strokeStyle = PAL.clinicalBlue;
-  c.lineWidth = 3;
-  c.globalAlpha = 1 - wipedP * 0.6;
-  c.beginPath();
-  c.moveTo(barX + 20, y + 426);
-  c.lineTo(barX + barW - 20, y + 426);
-  c.stroke();
-  c.globalAlpha = 1;
+  // Shattering clean dissipating pixels on "wiped."
+  if (wipedP > 0.02) {
+    for (let k = 0; k < 14; k++) {
+      const a = (k / 14) * Math.PI * 2 + 0.2;
+      const dist = 35 + wipedP * (130 + (k % 3) * 45);
+      const px = gateX - 40 + Math.cos(a) * dist;
+      const py = topY + Math.sin(a) * dist * 0.7;
+      c.save();
+      c.globalAlpha = (1 - wipedP) * 0.9;
+      c.fillStyle = PAL.clinicalBlue;
+      c.fillRect(px - 6, py - 6, 12, 12);
+      c.restore();
+    }
+    c.fillStyle = PAL.mutedDark;
+    c.font = `900 72px ${FONT.display}`;
+    c.textAlign = 'left';
+    c.textBaseline = 'middle';
+    c.fillText('WIPED.  (0 KB)', gateX + 48, topY + 2);
+  }
 
-  c.fillStyle = PAL.mutedDark;
-  c.font = `700 24px ${FONT.mono}`;
-  c.fillText(wipedP > 0.3 ? 'RAM LOAD:  0 KB  —  TAB CLOSED' : 'STATUS:    FINISHING...', barX, y + 566);
+  // Divider hairline
+  c.strokeStyle = 'rgba(241,239,232,0.08)';
+  c.lineWidth = 2;
+  c.setLineDash([10, 12]);
+  c.beginPath(); c.moveTo(140, 510); c.lineTo(1780, 510); c.stroke();
+  c.setLineDash([]);
 
-  // RIGHT SLOT: HALF-OPEN TASK -> WON'T LEAVE YOU ALONE
-  c.fillStyle = '#181412';
-  c.fillRect(rx, y, w, h);
-  c.strokeStyle = PAL.signal;
-  c.lineWidth = 4 + 2 * pulse * openP;
-  c.strokeRect(rx, y, w, h);
-  c.fillStyle = PAL.signal;
-  c.fillRect(rx, y, w, 12);
+  // BOTTOM TRACK: HALF-OPEN TASK -> 270° broken ring slams & rebounds at 62%!
+  const wallX = 1140;
+  c.strokeStyle = 'rgba(240,120,74,0.28)';
+  c.lineWidth = 4;
+  c.beginPath(); c.moveTo(leftX - 80, botY); c.lineTo(wallX, botY); c.stroke();
+  // Unfinished dashed runway past 62%
+  c.strokeStyle = 'rgba(240,120,74,0.38)';
+  c.setLineDash([12, 14]);
+  c.beginPath(); c.moveTo(wallX + 18, botY); c.lineTo(1760, botY); c.stroke();
+  c.setLineDash([]);
 
   c.fillStyle = PAL.signal;
   c.font = `700 22px ${FONT.mono}`;
-  c.fillText('SLOT B  //  HALF-OPEN TASK', rx + 48, y + 72);
+  c.textAlign = 'left';
+  c.textBaseline = 'alphabetic';
+  c.fillText('HALF-OPEN TASK  //  PINNED IN WORKING MEMORY', leftX - 80, botY - 102);
 
-  c.fillStyle = PAL.paper;
-  c.font = `900 92px ${FONT.display}`;
-  c.fillText('STUCK AT 62%', rx + 48, y + 178);
+  // Rolling/rebounding broken orange ring stuck at 62%
+  const rollIn = easeOut(t, s03 + 0.35, 1.8);
+  const bounce = openP * Math.sin(t * 11.5) * 24;
+  const rx = leftX + (wallX - 96 - leftX) * rollIn + bounce;
 
-  // Progress bar frozen at 62% with glowing gap cursor
-  const rBarX = rx + 48;
-  c.fillStyle = '#252522';
-  c.fillRect(rBarX, barY, barW, 56);
-  c.fillStyle = PAL.signal;
-  c.fillRect(rBarX, barY, barW * 0.62, 56);
-  // Missing 38% dashed gap + blinking head
-  c.strokeStyle = PAL.signal;
-  c.lineWidth = 3;
-  c.setLineDash([10, 10]);
-  c.strokeRect(rBarX + barW * 0.62 + 8, barY + 4, barW * 0.38 - 12, 48);
-  c.setLineDash([]);
-  const shakeX = openP * Math.sin(t * 28) * 5;
-  c.fillStyle = PAL.paper;
-  c.fillRect(rBarX + barW * 0.62 + shakeX, barY - 10, 8, 76);
-
-  // Live active mental-ping waveform
-  c.fillStyle = '#120F0E';
-  c.fillRect(rBarX, y + 360, barW, 132);
-  c.strokeStyle = PAL.signal;
-  c.lineWidth = 4;
-  c.beginPath();
-  for (let i = 0; i <= 80; i++) {
-    const f = i / 80;
-    const x = rBarX + f * barW;
-    const amp = 14 + 36 * openP + (t >= tAlone - 0.5 ? 12 : 0);
-    const dy = (Math.sin(f * 26 + t * 12) * 0.65 + Math.sin(f * 64 - t * 18) * 0.35) * amp;
-    if (i === 0) c.moveTo(x, y + 426 + dy);
-    else c.lineTo(x, y + 426 + dy);
+  // Expanding concentric radar pings radiating off open gap
+  for (let pIdx = 0; pIdx < 3; pIdx++) {
+    const ph = ((t * 1.15 + pIdx * 0.33) % 1);
+    c.save();
+    c.globalAlpha = (1 - ph) * (0.28 + 0.45 * openP);
+    c.strokeStyle = PAL.signal;
+    c.lineWidth = 4 * (1 - ph) + 1;
+    c.beginPath();
+    c.arc(rx, botY, 72 + ph * 145, -Math.PI * 0.4, Math.PI * 0.4);
+    c.stroke();
+    c.restore();
   }
-  c.stroke();
 
-  c.fillStyle = PAL.signal;
-  c.font = `700 24px ${FONT.mono}`;
-  const dot = Math.sin(t * 10) > 0 ? '●' : '○';
-  c.fillText(`${dot}  RAM LOAD: PINNED  —  STILL OPEN`, rBarX, y + 566);
-}
-
-// Bespoke S05: Dark Minimal Draft Sheet — types 2 bad lines, freezes mid-sentence
-function drawDraftMidSentence(c, t, tStart, tTwo, tLines, tWalk, tMid) {
-  const sx = 160;
-  const sy = 185;
-  const sw = 1600;
-  const sh = 650;
-
-  // Hard offset card
+  drawBrokenRing(c, rx, botY, 68, 18, PAL.signal, 'rgba(241,239,232,0.12)', t * 2.1, Math.PI * 0.48, true, t * 1.7);
   c.fillStyle = PAL.paper;
-  c.fillRect(sx + 8, sy + 8, sw, sh);
-  c.fillStyle = PAL.matte;
-  c.fillRect(sx, sy, sw, sh);
-  c.strokeStyle = PAL.paper;
-  c.lineWidth = 4;
-  c.strokeRect(sx, sy, sw, sh);
+  c.font = `900 32px ${FONT.mono}`;
+  c.textAlign = 'center';
+  c.textBaseline = 'middle';
+  c.fillText('62%', rx, botY + 2);
 
-  // Editor header bar
-  c.fillStyle = PAL.ink;
-  c.fillRect(sx, sy, sw, 72);
+  // Spring-damper stop bumper at wallX
   c.fillStyle = PAL.signal;
-  c.fillRect(sx + 32, sy + 26, 20, 20);
-  c.fillStyle = PAL.paper;
-  c.font = `700 24px ${FONT.mono}`;
+  c.fillRect(wallX, botY - 78, 14, 156);
+
+  // Right kinetic pulsing readout
   c.textAlign = 'left';
   c.textBaseline = 'middle';
-  c.fillText('DRAFT_01.md   //   UNFINISHED', sx + 72, sy + 36);
-  c.fillStyle = t >= tWalk ? PAL.signal : PAL.mutedDark;
-  c.textAlign = 'right';
-  c.fillText(t >= tWalk ? 'LOOP LEFT OPEN  ●' : 'TYPING...', sx + sw - 38, sy + 36);
+  const blink = Math.sin(t * 10) > 0;
+  c.fillStyle = PAL.signal;
+  c.font = `900 74px ${FONT.display}`;
+  c.fillText("WON'T LET GO.", wallX + 48, botY - 12);
+  c.fillStyle = blink ? PAL.paper : PAL.mutedDark;
+  c.font = `700 22px ${FONT.mono}`;
+  c.fillText(`${blink ? '●' : '○'}  ACTIVE LOOP  —  STILL RUNNING`, wallX + 50, botY + 42);
+}
 
-  // Two intentionally raw imperfect typed lines
-  const l1 = 'The idea starts with a weird problem I noticed,';
-  const l2 = 'and nobody talks about it until they—';
-  const p1 = clamp((t - (tStart + 0.08)) / Math.max(0.35, (tLines - tStart - 0.10)));
-  const p2 = clamp((t - (tLines - 0.05)) / Math.max(0.35, (tMid - tLines)));
+// S05: Slanted Editorial Manuscript Sheet with gliding vector cursor nib & corner bookmark
+function drawManuscriptDraft(c, t, s05, tTwo, tLines, tWalk, tMid) {
+  const driftX = Math.sin(t * 0.8) * 10;
+  const driftY = Math.cos(t * 0.9) * 6;
+  const pEnter = spring(t, s05 + 0.02, 0.55, 6.8, 13);
+  const pFreeze = easeOut(t, tWalk - 0.14, 0.42);
+
+  c.save();
+  c.translate(960 + driftX, 515 + driftY);
+  // Subtle dynamic perspective tilt that straightens gracefully as you stop
+  c.rotate((-0.028 * (1 - pFreeze * 0.45)) + (1 - pEnter) * 0.06);
+  const sc = 0.88 + 0.12 * clamp(pEnter);
+  c.scale(sc, sc);
+
+  const w = 1480;
+  const h = 590;
+  const x0 = -w / 2;
+  const y0 = -h / 2;
+
+  // Multi-layer editorial shadow sheets
+  c.fillStyle = 'rgba(240,120,74,0.18)';
+  c.fillRect(x0 + 26, y0 + 26, w, h);
+  c.fillStyle = PAL.paper;
+  c.fillRect(x0 + 12, y0 + 12, w, h);
+
+  // Main matte-ink manuscript page
+  c.fillStyle = '#181816';
+  c.fillRect(x0, y0, w, h);
+  c.strokeStyle = PAL.paper;
+  c.lineWidth = 4;
+  c.strokeRect(x0, y0, w, h);
+
+  // Subtle ruled editorial lines
+  c.strokeStyle = 'rgba(241,239,232,0.08)';
+  c.lineWidth = 2;
+  for (let ly = y0 + 150; ly < y0 + h - 40; ly += 105) {
+    c.beginPath(); c.moveTo(x0 + 110, ly); c.lineTo(x0 + w - 70, ly); c.stroke();
+  }
+
+  // Top bar
+  c.fillStyle = PAL.ink;
+  c.fillRect(x0, y0, w, 68);
+  c.fillStyle = PAL.signal;
+  c.fillRect(x0, y0, 14, h);
+  c.font = `700 22px ${FONT.mono}`;
+  c.textAlign = 'left';
+  c.textBaseline = 'middle';
+  c.fillText('DRAFT_01.md   //   LEAVE IT AJAR', x0 + 48, y0 + 34);
+  c.textAlign = 'right';
+  c.fillStyle = pFreeze > 0.1 ? PAL.signal : PAL.mutedDark;
+  c.fillText(pFreeze > 0.1 ? 'STOPPED MID-SENTENCE  ●' : 'WRITING...', x0 + w - 48, y0 + 34);
+
+  // Typed text synced cleanly to voice
+  const l1 = 'Start with one messy line nobody has to read,';
+  const l2 = 'and keep going right until the second you—';
+  const p1 = clamp((t - (s05 + 0.08)) / Math.max(0.32, tLines - s05 - 0.14));
+  const p2 = clamp((t - (tLines - 0.08)) / Math.max(0.32, tMid - tLines + 0.05));
   const s1 = l1.slice(0, Math.floor(p1 * l1.length));
   const s2 = l2.slice(0, Math.floor(p2 * l2.length));
 
   c.textAlign = 'left';
   c.textBaseline = 'alphabetic';
-
-  // Line numbers
+  c.font = `700 28px ${FONT.mono}`;
   c.fillStyle = 'rgba(241,239,232,0.28)';
-  c.font = `700 32px ${FONT.mono}`;
-  c.fillText('01', sx + 56, sy + 230);
-  c.fillText('02', sx + 56, sy + 340);
+  c.fillText('01', x0 + 54, y0 + 230);
+  c.fillText('02', x0 + 54, y0 + 335);
 
-  // Typed copy
+  c.font = `600 48px ${FONT.reading}`;
   c.fillStyle = PAL.paper;
-  c.font = `500 50px ${FONT.reading}`;
-  c.fillText(s1, sx + 136, sy + 232);
-  c.fillStyle = t >= tWalk ? PAL.signal : PAL.paper;
-  c.fillText(s2, sx + 136, sy + 342);
+  c.fillText(s1, x0 + 128, y0 + 232);
+  c.fillStyle = pFreeze > 0.1 ? PAL.signal : PAL.paper;
+  c.fillText(s2, x0 + 128, y0 + 337);
 
-  // Blinking Signal Orange block cursor left right after em-dash (stays solid once frozen)
-  const cursorOn = t >= tWalk || Math.sin(t * 7.5) > -0.15;
-  if (cursorOn) {
-    c.font = `500 50px ${FONT.reading}`;
-    const cw = p2 > 0.02 ? c.measureText(s2).width : c.measureText(s1).width;
-    const cy = p2 > 0.02 ? sy + 292 : sy + 182;
-    c.fillStyle = PAL.signal;
-    c.fillRect(sx + 144 + cw, cy, 24, 58);
+  // Gliding cursor nib + soft pulsing ring when frozen mid-sentence
+  const cw = p2 > 0.02 ? c.measureText(s2).width : c.measureText(s1).width;
+  const cx = x0 + 138 + cw;
+  const cy = p2 > 0.02 ? y0 + 290 : y0 + 185;
+  if (pFreeze > 0.1) {
+    const ph = (t * 1.4) % 1;
+    c.save();
+    c.strokeStyle = PAL.signal;
+    c.globalAlpha = (1 - ph) * 0.7;
+    c.lineWidth = 4;
+    c.beginPath();
+    c.arc(cx + 11, cy + 28, 22 + ph * 48, 0, Math.PI * 2);
+    c.stroke();
+    c.restore();
   }
+  c.fillStyle = PAL.signal;
+  c.fillRect(cx, cy, 22, 56);
 
-  // Empty ghost lines below emphasizing unfinished draft
-  c.fillStyle = 'rgba(241,239,232,0.08)';
-  c.fillRect(sx + 136, sy + 422, 920, 8);
-  c.fillRect(sx + 136, sy + 462, 640, 8);
-
-  // Bookmark stamp locking in on "Walk away mid-sentence."
-  if (t >= tWalk - 0.15) {
-    const bp = easeOut(t, tWalk - 0.15, 0.34);
-    const bx = sx + 136;
-    const by = sy + 520;
+  // Folded bookmark ribbon locking in on "Walk away mid-sentence."
+  if (pFreeze > 0.02) {
+    const rx = x0 + 128;
+    const ry = y0 + 425;
     c.fillStyle = PAL.signal;
-    c.fillRect(bx, by, 540 * bp, 76);
+    c.fillRect(rx, ry, 680 * pFreeze, 78);
     c.fillStyle = PAL.ink;
-    c.font = `900 34px ${FONT.display}`;
+    c.font = `900 38px ${FONT.display}`;
     c.textAlign = 'left';
     c.textBaseline = 'middle';
-    if (bp > 0.35) c.fillText('STOP HERE  →  RESUME TOMORROW', bx + 32, by + 39);
+    if (pFreeze > 0.35) c.fillText('WALK AWAY HERE  →  LOOP STAYS OPEN', rx + 30, ry + 40);
   }
+  c.restore();
 }
 
 bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
@@ -451,7 +574,6 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
   const tMotivated = cue('motivated?', 3); // 24.22
   const tAsk = cue('Ask,', 3);             // 25.41
   const tSmallest = cue('smallest', 3);    // 26.94
-  const tUgly = cue('ugly', 3);            // 27.62
   const tHalfFin = cue('half-finished?', 3); // 29.32
   const tTwo = cue('two', 4);              // 31.06
   const tLines = cue('lines.', 4);         // 31.72
@@ -463,49 +585,49 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
   const tTomorrow = cue('tomorrow.', 5);   // 38.90
 
   return {
-    // Loud, crisp, un-ducked Type-2 SFX cues (gain 0.72-0.94 to clear foley.js 0.35x!)
+    // Crisp, balanced Type-2 SFX (gain 0.42–0.58 => peaks cleanly ~8 dB under voice, NEVER louder!)
     cues: [
-      { t: tDisc, type: 'strike_slash', gain: 0.84 },
-      { t: tOpenLoop, type: 'switch_toggle', gain: 0.88 },
-      { t: 3.86, type: 'thump_editorial', gain: 0.86 },
-      { t: s02, type: 'whoosh_tight', gain: 0.76 },
-      { t: tTen, type: 'tick_clock', gain: 0.72 },
-      { t: tOrders, type: 'paper_slide', gain: 0.78 },
-      { t: tBill, type: 'slam_stamp', gain: 0.90 },
-      { t: tPaid, type: 'sub_drop', gain: 0.86 },
-      { t: s03, type: 'whoosh_tight', gain: 0.76 },
-      { t: tUnfin, type: 'heartbeat_sub', gain: 0.86 },
-      { t: tClosed, type: 'metal_latch', gain: 0.78 },
-      { t: tWiped, type: 'paper_slide', gain: 0.74 },
-      { t: tHalfOpen, type: 'data_ping', gain: 0.80 },
-      { t: s04, type: 'whoosh_tight', gain: 0.76 },
-      { t: tStop + 0.1, type: 'strike_slash', gain: 0.84 },
-      { t: tAsk, type: 'glass_chime', gain: 0.82 },
-      { t: tSmallest, type: 'ink_mark', gain: 0.76 },
-      { t: tHalfFin, type: 'bell_soft', gain: 0.80 },
-      { t: s05, type: 'whoosh_tight', gain: 0.74 },
-      { t: tTwo, type: 'key_tick', gain: 0.76 },
-      { t: tLines - 0.1, type: 'type_mech', gain: 0.78 },
-      { t: tWalk, type: 'switch_toggle', gain: 0.84 },
-      { t: tMid, type: 'metal_latch', gain: 0.82 },
-      { t: s06, type: 'whoosh_tight', gain: 0.76 },
-      { t: tTonight, type: 'sub_drop', gain: 0.86 },
-      { t: tDrag, type: 'hit_verdict', gain: 0.92 },
-      { t: tTomorrow, type: 'resolve_tone', gain: 0.78 },
+      { t: tDisc, type: 'strike_slash', gain: 0.50 },
+      { t: tOpenLoop, type: 'switch_toggle', gain: 0.54 },
+      { t: 3.86, type: 'thump_editorial', gain: 0.52 },
+      { t: s02, type: 'whoosh_tight', gain: 0.44 },
+      { t: tTen, type: 'tick_clock', gain: 0.42 },
+      { t: tOrders, type: 'paper_slide', gain: 0.48 },
+      { t: tBill, type: 'slam_stamp', gain: 0.58 },
+      { t: tPaid, type: 'sub_drop', gain: 0.54 },
+      { t: s03, type: 'whoosh_tight', gain: 0.44 },
+      { t: tUnfin, type: 'heartbeat_sub', gain: 0.52 },
+      { t: tClosed, type: 'metal_latch', gain: 0.48 },
+      { t: tWiped, type: 'paper_slide', gain: 0.44 },
+      { t: tHalfOpen, type: 'data_ping', gain: 0.50 },
+      { t: s04, type: 'whoosh_tight', gain: 0.44 },
+      { t: tStop + 0.08, type: 'strike_slash', gain: 0.50 },
+      { t: tAsk, type: 'glass_chime', gain: 0.48 },
+      { t: tSmallest, type: 'ink_mark', gain: 0.46 },
+      { t: tHalfFin, type: 'bell_soft', gain: 0.48 },
+      { t: s05, type: 'whoosh_tight', gain: 0.44 },
+      { t: tTwo, type: 'key_tick', gain: 0.46 },
+      { t: tLines - 0.1, type: 'type_mech', gain: 0.48 },
+      { t: tWalk, type: 'switch_toggle', gain: 0.52 },
+      { t: tMid, type: 'metal_latch', gain: 0.50 },
+      { t: s06, type: 'whoosh_tight', gain: 0.44 },
+      { t: tTonight, type: 'sub_drop', gain: 0.52 },
+      { t: tDrag, type: 'hit_verdict', gain: 0.58 },
+      { t: tTomorrow, type: 'resolve_tone', gain: 0.48 },
     ],
     qualityCues: [
-      { id: 'disc_strike', shot: 'S01', at: tDisc - 0.05, by: tDisc + 0.55, bounds: stageRectToOutput(180, 260, 1560, 480) },
-      { id: 'open_loop_ring', shot: 'S01', at: tOpenLoop - 0.1, by: 4.15, bounds: stageRectToOutput(180, 220, 1560, 620) },
-      { id: 'waiter_rail', shot: 'S02', at: s02 + 0.35, by: tOrders + 0.9, bounds: stageRectToOutput(140, 240, 1640, 420) },
-      { id: 'bill_paid_drop', shot: 'S02', at: tBill - 0.1, by: tPaid + 0.45, bounds: stageRectToOutput(140, 240, 1640, 580) },
-      { id: 'slot_wiped', shot: 'S03', at: tClosed - 0.1, by: tWiped + 0.35, bounds: stageRectToOutput(140, 185, 795, 640) },
-      { id: 'slot_open_pulse', shot: 'S03', at: tHalfOpen - 0.1, by: tAlone + 0.15, bounds: stageRectToOutput(985, 185, 795, 640) },
-      { id: 'stop_asking', shot: 'S04', at: tStop, by: tMotivated + 0.25, bounds: stageRectToOutput(160, 240, 1600, 320) },
-      { id: 'ask_smallest', shot: 'S04', at: tAsk, by: tHalfFin + 0.35, bounds: stageRectToOutput(160, 220, 1600, 620) },
-      { id: 'draft_lines', shot: 'S05', at: tTwo - 0.05, by: tLines + 0.35, bounds: stageRectToOutput(160, 185, 1600, 650) },
-      { id: 'draft_stop', shot: 'S05', at: tWalk - 0.1, by: tMid + 0.35, bounds: stageRectToOutput(160, 640, 1000, 180) },
-      { id: 'loop_tonight', shot: 'S06', at: tOpen5 - 0.1, by: tTonight + 0.35, bounds: stageRectToOutput(160, 200, 1600, 640) },
-      { id: 'drag_tomorrow', shot: 'S06', at: tDrag - 0.1, by: tTomorrow + 0.2, bounds: stageRectToOutput(160, 200, 1600, 640) },
+      { id: 'disc_shear', shot: 'S01', at: tDisc - 0.05, by: tDisc + 0.55, bounds: stageRectToOutput(160, 260, 1200, 420) },
+      { id: 'open_loop_orbit', shot: 'S01', at: 2.34, by: 4.10, bounds: stageRectToOutput(180, 220, 1560, 620) },
+      { id: 'cafe_fan', shot: 'S02', at: s02 + 0.35, by: tOrders + 0.9, bounds: stageRectToOutput(200, 150, 1520, 680) },
+      { id: 'paid_stamp', shot: 'S02', at: tBill - 0.1, by: tPaid + 0.5, bounds: stageRectToOutput(200, 150, 1520, 680) },
+      { id: 'track_wiped', shot: 'S03', at: tClosed - 0.15, by: tWiped + 0.45, bounds: stageRectToOutput(160, 220, 1600, 260) },
+      { id: 'track_pinned', shot: 'S03', at: tHalfOpen - 0.15, by: tAlone + 0.15, bounds: stageRectToOutput(160, 520, 1600, 280) },
+      { id: 'stop_strike', shot: 'S04', at: tStop - 0.05, by: tMotivated + 0.25, bounds: stageRectToOutput(160, 240, 1300, 420) },
+      { id: 'chisel_piece', shot: 'S04', at: tAsk - 0.05, by: tHalfFin + 0.35, bounds: stageRectToOutput(160, 220, 1600, 620) },
+      { id: 'draft_type', shot: 'S05', at: tTwo - 0.1, by: tLines + 0.35, bounds: stageRectToOutput(160, 180, 1600, 660) },
+      { id: 'draft_ribbon', shot: 'S05', at: tWalk - 0.1, by: tMid + 0.4, bounds: stageRectToOutput(160, 560, 1200, 220) },
+      { id: 'horizon_tonight', shot: 'S06', at: s06 + 0.1, by: tTonight + 0.3, bounds: stageRectToOutput(160, 180, 1600, 680) },
+      { id: 'slingshot_tomorrow', shot: 'S06', at: tDrag - 0.15, by: tTomorrow + 0.2, bounds: stageRectToOutput(160, 180, 1600, 680) },
     ],
     shots: [
       {
@@ -515,69 +637,65 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
         bg: PAL.ink,
         captionOwner: 'motion',
         motionText: "You don't have a discipline problem. You have an open-loop problem.",
-        cam: { from: { zoom: 1.0 }, to: { zoom: 1.04 } },
+        cam: { from: { zoom: 1.0 }, to: { zoom: 1.045 } },
         draw({ stage: { overlayCtx: c }, t }) {
-          drawGrid(c, true);
+          drawField(c, t, true);
           if (t < 2.32) {
-            const pIn = easeOut(t, 0.04, 0.42);
-            const pStrike = easeOut(t, tDisc - 0.06, 0.36);
+            const pIn = spring(t, 0.04, 0.50, 7.0, 14);
+            const pSlash = easeOut(t, tDisc - 0.05, 0.34);
+            const shear = pSlash * 18;
+            const shake = t >= tDisc && t < tDisc + 0.22 ? Math.sin((t - tDisc) * 55) * 7 * (1 - (t - tDisc) / 0.22) : 0;
 
-            c.textAlign = 'left';
-            c.textBaseline = 'alphabetic';
-            c.fillStyle = PAL.mutedDark;
-            c.font = `700 44px ${FONT.mono}`;
-            c.fillText("YOU DON'T HAVE A", 180, 340 + (1 - pIn) * 28);
+            c.save();
+            c.translate(shake, 0);
+            maskedText(c, "YOU DON'T HAVE A", 180, 330, `700 40px ${FONT.mono}`, PAL.mutedDark, pIn, 'left', 40);
 
-            c.fillStyle = pStrike > 0.3 ? 'rgba(241,239,232,0.48)' : PAL.paper;
-            c.font = `900 184px ${FONT.display}`;
-            c.fillText('DISCIPLINE', 180, 520 + (1 - pIn) * 24);
+            // Split-shear DISCIPLINE halves separating on slash!
+            c.save();
+            c.beginPath(); c.rect(0, 0, 1920, 452); c.clip();
+            c.font = `900 186px ${FONT.display}`;
+            c.fillStyle = pSlash > 0.2 ? 'rgba(241,239,232,0.52)' : PAL.paper;
+            c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+            c.fillText('DISCIPLINE', 180 - shear, 520 + (1 - clamp(pIn)) * 45);
+            c.restore();
 
-            // Sharp Cortisol Crimson strike bar slicing across DISCIPLINE
-            if (pStrike > 0.01) {
+            c.save();
+            c.beginPath(); c.rect(0, 452, 1920, 628); c.clip();
+            c.font = `900 186px ${FONT.display}`;
+            c.fillStyle = pSlash > 0.2 ? 'rgba(241,239,232,0.34)' : PAL.paper;
+            c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+            c.fillText('DISCIPLINE', 180 + shear, 520 + (1 - clamp(pIn)) * 45);
+            c.restore();
+
+            // Razor crimson slash slicing through exact word width
+            if (pSlash > 0.01) {
+              c.save();
               c.fillStyle = PAL.cortisolCrimson;
-              c.fillRect(166, 448, 760 * pStrike, 22);
+              c.fillRect(156, 444, 795 * pSlash, 18);
+              c.restore();
             }
 
-            c.fillStyle = PAL.paper;
-            c.font = `800 84px ${FONT.display}`;
-            c.fillText('PROBLEM.', 180, 636 + (1 - pIn) * 22);
+            maskedText(c, 'PROBLEM.', 180, 636, `800 84px ${FONT.display}`, PAL.paper, pIn, 'left', 42);
+            c.restore();
           } else {
-            const pIn = easeOut(t, 2.34, 0.45);
-            const glow = 0.5 + 0.5 * Math.sin(t * 10);
+            const pIn = spring(t, 2.34, 0.52, 6.8, 13);
+            const pRing = spring(t, 2.38, 0.65, 6.0, 11);
 
-            // Left kinetic lockup
-            c.textAlign = 'left';
-            c.textBaseline = 'alphabetic';
-            c.fillStyle = PAL.mutedDark;
-            c.font = `700 42px ${FONT.mono}`;
-            c.fillText('YOU HAVE AN', 180, 348 + (1 - pIn) * 24);
+            maskedText(c, 'YOU HAVE AN', 180, 344, `700 40px ${FONT.mono}`, PAL.mutedDark, pIn, 'left', 36);
+            maskedText(c, 'OPEN-LOOP', 180, 534, `900 192px ${FONT.display}`, PAL.signal, pIn, 'left', 85);
+            maskedText(c, 'PROBLEM.', 180, 650, `800 92px ${FONT.display}`, PAL.paper, pIn, 'left', 48);
 
-            c.fillStyle = PAL.signal;
-            c.font = `900 192px ${FONT.display}`;
-            c.fillText('OPEN-LOOP', 180, 536 + (1 - pIn) * 26);
-
-            c.fillStyle = PAL.paper;
-            c.font = `800 92px ${FONT.display}`;
-            c.fillText('PROBLEM.', 180, 650 + (1 - pIn) * 20);
-
-            // Right live rotating 270° broken ring motif
-            drawOpenRing(
-              c,
-              1460,
-              500,
-              215,
-              32,
-              PAL.signal,
-              'rgba(241,239,232,0.10)',
-              (t - 2.32) * 1.45 - 0.5,
-              Math.PI * 0.44,
-              glow
-            );
+            // Live concentric broken ring + orbiting comet bead
+            c.save();
+            c.translate(1455, 500);
+            c.scale(0.6 + 0.4 * pRing, 0.6 + 0.4 * pRing);
+            drawBrokenRing(c, 0, 0, 215, 34, PAL.signal, 'rgba(241,239,232,0.10)', (t - 2.32) * 1.45 - 0.5, Math.PI * 0.44, true, (t - 2.32) * 0.95);
             c.fillStyle = PAL.signal;
             c.font = `700 24px ${FONT.mono}`;
             c.textAlign = 'center';
             c.textBaseline = 'middle';
-            c.fillText('GAP OPEN', 1460, 500);
+            c.fillText('GAP OPEN', 0, 2);
+            c.restore();
           }
         },
       },
@@ -588,11 +706,11 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
         bg: PAL.paper,
         trans: 'shutter',
         transDur: 0.22,
-        cam: { from: { zoom: 1.0, x: -10 }, to: { zoom: 1.035, x: 10 } },
+        cam: { from: { zoom: 1.0, y: 12 }, to: { zoom: 1.04, y: -12 } },
         draw({ stage: { overlayCtx: c }, t }) {
-          drawGrid(c, false);
-          drawHeader(c, '01 / REAL-WORLD TEST  —  UNPAID ORDERS VS. CLEARED BILL', false, PAL.burnt);
-          drawWaiterRail(c, t, s02, tOrders, tBill, tPaid);
+          drawField(c, t, false);
+          drawHeader(c, '01 / VIENNA, 1927  —  UNPAID ORDERS ORBIT IN WORKING MEMORY', false, PAL.burnt);
+          drawCafeOrbital(c, t, s02, tOrders, tBill, tPaid);
         },
       },
       {
@@ -602,11 +720,11 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
         bg: PAL.ink,
         trans: 'pushLeft',
         transDur: 0.24,
-        cam: { from: { zoom: 1.0, y: 10 }, to: { zoom: 1.04, y: -10 } },
+        cam: { from: { zoom: 1.0, x: -12 }, to: { zoom: 1.04, x: 12 } },
         draw({ stage: { overlayCtx: c }, t }) {
-          drawGrid(c, true);
-          drawHeader(c, '02 / THE MECHANISM  —  YOUR BRAIN HATES UNFINISHED BUSINESS', true, PAL.signal);
-          drawMemorySlots(c, t, s03, tClosed, tWiped, tHalfOpen, tAlone);
+          drawField(c, t, true);
+          drawHeader(c, '02 / THE MECHANISM  —  CLOSED WIPES, HALF-OPEN LOOPS', true, PAL.signal);
+          drawMindEngineTracks(c, t, s03, tClosed, tWiped, tHalfOpen, tAlone);
         },
       },
       {
@@ -620,52 +738,53 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
         motionText: "So stop asking, how do I get motivated? Ask, what's the smallest ugly piece I can leave half-finished?",
         cam: { from: { zoom: 1.0 }, to: { zoom: 1.035 } },
         draw({ stage: { overlayCtx: c }, t }) {
-          drawGrid(c, false);
-          if (t < tAsk - 0.12) {
-            const pIn = easeOut(t, s04 + 0.05, 0.42);
-            const pStrike = easeOut(t, tStop + 0.08, 0.40);
+          drawField(c, t, false);
+          if (t < tAsk - 0.14) {
+            const pIn = spring(t, s04 + 0.04, 0.50, 6.8, 13);
+            const pStrike = easeOut(t, tStop + 0.06, 0.36);
 
-            c.textAlign = 'left';
-            c.textBaseline = 'alphabetic';
-            c.fillStyle = PAL.mutedLight;
-            c.font = `700 38px ${FONT.mono}`;
-            c.fillText('SO STOP ASKING:', 180, 340 + (1 - pIn) * 20);
+            // Ambient drifting faint question marks fading out
+            c.save();
+            c.fillStyle = 'rgba(17,17,16,0.05)';
+            c.font = `900 260px ${FONT.display}`;
+            c.fillText('?', 1420 + (t - s04) * 28, 420);
+            c.font = `900 180px ${FONT.display}`;
+            c.fillText('?', 1580 - (t - s04) * 18, 690);
+            c.restore();
 
-            c.fillStyle = pStrike > 0.3 ? 'rgba(22,22,20,0.42)' : PAL.ink;
-            c.font = `900 118px ${FONT.display}`;
-            c.fillText('“HOW DO I GET', 180, 488 + (1 - pIn) * 24);
-            c.fillText('MOTIVATED?”', 180, 622 + (1 - pIn) * 24);
+            maskedText(c, 'SO STOP ASKING:', 180, 326, `700 38px ${FONT.mono}`, PAL.mutedLight, pIn, 'left', 34);
+            maskedText(c, '“HOW DO I GET', 180, 482, `900 124px ${FONT.display}`, pStrike > 0.25 ? 'rgba(22,22,20,0.40)' : PAL.ink, pIn, 'left', 55);
+            maskedText(c, 'MOTIVATED?”', 180, 620, `900 124px ${FONT.display}`, pStrike > 0.25 ? 'rgba(22,22,20,0.40)' : PAL.ink, pIn, 'left', 55);
 
             if (pStrike > 0.02) {
               c.fillStyle = PAL.cortisolCrimson;
-              c.fillRect(166, 444, 720 * pStrike, 16);
-              c.fillRect(166, 578, 610 * pStrike, 16);
+              c.fillRect(166, 434, 725 * pStrike, 16);
+              c.fillRect(166, 572, 625 * pStrike, 16);
             }
           } else {
-            const pAsk = easeOut(t, tAsk - 0.10, 0.40);
-            const pWipe = easeOut(t, tSmallest - 0.12, 0.65);
-            const pHalf = easeOut(t, tHalfFin - 0.25, 0.45);
+            const pAsk = spring(t, tAsk - 0.12, 0.45, 7.0, 14);
+            const pWipe = easeOut(t, tSmallest - 0.14, 0.60);
+            const pHalf = spring(t, tHalfFin - 0.25, 0.50, 6.5, 13);
 
-            c.textAlign = 'left';
-            c.textBaseline = 'alphabetic';
-            c.fillStyle = PAL.burnt;
-            c.font = `700 38px ${FONT.mono}`;
-            c.fillText('ASK INSTEAD:', 180, 290 + (1 - pAsk) * 20);
+            maskedText(c, 'ASK INSTEAD:', 180, 274, `700 38px ${FONT.mono}`, PAL.burnt, pAsk, 'left', 30);
+            maskedText(c, 'THE SMALLEST', 180, 438, `900 138px ${FONT.display}`, PAL.ink, pWipe, 'left', 60);
 
-            // Clean Signal Orange wiper block / underline reveal
-            c.fillStyle = PAL.ink;
-            c.font = `900 132px ${FONT.display}`;
-            c.fillText('THE SMALLEST', 180, 446 + (1 - pWipe) * 24);
-            c.fillText('UGLY PIECE', 180, 588 + (1 - pWipe) * 24);
-
-            // Crisp hard underline sweeping under UGLY PIECE
-            c.fillStyle = PAL.signal;
-            c.fillRect(180, 610, 790 * pWipe, 16);
+            // Chisel-marker Signal Orange highlight bar sweeping behind "UGLY PIECE"
+            if (pWipe > 0.02) {
+              c.fillStyle = PAL.signal;
+              c.fillRect(164, 476, 610 * pWipe, 132);
+            }
+            maskedText(c, 'UGLY PIECE', 180, 584, `900 138px ${FONT.display}`, PAL.ink, pWipe, 'left', 55);
 
             if (pHalf > 0.02) {
+              maskedText(c, 'YOU CAN LEAVE HALF-FINISHED.', 180, 742, `900 84px ${FONT.display}`, PAL.burnt, pHalf, 'left', 42);
+              // Live miniature 65% arc that deliberately stays open on right!
+              drawBrokenRing(c, 1545, 505, 138, 22, PAL.ink, 'rgba(17,17,16,0.12)', -0.35 + (t - tAsk) * 0.6, Math.PI * 0.72, false, 0);
               c.fillStyle = PAL.burnt;
-              c.font = `800 84px ${FONT.display}`;
-              c.fillText('YOU CAN LEAVE HALF-FINISHED.', 180, 740 + (1 - pHalf) * 24);
+              c.font = `900 44px ${FONT.mono}`;
+              c.textAlign = 'center';
+              c.textBaseline = 'middle';
+              c.fillText('65%', 1545, 506);
             }
           }
         },
@@ -679,9 +798,9 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
         transDur: 0.22,
         cam: { from: { zoom: 1.0 }, to: { zoom: 1.04 } },
         draw({ stage: { overlayCtx: c }, t }) {
-          drawGrid(c, true);
+          drawField(c, t, true);
           drawHeader(c, '03 / THE OVERRIDE  —  BUILD MOMENTUM WITHOUT PERFECTION', true, PAL.signal);
-          drawDraftMidSentence(c, t, s05, tTwo, tLines, tWalk, tMid);
+          drawManuscriptDraft(c, t, s05, tTwo, tLines, tWalk, tMid);
         },
       },
       {
@@ -693,82 +812,98 @@ bootEngine(({ timing: { wordCue }, helpers: { stageRectToOutput } }) => {
         transDur: 0.22,
         captionOwner: 'motion',
         motionText: 'Leave one loop open tonight, and watch your brain drag you back tomorrow.',
-        cam: { from: { zoom: 1.0 }, to: { zoom: 1.03 } },
+        cam: { from: { zoom: 1.0 }, to: { zoom: 1.035 } },
         draw({ stage: { overlayCtx: c }, t }) {
-          drawGrid(c, false);
-          const pIn = easeOut(t, s06 + 0.05, 0.42);
-          const pDrag = easeOut(t, tDrag - 0.18, 0.55);
-          const glow = 0.5 + 0.5 * Math.sin(t * 9);
+          drawField(c, t, false);
+          const pIn = spring(t, s06 + 0.04, 0.50, 6.8, 13);
+          const pDrag = spring(t, tDrag - 0.16, 0.58, 6.0, 12);
 
-          // Left motif: 23:15 TONIGHT + 270° broken ring (echoes S01!)
+          // Sweeping horizon arc bridging Night -> Morning
+          c.strokeStyle = 'rgba(17,17,16,0.12)';
+          c.lineWidth = 4;
+          c.setLineDash([14, 14]);
+          c.beginPath();
+          c.arc(960, 1180, 770, Math.PI * 1.24, Math.PI * 1.76);
+          c.stroke();
+          c.setLineDash([]);
+
+          // Left Night Node (23:15 TONIGHT + broken ring callback!)
           c.fillStyle = PAL.mutedLight;
           c.font = `700 28px ${FONT.mono}`;
           c.textAlign = 'center';
           c.textBaseline = 'middle';
-          c.fillText('23:15  TONIGHT', 410, 240);
+          c.fillText('23:15  TONIGHT', 405, 222);
 
-          drawOpenRing(c, 410, 480, 160, 24, PAL.signal, 'rgba(17,17,16,0.12)', (t - s06) * 0.9 - 0.3, Math.PI * 0.44, glow);
+          drawBrokenRing(c, 405, 456, 152, 26, PAL.signal, 'rgba(17,17,16,0.12)', (t - s06) * 0.95 - 0.3, Math.PI * 0.44, true, (t - s06) * 1.1);
           c.fillStyle = PAL.ink;
           c.font = `900 44px ${FONT.display}`;
-          c.fillText('1 LOOP', 410, 466);
+          c.fillText('1 LOOP', 405, 444);
           c.fillStyle = PAL.burnt;
           c.font = `700 24px ${FONT.mono}`;
-          c.fillText('OPEN', 410, 514);
+          c.fillText('OPEN', 405, 492);
 
-          // Magnetic tension pull arrow stretching to TOMORROW
+          // Elastic tension slingshot vector
           if (pDrag > 0.02) {
-            const x0 = 610;
-            const x1 = x0 + 500 * pDrag;
+            const x0 = 590;
+            const x1 = x0 + 530 * clamp(pDrag);
+            const bow = Math.sin(clamp(pDrag) * Math.PI) * -42;
             c.strokeStyle = PAL.ink;
             c.lineWidth = 8;
             c.beginPath();
-            c.moveTo(x0, 480);
-            c.lineTo(x1, 480);
+            c.moveTo(x0, 456);
+            c.quadraticCurveTo((x0 + x1) / 2, 456 + bow, x1, 456);
             c.stroke();
+
+            // Energized comet head
             c.fillStyle = PAL.signal;
             c.beginPath();
-            c.moveTo(x1 + 26, 480);
-            c.lineTo(x1 - 12, 456);
-            c.lineTo(x1 - 12, 504);
+            c.moveTo(x1 + 26, 456);
+            c.lineTo(x1 - 14, 432);
+            c.lineTo(x1 - 14, 480);
             c.closePath();
             c.fill();
+
             c.fillStyle = PAL.burnt;
             c.font = `700 22px ${FONT.mono}`;
-            c.fillText('DRAGS YOU BACK', (x0 + x1) / 2, 440);
+            c.fillText('DRAGS YOU BACK', (x0 + x1) / 2, 398 + bow * 0.5);
           }
 
-          // Right target: 08:30 TOMORROW
-          if (pDrag > 0.25) {
+          // Right Sunrise Morning Target
+          if (pDrag > 0.22) {
             c.save();
-            c.globalAlpha = clamp((pDrag - 0.25) / 0.65);
+            c.globalAlpha = clamp((pDrag - 0.22) / 0.55);
+            // Warm glowing sunrise halo
+            c.fillStyle = 'rgba(240,120,74,0.16)';
+            c.beginPath(); c.arc(1465, 456, 210, 0, Math.PI * 2); c.fill();
             c.fillStyle = PAL.ink;
-            c.fillRect(1170, 320, 570, 320);
+            c.fillRect(1185, 310, 560, 292);
             c.fillStyle = PAL.signal;
-            c.fillRect(1170, 320, 570, 12);
+            c.fillRect(1185, 310, 560, 14);
+            c.textAlign = 'left';
             c.fillStyle = PAL.signal;
             c.font = `700 26px ${FONT.mono}`;
-            c.textAlign = 'left';
-            c.fillText('08:30  TOMORROW', 1220, 396);
+            c.fillText('08:30  TOMORROW', 1234, 382);
             c.fillStyle = PAL.paper;
             c.font = `900 84px ${FONT.display}`;
-            c.fillText('RESTART:', 1220, 496);
+            c.fillText('RESTART:', 1234, 474);
             c.fillStyle = PAL.signal;
-            c.fillText('INSTANT.', 1220, 580);
+            c.fillText('INSTANT.', 1234, 558);
             c.restore();
           }
 
-          // Bottom clean headline anchor carrying exact spoken frame
-          c.textAlign = 'left';
-          c.textBaseline = 'alphabetic';
-          c.fillStyle = PAL.ink;
-          c.font = `900 92px ${FONT.display}`;
-          c.fillText(
-            t < tDrag - 0.15 ? 'LEAVE ONE LOOP OPEN TONIGHT.' : 'WATCH YOUR BRAIN DRAG YOU BACK.',
+          maskedText(
+            c,
+            t < tDrag - 0.16 ? 'LEAVE ONE LOOP OPEN TONIGHT.' : 'WATCH YOUR BRAIN DRAG YOU BACK.',
             180,
-            820 + (1 - pIn) * 20
+            820,
+            `900 94px ${FONT.display}`,
+            PAL.ink,
+            pIn,
+            'left',
+            36
           );
           c.fillStyle = PAL.signal;
-          c.fillRect(180, 848, 1240 * (t < tDrag - 0.15 ? pIn : 1), 12);
+          c.fillRect(180, 846, 1240 * (t < tDrag - 0.16 ? clamp(pIn) : 1), 12);
         },
       },
     ],
