@@ -1,0 +1,840 @@
+{
+  "title": "ECHO — The Open-Loop Start (You Don't Have a Discipline Problem)",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "echo_kinetic_04b_wiper_underline": [
+      "rejection-sensitivity"
+    ],
+    "echo_sheet03_dual_track_chrono_ruler": [
+      "rejection-sensitivity"
+    ],
+    "echo_kinetic_01b_snap_trail": [
+      "rejection-sensitivity"
+    ],
+    "echo_kinetic_03b_stamp_reframe": [
+      "rejection-sensitivity"
+    ],
+    "echo_sheet08_two_thought_reveal_caption": [
+      "rejection-sensitivity"
+    ],
+    "echo_kinetic_03a_strike_replace": [
+      "rejection-sensitivity"
+    ],
+    "kineticvelocitypop": [
+      "illusion-of-transparency"
+    ],
+    "kineticcontrastslam": [
+      "illusion-of-transparency"
+    ],
+    "kineticstrikereplace": [
+      "illusion-of-transparency"
+    ],
+    "kineticstampreframe": [
+      "illusion-of-transparency"
+    ],
+    "kineticopposinglockup": [
+      "illusion-of-transparency"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "echo_kinetic_04a_masked_wipe",
+      "echo_kinetic_02b_split_compare",
+      "echo_kinetic_04b_wiper_underline",
+      "echo_missing_join"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "don't",
+      "discipline",
+      "problem",
+      "loop",
+      "Quick",
+      "question",
+      "waiter",
+      "remember",
+      "writing",
+      "word",
+      "forget",
+      "bill",
+      "brain",
+      "hates",
+      "business",
+      "Closed",
+      "tasks",
+      "wiped",
+      "won't",
+      "leave",
+      "stop",
+      "asking",
+      "motivated",
+      "smallest",
+      "ugly",
+      "leave",
+      "finished",
+      "Write",
+      "bad",
+      "lines",
+      "Walk",
+      "mid",
+      "sentence",
+      "Leave",
+      "loop",
+      "tonight",
+      "watch",
+      "brain",
+      "drag",
+      "tomorrow"
+    ]
+  },
+  "beats": [
+    {
+      "text": "You don't have a discipline problem. You have an open-loop problem.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "don't",
+          "stem": "dont",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "discipline",
+          "stem": "discipline",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            27
+          ]
+        },
+        {
+          "token": "problem",
+          "stem": "problem",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            35
+          ]
+        },
+        {
+          "token": "loop",
+          "stem": "loop",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            58
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            49,
+            53
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.38,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Quick question, why can a waiter remember ten orders without writing a word down, and forget them the second the bill is paid?",
+      "metrics": [
+        {
+          "kind": "count",
+          "value": "ten orders",
+          "span": [
+            42,
+            52
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:seconds",
+          "signals": [
+            "stem:seconds"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": [
+            102,
+            108
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Quick",
+          "stem": "quick",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "question",
+          "stem": "question",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            14
+          ]
+        },
+        {
+          "token": "waiter",
+          "stem": "waiter",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ]
+        },
+        {
+          "token": "remember",
+          "stem": "remember",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            41
+          ]
+        },
+        {
+          "token": "writing",
+          "stem": "writ",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            68
+          ]
+        },
+        {
+          "token": "word",
+          "stem": "word",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            75
+          ]
+        },
+        {
+          "token": "forget",
+          "stem": "forget",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            92
+          ]
+        },
+        {
+          "token": "bill",
+          "stem": "bill",
+          "status": "ONLINE / NEW",
+          "span": [
+            113,
+            117
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "paid",
+          "action": "show a handoff",
+          "span": [
+            121,
+            125
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "echo_sheet06_endpoint_contact_acknowledge",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "action:show a handoff",
+          "signals": [
+            "action:show a handoff"
+          ],
+          "recommended_widgets": [
+            "endpointContactAcknowledge"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Feeder stem contact into padlock latch with SHA-256 verification seal.",
+          "span": null,
+          "score": 24,
+          "role": "choreography",
+          "timing": {
+            "start": 5.52,
+            "end": 12.7,
+            "precision": "line"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.52,
+        "end": 12.7,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Because your brain hates unfinished business. Closed tasks get wiped. Half-open ones won't leave you alone.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_02b_split_compare",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:half",
+          "signals": [
+            "stem:half"
+          ],
+          "recommended_widgets": [
+            "kineticSplitCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (02B): Two-column vertical split badges with bottom delta arrow pill.",
+          "span": [
+            70,
+            74
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            80,
+            84
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_missing_join",
+          "category": "physical",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:unfinished",
+          "recommended_widgets": [
+            "missingJointCutaway"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: compare completed vs interrupted builds in the same framing with the missing final joint legible before showing the outcome.",
+          "span": [
+            25,
+            35
+          ],
+          "score": 10,
+          "role": "mechanism"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ]
+        },
+        {
+          "token": "hates",
+          "stem": "hate",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        },
+        {
+          "token": "business",
+          "stem": "business",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            44
+          ]
+        },
+        {
+          "token": "Closed",
+          "stem": "clos",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            52
+          ]
+        },
+        {
+          "token": "tasks",
+          "stem": "task",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            58
+          ]
+        },
+        {
+          "token": "wiped",
+          "stem": "wip",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            68
+          ]
+        },
+        {
+          "token": "won't",
+          "stem": "wont",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            90
+          ]
+        },
+        {
+          "token": "leave",
+          "stem": "leave",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            96
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            75,
+            79
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.2,
+        "end": 21.34,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So stop asking, how do I get motivated? Ask, what's the smallest ugly piece I can leave half-finished?",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_02b_split_compare",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:half",
+          "signals": [
+            "stem:half"
+          ],
+          "recommended_widgets": [
+            "kineticSplitCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (02B): Two-column vertical split badges with bottom delta arrow pill.",
+          "span": [
+            88,
+            92
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            7
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            14
+          ]
+        },
+        {
+          "token": "motivated",
+          "stem": "motivat",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            38
+          ]
+        },
+        {
+          "token": "smallest",
+          "stem": "smallest",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            64
+          ]
+        },
+        {
+          "token": "ugly",
+          "stem": "ugly",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            69
+          ]
+        },
+        {
+          "token": "leave",
+          "stem": "leave",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            87
+          ]
+        },
+        {
+          "token": "finished",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            101
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 22.16,
+        "end": 30.688,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Write two bad lines. Walk away mid-sentence.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Write",
+          "stem": "write",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "bad",
+          "stem": "bad",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            13
+          ]
+        },
+        {
+          "token": "lines",
+          "stem": "line",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "token": "Walk",
+          "stem": "walk",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            25
+          ]
+        },
+        {
+          "token": "mid",
+          "stem": "mid",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            34
+          ]
+        },
+        {
+          "token": "sentence",
+          "stem": "sentence",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            43
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.84,
+        "end": 34.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Leave one loop open tonight, and watch your brain drag you back tomorrow.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            6,
+            9
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Leave",
+          "stem": "leave",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "loop",
+          "stem": "loop",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            14
+          ]
+        },
+        {
+          "token": "tonight",
+          "stem": "tonight",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        },
+        {
+          "token": "watch",
+          "stem": "watch",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            38
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            49
+          ]
+        },
+        {
+          "token": "drag",
+          "stem": "drag",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        },
+        {
+          "token": "tomorrow",
+          "stem": "tomorrow",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            72
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            15,
+            19
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 34.82,
+        "end": 39.2,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 19,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 0.5,
+        "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+        "project": "illusion-of-transparency",
+        "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+        "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e"
+      },
+      {
+        "code": "long_low_change_hold",
+        "check": "Review long holds and time meaningful state changes to the narration.",
+        "at": 11.848,
+        "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+        "project": "sunk-cost-fallacy",
+        "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+        "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47"
+      }
+    ],
+    "findings": [
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 12,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 10,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

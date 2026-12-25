@@ -1,0 +1,49 @@
+{
+  "title": "ECHO — The Open-Loop Start (You Don't Have a Discipline Problem)",
+  "voice": "elevenlabs",
+  "audioSource": "../../echo vns/ElevenLabs_2026-12-25T07_30_34_Nishi - Hindi-English & Storytelling _pvc_s50_sim75_v4.mp3",
+  "speed": 1.06,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "bgm": {
+    "bed": "library:echo_meanwhile",
+    "bed_gain_db": -16.5,
+    "segments": [
+      {
+        "id": "library:shared_filaments",
+        "at": 21.85,
+        "end": 40.5,
+        "gain_db": -15.5,
+        "fade": 0.55
+      }
+    ]
+  },
+  "quality": {
+    "format": "echo-editorial",
+    "story_family_id": "echo-open-loop-start",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "You don't have a discipline problem. You have an open-loop problem."
+    },
+    {
+      "text": "Quick question, why can a waiter remember ten orders without writing a word down, and forget them the second the bill is paid?"
+    },
+    {
+      "text": "Because your brain hates unfinished business. Closed tasks get wiped. Half-open ones won't leave you alone."
+    },
+    {
+      "text": "So stop asking, how do I get motivated? Ask, what's the smallest ugly piece I can leave half-finished?"
+    },
+    {
+      "text": "Write two bad lines. Walk away mid-sentence."
+    },
+    {
+      "text": "Leave one loop open tonight, and watch your brain drag you back tomorrow."
+    }
+  ]
+}

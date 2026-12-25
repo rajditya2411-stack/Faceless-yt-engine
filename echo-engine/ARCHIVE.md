@@ -76,3 +76,8 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Hook:** Want to pay for just the phone case? Check who ticked that box.
 - **SIE:** graphics:100.0, motion:88.89, editing:100.0 | **Findings:** cue_without_visible_change
 - **Lesson:** - **Project:** `echo-engine/default-effect`
+
+## `psychological-reactance` — ECHO — Psychological Reactance (2026-12-25, `rotated`)
+- **Meta:** 6 lines / 79w · voice:am_michael (1.06x) | **Output:** `echo vids/psychological-reactance.mp4`
+- **Hook:** You wanted their attention until they actually gave it to you.
+- **Notes:** Rotated out of rolling 5-project window when `open-loop-start` entered; retired dating/relationship lane.
