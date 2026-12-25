@@ -88,9 +88,11 @@
       "revision": "v1",
       "file": "trial vids/us-chip-security-act--render-on2vaqf5--v1.mp4",
       "sha256": "10048e0d6c67a872483c8dab74b5e1083004c49e79ce933cef961d7e02d73848",
-      "approved": false,
-      "status": "pending",
-      "notes": "DEXON serious tone, 1.18x Habib, 100% real SS/photos + bespoke motion graphics, 0 generated B-roll, signal_to_noise_nomelody -> dexon_verdict"
+      "approved": true,
+      "status": "approved",
+      "notes": "DEXON serious tone, 1.18x Habib, 100% real SS/photos + bespoke motion graphics, 0 generated B-roll, signal_to_noise_nomelody -> dexon_verdict",
+      "promoted_path": "dexon vids/us-chip-security-act.mp4",
+      "sie_feedback_sha256": "75d95dcdc9333fbb08c9d47bd47b5c1ca96d01fe434efb2ef3ee739067135995"
     }
   ]
 }
