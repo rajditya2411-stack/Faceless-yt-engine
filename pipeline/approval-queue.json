@@ -23,42 +23,6 @@
       "resolved_at": "2026-12-24T06:56:00+00:00"
     },
     {
-      "engine": "minimalism",
-      "slug": "china-robots",
-      "video": "trial vids/china-robots--render-1ck96gji--v1.mp4",
-      "sha256": "ee05031348d5a038a1e4301bf266fbdfb4fd709afbdaf625cf157ec45fe4a696",
-      "packet": "minimalism-engine/china-robots/renders/gateway/render-1ck96gji",
-      "status": "unapproved",
-      "created_at": "2026-12-24T11:53:07+00:00"
-    },
-    {
-      "engine": "minimalism",
-      "slug": "eim1-wedding",
-      "video": "trial vids/eim1-wedding--render-t8gbqnlc--v1.mp4",
-      "sha256": "43dac50ab5c8eebf61535b033f891d3018ec92f9c1e3ead7e3de292e86fd1b80",
-      "packet": "minimalism-engine/eim1-wedding/renders/gateway/render-t8gbqnlc",
-      "status": "unapproved",
-      "created_at": "2026-12-24T12:04:11+00:00"
-    },
-    {
-      "engine": "minimalism",
-      "slug": "eim1-wedding",
-      "video": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc/candidate.mp4",
-      "sha256": "14ba0fbdf61da0ecb6af591aac94e668ff3f2c5a490ecf3377266f4cca593d8d",
-      "packet": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc",
-      "status": "unapproved",
-      "created_at": "2026-12-24T12:59:39+00:00"
-    },
-    {
-      "engine": "minimalism",
-      "slug": "china-robots",
-      "video": "minimalism-engine/china-robots/renders/gateway/render-95hz4wp2/candidate.mp4",
-      "sha256": "3c9741d784d202c4fa575ddb8fa5faefc2db2ef8d2d3f0148873d9e1775bb669",
-      "packet": "minimalism-engine/china-robots/renders/gateway/render-95hz4wp2",
-      "status": "unapproved",
-      "created_at": "2026-12-24T13:01:44+00:00"
-    },
-    {
       "project": "eim1-wedding",
       "engine": "minimalism",
       "packet": "render-n08vcbcc",
@@ -85,46 +49,28 @@
       "promoted_path": "dexon vids/china-robots.mp4"
     },
     {
-      "engine": "echo",
-      "slug": "open-loop-start",
-      "video": "echo-engine/open-loop-start/renders/gateway/render-uh6ofexu/candidate.mp4",
-      "sha256": "d42bcdb21522f1fe5d0434be6817066b39ce1a5149d10172b8b4dcf04b3faef2",
-      "packet": "echo-engine/open-loop-start/renders/gateway/render-uh6ofexu",
-      "status": "unapproved",
-      "created_at": "2026-12-25T07:54:51+00:00"
-    },
-    {
-      "engine": "echo",
-      "slug": "open-loop-start",
-      "video": "echo-engine/open-loop-start/renders/gateway/render-5aumenuz/candidate.mp4",
-      "sha256": "9bcea01adc7ead462cda316cba80c6e3a02025bd4f686dbf4abeb407c924e0fc",
-      "packet": "echo-engine/open-loop-start/renders/gateway/render-5aumenuz",
-      "status": "unapproved",
-      "created_at": "2026-12-25T08:20:59+00:00"
-    },
-    {
       "project": "open-loop-start",
       "engine": "echo",
       "packet": "render-5aumenuz",
-      "revision": "v2-library",
-      "file": "trial vids/open-loop-start--render-5aumenuz--v2-library.mp4",
+      "revision": "v2-bgm1",
+      "file": "echo vids/open-loop-start-bgm1.mp4",
       "sha256": "d35e6f1f114074cc475f2495e3a5fd7d8685b0e5d2fa694c1eab7b673f6bb486",
       "sie_feedback_sha256": "678281712d499b4790d5301d2410d09f729e8ad28914ceab0cc0c0423da4afff",
-      "approved": false,
-      "status": "unapproved",
+      "approved": true,
+      "status": "approved",
       "notes": "v2 motion graphics + voice-balanced echo_meanwhile->shared_filaments (CC BY 4.0) + un-ducked SFX"
     },
     {
       "project": "open-loop-start",
       "engine": "echo",
       "packet": "render-5aumenuz",
-      "revision": "v2-tyler",
-      "file": "trial vids/open-loop-start--render-5aumenuz--v2-tyler.mp4",
+      "revision": "v2-bgm2",
+      "file": "echo vids/open-loop-start-bgm2.mp4",
       "sha256": "1547786cba2dc41929e67780c0ffbafcbda5ac85bf3f4b78f72a893323b586ea",
       "sie_feedback_sha256": "678281712d499b4790d5301d2410d09f729e8ad28914ceab0cc0c0423da4afff",
-      "approved": false,
-      "status": "unapproved",
-      "notes": "v2 motion graphics + voice-balanced Tyler The Creator THANK YOU (copyrighted - user preview only) + un-ducked SFX"
+      "approved": true,
+      "status": "approved",
+      "notes": "v2 motion graphics + voice-balanced Tyler The Creator THANK YOU (4:36.2 drop) + un-ducked SFX"
     }
   ]
 }
