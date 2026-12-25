@@ -9,3 +9,8 @@
   2. Chromium/Skia subpixel glyph hinting on `workflowTrace`'s `mono(18)` `textBaseline: 'middle'` caused a 1,550-pixel hairline determinism mismatch; replacing with a bespoke 3-node Stitch harness diagram at `20px` `alphabetic` baseline passed 100% deterministically.
   3. Set `qualityCues` `at` right at animation *onset* (not mid-settle) so automated motion-cue checks align accurately with visible state changes.
 - **Approval Status:** Pending user review (`unapproved` in `pipeline/approval-queue.json`).
+
+
+## Final Approved `v2` Update (2026-12-24)
+- **Promoted:** `dexon vids/eim1-wedding.mp4` (`render-n08vcbcc`, SHA-256 `14ba0fbdf61da0ecb6af591aac94e668ff3f2c5a490ecf3377266f4cca593d8d`, `-14.09 LUFS / -1.46 dBTP`) — deleted from `trial vids/`.
+- **Fix applied:** Replaced generated hook/game B-roll with **4 real official *Heart of the Lake* screenshots** from `openai.com/index/surprising-agent-behavior-in-eim1/` (including `Jakub` logged-in staff avatar) + un-ducked Type-2 SFX & louder BGM. Locked `Real SS → Kinetic Type → Generated B-roll` rule across the repo.
