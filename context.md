@@ -1,5 +1,26 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2026-12-25 — `open-loop-start` (`bgm1`/`bgm2`), `earshot` 1.0.0, Real-SS Priority & Voice-Relative Mixing
+
+- **Promoted & Approved (deleted from `trial vids/`, `pipeline/approval-queue.json`: `0` unapproved):**
+  - **DEXON — *OpenAI EIM-1 Wedding (`v2`)*:** [dexon vids/eim1-wedding.mp4](dexon%20vids/eim1-wedding.mp4) (`render-n08vcbcc`, `58.54 s`, `6.59 MB`, `-14.09 LUFS / -1.46 dBTP`, SHA-256 `14ba0fbdf61da0ecb6af591aac94e668ff3f2c5a490ecf3377266f4cca593d8d`). Replaced generated hook/game B-roll with **4 real official *Heart of the Lake* screenshots** from `openai.com/index/surprising-agent-behavior-in-eim1/` (including `Jakub` staff avatar) + un-ducked Type-2 SFX & audible BGM.
+  - **DEXON — *China Robot Rules (`v2`)*:** [dexon vids/china-robots.mp4](dexon%20vids/china-robots.mp4) (`render-95hz4wp2`, `35.98 s`, `4.55 MB`, `-14.11 LUFS / -1.52 dBTP`, SHA-256 `3c9741d784d202c4fa575ddb8fa5faefc2db2ef8d2d3f0148873d9e1775bb669`). Replaced **all 4** generated B-roll plates with real press photos & article screenshots (The Guardian NOETIX humanoid, BBC humanoid + headline crop, AI Briefing Announcement No. 63, CC BY 3.0 Unitree Go2).
+  - **ECHO — *The Open-Loop Start (`v2`)*:** Two voice-balanced masters (`render-5aumenuz`, `39.58 s`, `4.83 MB`, `graphics: 100.0`, `motion: 100.0`, `editing: 100.0`, `rounded: 0`, rotated `psychological-reactance` into `echo-engine/ARCHIVE.md`):
+    - [echo vids/open-loop-start-bgm1.mp4](echo%20vids/open-loop-start-bgm1.mp4) (`echo_meanwhile` → `shared_filaments`, CC BY 4.0, `-14.35 LUFS / -1.25 dBTP`, SHA-256 `d35e6f1f114074cc475f2495e3a5fd7d8685b0e5d2fa694c1eab7b673f6bb486`).
+    - [echo vids/open-loop-start-bgm2.mp4](echo%20vids/open-loop-start-bgm2.mp4) (Tyler, The Creator — *"THANK YOU"* `4:36.2` drop, `-14.31 LUFS / -1.25 dBTP`, SHA-256 `1547786cba2dc41929e67780c0ffbafcbda5ac85bf3f4b78f72a893323b586ea`).
+- **Tools & Audio Engine:**
+  - Installed `yt-dlp 2026.12.12` in `C:\Users\inatel\.faceless-shorts\venv`.
+  - Fixed crushed sidechain SFX bug in both `minimalism-engine/scripts/render.py` and `echo-engine/scripts/render.py` (`[sx]` un-ducked at `volume=1.0`; only `[bg]` gently ducked).
+  - Embedded `Leonxlnx/earshot` 1.0.0 in `bgm-engine/vendor/earshot/` + 22 deduplicated CC BY 4.0 BGMs (`c5c2cc9`).
+- **New Permanent Rules Locked & Pushed (`5f04a39`, `4ea0fe5`, `d0bc88f`, `dd6ce85`):**
+  - **Strict Visual Priority (`Real SS → Kinetic Type → Generated B-roll`)** across `AGENTS.md`, `profiles/DEXON.md`, `minimalism-engine/NEWS.md`, `minimalism-engine/SKILL.md`, `tokenizer/DIRECTOR.md`, `gateway/lessons.md` (Lesson #07).
+  - **Auto-delete promoted MP4s from `trial vids/`** (`AGENTS.md`).
+  - **DEXON `serious` / `normal` tone rule** + **Ralston / Ronny Mitchell / Kallaway** Triple Hook, mid-video rehook, receipts/share-rate & counterposition (`profiles/DEXON.md`).
+  - **ECHO Applied Psychology (`Spot + Build`)** + **`@bitterbuilds`** anti-textbook arc & fluid motion graphics over rigid box layouts (`profiles/ECHO.md`).
+  - **Voice-relative audio mixing** (`bgm-engine/SKILL.md`): measure `volumedetect` first → narration `~-17.5 dB` RMS, BGM `~13 dB` below + `-4 dB @ 1.2 kHz` EQ carve + `threshold=0.04:ratio=3.0` sidechain ducking, un-ducked SFX peaks `-10.5 dB`.
+- **Up Next (waiting on Habib MP3 in `Dexon vns/`):**
+  - **DEXON `#1` — *US Chip Security Act (`S. 6088`)* (`serious` tone):** Shortened ~114-word script delivered (House `331–0`, Senate unanimous, Jensen Huang testimony, `AI OVERWATCH` + `Chip Security` + `MATCH` Acts, Nvidia/AMD `~5%` drop, lifecycle silicon tracking). Build with real screenshots/photos as soon as Habib MP3 arrives.
+
 ## 2026-12-24 — Dual Ship (`illusion-of-transparency` + `opus-5-6-launch`), `bgm-engine`, DEXON Rebrand & Retention
 
 - **Promoted & Uploaded (removed from `trial vids/`, fed into SIE via `sie approve`):**
