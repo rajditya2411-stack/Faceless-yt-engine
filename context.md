@@ -26,6 +26,10 @@
   - Audio: `library:dexon_signal_to_noise_nomelody` (`-20.5 dB`) → `dexon_verdict` (`-19.5 dB` @ `29.6 s`) + un-ducked Type-2 SFX cues.
   - Engine fix: Added `--disable-accelerated-2d-canvas` in `minimalism-engine/scripts/render.py` to fix Windows Chrome Skia GPU→CPU AA determinism drift.
   - Rolling window: rotated `opus56` (manual) and `gpt-ada-voyager` (auto-archived; pinned MP4 safe in `dexon vids/gpt-ada-voyager.mp4`).
+- **Deep Codebase Cleanup Completed (`~1.42 GB` freed, 63 items deleted):**
+  - **List 1 cleared:** `bgm-engine/.cache/`, `clipping-engine/.local/`, `character-engine/dry-footprint/stills/stitch-chrome-cache/`, 4 stray Dec 3 PNGs in `trial vids/` (`TRIAL_VIDS_COUNT: 0`), `audit-tests.log`, `cleanup-inventory.txt`, root stray Nishi MP3, `faceless-shorts-skill.zip`, `sculta-main.zip`, `out/{ada-study,opus56-research,cypher-style}/`, 8 obsolete root `.md` handoffs/blueprints, and all **16 stray `.mp4`s** in `neubrutalism-engine/`. **All 6 engine folders now have `0` `.mp4` files.**
+  - **List 2 selected cleared:** `-clipping temp data/`, `supoclip/`, `phase1/`–`phase5/`, `blender-research/`, `{ECHOweek1,robloxweek1,week4list}.json`, older fixture/demo/test folders inside `echo-engine/` & `minimalism-engine/`, and duplicate `roblox-reels skill/` & `sculta-city-builder skill/` backups.
+  - **Intact (user kept):** `VoiceStudio-main/`, `character-engine/roblox/`, `neubrutalism-engine/` project folders (minus MP4s), `REMOTION/`, `out/selwick/`, `sculta-main/`, `sculta-upgrade/`, `{guide,codex,writing,voicestudio-build}.md`, and all active List 3 engines/skills/channels.
 - **Up Next:** Ready for next video script/voiceover.
 
 ## 2026-12-24 — Dual Ship (`illusion-of-transparency` + `opus-5-6-launch`), `bgm-engine`, DEXON Rebrand & Retention
