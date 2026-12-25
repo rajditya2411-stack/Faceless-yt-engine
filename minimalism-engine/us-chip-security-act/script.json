@@ -1,0 +1,52 @@
+{
+  "title": "DEXON | US Chip Security Act (S. 6088) — Location Tracking Inside AI Chips",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-25T09_19_12_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.18,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "library:dexon_signal_to_noise_nomelody",
+    "bed_gain_db": -20.5,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 29.6,
+        "end": 39.21,
+        "gain_db": -19.5,
+        "fade": 0.45
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-us-chip-security-act",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "The US just voted 331 to zero to put location tracking inside AI chips."
+    },
+    {
+      "text": "This isn't a trade rule anymore. It's a GPS collar on compute."
+    },
+    {
+      "text": "In December 2026, Congress passed Bill S. 6088 right after Nvidia CEO Jensen Huang testified over reports of GPUs getting smuggled into China."
+    },
+    {
+      "text": "The bill stacks three rules."
+    },
+    {
+      "text": "AI Overwatch blocks Blackwell-class chips. The Chip Security Act mandates built-in location tracking, and the MATCH Act pressures toolmakers like ASML."
+    },
+    {
+      "text": "Nvidia and AMD dropped 5% on the vote because chipmakers aren't just guarding the factory door anymore."
+    },
+    {
+      "text": "They're tracking where the silicon lives for its entire life."
+    }
+  ]
+}

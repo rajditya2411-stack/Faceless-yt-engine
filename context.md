@@ -18,8 +18,14 @@
   - **DEXON `serious` / `normal` tone rule** + **Ralston / Ronny Mitchell / Kallaway** Triple Hook, mid-video rehook, receipts/share-rate & counterposition (`profiles/DEXON.md`).
   - **ECHO Applied Psychology (`Spot + Build`)** + **`@bitterbuilds`** anti-textbook arc & fluid motion graphics over rigid box layouts (`profiles/ECHO.md`).
   - **Voice-relative audio mixing** (`bgm-engine/SKILL.md`): measure `volumedetect` first → narration `~-17.5 dB` RMS, BGM `~13 dB` below + `-4 dB @ 1.2 kHz` EQ carve + `threshold=0.04:ratio=3.0` sidechain ducking, un-ducked SFX peaks `-10.5 dB`.
-- **Up Next (waiting on Habib MP3 in `Dexon vns/`):**
-  - **DEXON `#1` — *US Chip Security Act (`S. 6088`)* (`serious` tone):** Shortened ~114-word script delivered (House `331–0`, Senate unanimous, Jensen Huang testimony, `AI OVERWATCH` + `Chip Security` + `MATCH` Acts, Nvidia/AMD `~5%` drop, lifecycle silicon tracking). Build with real screenshots/photos as soon as Habib MP3 arrives.
+- **DEXON `#1` — *US Chip Security Act (`S. 6088`)* (`v1`, `serious` tone) — STAGED FOR APPROVAL (`trial vids/`):**
+  - Candidate: [trial vids/us-chip-security-act--render-on2vaqf5--v1.mp4](trial%20vids/us-chip-security-act--render-on2vaqf5--v1.mp4) (`render-on2vaqf5`, `39.21 s`, `7.66 MB`, `1.18×` Habib VO, `-14.0 LUFS / -1.6 dBTP`, `LRA: 1.9 LU`, SHA-256 `10048e0d6c67a872483c8dab74b5e1083004c49e79ce933cef961d7e02d73848`).
+  - Scores: `graphics: 100.0 (30)`, `widgets: 100.0 (4)`, `editing: 100.0 (4)`, `motion: 84.62 (11/13)` (`2` timing advisories: `three_snap`, `factory_trace`), `rounded_paths_observed: 0`, `blackdetect: ZERO`.
+  - Visuals: **100% real photos & Wikipedia browser screenshots (0 generated B-roll)** + bespoke Canvas 2D motion graphics (reticle lock on Blackwell die, live die radar, dual `NVDA -4.6% / AMD -5.8%` drop chart, orthogonal lifecycle trace) + open kinetic typography.
+  - Audio: `library:dexon_signal_to_noise_nomelody` (`-20.5 dB`) → `dexon_verdict` (`-19.5 dB` @ `29.6 s`) + un-ducked Type-2 SFX cues.
+  - Engine fix: Added `--disable-accelerated-2d-canvas` in `minimalism-engine/scripts/render.py` to fix Windows Chrome Skia GPU→CPU AA determinism drift.
+  - Rolling window: rotated `opus56` (manual) and `gpt-ada-voyager` (auto-archived; pinned MP4 safe in `dexon vids/gpt-ada-voyager.mp4`). `pipeline/approval-queue.json`: **`1` unapproved**.
+- **Up Next:** Awaiting user review (`uploaded`) on `us-chip-security-act`.
 
 ## 2026-12-24 — Dual Ship (`illusion-of-transparency` + `opus-5-6-launch`), `bgm-engine`, DEXON Rebrand & Retention
 

@@ -1,0 +1,872 @@
+{
+  "title": "DEXON | US Chip Security Act (S. 6088) — Location Tracking Inside AI Chips",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "eim1-wedding",
+      "china-robots"
+    ]
+  },
+  "summary": {
+    "total_beats": 7,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "alert_rejection",
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "voted",
+      "location",
+      "tracking",
+      "chips",
+      "isn't",
+      "trade",
+      "rule",
+      "anymore",
+      "GPS",
+      "collar",
+      "compute",
+      "December",
+      "Congress",
+      "passed",
+      "Bill",
+      "right",
+      "Nvidia",
+      "CEO",
+      "Jensen",
+      "Huang",
+      "testified",
+      "reports",
+      "GPUs",
+      "getting",
+      "smuggled",
+      "China",
+      "bill",
+      "stacks",
+      "rules",
+      "Overwatch",
+      "Blackwell",
+      "class",
+      "chips",
+      "Security",
+      "Act",
+      "mandates",
+      "built",
+      "location",
+      "tracking",
+      "MATCH",
+      "pressures",
+      "toolmakers",
+      "ASML",
+      "Nvidia",
+      "AMD",
+      "vote",
+      "chipmakers",
+      "aren't",
+      "guarding",
+      "factory",
+      "door",
+      "anymore",
+      "They're",
+      "tracking",
+      "silicon",
+      "lives",
+      "entire",
+      "life"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The US just voted 331 to zero to put location tracking inside AI chips.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "voted",
+          "stem": "vot",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "location",
+          "stem": "location",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            45
+          ]
+        },
+        {
+          "token": "tracking",
+          "stem": "track",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            54
+          ]
+        },
+        {
+          "token": "chips",
+          "stem": "chip",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.68,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "This isn't a trade rule anymore. It's a GPS collar on compute.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "trade",
+          "stem": "trade",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ]
+        },
+        {
+          "token": "rule",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "anymore",
+          "stem": "anymore",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            31
+          ]
+        },
+        {
+          "token": "GPS",
+          "stem": "gps",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            43
+          ]
+        },
+        {
+          "token": "collar",
+          "stem": "collar",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ]
+        },
+        {
+          "token": "compute",
+          "stem": "compute",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            61
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.68,
+        "end": 8.94,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In December 2026, Congress passed Bill S. 6088 right after Nvidia CEO Jensen Huang testified over reports of GPUs getting smuggled into China.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2026",
+          "span": [
+            12,
+            16
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "Congress",
+          "stem": "congress",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            26
+          ]
+        },
+        {
+          "token": "passed",
+          "stem": "pas",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            33
+          ]
+        },
+        {
+          "token": "Bill",
+          "stem": "bill",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            38
+          ]
+        },
+        {
+          "token": "right",
+          "stem": "right",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            52
+          ]
+        },
+        {
+          "token": "Nvidia",
+          "stem": "nvidia",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            65
+          ]
+        },
+        {
+          "token": "CEO",
+          "stem": "ceo",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            69
+          ]
+        },
+        {
+          "token": "Jensen",
+          "stem": "jensen",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            76
+          ]
+        },
+        {
+          "token": "Huang",
+          "stem": "huang",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            82
+          ]
+        },
+        {
+          "token": "testified",
+          "stem": "testifi",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            92
+          ]
+        },
+        {
+          "token": "reports",
+          "stem": "report",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            105
+          ]
+        },
+        {
+          "token": "GPUs",
+          "stem": "gpu",
+          "status": "ONLINE / NEW",
+          "span": [
+            109,
+            113
+          ]
+        },
+        {
+          "token": "getting",
+          "stem": "get",
+          "status": "ONLINE / NEW",
+          "span": [
+            114,
+            121
+          ]
+        },
+        {
+          "token": "smuggled",
+          "stem": "smuggl",
+          "status": "ONLINE / NEW",
+          "span": [
+            122,
+            130
+          ]
+        },
+        {
+          "token": "China",
+          "stem": "china",
+          "status": "ONLINE / NEW",
+          "span": [
+            136,
+            141
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.38,
+        "end": 18.86,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The bill stacks three rules.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "bill",
+          "stem": "bill",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            8
+          ]
+        },
+        {
+          "token": "stacks",
+          "stem": "stack",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            15
+          ]
+        },
+        {
+          "token": "rules",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            27
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.6,
+        "end": 20.88,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "AI Overwatch blocks Blackwell-class chips. The Chip Security Act mandates built-in location tracking, and the MATCH Act pressures toolmakers like ASML.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "alert_rejection",
+          "category": "notifications",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:blocked",
+          "recommended_widgets": [
+            "notificationToast",
+            "trendPill",
+            "speechBubble"
+          ],
+          "widget_cooldowns": {},
+          "note": "High-contrast conflict/alert beat.",
+          "span": [
+            13,
+            19
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Overwatch",
+          "stem": "overwatch",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            12
+          ]
+        },
+        {
+          "token": "Blackwell",
+          "stem": "blackwell",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            29
+          ]
+        },
+        {
+          "token": "class",
+          "stem": "class",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ]
+        },
+        {
+          "token": "chips",
+          "stem": "chip",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            41
+          ]
+        },
+        {
+          "token": "Security",
+          "stem": "security",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            60
+          ]
+        },
+        {
+          "token": "Act",
+          "stem": "act",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            64
+          ]
+        },
+        {
+          "token": "mandates",
+          "stem": "mandate",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            73
+          ]
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            79
+          ]
+        },
+        {
+          "token": "location",
+          "stem": "location",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            91
+          ]
+        },
+        {
+          "token": "tracking",
+          "stem": "track",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            100
+          ]
+        },
+        {
+          "token": "MATCH",
+          "stem": "match",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            115
+          ]
+        },
+        {
+          "token": "pressures",
+          "stem": "pressure",
+          "status": "ONLINE / NEW",
+          "span": [
+            120,
+            129
+          ]
+        },
+        {
+          "token": "toolmakers",
+          "stem": "toolmaker",
+          "status": "ONLINE / NEW",
+          "span": [
+            130,
+            140
+          ]
+        },
+        {
+          "token": "ASML",
+          "stem": "asml",
+          "status": "ONLINE / NEW",
+          "span": [
+            146,
+            150
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_05a_cascade",
+          "reason": "stem:pressure",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.46,
+        "end": 29.46,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Nvidia and AMD dropped 5% on the vote because chipmakers aren't just guarding the factory door anymore.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "5%",
+          "span": [
+            23,
+            25
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Nvidia",
+          "stem": "nvidia",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "AMD",
+          "stem": "amd",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            14
+          ]
+        },
+        {
+          "token": "vote",
+          "stem": "vote",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        },
+        {
+          "token": "chipmakers",
+          "stem": "chipmaker",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            56
+          ]
+        },
+        {
+          "token": "aren't",
+          "stem": "arent",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            63
+          ]
+        },
+        {
+          "token": "guarding",
+          "stem": "guard",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            77
+          ]
+        },
+        {
+          "token": "factory",
+          "stem": "factory",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            89
+          ]
+        },
+        {
+          "token": "door",
+          "stem": "door",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            94
+          ]
+        },
+        {
+          "token": "anymore",
+          "stem": "anymore",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            102
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "dropped",
+          "action": "show change in magnitude",
+          "span": [
+            15,
+            22
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.04,
+        "end": 35.52,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They're tracking where the silicon lives for its entire life.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "They're",
+          "stem": "theyre",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "tracking",
+          "stem": "track",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            16
+          ]
+        },
+        {
+          "token": "silicon",
+          "stem": "silicon",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            34
+          ]
+        },
+        {
+          "token": "lives",
+          "stem": "live",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ]
+        },
+        {
+          "token": "entire",
+          "stem": "entire",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ]
+        },
+        {
+          "token": "life",
+          "stem": "life",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            60
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.14,
+        "end": 38.9,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 3,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

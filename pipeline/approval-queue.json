@@ -71,6 +71,26 @@
       "approved": true,
       "status": "approved",
       "notes": "v2 motion graphics + voice-balanced Tyler The Creator THANK YOU (4:36.2 drop) + un-ducked SFX"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "us-chip-security-act",
+      "video": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5/candidate.mp4",
+      "sha256": "10048e0d6c67a872483c8dab74b5e1083004c49e79ce933cef961d7e02d73848",
+      "packet": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5",
+      "status": "unapproved",
+      "created_at": "2026-12-25T09:48:46+00:00"
+    },
+    {
+      "project": "us-chip-security-act",
+      "engine": "minimalism",
+      "packet": "render-on2vaqf5",
+      "revision": "v1",
+      "file": "trial vids/us-chip-security-act--render-on2vaqf5--v1.mp4",
+      "sha256": "10048e0d6c67a872483c8dab74b5e1083004c49e79ce933cef961d7e02d73848",
+      "approved": false,
+      "status": "pending",
+      "notes": "DEXON serious tone, 1.18x Habib, 100% real SS/photos + bespoke motion graphics, 0 generated B-roll, signal_to_noise_nomelody -> dexon_verdict"
     }
   ]
 }

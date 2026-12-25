@@ -252,6 +252,7 @@ async def render_browser(project, args, quality_attempt, inputs=None, timing=Non
         async with async_playwright() as p:
             browser = await p.chromium.launch(**browser_options(p), args=[
                 "--force-color-profile=srgb",
+                "--disable-accelerated-2d-canvas",
                 "--disable-background-timer-throttling",
                 "--disable-renderer-backgrounding",
             ])

@@ -1,0 +1,175 @@
+{
+  "entries": [
+    {
+      "file": "ss-capitol.png",
+      "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "156aeefe30d6e72c22075c2e800877da268925fb8ba3713b97cfbf296c1c011c",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "hook",
+      "purpose": "Real photo (Wikimedia Commons): US Capitol east front",
+      "redactions": []
+    },
+    {
+      "file": "ss-blackwell.png",
+      "url": "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "add9ca0410bd4c14b5e222e6b912dfb4a1d7c2e6b26cbc61256cafb3f6c3d924",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        140,
+        1280,
+        580
+      ],
+      "shot": "hook",
+      "purpose": "Real photo (CC BY 3.0, Wikimedia Commons / Geekerwan): NVIDIA GB200 dual Blackwell GPU & Grace CPU board",
+      "redactions": []
+    },
+    {
+      "file": "ss-blackwell-wide.png",
+      "url": "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "ea92e29a5feb88fa1a2918b6926b74961c4172c70cc573d151dcd1a3df17f283",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        140,
+        0,
+        1140,
+        720
+      ],
+      "shot": "three_rules",
+      "purpose": "Real photo (CC BY 3.0, Wikimedia Commons / Geekerwan): NVIDIA GB200 labeled dual Blackwell board",
+      "redactions": []
+    },
+    {
+      "file": "ss-wiki-bill.png",
+      "url": "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "b5078498aa36bf2064c3a5e6126c64513e26afeaf9a4bd94dbc27e90e9828066",
+      "source_dims": [
+        870,
+        594
+      ],
+      "crop_rect": [
+        0,
+        0,
+        818,
+        594
+      ],
+      "shot": "bill_context",
+      "purpose": "Real browser screenshot (Wikipedia, Dec 25 2026): Export Controls Modernization Act of 2026 (S. 6088) summary and House 331-0 / Senate unanimous consent vote",
+      "redactions": []
+    },
+    {
+      "file": "ss-wiki-track.png",
+      "url": "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026#Provisions",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "8d1914cb7ea43f7dec8c238da82c85ee89e8f5fe374a8c660f721729f9e0cf23",
+      "source_dims": [
+        810,
+        345
+      ],
+      "crop_rect": [
+        0,
+        18,
+        810,
+        327
+      ],
+      "shot": "factory_pivot",
+      "purpose": "Real browser screenshot (Wikipedia Provisions): Act requires chipmakers to track product locations",
+      "redactions": []
+    },
+    {
+      "file": "ss-jensen.png",
+      "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "c0bb966e15f90b7b091151a02d5f1af81bb5b9586f24bf79d476320eb157a6a8",
+      "source_dims": [
+        640,
+        820
+      ],
+      "crop_rect": [
+        0,
+        0,
+        640,
+        820
+      ],
+      "shot": "jensen_testimony",
+      "purpose": "Real photo (CC BY 4.0, Wikimedia Commons): Jensen Huang at Stanford (April 2026)",
+      "redactions": []
+    },
+    {
+      "file": "ss-gpu-h100.png",
+      "url": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_007.png",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "5b1f50f8dd8bdb5072b5b8fb78a27f4d81b11d5a3188d4415238038fb22931d3",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "jensen_testimony",
+      "purpose": "Real photo (CC BY 3.0, Wikimedia Commons / Geekerwan): NVIDIA H100 datacenter GPU",
+      "redactions": []
+    },
+    {
+      "file": "ss-euv.png",
+      "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "14a0936b2bde2f72f2c6981375350c09d9f3f787fcdcd7a15c56f183e8b05129",
+      "source_dims": [
+        960,
+        640
+      ],
+      "crop_rect": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "shot": "asml_match",
+      "purpose": "Real photo (Wikimedia Commons / Public Domain): Extreme ultraviolet (EUV) lithography machine in cleanroom",
+      "redactions": []
+    },
+    {
+      "file": "ss-asml-hq.png",
+      "url": "https://en.wikipedia.org/wiki/ASML_Holding",
+      "captured_at": "2026-12-25T15:08:06.235622+05:30",
+      "sha256": "85193f21eed555f24562496b74242229e701a31f669aadc0f1a9c53d29bf30e3",
+      "source_dims": [
+        640,
+        760
+      ],
+      "crop_rect": [
+        0,
+        0,
+        640,
+        760
+      ],
+      "shot": "asml_match",
+      "purpose": "Real photo (Wikimedia Commons): ASML headquarters building 8 in Veldhoven",
+      "redactions": []
+    }
+  ]
+}

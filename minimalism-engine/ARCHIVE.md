@@ -112,3 +112,13 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Hook:** This timeout used to be five seconds. Git found the commit where it changed to thirty.
 - **SIE:** motion:83.33, editing:100.0, backgrounds:100.0 | **Findings:** cue_without_visible_change, long_low_change_hold
 - **Lesson:** Engine `minimalism`, format `cypher-editorial-v1`. Revised candidate `trial vids/minimalism--cypher-pilot--render-g_82oxxh--git-line-history.mp4`, SHA-256 `ac19ff306412cec23f7f5be4…
+
+## `opus56` — CYPHER | Can Opus 5.6 spot the trick? (2026-12-25, `rotated`)
+- **Meta:** 5 lines / 55w · voice:am_michael (1.02x) · rotated to keep rolling 5-project window (`gpt-ada-voyager`, `opus-5-6-launch`, `eim1-wedding`, `china-robots`, `us-chip-security-act`).
+- **Hook:** Did sales really double?
+
+## `gpt-ada-voyager` — DEXON | GPT-Ada Built a 5x Faster Chip — Locked Behind Voyager (2026-12-25, `rotated`)
+- **Meta:** 8 lines / 136w · 57.00s · voice:elevenlabs_habib (1.0x) · sha:96aab75875e9 | **Output:** `—`
+- **Hook:** OpenAI just dropped an AI that built a working Linux processor from plain text.
+- **SIE:** motion:100.0, editing:100.0, backgrounds:100.0 | **Findings:** none
+- **Lesson:** - **Imported ElevenLabs Habib audio bundle:** Registering `mode: "imported"`, `source_sha256`, `voice_sha256`, and `files` in `data/audio-provenance.json` let Normal + Gateway reus…
