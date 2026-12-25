@@ -60,8 +60,10 @@ Both `echo-engine/scripts/render.py` and `minimalism-engine/scripts/render.py` a
 ---
 
 ## Mixing Rules
-1. **Voice is always king, but BGM must stay listenable:** Beds sit around **`-16` to `-18 dB`** RMS before gentle sidechain ducking (`threshold=0.03:ratio=2.8`), never buried past `-24 dB` + heavy `ratio=6` ducking.
-2. **Keep Type-2 cues un-ducked and audible:** Place `cue` hits only on meaningful state changes (~`1` cue every `2–4 s`, never every caption pop), peaking roughly `-10` to `-14 dB` (never crushed under the BGM sidechain compressor).
+1. **Voice is always king — balance *relative to narration RMS*, never hardcoded raw dB:** Different voiceovers vary wildly (e.g., Habib `-17.5 dB` vs. Nishi `-24.1 dB`). Always measure `volumedetect` first:
+   - **Narration:** level to **`~-17.5 dB` RMS** (with gentle limiter at `-1.5 dB`).
+   - **BGM:** match **`~13 dB` below narration RMS** (`~-30.5 dB` RMS before ducking) + **`-4 dB` EQ carve @ `1.2 kHz`** + gentle sidechain ducking (`threshold=0.04:ratio=3.0:attack=20:release=340`) — warm and clearly listenable, never overshadowing the voice.
+2. **Keep Type-2 cues un-ducked and crisp:** Place `cue` hits only on meaningful state changes (~`1` cue every `2–4 s`, never every caption pop), peaking around **`-10.5 dB`** (never crushed under the BGM sidechain compressor and never louder than the voice).
 3. **Zero comedy SFX:** Never add boings, laugh tracks, vine booms, airhorns, cartoon pops, or slapstick sounds.
 4. **No `.mp4` or `.wav` clutter in Git:** Synthesized WAV caches live only in `bgm-engine/.cache/` (gitignored).
 5. **CLI preview:**
