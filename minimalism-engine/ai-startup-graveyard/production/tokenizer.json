@@ -1,0 +1,766 @@
+{
+  "title": "DEXON | 4 AI Startups That Hit the Graveyard in 2026",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "china-robots",
+      "us-chip-security-act"
+    ]
+  },
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [
+      "timeline_span"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "big",
+      "startups",
+      "graveyard",
+      "Character",
+      "chat",
+      "app",
+      "bankrupt",
+      "losing",
+      "month",
+      "Second",
+      "Rocket",
+      "India's",
+      "app",
+      "builder",
+      "shuts",
+      "December",
+      "funding",
+      "deal",
+      "failed",
+      "Third",
+      "website",
+      "name",
+      "shut",
+      "app",
+      "builder",
+      "Fourth",
+      "Flash",
+      "Bengaluru's",
+      "shopping",
+      "helper",
+      "shutting",
+      "raised",
+      "real",
+      "problem",
+      "Millions",
+      "people",
+      "love",
+      "trying",
+      "free",
+      "apps",
+      "wants",
+      "pay",
+      "actually",
+      "pay",
+      "won't",
+      "expect",
+      "names",
+      "list"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Four big AI startups hit the graveyard in 2026.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2026",
+          "span": [
+            42,
+            46
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "big",
+          "stem": "big",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            8
+          ]
+        },
+        {
+          "token": "startups",
+          "stem": "startup",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            20
+          ]
+        },
+        {
+          "token": "graveyard",
+          "stem": "graveyard",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            38
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "hit",
+          "action": "show the physical action",
+          "span": [
+            21,
+            24
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 3.32,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "First, Character.ai, the AI chat app, went bankrupt after losing 8 million a month.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Character",
+          "stem": "character",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            16
+          ]
+        },
+        {
+          "token": "chat",
+          "stem": "chat",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            32
+          ]
+        },
+        {
+          "token": "app",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            36
+          ]
+        },
+        {
+          "token": "bankrupt",
+          "stem": "bankrupt",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            51
+          ]
+        },
+        {
+          "token": "losing",
+          "stem": "los",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            64
+          ]
+        },
+        {
+          "token": "month",
+          "stem": "month",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            82
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_03a_strike_replace",
+          "reason": "stem:losing",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.32,
+        "end": 9.14,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Second, Rocket.new, India's AI app builder, shuts down December 31 after its next funding deal failed.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Second",
+          "stem": "second",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "Rocket",
+          "stem": "rocket",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            14
+          ]
+        },
+        {
+          "token": "India's",
+          "stem": "india",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        },
+        {
+          "token": "app",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            34
+          ]
+        },
+        {
+          "token": "builder",
+          "stem": "builder",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            42
+          ]
+        },
+        {
+          "token": "shuts",
+          "stem": "shut",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            49
+          ]
+        },
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            63
+          ]
+        },
+        {
+          "token": "funding",
+          "stem": "fund",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            89
+          ]
+        },
+        {
+          "token": "deal",
+          "stem": "deal",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            94
+          ]
+        },
+        {
+          "token": "failed",
+          "stem": "fail",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            101
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "reason": "stem:seconds",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 9.58,
+        "end": 15.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Third, Anything, which paid 2 million just for its website name, shut down its AI app builder too.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Third",
+          "stem": "third",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "website",
+          "stem": "website",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ]
+        },
+        {
+          "token": "name",
+          "stem": "name",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            63
+          ]
+        },
+        {
+          "token": "shut",
+          "stem": "shut",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            69
+          ]
+        },
+        {
+          "token": "app",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            85
+          ]
+        },
+        {
+          "token": "builder",
+          "stem": "builder",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            93
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "web_pixel_mosaic",
+          "reason": "stem:website",
+          "story_examples": {},
+          "reference_hints": [
+            "pixelGridBrowser (entity)"
+          ]
+        },
+        {
+          "id": "echo_sheet06_endpoint_contact_acknowledge",
+          "reason": "action:show a handoff",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "paid",
+          "action": "show a handoff",
+          "span": [
+            23,
+            27
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 16.32,
+        "end": 21.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Fourth, Flash AI, Bengaluru's AI shopping helper, is shutting down too, even with 13 million users and 12.5 million raised.",
+      "metrics": [
+        {
+          "kind": "count",
+          "value": "13 million users",
+          "span": [
+            82,
+            98
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Fourth",
+          "stem": "fourth",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "Flash",
+          "stem": "flash",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ]
+        },
+        {
+          "token": "Bengaluru's",
+          "stem": "bengaluru",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            29
+          ]
+        },
+        {
+          "token": "shopping",
+          "stem": "shop",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            41
+          ]
+        },
+        {
+          "token": "helper",
+          "stem": "helper",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ]
+        },
+        {
+          "token": "shutting",
+          "stem": "shut",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            61
+          ]
+        },
+        {
+          "token": "raised",
+          "stem": "rais",
+          "status": "ONLINE / NEW",
+          "span": [
+            116,
+            122
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.84,
+        "end": 28.78,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "But here's the real problem.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            19
+          ]
+        },
+        {
+          "token": "problem",
+          "stem": "problem",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 28.82,
+        "end": 30.46,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Millions of people love trying free AI apps. Almost nobody wants to pay for them.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Millions",
+          "stem": "million",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "token": "people",
+          "stem": "people",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            18
+          ]
+        },
+        {
+          "token": "love",
+          "stem": "love",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "trying",
+          "stem": "try",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ]
+        },
+        {
+          "token": "free",
+          "stem": "free",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            35
+          ]
+        },
+        {
+          "token": "apps",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            43
+          ]
+        },
+        {
+          "token": "wants",
+          "stem": "want",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            64
+          ]
+        },
+        {
+          "token": "pay",
+          "stem": "pay",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            71
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 31.06,
+        "end": 34.94,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Would you actually pay? Because if you won't, expect more names on this list.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "actually",
+          "stem": "actually",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            18
+          ]
+        },
+        {
+          "token": "pay",
+          "stem": "pay",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            22
+          ]
+        },
+        {
+          "token": "won't",
+          "stem": "wont",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            44
+          ]
+        },
+        {
+          "token": "expect",
+          "stem": "expect",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            52
+          ]
+        },
+        {
+          "token": "names",
+          "stem": "name",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            63
+          ]
+        },
+        {
+          "token": "list",
+          "stem": "list",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            76
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "reason": "stem:actually",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 35.34,
+        "end": 38.62,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 4,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

@@ -31,7 +31,12 @@
   - **List 2 selected cleared:** `-clipping temp data/`, `supoclip/`, `phase1/`–`phase5/`, `blender-research/`, `{ECHOweek1,robloxweek1,week4list}.json`, older fixture/demo/test folders inside `echo-engine/` & `minimalism-engine/`, and duplicate `roblox-reels skill/` & `sculta-city-builder skill/` backups.
   - **Deep Cleanup Part 2 (`~10 GB` freed):** Deleted `guide.md` and `VoiceStudio-main/` (`~131k` files); kept `G:\VoiceStudio-full.zip` (`8.08 GB`), `narration/`, and `shared/voices/nishi_ref.wav` + `nishi.json` intact.
   - **Intact (user kept):** `character-engine/roblox/`, `neubrutalism-engine/` project folders (minus MP4s), `REMOTION/`, `out/selwick/`, `sculta-main/`, `sculta-upgrade/`, `{codex,writing,voicestudio-build}.md`, and all active List 3 engines/skills/channels.
-- **Up Next:** Ready for next video script/voiceover.
+- **DEXON `#2` — *4 AI Startups That Hit the Graveyard in 2026* (`v1`, `serious` tone) — STAGED FOR APPROVAL (`trial vids/`):**
+  - Candidate: [trial vids/ai-startup-graveyard--render-bc_pbso5--v1.mp4](trial%20vids/ai-startup-graveyard--render-bc_pbso5--v1.mp4) (`render-bc_pbso5`, `38.94 s`, `5.77 MB`, `1.16×` Habib VO, `-14.0 LUFS / -1.5 dBTP`, `LRA: 2.0 LU`, SHA-256 `331a663903c3f534c320c78ea1d716fae523b50e27efa2d093ccc88bc77395b9`).
+  - Scores: `graphics: 100.0 (24)`, `widgets: 100.0 (3)`, `editing: 100.0 (4)`, `motion: 75.0 (9/12; 3 timing advisories)`, `rounded_paths_observed: 0`, `blackdetect: ZERO`.
+  - Visuals: **0 generated B-roll** — 100% real official/press screenshots (`blog.character.ai`, `techcrunch.com`, `rocket.new`, `anything.com`, `flash.co` *"It's time to say goodbye"*) + open kinetic type + `TRYING FREE AI vs PAYING FOR IT` contrast bars + 4→5 slot loop.
+  - Audio: `library:dexon_hidden_agenda` (`-22.5 dB`) → `dexon_verdict` (`-21.5 dB` @ `28.8 s`), `bgm_bed.wav` RMS `-21.4 dB` pre-ducking (listenable, not too loud) + un-ducked Type-2 SFX cues.
+- **Up Next:** Awaiting user review (`uploaded`) on `ai-startup-graveyard`.
 
 ## 2026-12-24 — Dual Ship (`illusion-of-transparency` + `opus-5-6-launch`), `bgm-engine`, DEXON Rebrand & Retention
 

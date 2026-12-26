@@ -93,6 +93,26 @@
       "notes": "DEXON serious tone, 1.18x Habib, 100% real SS/photos + bespoke motion graphics, 0 generated B-roll, signal_to_noise_nomelody -> dexon_verdict",
       "promoted_path": "dexon vids/us-chip-security-act.mp4",
       "sie_feedback_sha256": "75d95dcdc9333fbb08c9d47bd47b5c1ca96d01fe434efb2ef3ee739067135995"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "ai-startup-graveyard",
+      "video": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-bc_pbso5/candidate.mp4",
+      "sha256": "331a663903c3f534c320c78ea1d716fae523b50e27efa2d093ccc88bc77395b9",
+      "packet": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-bc_pbso5",
+      "status": "unapproved",
+      "created_at": "2026-12-26T07:40:04+00:00"
+    },
+    {
+      "project": "ai-startup-graveyard",
+      "engine": "minimalism",
+      "packet": "render-bc_pbso5",
+      "revision": "v1",
+      "file": "trial vids/ai-startup-graveyard--render-bc_pbso5--v1.mp4",
+      "sha256": "331a663903c3f534c320c78ea1d716fae523b50e27efa2d093ccc88bc77395b9",
+      "approved": false,
+      "status": "pending",
+      "notes": "DEXON serious tone, 1.16x Habib, 100% real official SS (Character.ai, TechCrunch, Rocket.new, Anything.com, Flash.co), dexon_hidden_agenda -> dexon_verdict"
     }
   ]
 }

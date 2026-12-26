@@ -1,0 +1,55 @@
+{
+  "title": "DEXON | 4 AI Startups That Hit the Graveyard in 2026",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-26T07_28_20_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.16,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "library:dexon_hidden_agenda",
+    "bed_gain_db": -22.5,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 28.8,
+        "end": 39.3,
+        "gain_db": -21.5,
+        "fade": 0.45
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-ai-startup-graveyard",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "Four big AI startups hit the graveyard in 2026."
+    },
+    {
+      "text": "First, Character.ai, the AI chat app, went bankrupt after losing 8 million a month."
+    },
+    {
+      "text": "Second, Rocket.new, India's AI app builder, shuts down December 31 after its next funding deal failed."
+    },
+    {
+      "text": "Third, Anything, which paid 2 million just for its website name, shut down its AI app builder too."
+    },
+    {
+      "text": "Fourth, Flash AI, Bengaluru's AI shopping helper, is shutting down too, even with 13 million users and 12.5 million raised."
+    },
+    {
+      "text": "But here's the real problem."
+    },
+    {
+      "text": "Millions of people love trying free AI apps. Almost nobody wants to pay for them."
+    },
+    {
+      "text": "Would you actually pay? Because if you won't, expect more names on this list."
+    }
+  ]
+}

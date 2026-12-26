@@ -1,0 +1,99 @@
+{
+  "entries": [
+    {
+      "file": "ss-character-logo.png",
+      "url": "https://blog.character.ai/",
+      "captured_at": "2026-12-26T13:03:51.100930+05:30",
+      "sha256": "28ad77a104591f35aa42c851a11001f525a2faf5140bf6f4e363eb002286dd52",
+      "source_dims": [
+        1280,
+        660
+      ],
+      "crop_rect": [
+        0,
+        88,
+        1280,
+        572
+      ],
+      "shot": "s1_character",
+      "purpose": "Real official Character.ai brand card screenshot",
+      "redactions": []
+    },
+    {
+      "file": "ss-character-headline.png",
+      "url": "https://techcrunch.com/tag/character-ai/",
+      "captured_at": "2026-12-26T13:03:51.100930+05:30",
+      "sha256": "ba17e81035cea2ef851aa2df712d6e77cda700ea85648d54441c7c2799386dd2",
+      "source_dims": [
+        920,
+        110
+      ],
+      "crop_rect": [
+        0,
+        0,
+        920,
+        110
+      ],
+      "shot": "s1_character",
+      "purpose": "Real TechCrunch Dec 2026 headline on Character.ai bankruptcy",
+      "redactions": []
+    },
+    {
+      "file": "ss-rocket.png",
+      "url": "https://www.rocket.new/",
+      "captured_at": "2026-12-26T13:03:51.100930+05:30",
+      "sha256": "8ecfbdd9ab68f9ad050e98fec665fcb0bf556d7e31a8a5bcb70a7789603fffff",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "s2_rocket",
+      "purpose": "Real official Rocket.new homepage screenshot",
+      "redactions": []
+    },
+    {
+      "file": "ss-anything.png",
+      "url": "https://www.anything.com/",
+      "captured_at": "2026-12-26T13:03:51.100930+05:30",
+      "sha256": "290df940839b0e25831a878138248571971cbac1953d1c78c1872b4fbde0cfbd",
+      "source_dims": [
+        1280,
+        720
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "shot": "s3_anything",
+      "purpose": "Real official Anything.com ($2M domain) homepage screenshot",
+      "redactions": []
+    },
+    {
+      "file": "ss-flash.png",
+      "url": "https://flash.co/",
+      "captured_at": "2026-12-26T13:03:51.100930+05:30",
+      "sha256": "f6a4709ce87fce0a50c8b2457d55046b0f668d844343fc00d59475a641a872fe",
+      "source_dims": [
+        1280,
+        579
+      ],
+      "crop_rect": [
+        0,
+        54,
+        1280,
+        525
+      ],
+      "shot": "s4_flash",
+      "purpose": "Real official Flash.co shutdown notice ('It's time to say goodbye', 13M shoppers)",
+      "redactions": []
+    }
+  ]
+}
