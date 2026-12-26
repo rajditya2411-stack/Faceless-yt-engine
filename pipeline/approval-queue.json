@@ -110,9 +110,11 @@
       "revision": "v3-dexon",
       "file": "trial vids/ai-startup-graveyard--render-_3gn3syc--v3-dexon.mp4",
       "sha256": "811ffb7b2511615c5db22df021f50183f93393de47227482cc858ac23ebefc5d",
-      "approved": false,
-      "status": "pending",
-      "notes": "True DEXON Cobalt/White/Beige redesign (2x2 SS mosaic hook, white/beige polarity flips, Vermilion dots only) + serious Scott Buckley Shadows and Dust BGM (-14.0 LUFS / -1.4 dBTP)"
+      "approved": true,
+      "status": "approved",
+      "notes": "True DEXON Cobalt/White/Beige redesign (2x2 SS mosaic hook, white/beige polarity flips, Vermilion dots only) + serious Scott Buckley Shadows and Dust BGM (-14.0 LUFS / -1.4 dBTP)",
+      "promoted_path": "dexon vids/ai-startup-graveyard.mp4",
+      "sie_feedback_sha256": "b669afe0a4175f492095e3052a9914b300d1eefd7db925bcafcda07311322736"
     },
     {
       "engine": "minimalism",

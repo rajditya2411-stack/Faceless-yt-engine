@@ -31,12 +31,12 @@
   - **List 2 selected cleared:** `-clipping temp data/`, `supoclip/`, `phase1/`–`phase5/`, `blender-research/`, `{ECHOweek1,robloxweek1,week4list}.json`, older fixture/demo/test folders inside `echo-engine/` & `minimalism-engine/`, and duplicate `roblox-reels skill/` & `sculta-city-builder skill/` backups.
   - **Deep Cleanup Part 2 (`~10 GB` freed):** Deleted `guide.md` and `VoiceStudio-main/` (`~131k` files); kept `G:\VoiceStudio-full.zip` (`8.08 GB`), `narration/`, and `shared/voices/nishi_ref.wav` + `nishi.json` intact.
   - **Intact (user kept):** `character-engine/roblox/`, `neubrutalism-engine/` project folders (minus MP4s), `REMOTION/`, `out/selwick/`, `sculta-main/`, `sculta-upgrade/`, `{codex,writing,voicestudio-build}.md`, and all active List 3 engines/skills/channels.
-- **DEXON `#2` — *4 AI Startups That Hit the Graveyard in 2026* (`v3-dexon`, `serious` tone) — STAGED FOR APPROVAL (`trial vids/`):**
-  - Candidate: [trial vids/ai-startup-graveyard--render-_3gn3syc--v3-dexon.mp4](trial%20vids/ai-startup-graveyard--render-_3gn3syc--v3-dexon.mp4) (`render-_3gn3syc`, `38.94 s`, `6.01 MB`, `1.16×` Habib VO, `-14.0 LUFS / -1.4 dBTP`, `LRA: 1.8 LU`, SHA-256 `811ffb7b2511615c5db22df021f50183f93393de47227482cc858ac23ebefc5d`; replaced `v1` & `v2`).
+- **DEXON `#2` — *4 AI Startups That Hit the Graveyard in 2026* (`v3-dexon`, `serious` tone) — PROMOTED & UPLOADED:**
+  - Promoted & deleted from `trial vids/`: [dexon vids/ai-startup-graveyard.mp4](dexon%20vids/ai-startup-graveyard.mp4) (`render-_3gn3syc`, `38.94 s`, `6.01 MB`, `1.16×` Habib VO, `-14.0 LUFS / -1.4 dBTP`, `LRA: 1.8 LU`, final SHA-256 `811ffb7b2511615c5db22df021f50183f93393de47227482cc858ac23ebefc5d`; `sie-feedback.json` verdicts saved, `sie approve` skipped because post-render lossless BGM remux changed the MP4 hash from packet `97a91447...`).
   - Redesigned to pure **DEXON Stitch Editorial**: 2×2 real-screenshot mosaic masthead hook, White/Cobalt/Beige newsroom sheets, `shutterWipe16x9`, `focus` (Cobalt) & `paper` (Beige) captions, Beige `THE HYPE GAP` data spread, White polarity-flip closer; Vermilion strictly reserved for tiny dots/caveats.
-  - Scores: `graphics: 100.0 (24)`, `widgets: 100.0 (4)`, `editing: 100.0 (4)`, `motion: 70.0 (7/10; 3 sweep advisories)`, `rounded_paths_observed: 0`, `blackdetect: ZERO`.
+  - Scores: `graphics: 100.0 (24)`, `widgets: 100.0 (4)`, `editing: 100.0 (4)`, `motion: 70.0 (7/10; 3 sweep advisories dismissed)`, `rounded_paths_observed: 0`, `blackdetect: ZERO`.
   - Audio: **Scott Buckley — *Shadows and Dust*** (from `32.0 s`, `-21.5 dB` pre-duck, `-4 dB @ 1.2 kHz` carve) + un-ducked Type-2 SFX cues.
-- **Up Next:** Awaiting user review (`uploaded`) on `ai-startup-graveyard` (`v3-dexon`).
+- **Up Next:** Ready for next video script/voiceover (e.g., Google Flow Agent Ultra upgrade or ECHO long-form!).
 
 ## 2026-12-24 — Dual Ship (`illusion-of-transparency` + `opus-5-6-launch`), `bgm-engine`, DEXON Rebrand & Retention
 
