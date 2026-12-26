@@ -9,13 +9,14 @@
   "foley": true,
   "picture": "16:9",
   "bgm": {
-    "bed": "library:dexon_hidden_agenda",
-    "bed_gain_db": -22.5,
+    "bed": "library:shared_shadows_and_dust",
+    "bed_gain_db": -21.5,
+    "start_s": 32.0,
     "segments": [
       {
         "id": "dexon_verdict",
         "at": 28.8,
-        "end": 39.3,
+        "end": 38.94,
         "gain_db": -21.5,
         "fade": 0.45
       }

@@ -107,12 +107,12 @@
       "project": "ai-startup-graveyard",
       "engine": "minimalism",
       "packet": "render-bc_pbso5",
-      "revision": "v1",
-      "file": "trial vids/ai-startup-graveyard--render-bc_pbso5--v1.mp4",
-      "sha256": "331a663903c3f534c320c78ea1d716fae523b50e27efa2d093ccc88bc77395b9",
+      "revision": "v2-srs-bgm",
+      "file": "trial vids/ai-startup-graveyard--render-bc_pbso5--v2-srs-bgm.mp4",
+      "sha256": "b23fb3b518a56c1e21a1f87e353cd929a1d098585db8038f3483b1f40a011482",
       "approved": false,
       "status": "pending",
-      "notes": "DEXON serious tone, 1.16x Habib, 100% real official SS (Character.ai, TechCrunch, Rocket.new, Anything.com, Flash.co), dexon_hidden_agenda -> dexon_verdict"
+      "notes": "Replaced playful Hidden Agenda with serious Scott Buckley Shadows and Dust (from 32s, -21.5 dB pre-duck, -4 dB @ 1.2 kHz carve) + un-ducked Type-2 SFX"
     }
   ]
 }
