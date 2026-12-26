@@ -106,13 +106,22 @@
     {
       "project": "ai-startup-graveyard",
       "engine": "minimalism",
-      "packet": "render-bc_pbso5",
-      "revision": "v2-srs-bgm",
-      "file": "trial vids/ai-startup-graveyard--render-bc_pbso5--v2-srs-bgm.mp4",
-      "sha256": "b23fb3b518a56c1e21a1f87e353cd929a1d098585db8038f3483b1f40a011482",
+      "packet": "render-_3gn3syc",
+      "revision": "v3-dexon",
+      "file": "trial vids/ai-startup-graveyard--render-_3gn3syc--v3-dexon.mp4",
+      "sha256": "811ffb7b2511615c5db22df021f50183f93393de47227482cc858ac23ebefc5d",
       "approved": false,
       "status": "pending",
-      "notes": "Replaced playful Hidden Agenda with serious Scott Buckley Shadows and Dust (from 32s, -21.5 dB pre-duck, -4 dB @ 1.2 kHz carve) + un-ducked Type-2 SFX"
+      "notes": "True DEXON Cobalt/White/Beige redesign (2x2 SS mosaic hook, white/beige polarity flips, Vermilion dots only) + serious Scott Buckley Shadows and Dust BGM (-14.0 LUFS / -1.4 dBTP)"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "ai-startup-graveyard",
+      "video": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc/candidate.mp4",
+      "sha256": "97a9144723ec97a3dbf42c0ee7cd28e256c891130b6f170b64e2a17ea331bae8",
+      "packet": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc",
+      "status": "unapproved",
+      "created_at": "2026-12-26T08:09:48+00:00"
     }
   ]
 }
