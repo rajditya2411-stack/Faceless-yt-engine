@@ -1,5 +1,19 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2026-12-26 (Afternoon) — Next Chat Handoff: Colab T4 Cloning Test & ECHO 7-Min Strategy
+
+- **Immediate Next Step (start here next chat):**
+  - User already created a blank **Google Colab** notebook (free tier, no credit card, `Runtime → Change runtime type → T4 GPU`).
+  - **Build & test a 1-click Colab OmniVoice cell / `.ipynb`** to clone **`nishi`** (`shared/voices/nishi_ref.wav` + `ref_text` from `shared/voices/nishi.json`) — and optionally **`habib`** from `Dexon vns/` — 100% on Colab's T4 GPU (zero bytes installed on the user's i3-6100U / 7.9 GB laptop), then download the test `.wav`/`.mp3` and verify quality + speed.
+- **Confirmed ECHO Long-Form Workflow (agreed direction, not coded yet):**
+  - Shift ECHO majorly to **1 × 7-minute `1920 × 1080` YouTube video/week**, built **chapter-by-chapter across the week** (5 chapters × `~60–80 s` each, rendered dry with voice + Type-2 SFX, stitched together + 1 continuous BGM bed on the final master).
+  - Cut **5 standalone `1080 × 1920` Shorts/Reels** straight from those 5 chapters (1 voiceover → 6 uploads/week). `echo-engine/core/stage.js` is already native `1920 × 1080`; add `--landscape` flag to `echo-engine/scripts/render.py` + `stitch_chapters.py` when starting Week 1.
+- **Key Lessons Locked Today (2026-12-25 → 2026-12-26):**
+  - **DEXON vs ECHO palette balance:** Heavy Vermilion (`#E03A24`) on dark `#111110` visually collapses into ECHO's Ink + Signal Orange (`#F0784A`). Always lead DEXON cuts with **Signal Cobalt (`#1F5EFF`), Pure White (`#FFFFFF`), and Warm Beige (`#E6D3B5`)**, include light-polarity editorial sheets, and reserve Vermilion strictly for tiny breaking dots & status pills (`ai-startup-graveyard` `v3-dexon`).
+  - **Serious BGM rule:** Avoid sneaky/pizzicato Kevin MacLeod tracks (e.g. *Hidden Agenda*) on grave/post-mortem stories — use **Scott Buckley — *Shadows and Dust*** (starting past quiet intro, e.g. `32.0 s`) or `dexon_signal_to_noise_nomelody`. Always configure BGM `start_s` natively before rendering so final MP4 SHA-256 matches the Gateway packet for `sie approve`.
+  - **Google Flow Agent (AI Ultra Dec 2026):** Research saved in chat — full-screen 60 s multi-shot agent, Omni Flash 1.2 + Veo 3.1 Lite + Nano Banana 3 + Lyria audio (good future DEXON topic).
+- **Space Reclaimed Today:** `~11.4 GB` freed (`VoiceStudio-main/` `~10 GB` + `guide.md` + List 1 & selected List 2 cleanup `~1.42 GB`). Kept `G:\VoiceStudio-full.zip` (`8.08 GB`), `narration/`, `shared/voices/nishi_ref.wav` + `nishi.json`, `out/selwick/`, `character-engine/roblox/`, `neubrutalism-engine/` (0 MP4s), `REMOTION/`, `sculta-main/`, `sculta-upgrade/`.
+
 ## 2026-12-25 — `open-loop-start` (`bgm1`/`bgm2`), `earshot` 1.0.0, Real-SS Priority & Voice-Relative Mixing
 
 - **Promoted & Approved (deleted from `trial vids/`, `pipeline/approval-queue.json`: `0` unapproved):**
