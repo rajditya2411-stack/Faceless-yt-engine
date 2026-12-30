@@ -480,6 +480,29 @@
       "created_at": "2026-12-29T13:39:26+00:00",
       "resolved_at": "2026-12-29T13:48:03+00:00",
       "notes": "DEXON serious tone headline short, 1.00x Habib (44.83s, 179.4 WPM), 6 real 2x SS (The Hacker News, papercut.com, Dec 24 Anthropic/Claude notice, Dec 29 bulletin, NVD CVE-2026-160619 & 160620), bespoke 4-domino exploit chain, 0 generated AI B-roll, Quadruple 100.0, findings: [], -14.0 LUFS / -1.5 dBFS TP. Uploaded & promoted; trial deleted."
+    },
+    {
+      "engine": "minimalism",
+      "slug": "adalflow-pypi-backdoor",
+      "video": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y/candidate.mp4",
+      "sha256": "d76ba4dd152d821c55b58a704d1935e2c923539a132635bd09f2c40f3b35b7b4",
+      "packet": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y",
+      "status": "unapproved",
+      "created_at": "2026-12-30T13:10:37+00:00"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "adalflow-pypi-backdoor",
+      "project": "adalflow-pypi-backdoor",
+      "packet": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y",
+      "revision": "v1",
+      "video": "trial vids/dexon--adalflow-pypi-backdoor--render-jnuz3_9y.mp4",
+      "sha256": "d76ba4dd152d821c55b58a704d1935e2c923539a132635bd09f2c40f3b35b7b4",
+      "sie_feedback_sha256": "4015a4874472cc373d289b28608b1ad71d79e4e3acf3327c0d54005e4b053c56",
+      "status": "unapproved",
+      "approved": false,
+      "created_at": "2026-12-30T13:11:00+00:00",
+      "notes": "DEXON serious tone supply-chain short, 1.14x Habib (38.501s, ~173 WPM, 110 spoken words), 6 real 2x SS (The Hacker News, GitHub SylphAI-Inc/AdalFlow, StepSecurity Compromised/Steals/Persistence/Recovery), bespoke import->4-vault drain + zzzz_adlrt.pth strike, 0 generated AI B-roll, graphics 100.0 / editing 100.0 / motion 88.89 / widgets 87.5, -13.9 LUFS / -2.2 dBFS TP, blackdetect 0."
     }
   ]
 }

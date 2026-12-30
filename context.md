@@ -1,5 +1,14 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2026-12-30 (Latest) — DEXON *AdalFlow PyPI Backdoor (1.1.5–1.1.13)* Built & Staged (`render-jnuz3_9y`)
+
+- **Staged in `trial vids/` (awaiting user `uploaded` confirmation):** [trial vids/dexon--adalflow-pypi-backdoor--render-jnuz3_9y.mp4](trial%20vids/dexon--adalflow-pypi-backdoor--render-jnuz3_9y.mp4) (`7,612,416 B`, `38.501 s`, `1,155` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.14×` Habib VO → ~`173 WPM`**, `110` spoken words)
+- **Hashes:** Video SHA-256 `d76ba4dd152d821c55b58a704d1935e2c923539a132635bd09f2c40f3b35b7b4` · `sie-feedback.json` SHA-256 `4015a4874472cc373d289b28608b1ad71d79e4e3acf3327c0d54005e4b053c56`
+- **Scores & QC:** **`graphics 100.0 (27/27)`**, **`editing 100.0 (4/4)`**, `motion 88.89 (8/9; benign sequential drain)`, `widgets 87.5 (7/8; benign S02/S03 top-band match)`, **`rounded_paths_observed: 0`**, **`caption_issues: []`**, **`-13.9 LUFS / -2.2 dBFS TP / LRA: 1.8 LU`**, **`blackdetect: 0`**, `hook_lead: 0.04 s`, `loop_silence: 0.421 s`.
+- **Visuals & Audio:** 9-scene `Dark ↔ White ↔ Beige` cut, **0 generated AI B-roll**, 6 real 2× retina captures (*The Hacker News* Dec 28, `github.com/SylphAI-Inc/AdalFlow` README + `Release v1.1.4 [Latest]`, *StepSecurity* Compromised table / What-it-steals / Step 6 Persistence / Recovery Steps 3–4), bespoke `>>> import adalflow` 4-vault drain (`S04`), live 10-version release rail (`S03`), `pip uninstall` vs `zzzz_adlrt.pth` persistence plate (`S06`), Stitch `beforeAfter` (`S07`), 2 open kinetic-type beats (`S05`, `S09`). BGM: `dexon_signal` (`-21.5 dB`) → `dexon_verdict` (`@ 24.5 s`, `-20.5 dB`) + 31 un-ducked Type-2 SFX cues.
+- **Retention & GitHub:** Rotated `gpt-6-2-cyber` into `minimalism-engine/ARCHIVE.md` (rolling 5-project window preserved). **`0` `.mp4` files inside all active engine folders.** Earlier today cleaned & force-pushed `https://github.com/rajditya2411-stack/Faceless-yt-engine` (`af3ea45`: `1,632` code files, `20.59 MB`).
+- **Next:** Await `uploaded` on *AdalFlow*; remaining queue: **Decepticon AI** (DEXON evergreen), `echo--clip1-blank-page-threat--9x16.mp4` (`trial vids/`), plus optional ECHO Video #1 Shorts (**Clip 4**, **Bridge #3**).
+
 ## 2026-12-29 (End-of-Day Handoff — Start Here Next Chat)
 
 - **TOMORROW'S FIRST BUILD (New Chat):** Build the **DEXON Python library backdoor short — *AdalFlow* PyPI Backdoor (`1.1.5–1.1.13`)** (`serious` tone, `minimalism-engine`, `Real SS → Kinetic Type → 0 AI B-roll`). Script is already drafted with ElevenLabs tags (`129 words`) — check `Dexon vns/` for the dropped Habib VO and build right away (rolling 5-project window in `minimalism-engine/` is currently at `5`: rotate oldest project into `minimalism-engine/ARCHIVE.md` before creating `adalflow-pypi-backdoor`).

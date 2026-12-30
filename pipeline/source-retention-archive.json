@@ -66,5 +66,12 @@
       "index.html": "f8ff1e99867b8513e8df146a0352e06bedecd03fb3efb4ef8b0f10a5ee86dd1a",
       "story.js": "75c82aeba9b83adb23fe49834aea4a24a096af01f48443369d99929783124b07"
     }
+  },
+  {
+    "engine": "minimalism",
+    "video": "trial vids/minimalism--eim1-wedding--staging.mp4",
+    "project": "minimalism-engine/eim1-wedding",
+    "candidate": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc",
+    "sources": {}
   }
 ]

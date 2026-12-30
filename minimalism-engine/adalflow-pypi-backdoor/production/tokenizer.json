@@ -1,0 +1,823 @@
+{
+  "title": "DEXON | AdalFlow PyPI Backdoor (1.1.5-1.1.13)",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "phone": [
+      "antigravity-apps"
+    ],
+    "alert_rejection": [
+      "opus-5-6-sabotage"
+    ]
+  },
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "line",
+      "Python",
+      "trusted",
+      "tool",
+      "password",
+      "stealer",
+      "AdalFlow",
+      "free",
+      "library",
+      "developers",
+      "build",
+      "apps",
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "December",
+      "24th",
+      "hackers",
+      "pushed",
+      "poisoned",
+      "updates",
+      "straight",
+      "onto",
+      "PyPI",
+      "Python's",
+      "official",
+      "package",
+      "store",
+      "running",
+      "import",
+      "adalflow",
+      "silently",
+      "stole",
+      "API",
+      "keys",
+      "cloud",
+      "logins",
+      "SSH",
+      "Git",
+      "tokens",
+      "Worse",
+      "Uninstalling",
+      "didn't",
+      "remove",
+      "PyPI",
+      "clean",
+      "version",
+      "Updated",
+      "Christmas",
+      "Eve",
+      "Rotate",
+      "keys",
+      "clean",
+      "device",
+      "wipe",
+      "Stop",
+      "auto",
+      "updating",
+      "packages",
+      "Pin",
+      "versions"
+    ]
+  },
+  "beats": [
+    {
+      "text": "One line of Python just turned a trusted AI tool into a password stealer.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "line",
+          "stem": "line",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            8
+          ]
+        },
+        {
+          "token": "Python",
+          "stem": "python",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            18
+          ]
+        },
+        {
+          "token": "trusted",
+          "stem": "trust",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            40
+          ]
+        },
+        {
+          "token": "tool",
+          "stem": "tool",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            48
+          ]
+        },
+        {
+          "token": "password",
+          "stem": "password",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            64
+          ]
+        },
+        {
+          "token": "stealer",
+          "stem": "stealer",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            72
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 3.94,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's AdalFlow — a free library developers use to build apps with ChatGPT, Claude, and Gemini.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "AdalFlow",
+          "stem": "adalflow",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ]
+        },
+        {
+          "token": "free",
+          "stem": "free",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ]
+        },
+        {
+          "token": "library",
+          "stem": "library",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            30
+          ]
+        },
+        {
+          "token": "developers",
+          "stem": "developer",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            41
+          ]
+        },
+        {
+          "token": "build",
+          "stem": "build",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            54
+          ]
+        },
+        {
+          "token": "apps",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            59
+          ]
+        },
+        {
+          "token": "ChatGPT",
+          "stem": "chatgpt",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            72
+          ]
+        },
+        {
+          "token": "Claude",
+          "stem": "claude",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            80
+          ]
+        },
+        {
+          "token": "Gemini",
+          "stem": "gemini",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            92
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.22,
+        "end": 9.12,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On December 24th, hackers pushed nine poisoned updates — 1.1.5 through 1.1.13 — straight onto PyPI, Python's official package store.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "24th",
+          "stem": "24th",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "token": "hackers",
+          "stem": "hacker",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            25
+          ]
+        },
+        {
+          "token": "pushed",
+          "stem": "push",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ]
+        },
+        {
+          "token": "poisoned",
+          "stem": "poison",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            46
+          ]
+        },
+        {
+          "token": "updates",
+          "stem": "update",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            54
+          ]
+        },
+        {
+          "token": "straight",
+          "stem": "straight",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            88
+          ]
+        },
+        {
+          "token": "onto",
+          "stem": "onto",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            93
+          ]
+        },
+        {
+          "token": "PyPI",
+          "stem": "pypi",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            98
+          ]
+        },
+        {
+          "token": "Python's",
+          "stem": "python",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            108
+          ]
+        },
+        {
+          "token": "official",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            109,
+            117
+          ]
+        },
+        {
+          "token": "package",
+          "stem": "package",
+          "status": "ONLINE / NEW",
+          "span": [
+            118,
+            125
+          ]
+        },
+        {
+          "token": "store",
+          "stem": "store",
+          "status": "ONLINE / NEW",
+          "span": [
+            126,
+            131
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 9.7,
+        "end": 18.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Just running import adalflow silently stole AI API keys, cloud logins, SSH keys, and Git tokens.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "running",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "import",
+          "stem": "import",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "adalflow",
+          "stem": "adalflow",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            28
+          ]
+        },
+        {
+          "token": "silently",
+          "stem": "silently",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            37
+          ]
+        },
+        {
+          "token": "stole",
+          "stem": "stole",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            43
+          ]
+        },
+        {
+          "token": "API",
+          "stem": "api",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            50
+          ]
+        },
+        {
+          "token": "keys",
+          "stem": "key",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            55
+          ]
+        },
+        {
+          "token": "cloud",
+          "stem": "cloud",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            62
+          ]
+        },
+        {
+          "token": "logins",
+          "stem": "login",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ]
+        },
+        {
+          "token": "SSH",
+          "stem": "ssh",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            74
+          ]
+        },
+        {
+          "token": "Git",
+          "stem": "git",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            88
+          ]
+        },
+        {
+          "token": "tokens",
+          "stem": "token",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            95
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 18.68,
+        "end": 24.62,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Worse? Uninstalling didn't remove it.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Worse",
+          "stem": "worse",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "Uninstalling",
+          "stem": "uninstal",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            19
+          ]
+        },
+        {
+          "token": "didn't",
+          "stem": "didnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            26
+          ]
+        },
+        {
+          "token": "remove",
+          "stem": "remove",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            33
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.3,
+        "end": 27.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "PyPI pulled them — 1.1.4 is the last clean version.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "PyPI",
+          "stem": "pypi",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "clean",
+          "stem": "clean",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            42
+          ]
+        },
+        {
+          "token": "version",
+          "stem": "version",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            50
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "pulled",
+          "action": "show the physical action",
+          "span": [
+            5,
+            11
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.32,
+        "end": 30.94,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Updated after Christmas Eve? Rotate your keys from a clean device and wipe it.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Updated",
+          "stem": "updat",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "Christmas",
+          "stem": "christma",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            23
+          ]
+        },
+        {
+          "token": "Eve",
+          "stem": "eve",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            27
+          ]
+        },
+        {
+          "token": "Rotate",
+          "stem": "rotate",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            35
+          ]
+        },
+        {
+          "token": "keys",
+          "stem": "key",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            45
+          ]
+        },
+        {
+          "token": "clean",
+          "stem": "clean",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            58
+          ]
+        },
+        {
+          "token": "device",
+          "stem": "device",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            65
+          ]
+        },
+        {
+          "token": "wipe",
+          "stem": "wipe",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            74
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 31.42,
+        "end": 35.12,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Stop auto-updating AI packages. Pin your versions.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "auto",
+          "stem": "auto",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "updating",
+          "stem": "updat",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            18
+          ]
+        },
+        {
+          "token": "packages",
+          "stem": "package",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            30
+          ]
+        },
+        {
+          "token": "Pin",
+          "stem": "pin",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            35
+          ]
+        },
+        {
+          "token": "versions",
+          "stem": "version",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            49
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 35.64,
+        "end": 38.12,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 11,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 6,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

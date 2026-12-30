@@ -31,24 +31,6 @@
       "candidate": ""
     },
     {
-      "engine": "minimalism",
-      "video": "trial vids/minimalism--eim1-wedding--staging.mp4",
-      "project": "minimalism-engine/eim1-wedding",
-      "candidate": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc"
-    },
-    {
-      "engine": "minimalism",
-      "video": "trial vids/minimalism--us-chip-security-act--staging.mp4",
-      "project": "minimalism-engine/us-chip-security-act",
-      "candidate": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5"
-    },
-    {
-      "engine": "minimalism",
-      "video": "trial vids/minimalism--ai-startup-graveyard--staging.mp4",
-      "project": "minimalism-engine/ai-startup-graveyard",
-      "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc"
-    },
-    {
       "engine": "echo",
       "video": "rosy-retrospection",
       "project": "echo-engine/rosy-retrospection",
@@ -80,6 +62,18 @@
     },
     {
       "engine": "minimalism",
+      "video": "trial vids/minimalism--us-chip-security-act--staging.mp4",
+      "project": "minimalism-engine/us-chip-security-act",
+      "candidate": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--ai-startup-graveyard--staging.mp4",
+      "project": "minimalism-engine/ai-startup-graveyard",
+      "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc"
+    },
+    {
+      "engine": "minimalism",
       "video": "trial vids/minimalism--obscura--staging.mp4",
       "project": "minimalism-engine/obscura",
       "candidate": ""
@@ -89,6 +83,12 @@
       "video": "trial vids/minimalism--gpt-6-2-cyber--staging.mp4",
       "project": "minimalism-engine/gpt-6-2-cyber",
       "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--adalflow-pypi-backdoor--staging.mp4",
+      "project": "minimalism-engine/adalflow-pypi-backdoor",
+      "candidate": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y"
     }
   ],
   "retiring": []

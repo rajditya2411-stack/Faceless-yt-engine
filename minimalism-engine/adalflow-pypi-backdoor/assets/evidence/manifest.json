@@ -1,0 +1,151 @@
+{
+  "entries": [
+    {
+      "file": "ss-thn-headline.png",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "captured_at": "2026-12-30T13:03:35.351766+00:00",
+      "sha256": "347d9f65e8e7857fcd8d5d378efc63a21f71fe085dae27acae3e7e00552b399f",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S01_hook",
+      "purpose": "ss-thn-headline.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-gh-readme.png",
+      "url": "https://github.com/SylphAI-Inc/AdalFlow",
+      "captured_at": "2026-12-30T13:03:35.356765+00:00",
+      "sha256": "bef9da768850dff00e771123457468cb89d47a74034125232793615ebc83a9c5",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S02_what_is_adalflow",
+      "purpose": "ss-gh-readme.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-ss-table.png",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "captured_at": "2026-12-30T13:03:35.358766+00:00",
+      "sha256": "172c1e04751c4a513390239be0c184e6c50b8a2406a52966605b93b9bc07ae5b",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S03_poisoned_updates",
+      "purpose": "ss-ss-table.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-ss-steals.png",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "captured_at": "2026-12-30T13:03:35.360765+00:00",
+      "sha256": "d0b706f31e0166b0307a09399f4800e7381fb13a5430f4a3c0df22221564391e",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S04_import_steal",
+      "purpose": "ss-ss-steals.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-ss-persist.png",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "captured_at": "2026-12-30T13:03:35.361768+00:00",
+      "sha256": "46cbdb45ce60fb905d77e1280fc1f6ff6174014586b6f85d56fb614f34ae9eac",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S06_uninstall_persists",
+      "purpose": "ss-ss-persist.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-ss-table.png",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "captured_at": "2026-12-30T13:03:35.363767+00:00",
+      "sha256": "172c1e04751c4a513390239be0c184e6c50b8a2406a52966605b93b9bc07ae5b",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S07_safe_version",
+      "purpose": "ss-ss-table.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-ss-recover.png",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "captured_at": "2026-12-30T13:03:35.365768+00:00",
+      "sha256": "463986c056941e340184b6c885b457cbc6b7fa4fe4337b0ebddc7b0b688451fb",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S08_rotate_wipe",
+      "purpose": "ss-ss-recover.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    }
+  ]
+}

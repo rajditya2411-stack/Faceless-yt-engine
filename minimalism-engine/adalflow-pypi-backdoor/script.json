@@ -1,0 +1,56 @@
+{
+  "title": "DEXON | AdalFlow PyPI Backdoor (1.1.5-1.1.13)",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-30T12_53_02_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.14,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "dexon_signal",
+    "bed_gain_db": -21.5,
+    "start_s": 0.0,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 24.5,
+        "end": 40.0,
+        "gain_db": -20.5,
+        "fade": 0.45
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-adalflow-pypi-backdoor",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "One line of Python just turned a trusted AI tool into a password stealer."
+    },
+    {
+      "text": "It's AdalFlow — a free library developers use to build apps with ChatGPT, Claude, and Gemini."
+    },
+    {
+      "text": "On December 24th, hackers pushed nine poisoned updates — 1.1.5 through 1.1.13 — straight onto PyPI, Python's official package store."
+    },
+    {
+      "text": "Just running import adalflow silently stole AI API keys, cloud logins, SSH keys, and Git tokens."
+    },
+    {
+      "text": "Worse? Uninstalling didn't remove it."
+    },
+    {
+      "text": "PyPI pulled them — 1.1.4 is the last clean version."
+    },
+    {
+      "text": "Updated after Christmas Eve? Rotate your keys from a clean device and wipe it."
+    },
+    {
+      "text": "Stop auto-updating AI packages. Pin your versions."
+    }
+  ]
+}

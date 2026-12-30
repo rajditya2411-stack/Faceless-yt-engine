@@ -152,3 +152,8 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 41.73s · voice:elevenlabs_habib (1.18x) · sha:6739cd32967d | **Output:** `dexon vids/obscura.mp4`
 - **Hook:** Obscura browser engine (`obscura.sh` + GitHub, 6 real 2× screenshots, 0 generated B-roll).
 - **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-1uskvflc`). Rotated out for rolling 5-project window when `papercut-ai-chain` entered.
+
+## `gpt-6-2-cyber` — DEXON | GPT-6.2 Cyber (2026-12-30, `rotated`)
+- **Meta:** 44.80s · voice:elevenlabs_habib (1.18x) · sha:9b2f5d946769 | **Output:** `dexon vids/gpt-6-2-cyber.mp4`
+- **Hook:** OpenAI GPT-6.2 Cyber (Critical in Cybersecurity, Deployment Safety Hub + AWS Bedrock Dec 21 2026, 6 real 2× screenshots, 0 generated B-roll).
+- **SIE:** graphics:100.0, widgets:100.0, editing:100.0, motion:92.86 | **Notes:** Approved (`render-yyhkw4to`, *THANK YOU* BGM remix). Rotated out for rolling 5-project window when `adalflow-pypi-backdoor` entered.
