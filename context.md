@@ -1,6 +1,14 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2026-12-30 (Latest) — DEXON *AdalFlow PyPI Backdoor (1.1.5–1.1.13)* UPLOADED, PROMOTED & PINNED AS NEW ACTIVE BOUNDARY (`render-jnuz3_9y`)
+## 2026-12-30 (Latest) — DEXON *Google Gemini 4 Carbon & Hydrogen Breach — Code vs. Weights* Built & Staged (`render-bw_mtp4n`, Quadruple `100.0`, `findings: []`)
+
+- **Staged in `trial vids/` (awaiting user `uploaded` confirmation):** [trial vids/dexon--google-gemini-breach--render-bw_mtp4n.mp4](trial%20vids/dexon--google-gemini-breach--render-bw_mtp4n.mp4) (`6,360,981 B`, `39.900 s`, `1,197` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.08×` Habib VO → ~`180 WPM`**, `120` words)
+- **Hashes:** Video SHA-256 `9b5c7482fae83cf3429dd63678f7bd336cbfc579736472f0efab4102a6ba9149` · `sie-feedback.json` SHA-256 `57db19a1f5f01069f8e7a1ed5312e6f439d09fb29846c7f7148f633ae8706908`
+- **Scores & QC (EXCEEDS active `adalflow-pypi-backdoor` boundary!):** **`graphics 100.0 (24/24)`**, **`motion 100.0 (8/8)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, **`findings: []`**, **`rounded_paths_observed: 0`**, **`caption_issues: []`**, **`-14.0 LUFS / -2.0 dBFS TP / LRA: 2.4 LU`**, **`blackdetect: 0`**, `hook_lead: 0.04 s`, `loop_silence: 0.345 s`.
+- **Visuals & Audio:** 8-scene `Dark ↔ White ↔ Beige` cut, **0 generated AI B-roll**, 4 real 2× retina primary captures (*The Hacker News* Dec 29, Alphabet **SEC Form 8-K** cover + `Item 1.05`, **Google Security Blog**), **live DOM-verified `CTRL+F` audit bars** (**SEC 8-K:** `"code" 3` / `"weights" 0` · **Google Blog:** `"code" 2` / `"weights" 0`), bespoke `5.0 TB` unverified meter + stamp (`S03`), wireframe `CODE` vs glowing 5×8 `WEIGHTS` neural matrix (`S06`), hazard warning (`S07`), 2 open kinetic-type beats (`S04`, `S08`). BGM: `dexon_newsroom` (`-21.5 dB`) → `dexon_verdict` (`@ 22.8 s`, `-20.0 dB`) + `25` un-ducked Type-2 SFX cues.
+- **Retention:** Rotated `opus-5-6-sabotage` into `minimalism-engine/ARCHIVE.md` (rolling 5-project window preserved). **`0` `.mp4` files inside all active engine folders.**
+
+## 2026-12-30 (Earlier) — DEXON *AdalFlow PyPI Backdoor (1.1.5–1.1.13)* UPLOADED, PROMOTED & PINNED AS NEW ACTIVE BOUNDARY (`render-jnuz3_9y`)
 
 - **Promoted in `dexon vids/` (removed from `trial vids/`) — NEW DEXON ACTIVE FLOOR:** [dexon vids/adalflow-pypi-backdoor.mp4](dexon%20vids/adalflow-pypi-backdoor.mp4) (`7,612,416 B`, `38.501 s`, `1,155` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.14×` Habib VO → ~`173 WPM`**, `110` spoken words). User explicitly promoted & pinned this in `gateway/lessons.md` as the **new minimum DEXON floor**.
 - **Hashes:** Video SHA-256 `d76ba4dd152d821c55b58a704d1935e2c923539a132635bd09f2c40f3b35b7b4` · updated `sie-feedback.json` (both benign advisories dismissed & SIE-approved).

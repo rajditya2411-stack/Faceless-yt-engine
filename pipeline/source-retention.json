@@ -62,12 +62,6 @@
     },
     {
       "engine": "minimalism",
-      "video": "trial vids/minimalism--us-chip-security-act--staging.mp4",
-      "project": "minimalism-engine/us-chip-security-act",
-      "candidate": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5"
-    },
-    {
-      "engine": "minimalism",
       "video": "trial vids/minimalism--ai-startup-graveyard--staging.mp4",
       "project": "minimalism-engine/ai-startup-graveyard",
       "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc"
@@ -89,6 +83,12 @@
       "video": "trial vids/minimalism--adalflow-pypi-backdoor--staging.mp4",
       "project": "minimalism-engine/adalflow-pypi-backdoor",
       "candidate": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--google-gemini-breach--staging.mp4",
+      "project": "minimalism-engine/google-gemini-breach",
+      "candidate": "minimalism-engine/google-gemini-breach/renders/gateway/render-bw_mtp4n"
     }
   ],
   "retiring": []

@@ -73,5 +73,12 @@
     "project": "minimalism-engine/eim1-wedding",
     "candidate": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc",
     "sources": {}
+  },
+  {
+    "engine": "minimalism",
+    "video": "trial vids/minimalism--us-chip-security-act--staging.mp4",
+    "project": "minimalism-engine/us-chip-security-act",
+    "candidate": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5",
+    "sources": {}
   }
 ]

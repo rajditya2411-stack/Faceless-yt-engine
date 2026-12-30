@@ -1,13 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "missing-floor",
-      "engine": "neubrutalism",
-      "archetypes": [
-        "grid"
-      ]
-    },
-    {
       "video_id": "pratfall-effect",
       "engine": "echo",
       "archetypes": [
@@ -220,6 +213,13 @@
         "echo_paired_valuation",
         "echo_kinetic_04b_wiper_underline",
         "echo_kinetic_01b_snap_trail"
+      ]
+    },
+    {
+      "video_id": "google-gemini-breach",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
       ]
     }
   ]

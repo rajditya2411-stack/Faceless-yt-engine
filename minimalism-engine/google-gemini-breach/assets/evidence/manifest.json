@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "file": "ss-thn-google.png",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "captured_at": "2026-12-30T14:25:57.947011+00:00",
+      "sha256": "c7c6cf6184ad16e0c642b95c3903d8258702746da4f0c17068627749d1f8c931",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S01_hook",
+      "purpose": "ss-thn-google.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-sec-top.png",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "captured_at": "2026-12-30T14:25:57.947011+00:00",
+      "sha256": "1b564efeb6e86f6cf1d49d8a361885d508de43862ea9f7f32de9bea932af8a2b",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S02_sec_filing",
+      "purpose": "ss-sec-top.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-blog-body.png",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "captured_at": "2026-12-30T14:25:57.947011+00:00",
+      "sha256": "72ac68854ca48a238f1dfc7fa2d25ae91d11f47ced01de9deb008cd652494f5d",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S02_sec_filing",
+      "purpose": "ss-blog-body.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    },
+    {
+      "file": "ss-sec-item105.png",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "captured_at": "2026-12-30T14:25:57.956059+00:00",
+      "sha256": "fcae4d7f3fa2e3c8766bb5512755989ee7758b3f68e34341000e66336c1787fd",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "S05_exact_filing",
+      "purpose": "ss-sec-item105.png",
+      "redactions": [
+        "cookie/ad/sticky overlays hidden or cropped"
+      ]
+    }
+  ]
+}

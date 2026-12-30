@@ -1,0 +1,864 @@
+{
+  "title": "DEXON | Google Gemini 4 Carbon & Hydrogen Breach — Code vs. Weights",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "phone": [
+      "antigravity-apps"
+    ],
+    "alert_rejection": [
+      "opus-5-6-sabotage"
+    ]
+  },
+  "summary": {
+    "total_beats": 9,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "Someone",
+      "Google",
+      "Christmas",
+      "carefully",
+      "dodging",
+      "word",
+      "December",
+      "29th",
+      "Alphabet",
+      "SEC",
+      "cybersecurity",
+      "filing",
+      "admitting",
+      "hacker",
+      "stolen",
+      "staff",
+      "login",
+      "raid",
+      "test",
+      "cloud",
+      "hosting",
+      "Gemini",
+      "Carbon",
+      "Hydrogen",
+      "Google's",
+      "flagship",
+      "models",
+      "internet",
+      "exploding",
+      "terabyte",
+      "torrent",
+      "claiming",
+      "Gemini's",
+      "weights",
+      "leaked",
+      "calling",
+      "Read",
+      "Google's",
+      "filing",
+      "admit",
+      "hacker",
+      "code",
+      "deny",
+      "weights",
+      "actual",
+      "trained",
+      "brain",
+      "lets",
+      "anyone",
+      "run",
+      "clone",
+      "offline",
+      "don't",
+      "touch",
+      "torrent",
+      "unless",
+      "malware",
+      "weights",
+      "safe",
+      "won't",
+      "Google",
+      "word"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Someone just broke into Google on Christmas — and Google is carefully dodging one word.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Someone",
+          "stem": "someone",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "Google",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ]
+        },
+        {
+          "token": "Christmas",
+          "stem": "christma",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            43
+          ]
+        },
+        {
+          "token": "carefully",
+          "stem": "carefully",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            69
+          ]
+        },
+        {
+          "token": "dodging",
+          "stem": "dodg",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            77
+          ]
+        },
+        {
+          "token": "word",
+          "stem": "word",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            86
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.58,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On December 29th, Alphabet dropped an SEC cybersecurity filing admitting a hacker used a stolen staff login to raid a test cloud hosting Gemini 4 Carbon and Gemini 4 Hydrogen — two of Google's flagship AI models.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "29th",
+          "stem": "29th",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "token": "Alphabet",
+          "stem": "alphabet",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            26
+          ]
+        },
+        {
+          "token": "SEC",
+          "stem": "sec",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            41
+          ]
+        },
+        {
+          "token": "cybersecurity",
+          "stem": "cybersecurity",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            55
+          ]
+        },
+        {
+          "token": "filing",
+          "stem": "fil",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            62
+          ]
+        },
+        {
+          "token": "admitting",
+          "stem": "admit",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            72
+          ]
+        },
+        {
+          "token": "hacker",
+          "stem": "hacker",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ]
+        },
+        {
+          "token": "stolen",
+          "stem": "stolen",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            95
+          ]
+        },
+        {
+          "token": "staff",
+          "stem": "staff",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            101
+          ]
+        },
+        {
+          "token": "login",
+          "stem": "login",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            107
+          ]
+        },
+        {
+          "token": "raid",
+          "stem": "raid",
+          "status": "ONLINE / NEW",
+          "span": [
+            111,
+            115
+          ]
+        },
+        {
+          "token": "test",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            118,
+            122
+          ]
+        },
+        {
+          "token": "cloud",
+          "stem": "cloud",
+          "status": "ONLINE / NEW",
+          "span": [
+            123,
+            128
+          ]
+        },
+        {
+          "token": "hosting",
+          "stem": "host",
+          "status": "ONLINE / NEW",
+          "span": [
+            129,
+            136
+          ]
+        },
+        {
+          "token": "Gemini",
+          "stem": "gemini",
+          "status": "ONLINE / NEW",
+          "span": [
+            137,
+            143
+          ]
+        },
+        {
+          "token": "Carbon",
+          "stem": "carbon",
+          "status": "ONLINE / NEW",
+          "span": [
+            146,
+            152
+          ]
+        },
+        {
+          "token": "Hydrogen",
+          "stem": "hydrogen",
+          "status": "ONLINE / NEW",
+          "span": [
+            166,
+            174
+          ]
+        },
+        {
+          "token": "Google's",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            184,
+            192
+          ]
+        },
+        {
+          "token": "flagship",
+          "stem": "flagship",
+          "status": "ONLINE / NEW",
+          "span": [
+            193,
+            201
+          ]
+        },
+        {
+          "token": "models",
+          "stem": "model",
+          "status": "ONLINE / NEW",
+          "span": [
+            205,
+            211
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "dropped",
+          "action": "show change in magnitude",
+          "span": [
+            27,
+            34
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.22,
+        "end": 17.18,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Now the internet is exploding over a five-terabyte torrent claiming Gemini's weights just leaked.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "internet",
+          "stem": "internet",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            16
+          ]
+        },
+        {
+          "token": "exploding",
+          "stem": "explod",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            29
+          ]
+        },
+        {
+          "token": "terabyte",
+          "stem": "terabyte",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            50
+          ]
+        },
+        {
+          "token": "torrent",
+          "stem": "torrent",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ]
+        },
+        {
+          "token": "claiming",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            67
+          ]
+        },
+        {
+          "token": "Gemini's",
+          "stem": "gemini",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            76
+          ]
+        },
+        {
+          "token": "weights",
+          "stem": "weight",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            84
+          ]
+        },
+        {
+          "token": "leaked",
+          "stem": "leak",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            96
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 17.7,
+        "end": 22.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Here's the part nobody's calling out.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "calling",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            32
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 23.0,
+        "end": 24.92,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Read Google's exact filing.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Read",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "Google's",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            13
+          ]
+        },
+        {
+          "token": "filing",
+          "stem": "fil",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            26
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.3,
+        "end": 26.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They admit the hacker took code.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "admit",
+          "stem": "admit",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "hacker",
+          "stem": "hacker",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            21
+          ]
+        },
+        {
+          "token": "code",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            31
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.1,
+        "end": 28.58,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They never once deny they took the weights — the actual trained brain that lets anyone run a clone offline.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "deny",
+          "stem": "deny",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            20
+          ]
+        },
+        {
+          "token": "weights",
+          "stem": "weight",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            42
+          ]
+        },
+        {
+          "token": "actual",
+          "stem": "actual",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ]
+        },
+        {
+          "token": "trained",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            63
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            69
+          ]
+        },
+        {
+          "token": "lets",
+          "stem": "let",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            79
+          ]
+        },
+        {
+          "token": "anyone",
+          "stem": "anyone",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            86
+          ]
+        },
+        {
+          "token": "run",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            90
+          ]
+        },
+        {
+          "token": "clone",
+          "stem": "clone",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            98
+          ]
+        },
+        {
+          "token": "offline",
+          "stem": "offline",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            106
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_02b_split_compare",
+          "reason": "stem:actual",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 28.62,
+        "end": 33.82,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Oh, and don't touch that torrent unless you want malware.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "don't",
+          "stem": "dont",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ]
+        },
+        {
+          "token": "touch",
+          "stem": "touch",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "token": "torrent",
+          "stem": "torrent",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            32
+          ]
+        },
+        {
+          "token": "unless",
+          "stem": "unless",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            39
+          ]
+        },
+        {
+          "token": "malware",
+          "stem": "malware",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            56
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 34.34,
+        "end": 36.56,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "If the weights are safe, why won't Google say the word?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "weights",
+          "stem": "weight",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            14
+          ]
+        },
+        {
+          "token": "safe",
+          "stem": "safe",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "won't",
+          "stem": "wont",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            34
+          ]
+        },
+        {
+          "token": "Google",
+          "stem": "google",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            41
+          ]
+        },
+        {
+          "token": "word",
+          "stem": "word",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 37.12,
+        "end": 39.58,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 12,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 7,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

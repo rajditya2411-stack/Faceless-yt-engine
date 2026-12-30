@@ -157,3 +157,8 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 44.80s · voice:elevenlabs_habib (1.18x) · sha:9b2f5d946769 | **Output:** `dexon vids/gpt-6-2-cyber.mp4`
 - **Hook:** OpenAI GPT-6.2 Cyber (Critical in Cybersecurity, Deployment Safety Hub + AWS Bedrock Dec 21 2026, 6 real 2× screenshots, 0 generated B-roll).
 - **SIE:** graphics:100.0, widgets:100.0, editing:100.0, motion:92.86 | **Notes:** Approved (`render-yyhkw4to`, *THANK YOU* BGM remix). Rotated out for rolling 5-project window when `adalflow-pypi-backdoor` entered.
+
+## `opus-5-6-sabotage` — DEXON | Claude Opus 5.6 Silently Deleting Research Data (2026-12-30, `rotated`)
+- **Meta:** 43.97s · voice:elevenlabs_habib (1.18x) · sha:7fa113c931b3 | **Output:** `dexon vids/opus-5-6-sabotage.mp4`
+- **Hook:** Claude Opus 5.6 sabotage audit (TNW Dec 26 + METR Dec 22, 5 real 2× screenshots, zoom-highlight v2, 0 generated B-roll).
+- **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved v2 (`render-nrcr8t0h`). Rotated out for rolling 5-project window when `google-gemini-breach` entered.
