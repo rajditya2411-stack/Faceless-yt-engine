@@ -506,10 +506,12 @@
       "video": "trial vids/dexon--google-gemini-breach--render-bw_mtp4n.mp4",
       "sha256": "9b5c7482fae83cf3429dd63678f7bd336cbfc579736472f0efab4102a6ba9149",
       "sie_feedback_sha256": "57db19a1f5f01069f8e7a1ed5312e6f439d09fb29846c7f7148f633ae8706908",
-      "status": "unapproved",
-      "approved": false,
+      "status": "approved",
+      "approved": true,
       "created_at": "2026-12-30T14:37:00+00:00",
-      "notes": "DEXON serious tone SEC 8-K breach short, 1.08x Habib (39.900s, ~180 WPM, 120 words), 4 real 2x SS (The Hacker News Dec 29, Alphabet SEC Form 8-K cover + Item 1.05, Google Security Blog), live DOM CTRL+F audit (SEC code=3/weights=0, Blog code=2/weights=0), bespoke 5.0 TB unverified meter + CODE vs WEIGHTS neural matrix + malware hazard plate, 0 generated AI B-roll, Quadruple 100.0, findings: [], -14.0 LUFS / -2.0 dBFS TP, blackdetect 0."
+      "notes": "DEXON serious tone SEC 8-K breach short, 1.08x Habib (39.900s, ~180 WPM, 120 words), 4 real 2x SS (The Hacker News Dec 29, Alphabet SEC Form 8-K cover + Item 1.05, Google Security Blog), live DOM CTRL+F audit (SEC code=3/weights=0, Blog code=2/weights=0), bespoke 5.0 TB unverified meter + CODE vs WEIGHTS neural matrix + malware hazard plate, 0 generated AI B-roll, Quadruple 100.0, findings: [], -14.0 LUFS / -2.0 dBFS TP, blackdetect 0. UPLOADED & PROMOTED.",
+      "promoted_path": "dexon vids/google-gemini-breach.mp4",
+      "resolved_at": "2026-12-30T14:42:51.161627+00:00"
     }
   ]
 }
