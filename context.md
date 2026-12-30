@@ -1,5 +1,15 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2026-12-30 — Active 1-Week Experiment: Google Flow (Veo) B-Roll Trial (`Dec 30, 2026 → Jan 7, 2027`)
+
+- **Status:** Trial ONLY — **NOT embedded in `SKILL.md` / `AGENTS.md` / permanent rules yet.**
+- **Review / Verdict Date:** **`2027-01-07`** (user decides whether to keep/adopt or drop Google Flow for ECHO and DEXON).
+- **Agreed Scope (keep current visual styles & faces unchanged):**
+  - **DEXON (`minimalism-engine`):** `~90%` real 2× screenshots + native Canvas 2D; `~10%` Flow only as muted `3–4 s` dark/monochrome cutaways for unphotographable moments (never fake UI, text, or numbers).
+  - **ECHO (`echo-engine`):** `~85%` native Canvas 2D + real researcher portraits; `~15%` Flow only as faceless, matte, tactile inserts in exact `#111110 / #F1EFE8 / #F0784A` palette (highest ROI on 16:9 long-form, optional on Shorts).
+  - **Bonus uses to test:** *Frames-to-Video* subtle `2.5 s` push/parallax on flat plates, and native tactile **foley extraction** for `bgm-engine/`.
+  - **Pipeline stays deterministic:** audio-first, Whisper-aligned, `bgm-engine` mixed, `-14.0 LUFS`, Gateway-checked; Flow clips remain optional local assets dropped only when they genuinely beat a static or kinetic frame.
+
 ## 2026-12-30 (Latest) — DEXON *Google Gemini 4 Carbon & Hydrogen Breach — Code vs. Weights* UPLOADED & PROMOTED (`render-bw_mtp4n`, Quadruple `100.0`, `findings: []`)
 
 - **Promoted in `dexon vids/` (removed from `trial vids/`):** [dexon vids/google-gemini-breach.mp4](dexon%20vids/google-gemini-breach.mp4) (`6,360,981 B`, `39.900 s`, `1,197` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.08×` Habib VO → ~`180 WPM`**, `120` words). Approved & SIE-approved.
