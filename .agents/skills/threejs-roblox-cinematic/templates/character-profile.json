@@ -1,0 +1,16 @@
+{
+  "id": "maya",
+  "model": "mara",
+  "position": [
+    0.45,
+    0,
+    -1.08
+  ],
+  "yaw": 2.98,
+  "continuity": {
+    "episode": 1,
+    "wardrobe": "teal cardigan",
+    "voice": null,
+    "objective": "Find the source of the light"
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "advisory": true,
+  "engine": "echo",
+  "revision_id": "p5-v1-toll5-if-then-closer",
+  "checks": [
+    {
+      "code": "cue_without_visible_change",
+      "check": "Call out the visible source, change, and destination at the spoken cue.",
+      "at": 0.5,
+      "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+      "project": "illusion-of-transparency",
+      "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+      "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e",
+      "result": "review",
+      "examples": [
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 4.58,
+          "evidence": {
+            "cue": "p5_s02_double",
+            "bounds": [
+              740,
+              410,
+              440,
+              210
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 9.41,
+          "evidence": {
+            "cue": "p5_s03_plate",
+            "bounds": [
+              722,
+              410,
+              476,
+              80
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 18.22,
+          "evidence": {
+            "cue": "p5_s04_48h",
+            "bounds": [
+              780,
+              380,
+              360,
+              100
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 30.3,
+          "evidence": {
+            "cue": "p5_s05_71",
+            "bounds": [
+              1000,
+              300,
+              188,
+              390
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 44.89,
+          "evidence": {
+            "cue": "p5_s07_switch",
+            "bounds": [
+              740,
+              590,
+              440,
+              96
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 48.38,
+          "evidence": {
+            "cue": "p5_s08_slot",
+            "bounds": [
+              740,
+              588,
+              440,
+              96
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 53.94,
+          "evidence": {
+            "cue": "p5_s09_wins",
+            "bounds": [
+              750,
+              520,
+              420,
+              120
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 55.33,
+          "evidence": {
+            "cue": "p5_s10_court",
+            "bounds": [
+              710,
+              600,
+              500,
+              110
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 58.42,
+          "evidence": {
+            "cue": "p5_s11_slash",
+            "bounds": [
+              724,
+              320,
+              472,
+              420
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 60.4,
+          "evidence": {
+            "cue": "p5_s12_cue",
+            "bounds": [
+              720,
+              480,
+              480,
+              124
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 67.12,
+          "evidence": {
+            "cue": "p5_s13_armed",
+            "bounds": [
+              860,
+              670,
+              200,
+              84
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 70.81,
+          "evidence": {
+            "cue": "p5_s14_prog",
+            "bounds": [
+              710,
+              390,
+              500,
+              350
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 83.98,
+          "evidence": {
+            "cue": "p5_s15_five",
+            "bounds": [
+              720,
+              670,
+              480,
+              80
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "long_low_change_hold",
+      "check": "Review long holds and time meaningful state changes to the narration.",
+      "at": 11.848,
+      "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+      "project": "sunk-cost-fallacy",
+      "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+      "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47",
+      "result": "review",
+      "examples": [
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S03_GollwitzerPlate",
+          "at": 9.05,
+          "evidence": {
+            "start": 6.38,
+            "end": 11.72,
+            "max_changed_fraction": 0.0365
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S04_ChristmasDeadline",
+          "at": 16.785,
+          "evidence": {
+            "start": 11.72,
+            "end": 21.85,
+            "max_changed_fraction": 0.0289
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S05_Split32vs71",
+          "at": 27.175,
+          "evidence": {
+            "start": 21.85,
+            "end": 32.5,
+            "max_changed_fraction": 0.0349
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S06_MetaReceipt94",
+          "at": 37.15,
+          "evidence": {
+            "start": 32.5,
+            "end": 41.8,
+            "max_changed_fraction": 0.0389
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S08_TomorrowOpenSlot",
+          "at": 48.55,
+          "evidence": {
+            "start": 46,
+            "end": 51.1,
+            "max_changed_fraction": 0.0296
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S13_IfThenFormula",
+          "at": 65.05,
+          "evidence": {
+            "start": 61.7,
+            "end": 68.4,
+            "max_changed_fraction": 0.0359
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P5_S15_FiveTollPass",
+          "at": 79.375,
+          "evidence": {
+            "start": 72.3,
+            "end": 86.45,
+            "max_changed_fraction": 0.0054
+          }
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S03_GollwitzerPlate",
+      "at": 9.05,
+      "evidence": {
+        "start": 6.38,
+        "end": 11.72,
+        "max_changed_fraction": 0.0365
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S04_ChristmasDeadline",
+      "at": 16.785,
+      "evidence": {
+        "start": 11.72,
+        "end": 21.85,
+        "max_changed_fraction": 0.0289
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S05_Split32vs71",
+      "at": 27.175,
+      "evidence": {
+        "start": 21.85,
+        "end": 32.5,
+        "max_changed_fraction": 0.0349
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S06_MetaReceipt94",
+      "at": 37.15,
+      "evidence": {
+        "start": 32.5,
+        "end": 41.8,
+        "max_changed_fraction": 0.0389
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S08_TomorrowOpenSlot",
+      "at": 48.55,
+      "evidence": {
+        "start": 46,
+        "end": 51.1,
+        "max_changed_fraction": 0.0296
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S13_IfThenFormula",
+      "at": 65.05,
+      "evidence": {
+        "start": 61.7,
+        "end": 68.4,
+        "max_changed_fraction": 0.0359
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P5_S15_FiveTollPass",
+      "at": 79.375,
+      "evidence": {
+        "start": 72.3,
+        "end": 86.45,
+        "max_changed_fraction": 0.0054
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 4.58,
+      "evidence": {
+        "cue": "p5_s02_double",
+        "bounds": [
+          740,
+          410,
+          440,
+          210
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 9.41,
+      "evidence": {
+        "cue": "p5_s03_plate",
+        "bounds": [
+          722,
+          410,
+          476,
+          80
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 18.22,
+      "evidence": {
+        "cue": "p5_s04_48h",
+        "bounds": [
+          780,
+          380,
+          360,
+          100
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 30.3,
+      "evidence": {
+        "cue": "p5_s05_71",
+        "bounds": [
+          1000,
+          300,
+          188,
+          390
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 44.89,
+      "evidence": {
+        "cue": "p5_s07_switch",
+        "bounds": [
+          740,
+          590,
+          440,
+          96
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 48.38,
+      "evidence": {
+        "cue": "p5_s08_slot",
+        "bounds": [
+          740,
+          588,
+          440,
+          96
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 53.94,
+      "evidence": {
+        "cue": "p5_s09_wins",
+        "bounds": [
+          750,
+          520,
+          420,
+          120
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 55.33,
+      "evidence": {
+        "cue": "p5_s10_court",
+        "bounds": [
+          710,
+          600,
+          500,
+          110
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 58.42,
+      "evidence": {
+        "cue": "p5_s11_slash",
+        "bounds": [
+          724,
+          320,
+          472,
+          420
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 60.4,
+      "evidence": {
+        "cue": "p5_s12_cue",
+        "bounds": [
+          720,
+          480,
+          480,
+          124
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 67.12,
+      "evidence": {
+        "cue": "p5_s13_armed",
+        "bounds": [
+          860,
+          670,
+          200,
+          84
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 70.81,
+      "evidence": {
+        "cue": "p5_s14_prog",
+        "bounds": [
+          710,
+          390,
+          500,
+          350
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 83.98,
+      "evidence": {
+        "cue": "p5_s15_five",
+        "bounds": [
+          720,
+          670,
+          480,
+          80
+        ]
+      }
+    }
+  ]
+}

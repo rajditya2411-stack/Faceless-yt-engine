@@ -1,0 +1,245 @@
+{
+  "description": "Widen only the first centered panel from 440 to 820 pixels.",
+  "comparison": {
+    "version": "comparison-v1",
+    "status": "measured_proxy_improvement",
+    "delta_points": {
+      "graphics": 50.0,
+      "motion": null,
+      "widgets": 100.0,
+      "editing": 0.0,
+      "backgrounds": 0.0
+    },
+    "improved": [
+      "graphics",
+      "widgets"
+    ],
+    "regressed": [],
+    "unmeasured": [
+      "motion"
+    ],
+    "reduced_observation_counts": [],
+    "defects": [],
+    "previous_sha256": "902d4da42c2272f7675827eef432df54c58b9741d75cdb670f15e8dd0f19ed09",
+    "previous_project": null,
+    "basis": "same_story"
+  },
+  "before": {
+    "version": "quality-v1",
+    "technical": {
+      "duration": 6.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "audio": {
+        "lufs": -14.1,
+        "peak_dbtp": -1.3
+      },
+      "decoded_samples": 24
+    },
+    "shots": [
+      {
+        "id": "S1",
+        "at": 0,
+        "end": 3
+      },
+      {
+        "id": "S2",
+        "at": 3,
+        "end": 6
+      }
+    ],
+    "rounded_paths_observed": 2,
+    "scores": {
+      "graphics": {
+        "value": 0.0,
+        "observations": 2,
+        "measure": "rounded panel groups avoiding narrow centered placement",
+        "coverage": []
+      },
+      "motion": {
+        "value": null,
+        "observations": 0,
+        "measure": "observable state changes at declared cues",
+        "coverage": []
+      },
+      "widgets": {
+        "value": 0.0,
+        "observations": 1,
+        "measure": "adjacent panel placements and default metric label checks",
+        "coverage": []
+      },
+      "editing": {
+        "value": 100.0,
+        "observations": 1,
+        "measure": "available mastering, caption coverage and narration margins",
+        "coverage": [
+          "audio"
+        ]
+      },
+      "backgrounds": {
+        "value": 100.0,
+        "observations": 2,
+        "measure": "side-region edge density relative to central evidence",
+        "coverage": []
+      }
+    },
+    "findings": [
+      {
+        "code": "narrow_center_group",
+        "dimension": "graphics",
+        "level": "review",
+        "shot": "S1",
+        "at": 1.5,
+        "evidence": {
+          "span_px": [
+            320,
+            760
+          ],
+          "dominant_rect_px": [
+            320,
+            540,
+            440,
+            460
+          ],
+          "method": "rounded panel paths; other drawings may extend the composition"
+        }
+      },
+      {
+        "code": "narrow_center_group",
+        "dimension": "graphics",
+        "level": "review",
+        "shot": "S2",
+        "at": 4.5,
+        "evidence": {
+          "span_px": [
+            320,
+            760
+          ],
+          "dominant_rect_px": [
+            320,
+            540,
+            440,
+            460
+          ],
+          "method": "rounded panel paths; other drawings may extend the composition"
+        }
+      },
+      {
+        "code": "repeated_panel_placement",
+        "dimension": "widgets",
+        "level": "review",
+        "shot": "S2",
+        "at": 4.5,
+        "evidence": {
+          "previous_shot": "S1",
+          "previous_rect_px": [
+            320,
+            540,
+            440,
+            460
+          ],
+          "dominant_rect_px": [
+            320,
+            540,
+            440,
+            460
+          ]
+        }
+      }
+    ],
+    "story_sha256": "controlled-layout-fixture",
+    "narration_sha256": "540c4371b2ab79fb6a45e1faede43abae8e4d3aa6dd4e8d1f61e2a5a42bf6cb2",
+    "sha256": "902d4da42c2272f7675827eef432df54c58b9741d75cdb670f15e8dd0f19ed09",
+    "engine": "minimalism",
+    "format": "characterless"
+  },
+  "after": {
+    "version": "quality-v1",
+    "technical": {
+      "duration": 6.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "audio": {
+        "lufs": -14.1,
+        "peak_dbtp": -1.3
+      },
+      "decoded_samples": 24
+    },
+    "shots": [
+      {
+        "id": "S1",
+        "at": 0,
+        "end": 3
+      },
+      {
+        "id": "S2",
+        "at": 3,
+        "end": 6
+      }
+    ],
+    "rounded_paths_observed": 2,
+    "scores": {
+      "graphics": {
+        "value": 50.0,
+        "observations": 2,
+        "measure": "rounded panel groups avoiding narrow centered placement",
+        "coverage": []
+      },
+      "motion": {
+        "value": null,
+        "observations": 0,
+        "measure": "observable state changes at declared cues",
+        "coverage": []
+      },
+      "widgets": {
+        "value": 100.0,
+        "observations": 1,
+        "measure": "adjacent panel placements and default metric label checks",
+        "coverage": []
+      },
+      "editing": {
+        "value": 100.0,
+        "observations": 1,
+        "measure": "available mastering, caption coverage and narration margins",
+        "coverage": [
+          "audio"
+        ]
+      },
+      "backgrounds": {
+        "value": 100.0,
+        "observations": 2,
+        "measure": "side-region edge density relative to central evidence",
+        "coverage": []
+      }
+    },
+    "findings": [
+      {
+        "code": "narrow_center_group",
+        "dimension": "graphics",
+        "level": "review",
+        "shot": "S2",
+        "at": 4.5,
+        "evidence": {
+          "span_px": [
+            320,
+            760
+          ],
+          "dominant_rect_px": [
+            320,
+            540,
+            440,
+            460
+          ],
+          "method": "rounded panel paths; other drawings may extend the composition"
+        }
+      }
+    ],
+    "story_sha256": "controlled-layout-fixture",
+    "narration_sha256": "540c4371b2ab79fb6a45e1faede43abae8e4d3aa6dd4e8d1f61e2a5a42bf6cb2",
+    "sha256": "1fad8cdea95a98e145e2cd5aee54b5fc60aeae638aba7505aecb7b07db9f3a1c",
+    "engine": "minimalism",
+    "format": "characterless"
+  }
+}

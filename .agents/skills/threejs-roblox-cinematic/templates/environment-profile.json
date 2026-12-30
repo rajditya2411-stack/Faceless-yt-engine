@@ -1,0 +1,27 @@
+{
+  "world": "home",
+  "lighting": "warm-interior",
+  "anchors": {
+    "spark": [
+      0.22,
+      1.5,
+      0.12
+    ]
+  },
+  "weather": {
+    "rain": 0,
+    "fog": 0.01
+  },
+  "light": {
+    "power": 1.8,
+    "focus": [
+      0,
+      1,
+      -1
+    ],
+    "radius": 5
+  },
+  "effects": {
+    "bloom": 0.18
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "file": "shawn_achor.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Shawn_Achor_by_Gage_Skidmore.jpg",
+      "captured_at": "2026-12-28T18:31:52.750845+05:30",
+      "sha256": "2cd76fe35a38917a7401e21efe06ab68c72aa88c1070806f82c93ce5ed0073dd",
+      "source_dims": [
+        960,
+        1391
+      ],
+      "crop_rect": [
+        150,
+        27,
+        691,
+        691
+      ],
+      "shot": "P4_S03_AchorBookPlate",
+      "purpose": "Wikimedia Commons CC BY-SA 3.0 portrait of Shawn Achor by Gage Skidmore (The Happiness Advantage)",
+      "redactions": []
+    }
+  ]
+}

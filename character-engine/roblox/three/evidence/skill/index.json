@@ -1,0 +1,205 @@
+{
+  "status": "pending user review",
+  "cases": [
+    [
+      "lighting",
+      "emotional-reaction",
+      [
+        [
+          42,
+          "light"
+        ],
+        [
+          42,
+          ""
+        ]
+      ]
+    ],
+    [
+      "facial acting",
+      "emotional-reaction",
+      [
+        [
+          42,
+          "face"
+        ],
+        [
+          42,
+          ""
+        ]
+      ]
+    ],
+    [
+      "contact",
+      "object-handoff",
+      [
+        [
+          28,
+          ""
+        ],
+        [
+          32,
+          ""
+        ]
+      ]
+    ],
+    [
+      "composition",
+      "conversation",
+      [
+        [
+          12,
+          ""
+        ],
+        [
+          43,
+          ""
+        ]
+      ]
+    ],
+    [
+      "silhouette",
+      "chase-sequence",
+      [
+        [
+          12,
+          ""
+        ],
+        [
+          43,
+          ""
+        ]
+      ]
+    ],
+    [
+      "environment",
+      "rainy-street",
+      [
+        [
+          0,
+          ""
+        ],
+        [
+          29,
+          ""
+        ]
+      ]
+    ],
+    [
+      "weather",
+      "rainy-street",
+      [
+        [
+          43,
+          "fog"
+        ],
+        [
+          43,
+          ""
+        ]
+      ]
+    ],
+    [
+      "camera motion",
+      "emotional-reaction",
+      [
+        [
+          0,
+          ""
+        ],
+        [
+          29,
+          ""
+        ]
+      ]
+    ]
+  ],
+  "examples": {
+    "chase-sequence": {
+      "frames": 60,
+      "samples": [
+        0,
+        12,
+        22,
+        29,
+        30,
+        34,
+        43,
+        59
+      ],
+      "maxContactError": 0,
+      "warnings": [],
+      "source": "3cec8497ad8b9ec998936da87a61f6e190a22712d9d5dd9af39c924183aa575e",
+      "configuration": "b3c8c73ea09a9a3c1b8feaac260737fa2a8d1376dd92bd0a42d43ac287a23401"
+    },
+    "conversation": {
+      "frames": 60,
+      "samples": [
+        0,
+        12,
+        22,
+        29,
+        30,
+        34,
+        43,
+        59
+      ],
+      "maxContactError": 0,
+      "warnings": [],
+      "source": "95e4e3877e03a4897eb1a3c870c4c7e84579078fa3c036e3fe1a223cfc9ae2ae",
+      "configuration": "34141e68bacefad183f20b453c419490e492fb7a0598e417cf4ce12501ea578b"
+    },
+    "emotional-reaction": {
+      "frames": 60,
+      "samples": [
+        0,
+        12,
+        22,
+        29,
+        30,
+        34,
+        43,
+        59
+      ],
+      "maxContactError": 0,
+      "warnings": [],
+      "source": "73a689cfdcb4a5397013dc7a5eb508e2db97ee963bf7f49e8779f8f9c3755d9d",
+      "configuration": "e3cda8c5365c422eb4fea31fec6224fe2f4251c326440c3f4e8544d010ac47c1"
+    },
+    "object-handoff": {
+      "frames": 60,
+      "samples": [
+        0,
+        12,
+        22,
+        29,
+        30,
+        34,
+        43,
+        59
+      ],
+      "maxContactError": 0,
+      "warnings": [],
+      "source": "799be3f5ad29896db50e5d2c22857c59247f98f12925479804baea6b9756f243",
+      "configuration": "2be7b66b08c4ba6a7aca58d6c9aea9f0d680b4a34e02db33fdba7a23b6ecf32c"
+    },
+    "rainy-street": {
+      "frames": 60,
+      "samples": [
+        0,
+        12,
+        22,
+        29,
+        30,
+        34,
+        43,
+        59
+      ],
+      "maxContactError": 0,
+      "warnings": [],
+      "source": "e981ecb2cd5a8472b16a2b2c0d2fa06569fc5e5d2e3960257b636076bd09d16a",
+      "configuration": "88a6830e08328058c444f48bd813d236ee91730ab466b1ab6808f6cd7db3283e"
+    }
+  },
+  "author": "0f8a29e5096f95fa4189bea11e3f727f01c5c63c8ec6e6ab59f501540353426e"
+}

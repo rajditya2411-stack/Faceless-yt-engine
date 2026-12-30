@@ -1,0 +1,43 @@
+{
+ "duration": 17.697,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "When a flaming asteroid blasted straight through Main Street,",
+   "start": 0.18,
+   "end": 2.94
+  },
+  {
+   "i": 1,
+   "text": "every alert window on the grid flashed bright red.",
+   "start": 3.15,
+   "end": 5.838
+  },
+  {
+   "i": 2,
+   "text": "Then a giant hand dropped out of the clouds like a boss fight!",
+   "start": 5.989,
+   "end": 8.847
+  },
+  {
+   "i": 3,
+   "text": "And before anyone could blink, a towering monster crushed the skyline.",
+   "start": 8.997,
+   "end": 12.247
+  },
+  {
+   "i": 4,
+   "text": "Danger level spiked past nine thousand, so they sprinted for cover.",
+   "start": 12.397,
+   "end": 15.852
+  },
+  {
+   "i": 5,
+   "text": "And that's what happens in this city",
+   "start": 16.002,
+   "end": 17.267
+  }
+ ]
+}

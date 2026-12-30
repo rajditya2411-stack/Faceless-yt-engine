@@ -1,0 +1,53 @@
+{
+ "duration": 41.608,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Researchers just pulled a hidden file called Umber Finch out of Claude Desktop.",
+   "start": 0.04,
+   "end": 3.54
+  },
+  {
+   "i": 1,
+   "text": "Here is what it actually did \u2014 and what people got wrong.",
+   "start": 4.02,
+   "end": 6.6
+  },
+  {
+   "i": 2,
+   "text": "Triggered by a key from Anthropic's servers, it unlocked on targeted Windows and Mac machines, ran 153 system queries, and built a 136-field profile: hardware IDs, Secure Boot, antivirus status, open ports, proxy rules, and a five-second count of mouse and keyboard events.",
+   "start": 7.02,
+   "end": 21.76
+  },
+  {
+   "i": 3,
+   "text": "No keylogging. No reading your chats.",
+   "start": 22.22,
+   "end": 23.82
+  },
+  {
+   "i": 4,
+   "text": "But here is where it crossed the line.",
+   "start": 24.5,
+   "end": 26.02
+  },
+  {
+   "i": 5,
+   "text": "Addy Osmani confirmed it was an anti-fraud test targeting account farms \u2014 shipped with zero disclosure, and zero opt-out.",
+   "start": 26.02,
+   "end": 32.56
+  },
+  {
+   "i": 6,
+   "text": "After the backlash, Anthropic killed the trigger and pulled the binary in version 20.3155.2.",
+   "start": 32.66,
+   "end": 36.595
+  },
+  {
+   "i": 7,
+   "text": "Anti-fraud is fair. Secretly auditing a developer's machine is not.",
+   "start": 36.716,
+   "end": 41.36
+  }
+ ]
+}

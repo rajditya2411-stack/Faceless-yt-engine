@@ -1,0 +1,19 @@
+{
+  "advisory": true,
+  "engine": "roblox",
+  "revision_id": "50050ff127bfcf5b98eaba9f04e35eecec2f78eec60423205373c065263da986",
+  "checks": [],
+  "findings": [
+    {
+      "code": "audio_mastering",
+      "dimension": "editing",
+      "level": "defect",
+      "shot": null,
+      "at": null,
+      "evidence": {
+        "lufs": -19.6,
+        "peak_dbtp": -1.5
+      }
+    }
+  ]
+}

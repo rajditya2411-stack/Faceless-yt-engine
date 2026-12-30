@@ -1,0 +1,69 @@
+{
+  "threejsBuild": {
+    "passed": true,
+    "renderer": "threejs",
+    "fingerprint": "8c20e6b542d1a0b4b5b8",
+    "expired": 0,
+    "budget": null,
+    "stage": "build",
+    "warnings": [],
+    "faces": {
+      "mara@31": {
+        "head_eye_0": 63,
+        "head_eye_1": 64,
+        "mouth": 74
+      },
+      "mara@90": {
+        "head_eye_0": 244,
+        "head_eye_1": 234,
+        "mouth": 632
+      },
+      "mara@98": {
+        "head_eye_0": 245,
+        "head_eye_1": 239,
+        "mouth": 667
+      },
+      "mara@144": {
+        "head_eye_0": 162,
+        "head_eye_1": 150,
+        "mouth": 204
+      },
+      "mara@151": {
+        "head_eye_0": 170,
+        "head_eye_1": 155,
+        "mouth": 222
+      }
+    },
+    "medianCaptureMs": 57.235200016293675,
+    "preflightSeconds": 12.116645100002643,
+    "frames": 156,
+    "cacheHits": 156,
+    "totalSeconds": 35.42975089995889,
+    "movie": "0680c639105a0dcfab4825fb8f9db12ec1c949b384d0d9e7775a2a96de5679bc",
+    "outputVerified": true
+  },
+  "legacyPreview": {
+    "passed": true,
+    "renderer": "webgl",
+    "fingerprint": "b277da6aecb2d4791a16",
+    "expired": 0,
+    "budget": null,
+    "stage": "preview",
+    "warnings": [],
+    "preflightSeconds": 7.9833456999622285,
+    "frames": 240,
+    "cacheHits": 0,
+    "totalSeconds": 34.59628579998389,
+    "movie": "e51d1f29b150df726ca49072221b1d5391af5cf43d093d22d6543c8e62289d41",
+    "outputVerified": true
+  },
+  "previewMatchesBuild": true,
+  "packet": "character-engine/roblox/camera-study/renders/gateway/render-cqzzkiwz",
+  "review": "pending",
+  "gatewayChecks": {
+    "media_integrity": "pass",
+    "edit_diagnostics": "pass",
+    "captions": "pass",
+    "canvas": "pass"
+  }
+}

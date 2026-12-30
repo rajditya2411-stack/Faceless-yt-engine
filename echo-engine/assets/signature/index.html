@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ECHO Signature Intro</title>
+  <link rel="stylesheet" href="../fonts/fonts.css" />
+  <style>
+    html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1920" height="1080"></canvas>
+  <script type="module">
+    import { drawEchoSignature, SIG_DUR } from './signature.js';
+
+    const params = new URLSearchParams(window.location.search);
+    const cv = document.getElementById('cv');
+    const ctx = cv.getContext('2d', { alpha: false });
+    const showGuide = params.get('guide') === '1';
+
+    let audioEnv = [];
+    try {
+      const envRes = await fetch('./audio-env.json', { cache: 'no-store' });
+      if (envRes.ok) audioEnv = await envRes.json();
+    } catch {}
+
+    await Promise.all([
+      '800 48px "Barlow Condensed"',
+      '900 128px "Barlow Condensed"',
+      '500 20px "Spline Sans Mono"',
+    ].map((f) => document.fonts.load(f)));
+    await document.fonts.ready;
+
+    window.SIG = {
+      ready: true,
+      duration: () => SIG_DUR,
+      draw: (t) => drawEchoSignature(ctx, t, { audioEnv, showGuide }),
+    };
+
+    window.SIG.draw(0);
+
+    // Live playback loop only when NOT capturing deterministically
+    if (params.get('capture') !== '1') {
+      let t0 = performance.now();
+      const tick = (now) => {
+        const t = ((now - t0) / 1000) % SIG_DUR;
+        window.SIG.draw(t);
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+  </script>
+</body>
+</html>

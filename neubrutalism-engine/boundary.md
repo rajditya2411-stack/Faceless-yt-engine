@@ -1,0 +1,5 @@
+# Neubrutalism quality boundary
+
+Apply the [shared quality floor](../boundary.md) and select the [channel profile](../profiles/README.md). Use bold, flat geometry, inked edges, hard offset shadows, and a clear accent hierarchy. The first readable object or state should explain the shot. Use bespoke `registerEntity` hero props, `drawCityWorld` / `drawIllustratedMap`, kinetic typography, and dynamic camera `punches`/`shakes` instead of stacking repetitive `brutalBox` text cards. Use panels when they carry evidence and add depth with separation and overlap. Keep the focal action, caption band, and platform overlays clear.
+
+Neubrutalism renders complete native motion graphics and mastered audio directly through Normal + Gateway without requiring a Remotion post-pass. Use a visible state change and enough time to read its outcome. Confirm that entrances settle, connectors reach their intended endpoint, and hard cuts preserve a readable subject. Compare the entry, cue and settled frame at phone size, then check exact playback with sound. Use the [benchmark tracker](../BENCHMARK/BENCHMARK_TRACKER.md) for comparison evidence.

@@ -1,0 +1,81 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Rendered videos & media outputs
+YT-videos/
+trial vids/
+clipping vids/
+dexon vids/
+Dexon vns/
+roblox vids/
+echo vns/
+/-clipping temp data/*
+!/-clipping temp data/README.md
+echo vids/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.part
+*.sqlite
+
+# Archives & large local bundles
+*.zip
+*.tar.gz
+*.7z
+
+# Generated render artifacts & caches
+**/renders/
+**/stills/
+**/dist/
+**/build/
+**/.cache/
+**/.next/
+.local/
+out/
+sculta-upgrade/
+bgm-engine/vendor/
+
+# Evidence screenshots & heavy local binaries (keep manifest.json)
+**/assets/evidence/*.png
+**/assets/evidence/*.jpg
+**/assets/evidence/*.jpeg
+**/assets/evidence/*.webp
+*.exe
+*.glb
+*.pdf
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite-journal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp
+*~
+
+# Remotion local agent noise
+REMOTION/.remotion/
+REMOTION/out/

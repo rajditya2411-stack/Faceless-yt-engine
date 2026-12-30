@@ -1,0 +1,54 @@
+{
+  "title": "The Dry Footprint Part 2 contact rehearsal",
+  "renderer": "threejs",
+  "renderProfile": "production",
+  "quality": {
+    "format": "character-roblox-3d-v1"
+  },
+  "cast": [
+    "kiran",
+    "edda"
+  ],
+  "sculta": {
+    "generation": "9377d1a8251041338282a48cc1867eb1",
+    "variant": "street"
+  },
+  "frames": 144,
+  "cuts": [
+    0,
+    48,
+    96
+  ],
+  "samples": [
+    12,
+    23,
+    35,
+    58,
+    72,
+    92,
+    109,
+    122,
+    138
+  ],
+  "captions": [],
+  "sounds": [
+    [
+      1,
+      220,
+      0.25,
+      0.08
+    ],
+    [
+      50,
+      330,
+      0.18,
+      0.08
+    ],
+    [
+      110,
+      120,
+      0.23,
+      0.1
+    ]
+  ]
+}

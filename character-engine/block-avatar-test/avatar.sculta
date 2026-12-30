@@ -1,0 +1,24 @@
+units("m")
+
+# Face forward along +Y. Each arm and leg has a single classic block joint.
+def tile(w,d,h,x,y,z,b) = box(w,d,h) | bevel(all,b,segs=1) | move(x,y,z)
+
+torso_shirt = tile(0.62,0.32,0.65,0,0,1.28,0.018) | mat("cobalt blue",color=(0.19,0.42,0.82))
+torso_collar = tile(0.24,0.035,0.09,0,0.168,1.56,0.012) | mat("cloud",color=(0.92,0.93,0.91))
+head_skin = box(0.50,0.42,0.47) | bevel(all,0.082,segs=2) | move(0,0.008,1.89) | mat("warm yellow",color=(1.0,0.79,0.45))
+head_hair = tile(0.515,0.43,0.15,0,-0.015,2.095,0.044) | mat("espresso",color=(0.19,0.11,0.09))
+head_fringe = tile(0.272,0.064,0.09,0,0,0,0.015) | rot(0,-12,0) | move(-0.099,0.199,2.048) | mat("espresso",color=(0.19,0.11,0.09))
+head_eye_left = cyl(0.027,0.018,segs=16,axis=y,at=(-0.094,0.221,1.934)) | mat("ink",color=(0.09,0.07,0.07))
+head_eye_right = cyl(0.027,0.018,segs=16,axis=y,at=(0.094,0.221,1.934)) | mat("ink",color=(0.09,0.07,0.07))
+head_smile = tube([(-0.085,0.223,1.866),(-0.061,0.223,1.835),(-0.025,0.223,1.819),(0.025,0.223,1.819),(0.061,0.223,1.835),(0.085,0.223,1.866)],r=0.012) | mat("ink",color=(0.09,0.07,0.07))
+
+left_arm_sleeve = tile(0.232,0.294,0.286,-0.438,0,1.438,0.015) | mat("cobalt blue",color=(0.19,0.42,0.82))
+right_arm_sleeve = tile(0.232,0.294,0.286,0.438,0,1.438,0.015) | mat("cobalt blue",color=(0.19,0.42,0.82))
+left_arm_hand = tile(0.214,0.279,0.372,-0.438,0,1.128,0.020) | mat("warm yellow",color=(1.0,0.79,0.45))
+right_arm_hand = tile(0.214,0.279,0.372,0.438,0,1.128,0.020) | mat("warm yellow",color=(1.0,0.79,0.45))
+left_leg_pants = tile(0.278,0.302,0.80,-0.153,0,0.54,0.018) | mat("slate",color=(0.24,0.31,0.40))
+right_leg_pants = tile(0.278,0.302,0.80,0.153,0,0.54,0.018) | mat("slate",color=(0.24,0.31,0.40))
+left_leg_shoe = tile(0.283,0.358,0.160,-0.153,0.017,0.102,0.018) | mat("navy",color=(0.12,0.17,0.23))
+right_leg_shoe = tile(0.283,0.358,0.160,0.153,0.017,0.102,0.018) | mat("navy",color=(0.12,0.17,0.23))
+left_leg_sole = tile(0.286,0.364,0.048,-0.153,0.017,0.026,0.012) | mat("cloud",color=(0.92,0.93,0.91))
+right_leg_sole = tile(0.286,0.364,0.048,0.153,0.017,0.026,0.012) | mat("cloud",color=(0.92,0.93,0.91))

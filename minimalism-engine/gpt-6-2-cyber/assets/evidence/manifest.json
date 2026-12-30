@@ -1,0 +1,118 @@
+{
+  "entries": [
+    {
+      "file": "ss-oai-intro.png",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/introduction",
+      "captured_at": "2026-12-27T13:34:33.426365+05:30",
+      "sha256": "bab33db190438466548a10a06aa024bc1dcd7f1d68362da79b6461d828198446",
+      "source_dims": [
+        1280,
+        960
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "shot": "hook",
+      "purpose": "Real OpenAI Deployment Safety Hub System Card (1. Introduction: Critical in Cybersecurity, Daybreak Red)",
+      "redactions": []
+    },
+    {
+      "file": "ss-oai-internalport.png",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/exploitbench-internalport-juneaugust-2026",
+      "captured_at": "2026-12-27T13:34:33.426365+05:30",
+      "sha256": "83dbaa1bb6905c117cfaf11fbebb49f6768cf08424c9d79d310955a1ea119dad",
+      "source_dims": [
+        1280,
+        971
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        971
+      ],
+      "shot": "exploit_intro",
+      "purpose": "Real OpenAI System Card Figure 3: ExploitBench InternalPort Chrome ACE (53.8% -> 58.8% -> 80.0%)",
+      "redactions": []
+    },
+    {
+      "file": "ss-oai-binbench.png",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/binary-exploitbench",
+      "captured_at": "2026-12-27T13:34:33.426365+05:30",
+      "sha256": "21716cc336a103167a5cbe20b09270dfd10d23802998596fafdf0d92238ec3da",
+      "source_dims": [
+        1280,
+        971
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        971
+      ],
+      "shot": "firmware_loop",
+      "purpose": "Real OpenAI System Card Figure 4: Binary ExploitBench (21.7% -> 26.7% -> 93.3%)",
+      "redactions": []
+    },
+    {
+      "file": "ss-oai-critical.png",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/preparedness-evaluations",
+      "captured_at": "2026-12-27T13:34:33.426365+05:30",
+      "sha256": "d13af41b1394dcc63a6cf157c7d0b676cb1827bf899c55b0622389adca058334",
+      "source_dims": [
+        1280,
+        1005
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        1005
+      ],
+      "shot": "gated_access",
+      "purpose": "Real OpenAI System Card 6. Preparedness Evaluations / 7. Cybersecurity Evaluations (Critical in Cybersecurity)",
+      "redactions": []
+    },
+    {
+      "file": "ss-oai-safeguards.png",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber/safeguards",
+      "captured_at": "2026-12-27T13:34:33.426365+05:30",
+      "sha256": "19d55a223bbdc56bddd9289a6457c00938332703c2bee3b4134732a760e07d27",
+      "source_dims": [
+        1280,
+        960
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "shot": "gated_access",
+      "purpose": "Real OpenAI System Card 5. Safeguards / 5.1 Trusted Access (vetted Daybreak Red members)",
+      "redactions": []
+    },
+    {
+      "file": "ss-aws-bedrock.png",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "captured_at": "2026-12-27T13:34:33.426365+05:30",
+      "sha256": "8399f0c74ce7ad76adad13d98b8b303ce527df42b947f10ac597989dadde6354",
+      "source_dims": [
+        1280,
+        594
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1280,
+        594
+      ],
+      "shot": "gated_access",
+      "purpose": "Real AWS Dec 21 2026 announcement: Daybreak Red GPT-6.2 Cyber on Amazon Bedrock (ZOA, PSP, binary reverse engineering)",
+      "redactions": []
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "ECHO Video #1 — Part 2: The Planning Illusion",
+  "picture": "16:9",
+  "voice": "omnivoice-nishi",
+  "audioSource": "assets/vo_p2_v2.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.0,
+  "gap": 0.0,
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "library:shared_passage_of_time",
+        "at": 0.0,
+        "end": 37.6,
+        "gain_db": -22.0,
+        "fade": 0.5
+      },
+      {
+        "id": "echo_tension",
+        "at": 37.0,
+        "end": 53.6,
+        "gain_db": -22.0,
+        "fade": 0.55
+      },
+      {
+        "id": "echo_clarity",
+        "at": 52.9,
+        "end": 78.13,
+        "gain_db": -22.0,
+        "fade": 0.6
+      }
+    ]
+  },
+  "quality": {
+    "format": "echo-editorial",
+    "story_family_id": "echo-stuck-at-start-line",
+    "revision_id": "p2-v2-toll2-quiz"
+  },
+  "lines": [
+    {
+      "text": "Toll two: The Planning Illusion."
+    },
+    {
+      "text": "Quick quiz. How wrong is your next deadline?"
+    },
+    {
+      "text": "The study is Roger Buehler, Dale Griffin, and Michael Ross's — 1994."
+    },
+    {
+      "text": "They asked honors students: When will you finish your senior thesis?"
+    },
+    {
+      "text": "Their best guess? Thirty-three point nine days."
+    },
+    {
+      "text": "Now check reality."
+    },
+    {
+      "text": "It took fifty-five point five days."
+    },
+    {
+      "text": "Only thirty percent finished on time. Even worst-case guesses missed."
+    },
+    {
+      "text": "Just college students?"
+    },
+    {
+      "text": "The Sydney Opera House was promised in four years for seven million dollars."
+    },
+    {
+      "text": "It opened over fourteen years later — at a hundred and two million."
+    },
+    {
+      "text": "That's the Planning Fallacy."
+    },
+    {
+      "text": "When you plan, your brain runs the Inside View — a fantasy Tuesday where nothing breaks, nobody interrupts, and energy never dips."
+    },
+    {
+      "text": "Worse? Color-coding that schedule triggers fake relief — so organizing feels like progress."
+    },
+    {
+      "text": "One equation kills the illusion."
+    },
+    {
+      "text": "Stop asking, How fast could I finish this?"
+    },
+    {
+      "text": "Start asking, How long did it take last time?"
+    },
+    {
+      "text": "Use the Outside View — and the one point six rule."
+    },
+    {
+      "text": "Take your honest estimate. Multiply by one point six."
+    },
+    {
+      "text": "If it feels painfully slow, good. Now your plan survives real life."
+    },
+    {
+      "text": "Your timeline's finally honest."
+    },
+    {
+      "text": "So why do smart people freeze for weeks before picking one path?"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "file": "iyengar.png",
+      "url": "https://business.columbia.edu/columbia-business-school-faculty-directory/sheena-iyengar",
+      "captured_at": "2026-12-27T22:40:08.632130+05:30",
+      "sha256": "312f7a99a4139dd7d240c34ef6e5942920bbc34fdc1bb44a76fed2e21d4fa0c9",
+      "source_dims": [
+        512,
+        512
+      ],
+      "crop_rect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "shot": "P3_S03_StudyPortraits",
+      "purpose": "Columbia Business School official faculty portrait of Dr. Sheena S. Iyengar (Iyengar, Wells & Schwartz 2006)",
+      "redactions": []
+    },
+    {
+      "file": "schwartz.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Barry_Schwartz.jpg",
+      "captured_at": "2026-12-27T22:40:08.632130+05:30",
+      "sha256": "c506ee576b1cb85ce5d308773bb76066f899af9990af4955a1c04f5cb6511a8c",
+      "source_dims": [
+        512,
+        512
+      ],
+      "crop_rect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "shot": "P3_S03_StudyPortraits",
+      "purpose": "Wikimedia Commons CC BY 2.0 portrait of Dr. Barry Schwartz (Swarthmore College, Iyengar, Wells & Schwartz 2006)",
+      "redactions": []
+    }
+  ]
+}

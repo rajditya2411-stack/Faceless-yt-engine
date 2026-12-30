@@ -1,0 +1,296 @@
+{
+  "limbs": "rigid",
+  "shots": [
+    {
+      "start": 0,
+      "hold": "Opening clue hold on steaming matte bone-dry patch against dark wet threshold planks and puddles"
+    },
+    {
+      "start": 96,
+      "hold": "Camera glide inspecting static matte dry patches against brightened wet wooden stairs"
+    },
+    {
+      "start": 142,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Figure inside yellow coat climbs a stair tread",
+          "actor": "edda",
+          "axis": "y",
+          "frames": [142, 181],
+          "minMetres": 0.16
+        }
+      ]
+    },
+    {
+      "start": 182,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Kiran climbs a real tread",
+          "actor": "kiran",
+          "axis": "y",
+          "frames": [182, 243],
+          "minMetres": 0.16
+        },
+        {
+          "type": "contact",
+          "label": "Kiran carries brass oil lamp while climbing",
+          "actor": "kiran",
+          "hand": "right",
+          "anchor": "lamp-handle",
+          "frames": [182, 243]
+        }
+      ]
+    },
+    {
+      "start": 244,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Kiran climbs past Door 2",
+          "actor": "kiran",
+          "axis": "y",
+          "frames": [244, 299],
+          "minMetres": 0.16
+        },
+        {
+          "type": "contact",
+          "label": "Kiran maintains lamp grip passing Door 2",
+          "actor": "kiran",
+          "hand": "right",
+          "anchor": "lamp-handle",
+          "frames": [244, 299]
+        }
+      ]
+    },
+    {
+      "start": 300,
+      "hold": "Suspense beat on unlocked brass padlock and glowing attic doorway slit before Kiran reaches"
+    },
+    {
+      "start": 360,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Kiran hand stays flush on brass push plate through door swing",
+          "actor": "kiran",
+          "hand": "left",
+          "anchor": "door-handle",
+          "frames": [373, 406]
+        },
+        {
+          "type": "motion",
+          "label": "Attic door leaf swings inward",
+          "anchor": "door-handle",
+          "frames": [382, 406],
+          "minMetres": 0.15
+        }
+      ]
+    },
+    {
+      "start": 420,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Kiran walks into attic workroom",
+          "actor": "kiran",
+          "frames": [420, 479],
+          "minMetres": 0.55
+        },
+        {
+          "type": "contact",
+          "label": "Kiran holds lamp entering attic",
+          "actor": "kiran",
+          "hand": "right",
+          "anchor": "lamp-handle",
+          "frames": [420, 479]
+        }
+      ]
+    },
+    {
+      "start": 480,
+      "hold": "Hero macro clue insert on two red-hot flat iron boot-plates resting on coal stove with steam"
+    },
+    {
+      "start": 602,
+      "hold": "Warrant Beat 1 static parchment push-in establishing dredge-boat debt warrant"
+    },
+    {
+      "start": 696,
+      "hold": "Warrant Beat 2 amber highlight sweep isolating KIRAN name"
+    },
+    {
+      "start": 735,
+      "hold": "Warrant Beat 3 crimson VOID stamp slam"
+    },
+    {
+      "start": 762,
+      "hold": "Tight open-mouthed shocked reaction beat on Kiran reading VOID warrant"
+    },
+    {
+      "start": 780,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Kiran holds lamp while whip-spinning in shock",
+          "actor": "kiran",
+          "hand": "right",
+          "anchor": "lamp-handle",
+          "frames": [780, 844]
+        }
+      ]
+    },
+    {
+      "start": 845,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Edda left hand grips yellow coat",
+          "actor": "edda",
+          "hand": "left",
+          "anchor": "coat-left",
+          "frames": [845, 919]
+        },
+        {
+          "type": "contact",
+          "label": "Edda right hand grips yellow coat",
+          "actor": "edda",
+          "hand": "right",
+          "anchor": "coat-right",
+          "frames": [845, 919]
+        }
+      ]
+    },
+    {
+      "start": 920,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Edda grips iron tongs",
+          "actor": "edda",
+          "hand": "right",
+          "anchor": "tongs-grip",
+          "frames": [920, 1075]
+        },
+        {
+          "type": "alignment",
+          "label": "Tongs tip stays aligned on red-hot boot plate",
+          "anchor": "tongs-tip",
+          "target": "plate",
+          "frames": [920, 1075]
+        },
+        {
+          "type": "motion",
+          "label": "Hot plate lifts off wet cobbles exposing matte dry patch",
+          "anchor": "plate",
+          "axis": "y",
+          "frames": [1000, 1050],
+          "minMetres": 0.14
+        }
+      ]
+    },
+    {
+      "start": 1076,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Edda walks Selwick lane with planted rigid soles",
+          "actor": "edda",
+          "frames": [1076, 1237],
+          "minMetres": 1.5
+        },
+        {
+          "type": "walk",
+          "label": "Kiran walks Selwick lane in yellow coat",
+          "actor": "kiran",
+          "frames": [1076, 1237],
+          "minMetres": 1.5
+        }
+      ]
+    },
+    {
+      "start": 1238,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Malik holds watchman lantern on splash cue",
+          "actor": "malik",
+          "hand": "right",
+          "anchor": "malik-lantern",
+          "frames": [1238, 1315]
+        }
+      ]
+    },
+    {
+      "start": 1316,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Malik grips lantern turning beam away",
+          "actor": "malik",
+          "hand": "right",
+          "anchor": "malik-lantern",
+          "frames": [1316, 1342]
+        },
+        {
+          "type": "motion",
+          "label": "Malik lantern swings off Kiran path",
+          "anchor": "malik-lantern",
+          "frames": [1316, 1342],
+          "minMetres": 0.35
+        }
+      ]
+    },
+    {
+      "start": 1343,
+      "hold": "Isolated phone-legible DAWN FERRY ticket insert resting on crate before pickup"
+    },
+    {
+      "start": 1367,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Kiran slips past Malik taking ferry pass",
+          "actor": "kiran",
+          "frames": [1367, 1393],
+          "minMetres": 1.2
+        },
+        {
+          "type": "contact",
+          "label": "Malik holds lantern turned away",
+          "actor": "malik",
+          "hand": "right",
+          "anchor": "malik-lantern",
+          "frames": [1367, 1393]
+        }
+      ]
+    },
+    {
+      "start": 1394,
+      "checks": [
+        {
+          "type": "motion",
+          "label": "Dawn boat departs pier",
+          "anchor": "boat-stern",
+          "axis": "z",
+          "frames": [1394, 1499],
+          "minMetres": 2.2
+        }
+      ]
+    },
+    {
+      "start": 1500,
+      "checks": [
+        {
+          "type": "motion",
+          "label": "Boat recedes from pier at matched distance through audio tail",
+          "anchor": "boat-stern",
+          "axis": "z",
+          "frames": [1500, 1634],
+          "minMetres": 5.5
+        }
+      ]
+    }
+  ]
+}

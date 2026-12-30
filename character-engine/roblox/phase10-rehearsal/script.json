@@ -1,0 +1,51 @@
+{
+  "title": "emotional-reaction",
+  "renderer": "threejs",
+  "renderProfile": "production",
+  "quality": {
+    "format": "character-roblox-3d-v1"
+  },
+  "frames": 60,
+  "cuts": [
+    0,
+    30
+  ],
+  "samples": [
+    0,
+    12,
+    22,
+    29,
+    30,
+    34,
+    43,
+    59
+  ],
+  "cast": [
+    "mara"
+  ],
+  "rooms": [
+    "home"
+  ],
+  "lines": [],
+  "sounds": [
+    [
+      29,
+      780,
+      0.23,
+      0.14
+    ]
+  ],
+  "captions": [
+    {
+      "start": 7,
+      "end": 24,
+      "text": "Something moved."
+    }
+  ],
+  "music": {
+    "path": "bed.wav",
+    "start": 0,
+    "end": 60,
+    "gain": 0.2
+  }
+}

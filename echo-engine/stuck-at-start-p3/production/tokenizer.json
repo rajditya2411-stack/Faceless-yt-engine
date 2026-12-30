@@ -1,0 +1,1863 @@
+{
+  "title": "ECHO Video #1 — Part 3: The Best-Option Freeze",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "echo_kinetic_04a_masked_wipe": [
+      "stuck-at-start-p4",
+      "stuck-at-start-p0-p1"
+    ],
+    "echo_sheet03_dual_track_chrono_ruler": [
+      "stuck-at-start-p4",
+      "stuck-at-start-p0-p1"
+    ],
+    "echo_sheet03_matched_specimens_card": [
+      "stuck-at-start-p4"
+    ],
+    "echo_sheet03_paired_valuation_ledger": [
+      "stuck-at-start-p4"
+    ],
+    "echo_paired_valuation": [
+      "stuck-at-start-p4"
+    ],
+    "echo_kinetic_04b_wiper_underline": [
+      "stuck-at-start-p4",
+      "stuck-at-start-p0-p1"
+    ],
+    "echo_kinetic_01b_snap_trail": [
+      "stuck-at-start-p4"
+    ],
+    "echo_kinetic_01a_velocity_pop": [
+      "stuck-at-start-p0-p1"
+    ]
+  },
+  "summary": {
+    "total_beats": 22,
+    "library_archetypes_matched": [
+      "echo_paired_valuation",
+      "echo_kinetic_02a_contrast_slam",
+      "echo_kinetic_04b_wiper_underline",
+      "echo_sheet03_dual_track_chrono_ruler",
+      "echo_kinetic_04a_masked_wipe",
+      "echo_brain_replay"
+    ],
+    "cooldown_warnings": [
+      "echo_paired_valuation",
+      "echo_sheet03_dual_track_chrono_ruler"
+    ],
+    "online_new_tokens": [
+      "Toll",
+      "Best",
+      "Option",
+      "Freeze",
+      "Wait",
+      "doesn't",
+      "hunting",
+      "best",
+      "option",
+      "successful",
+      "study",
+      "Sheena",
+      "Iyengar",
+      "Rachael",
+      "Wells",
+      "Barry",
+      "Schwartz's",
+      "tracked",
+      "graduating",
+      "seniors",
+      "job",
+      "hunting",
+      "exhaustive",
+      "perfection",
+      "hunters",
+      "versus",
+      "people",
+      "picked",
+      "good",
+      "catch",
+      "perfection",
+      "hunters",
+      "landed",
+      "roughly",
+      "higher",
+      "starting",
+      "salaries",
+      "Big",
+      "win",
+      "check",
+      "cost",
+      "felt",
+      "worse",
+      "stressed",
+      "drowned",
+      "regret",
+      "skipped",
+      "offers",
+      "team",
+      "called",
+      "Maximizers",
+      "versus",
+      "Satisficers",
+      "intelligence",
+      "makes",
+      "brutal",
+      "sharp",
+      "brain",
+      "invents",
+      "variable",
+      "tool",
+      "compare",
+      "excuse",
+      "wait",
+      "Research",
+      "wears",
+      "costume",
+      "responsibility",
+      "spend",
+      "picking",
+      "hammer",
+      "instead",
+      "building",
+      "table",
+      "Stop",
+      "asking",
+      "option",
+      "best",
+      "Start",
+      "asking",
+      "option",
+      "clears",
+      "bar",
+      "Run",
+      "cap",
+      "Write",
+      "criteria",
+      "Lock",
+      "option",
+      "passing",
+      "close",
+      "tab",
+      "good",
+      "choice",
+      "shipped",
+      "beats",
+      "perfect",
+      "rotting",
+      "bookmarks",
+      "choice",
+      "locked",
+      "timeline",
+      "real",
+      "skip",
+      "blocker",
+      "isn't",
+      "head"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Toll three: The Best-Option Freeze.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Toll",
+          "stem": "toll",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "Best",
+          "stem": "best",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            20
+          ]
+        },
+        {
+          "token": "Option",
+          "stem": "option",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            27
+          ]
+        },
+        {
+          "token": "Freeze",
+          "stem": "freeze",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.0,
+        "end": 3.202,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Wait — doesn't hunting for the best option make you more successful?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Wait",
+          "stem": "wait",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "doesn't",
+          "stem": "doesnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            14
+          ]
+        },
+        {
+          "token": "hunting",
+          "stem": "hunt",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            22
+          ]
+        },
+        {
+          "token": "best",
+          "stem": "best",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            35
+          ]
+        },
+        {
+          "token": "option",
+          "stem": "option",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            42
+          ]
+        },
+        {
+          "token": "successful",
+          "stem": "successful",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.28,
+        "end": 6.42,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The study is Sheena Iyengar, Rachael Wells, and Barry Schwartz's — 2006.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2006",
+          "span": [
+            67,
+            71
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "study",
+          "stem": "study",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "Sheena",
+          "stem": "sheena",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "Iyengar",
+          "stem": "iyengar",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        },
+        {
+          "token": "Rachael",
+          "stem": "rachael",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            36
+          ]
+        },
+        {
+          "token": "Wells",
+          "stem": "well",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            42
+          ]
+        },
+        {
+          "token": "Barry",
+          "stem": "barry",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            53
+          ]
+        },
+        {
+          "token": "Schwartz's",
+          "stem": "schwartz",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            64
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:year",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.16,
+        "end": 11.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They tracked graduating seniors job-hunting: exhaustive perfection hunters versus people who picked good enough.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "tracked",
+          "stem": "track",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "graduating",
+          "stem": "graduat",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            23
+          ]
+        },
+        {
+          "token": "seniors",
+          "stem": "senior",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            31
+          ]
+        },
+        {
+          "token": "job",
+          "stem": "job",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            35
+          ]
+        },
+        {
+          "token": "hunting",
+          "stem": "hunt",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "exhaustive",
+          "stem": "exhaustive",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            55
+          ]
+        },
+        {
+          "token": "perfection",
+          "stem": "perfection",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            66
+          ]
+        },
+        {
+          "token": "hunters",
+          "stem": "hunter",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            74
+          ]
+        },
+        {
+          "token": "versus",
+          "stem": "versu",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ]
+        },
+        {
+          "token": "people",
+          "stem": "people",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            88
+          ]
+        },
+        {
+          "token": "picked",
+          "stem": "pick",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            99
+          ]
+        },
+        {
+          "token": "good",
+          "stem": "good",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            104
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "comparison_split",
+          "reason": "stem:versus",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.46,
+        "end": 18.96,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Here's the catch.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "catch",
+          "stem": "catch",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.56,
+        "end": 20.22,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The perfection hunters landed roughly twenty percent higher starting salaries.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "twenty percent",
+          "span": [
+            38,
+            52
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p4"
+          ],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "perfection",
+          "stem": "perfection",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            14
+          ]
+        },
+        {
+          "token": "hunters",
+          "stem": "hunter",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            22
+          ]
+        },
+        {
+          "token": "landed",
+          "stem": "land",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            29
+          ]
+        },
+        {
+          "token": "roughly",
+          "stem": "roughly",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            37
+          ]
+        },
+        {
+          "token": "higher",
+          "stem": "higher",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            59
+          ]
+        },
+        {
+          "token": "starting",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            68
+          ]
+        },
+        {
+          "token": "salaries",
+          "stem": "salary",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            77
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "stem:salary",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "stat_growth_chart",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.86,
+        "end": 25.26,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Big win — until you check the cost.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_02a_contrast_slam",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:until",
+          "signals": [
+            "stem:until"
+          ],
+          "recommended_widgets": [
+            "kineticContrastSlam"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (02A): Opposing left/right sliding phrases separated by a center diamond pivot.",
+          "span": [
+            10,
+            15
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Big",
+          "stem": "big",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ]
+        },
+        {
+          "token": "win",
+          "stem": "win",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            7
+          ]
+        },
+        {
+          "token": "check",
+          "stem": "check",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "cost",
+          "stem": "cost",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.92,
+        "end": 27.58,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They felt worse, stressed more, and drowned in regret over skipped offers.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "felt",
+          "stem": "felt",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "worse",
+          "stem": "worse",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            15
+          ]
+        },
+        {
+          "token": "stressed",
+          "stem": "stres",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            25
+          ]
+        },
+        {
+          "token": "drowned",
+          "stem": "drown",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "regret",
+          "stem": "regret",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            53
+          ]
+        },
+        {
+          "token": "skipped",
+          "stem": "skip",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            66
+          ]
+        },
+        {
+          "token": "offers",
+          "stem": "offer",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            73
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.62,
+        "end": 32.24,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The team called them Maximizers — versus Satisficers.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "team",
+          "stem": "team",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            8
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            15
+          ]
+        },
+        {
+          "token": "Maximizers",
+          "stem": "maximizer",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            31
+          ]
+        },
+        {
+          "token": "versus",
+          "stem": "versu",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            40
+          ]
+        },
+        {
+          "token": "Satisficers",
+          "stem": "satisficer",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            52
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "comparison_split",
+          "reason": "stem:versus",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 32.8,
+        "end": 35.9,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "And intelligence makes this brutal.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "intelligence",
+          "stem": "intelligence",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            16
+          ]
+        },
+        {
+          "token": "makes",
+          "stem": "make",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            22
+          ]
+        },
+        {
+          "token": "brutal",
+          "stem": "brutal",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.42,
+        "end": 38.12,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "A sharp brain invents one more variable, one more tool to compare, one more excuse to wait.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            67,
+            70
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "sharp",
+          "stem": "sharp",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            7
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ]
+        },
+        {
+          "token": "invents",
+          "stem": "invent",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            21
+          ]
+        },
+        {
+          "token": "variable",
+          "stem": "variable",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            39
+          ]
+        },
+        {
+          "token": "tool",
+          "stem": "tool",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        },
+        {
+          "token": "compare",
+          "stem": "compare",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            65
+          ]
+        },
+        {
+          "token": "excuse",
+          "stem": "excuse",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            82
+          ]
+        },
+        {
+          "token": "wait",
+          "stem": "wait",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            90
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 38.74,
+        "end": 43.8,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Research wears the costume of responsibility — so you spend three weeks picking a hammer instead of building the table.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "three weeks",
+          "span": [
+            60,
+            71
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p4",
+            "stuck-at-start-p0-p1"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Research",
+          "stem": "research",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "token": "wears",
+          "stem": "wear",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            14
+          ]
+        },
+        {
+          "token": "costume",
+          "stem": "costume",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            26
+          ]
+        },
+        {
+          "token": "responsibility",
+          "stem": "responsibility",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            44
+          ]
+        },
+        {
+          "token": "spend",
+          "stem": "spend",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            59
+          ]
+        },
+        {
+          "token": "picking",
+          "stem": "pick",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            79
+          ]
+        },
+        {
+          "token": "hammer",
+          "stem": "hammer",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            88
+          ]
+        },
+        {
+          "token": "instead",
+          "stem": "instead",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            96
+          ]
+        },
+        {
+          "token": "building",
+          "stem": "build",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            108
+          ]
+        },
+        {
+          "token": "table",
+          "stem": "table",
+          "status": "ONLINE / NEW",
+          "span": [
+            113,
+            118
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 44.68,
+        "end": 51.06,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Thirty seconds breaks the loop.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "thirty seconds",
+          "span": [
+            0,
+            14
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p4",
+            "stuck-at-start-p0-p1"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [
+        {
+          "id": "echo_motion_loop_exit",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:break the loop",
+          "recommended_widgets": [
+            "loopExit",
+            "mirrorStaircase"
+          ],
+          "widget_cooldowns": {},
+          "note": "Show closed cycle repetition and an explicit signal exit vector.",
+          "span": [
+            15,
+            30
+          ],
+          "score": 30,
+          "role": "choreography",
+          "timing": {
+            "start": 52.38,
+            "end": 53.22,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 51.06,
+        "end": 53.22,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Stop asking, Which option is best?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "option",
+          "stem": "option",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            25
+          ]
+        },
+        {
+          "token": "best",
+          "stem": "best",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            33
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 53.96,
+        "end": 55.56,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Start asking, Which option clears my bar?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Start",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            12
+          ]
+        },
+        {
+          "token": "option",
+          "stem": "option",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            26
+          ]
+        },
+        {
+          "token": "clears",
+          "stem": "clear",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            33
+          ]
+        },
+        {
+          "token": "bar",
+          "stem": "bar",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            40
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 55.6,
+        "end": 58.32,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Run a three-filter cap.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_brain_replay",
+          "category": "psychology",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:filtered",
+          "recommended_widgets": [
+            "createBrainProp",
+            "recallFilter",
+            "attentionWeighting"
+          ],
+          "widget_cooldowns": {},
+          "note": "Label brainProp as a conceptual model when the scene could otherwise imply anatomy.",
+          "span": [
+            12,
+            18
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Run",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ]
+        },
+        {
+          "token": "cap",
+          "stem": "cap",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            22
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 58.98,
+        "end": 60.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Write three must-have criteria first.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Write",
+          "stem": "write",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "criteria",
+          "stem": "criteria",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            30
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 60.92,
+        "end": 62.78,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Lock the first option passing all three for thirty days — close every other tab.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "thirty days",
+          "span": [
+            44,
+            55
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p4",
+            "stuck-at-start-p0-p1"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Lock",
+          "stem": "lock",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "option",
+          "stem": "option",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            21
+          ]
+        },
+        {
+          "token": "passing",
+          "stem": "pas",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            29
+          ]
+        },
+        {
+          "token": "close",
+          "stem": "close",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            63
+          ]
+        },
+        {
+          "token": "tab",
+          "stem": "tab",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            79
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "checklist_progress",
+          "reason": "pair:every+day",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 63.36,
+        "end": 67.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "A good choice shipped today beats a perfect choice rotting in bookmarks.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "good",
+          "stem": "good",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            6
+          ]
+        },
+        {
+          "token": "choice",
+          "stem": "choice",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            13
+          ]
+        },
+        {
+          "token": "shipped",
+          "stem": "ship",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            21
+          ]
+        },
+        {
+          "token": "beats",
+          "stem": "beat",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ]
+        },
+        {
+          "token": "perfect",
+          "stem": "perfect",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "rotting",
+          "stem": "rot",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ]
+        },
+        {
+          "token": "bookmarks",
+          "stem": "bookmark",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            71
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 68.16,
+        "end": 72.12,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Your choice is locked and your timeline is real.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "choice",
+          "stem": "choice",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "locked",
+          "stem": "lock",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            21
+          ]
+        },
+        {
+          "token": "timeline",
+          "stem": "timeline",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            39
+          ]
+        },
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "stem:timeline",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 72.88,
+        "end": 75.36,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So why do you still skip work at nine PM?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "skip",
+          "stem": "skip",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 75.88,
+        "end": 77.8,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The blocker isn't inside your head.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "blocker",
+          "stem": "blocker",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            11
+          ]
+        },
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "head",
+          "stem": "head",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 78.34,
+        "end": 80.1,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 21,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 0.5,
+        "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+        "project": "illusion-of-transparency",
+        "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+        "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e"
+      },
+      {
+        "code": "long_low_change_hold",
+        "check": "Review long holds and time meaningful state changes to the narration.",
+        "at": 11.848,
+        "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+        "project": "sunk-cost-fallacy",
+        "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+        "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47"
+      }
+    ],
+    "findings": [
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 14,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 10,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

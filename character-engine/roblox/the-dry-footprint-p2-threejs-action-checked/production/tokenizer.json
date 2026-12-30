@@ -1,0 +1,929 @@
+{
+  "title": "The Dry Footprint — Part 2 (Action-Checked)",
+  "engine": "roblox",
+  "cooldown_window": 0,
+  "cooldown_active_archetypes": {},
+  "summary": {
+    "total_beats": 10,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "night",
+      "bone",
+      "dry",
+      "footprints",
+      "climbed",
+      "pouring",
+      "rain",
+      "door",
+      "wearing",
+      "coat",
+      "grabbed",
+      "lamp",
+      "climbed",
+      "passed",
+      "room",
+      "led",
+      "straight",
+      "attic",
+      "Edda",
+      "keeps",
+      "padlocked",
+      "wasn't",
+      "ghost",
+      "flat",
+      "iron",
+      "boot",
+      "plates",
+      "glowed",
+      "red",
+      "stove",
+      "Beside",
+      "lay",
+      "dredge",
+      "boat",
+      "debt",
+      "warrant",
+      "bearing",
+      "name",
+      "VOID",
+      "Wet",
+      "boots",
+      "creaked",
+      "behind",
+      "spun",
+      "lamp",
+      "Edda",
+      "wasn't",
+      "haunting",
+      "Lamp",
+      "Stair",
+      "invented",
+      "rule",
+      "ago",
+      "Selwick",
+      "stares",
+      "cobbles",
+      "sees",
+      "slips",
+      "past",
+      "watch",
+      "Fish",
+      "Sheds",
+      "Malik",
+      "heard",
+      "splash",
+      "lantern",
+      "caught",
+      "dawn",
+      "boat",
+      "Behind",
+      "dry",
+      "steamed"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Last night, bone-dry footprints climbed through pouring rain to my door—wearing my coat.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "night",
+          "stem": "night",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "bone",
+          "stem": "bone",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "token": "dry",
+          "stem": "dry",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            20
+          ]
+        },
+        {
+          "token": "footprints",
+          "stem": "footprint",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            31
+          ]
+        },
+        {
+          "token": "climbed",
+          "stem": "climb",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ]
+        },
+        {
+          "token": "pouring",
+          "stem": "pour",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            55
+          ]
+        },
+        {
+          "token": "rain",
+          "stem": "rain",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            60
+          ]
+        },
+        {
+          "token": "door",
+          "stem": "door",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            71
+          ]
+        },
+        {
+          "token": "wearing",
+          "stem": "wear",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            79
+          ]
+        },
+        {
+          "token": "coat",
+          "stem": "coat",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            87
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "I grabbed the lamp and climbed. They passed my room.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "grabbed",
+          "stem": "grab",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            9
+          ]
+        },
+        {
+          "token": "lamp",
+          "stem": "lamp",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "token": "climbed",
+          "stem": "climb",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            30
+          ]
+        },
+        {
+          "token": "passed",
+          "stem": "pas",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            43
+          ]
+        },
+        {
+          "token": "room",
+          "stem": "room",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            51
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "They led straight to the attic Edda always keeps padlocked.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "led",
+          "stem": "led",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            8
+          ]
+        },
+        {
+          "token": "straight",
+          "stem": "straight",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            17
+          ]
+        },
+        {
+          "token": "attic",
+          "stem": "attic",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ]
+        },
+        {
+          "token": "Edda",
+          "stem": "edda",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            35
+          ]
+        },
+        {
+          "token": "keeps",
+          "stem": "keep",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ]
+        },
+        {
+          "token": "padlocked",
+          "stem": "padlock",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            58
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Inside wasn't a ghost. Two flat iron boot-plates glowed red on the stove.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "wasn't",
+          "stem": "wasnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            13
+          ]
+        },
+        {
+          "token": "ghost",
+          "stem": "ghost",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ]
+        },
+        {
+          "token": "flat",
+          "stem": "flat",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            31
+          ]
+        },
+        {
+          "token": "iron",
+          "stem": "iron",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            36
+          ]
+        },
+        {
+          "token": "boot",
+          "stem": "boot",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            41
+          ]
+        },
+        {
+          "token": "plates",
+          "stem": "plate",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ]
+        },
+        {
+          "token": "glowed",
+          "stem": "glow",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ]
+        },
+        {
+          "token": "red",
+          "stem": "red",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            59
+          ]
+        },
+        {
+          "token": "stove",
+          "stem": "stove",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            72
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Beside them lay a dredge-boat debt warrant—bearing my name, stamped VOID.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Beside",
+          "stem": "beside",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "lay",
+          "stem": "lay",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            15
+          ]
+        },
+        {
+          "token": "dredge",
+          "stem": "dredge",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            24
+          ]
+        },
+        {
+          "token": "boat",
+          "stem": "boat",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            29
+          ]
+        },
+        {
+          "token": "debt",
+          "stem": "debt",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        },
+        {
+          "token": "warrant",
+          "stem": "warrant",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            42
+          ]
+        },
+        {
+          "token": "bearing",
+          "stem": "bear",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            50
+          ]
+        },
+        {
+          "token": "name",
+          "stem": "name",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            58
+          ]
+        },
+        {
+          "token": "VOID",
+          "stem": "void",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            72
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "warrant",
+          "concept": "warrant",
+          "category": "paperwork",
+          "span": [
+            35,
+            42
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "stem:debt",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "stamped",
+          "action": "show the physical action",
+          "span": [
+            60,
+            67
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Wet boots creaked behind me. I spun around with the lamp.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Wet",
+          "stem": "wet",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ]
+        },
+        {
+          "token": "boots",
+          "stem": "boot",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "creaked",
+          "stem": "creak",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            17
+          ]
+        },
+        {
+          "token": "behind",
+          "stem": "behind",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            24
+          ]
+        },
+        {
+          "token": "spun",
+          "stem": "spun",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            35
+          ]
+        },
+        {
+          "token": "lamp",
+          "stem": "lamp",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            56
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Edda wasn't haunting Lamp Stair. She invented the rule ten years ago.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "ten years",
+          "span": [
+            55,
+            64
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Edda",
+          "stem": "edda",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "wasn't",
+          "stem": "wasnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "haunting",
+          "stem": "haunt",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            20
+          ]
+        },
+        {
+          "token": "Lamp",
+          "stem": "lamp",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            25
+          ]
+        },
+        {
+          "token": "Stair",
+          "stem": "stair",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ]
+        },
+        {
+          "token": "invented",
+          "stem": "invent",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            45
+          ]
+        },
+        {
+          "token": "rule",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            54
+          ]
+        },
+        {
+          "token": "ago",
+          "stem": "ago",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            68
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "When Selwick stares at the cobbles, nobody sees who slips past the watch.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Selwick",
+          "stem": "selwick",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "stares",
+          "stem": "stare",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "cobbles",
+          "stem": "cobble",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            34
+          ]
+        },
+        {
+          "token": "sees",
+          "stem": "see",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "slips",
+          "stem": "slip",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            57
+          ]
+        },
+        {
+          "token": "past",
+          "stem": "past",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            62
+          ]
+        },
+        {
+          "token": "watch",
+          "stem": "watch",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            72
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "At the Fish Sheds, Malik heard me splash—and turned his lantern away.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Fish",
+          "stem": "fish",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            11
+          ]
+        },
+        {
+          "token": "Sheds",
+          "stem": "shed",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "Malik",
+          "stem": "malik",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        },
+        {
+          "token": "heard",
+          "stem": "heard",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ]
+        },
+        {
+          "token": "splash",
+          "stem": "splash",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            40
+          ]
+        },
+        {
+          "token": "lantern",
+          "stem": "lantern",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            63
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "I caught the dawn boat. Behind me, one last dry print steamed.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "caught",
+          "stem": "caught",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            8
+          ]
+        },
+        {
+          "token": "dawn",
+          "stem": "dawn",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            17
+          ]
+        },
+        {
+          "token": "boat",
+          "stem": "boat",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ]
+        },
+        {
+          "token": "Behind",
+          "stem": "behind",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ]
+        },
+        {
+          "token": "dry",
+          "stem": "dry",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            47
+          ]
+        },
+        {
+          "token": "steamed",
+          "stem": "steam",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            61
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "print",
+          "action": "show the physical action",
+          "span": [
+            48,
+            53
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "character-roblox-3d-v1",
+    "observed_stories": 5,
+    "reviewed_risks": [],
+    "findings": [],
+    "visual_demand": []
+  }
+}

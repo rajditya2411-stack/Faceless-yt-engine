@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "file": "sirois.png",
+      "url": "https://www.durham.ac.uk/staff/fuschia-sirois/",
+      "captured_at": "2026-12-27T18:20:45.265424+05:30",
+      "sha256": "ba72cf4b01e819fa4138ba9e217bb08bff3350b40c198185b2aacf7bb0753620",
+      "source_dims": [
+        512,
+        512
+      ],
+      "crop_rect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "shot": "S08_StudyCredit",
+      "purpose": "Official Durham University portrait of Prof. Fuschia Sirois (co-author, Sirois & Pychyl 2013)",
+      "redactions": []
+    },
+    {
+      "file": "pychyl.png",
+      "url": "https://carleton.ca/tls/people/tim-pychyl/",
+      "captured_at": "2026-12-27T18:20:45.265424+05:30",
+      "sha256": "e0da2b8fb1e5642480312ac1ac868553dc5328af833a84ba05f34e1aa25805dd",
+      "source_dims": [
+        512,
+        512
+      ],
+      "crop_rect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "shot": "S08_StudyCredit",
+      "purpose": "Official Carleton University TLS portrait of Dr. Timothy Pychyl (co-author, Sirois & Pychyl 2013)",
+      "redactions": []
+    }
+  ]
+}

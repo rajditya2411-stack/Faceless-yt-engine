@@ -1,0 +1,1007 @@
+{
+  "title": "DEXON | Umber Finch \u2014 Hidden File Inside Claude Desktop",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "phone": [
+      "antigravity-apps"
+    ],
+    "alert_rejection": [
+      "opus-5-6-sabotage"
+    ]
+  },
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [
+      "device_computer",
+      "timeline_span"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "Researchers",
+      "hidden",
+      "file",
+      "called",
+      "Umber",
+      "Finch",
+      "Claude",
+      "actually",
+      "people",
+      "wrong",
+      "Triggered",
+      "key",
+      "Anthropic's",
+      "servers",
+      "targeted",
+      "Windows",
+      "Mac",
+      "machines",
+      "ran",
+      "system",
+      "queries",
+      "built",
+      "field",
+      "profile",
+      "hardware",
+      "IDs",
+      "Secure",
+      "Boot",
+      "antivirus",
+      "status",
+      "ports",
+      "proxy",
+      "rules",
+      "count",
+      "mouse",
+      "keyboard",
+      "events",
+      "keylogging",
+      "reading",
+      "chats",
+      "crossed",
+      "line",
+      "Addy",
+      "Osmani",
+      "confirmed",
+      "anti",
+      "fraud",
+      "test",
+      "targeting",
+      "account",
+      "farms",
+      "shipped",
+      "disclosure",
+      "opt",
+      "backlash",
+      "Anthropic",
+      "killed",
+      "trigger",
+      "binary",
+      "version",
+      "Anti",
+      "fraud",
+      "fair",
+      "Secretly",
+      "auditing",
+      "developer's",
+      "machine"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Researchers just pulled a hidden file called Umber Finch out of Claude Desktop.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "device_computer",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:desktop",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Terminal / desktop window UI.",
+          "span": [
+            71,
+            78
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Researchers",
+          "stem": "researcher",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            11
+          ]
+        },
+        {
+          "token": "hidden",
+          "stem": "hidden",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            32
+          ]
+        },
+        {
+          "token": "file",
+          "stem": "file",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            44
+          ]
+        },
+        {
+          "token": "Umber",
+          "stem": "umber",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            50
+          ]
+        },
+        {
+          "token": "Finch",
+          "stem": "finch",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            56
+          ]
+        },
+        {
+          "token": "Claude",
+          "stem": "claude",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            70
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "pulled",
+          "action": "show the physical action",
+          "span": [
+            17,
+            23
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 3.54,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Here is what it actually did \u2014 and what people got wrong.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "actually",
+          "stem": "actually",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            24
+          ]
+        },
+        {
+          "token": "people",
+          "stem": "people",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            46
+          ]
+        },
+        {
+          "token": "wrong",
+          "stem": "wrong",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            56
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "reason": "stem:actually",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.02,
+        "end": 6.6,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Triggered by a key from Anthropic's servers, it unlocked on targeted Windows and Mac machines, ran 153 system queries, and built a 136-field profile: hardware IDs, Secure Boot, antivirus status, open ports, proxy rules, and a five-second count of mouse and keyboard events.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "five-second",
+          "span": [
+            226,
+            237
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span \u2014 avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Triggered",
+          "stem": "trigger",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            9
+          ]
+        },
+        {
+          "token": "key",
+          "stem": "key",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            18
+          ]
+        },
+        {
+          "token": "Anthropic's",
+          "stem": "anthropic",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            35
+          ]
+        },
+        {
+          "token": "servers",
+          "stem": "server",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "targeted",
+          "stem": "target",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            68
+          ]
+        },
+        {
+          "token": "Windows",
+          "stem": "window",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            76
+          ]
+        },
+        {
+          "token": "Mac",
+          "stem": "mac",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            84
+          ]
+        },
+        {
+          "token": "machines",
+          "stem": "machine",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            93
+          ]
+        },
+        {
+          "token": "ran",
+          "stem": "ran",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            98
+          ]
+        },
+        {
+          "token": "system",
+          "stem": "system",
+          "status": "ONLINE / NEW",
+          "span": [
+            103,
+            109
+          ]
+        },
+        {
+          "token": "queries",
+          "stem": "query",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            117
+          ]
+        },
+        {
+          "token": "built",
+          "stem": "built",
+          "status": "ONLINE / NEW",
+          "span": [
+            123,
+            128
+          ]
+        },
+        {
+          "token": "field",
+          "stem": "field",
+          "status": "ONLINE / NEW",
+          "span": [
+            135,
+            140
+          ]
+        },
+        {
+          "token": "profile",
+          "stem": "profile",
+          "status": "ONLINE / NEW",
+          "span": [
+            141,
+            148
+          ]
+        },
+        {
+          "token": "hardware",
+          "stem": "hardware",
+          "status": "ONLINE / NEW",
+          "span": [
+            150,
+            158
+          ]
+        },
+        {
+          "token": "IDs",
+          "stem": "ids",
+          "status": "ONLINE / NEW",
+          "span": [
+            159,
+            162
+          ]
+        },
+        {
+          "token": "Secure",
+          "stem": "secure",
+          "status": "ONLINE / NEW",
+          "span": [
+            164,
+            170
+          ]
+        },
+        {
+          "token": "Boot",
+          "stem": "boot",
+          "status": "ONLINE / NEW",
+          "span": [
+            171,
+            175
+          ]
+        },
+        {
+          "token": "antivirus",
+          "stem": "antiviru",
+          "status": "ONLINE / NEW",
+          "span": [
+            177,
+            186
+          ]
+        },
+        {
+          "token": "status",
+          "stem": "statu",
+          "status": "ONLINE / NEW",
+          "span": [
+            187,
+            193
+          ]
+        },
+        {
+          "token": "ports",
+          "stem": "port",
+          "status": "ONLINE / NEW",
+          "span": [
+            200,
+            205
+          ]
+        },
+        {
+          "token": "proxy",
+          "stem": "proxy",
+          "status": "ONLINE / NEW",
+          "span": [
+            207,
+            212
+          ]
+        },
+        {
+          "token": "rules",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            213,
+            218
+          ]
+        },
+        {
+          "token": "count",
+          "stem": "count",
+          "status": "ONLINE / NEW",
+          "span": [
+            238,
+            243
+          ]
+        },
+        {
+          "token": "mouse",
+          "stem": "mouse",
+          "status": "ONLINE / NEW",
+          "span": [
+            247,
+            252
+          ]
+        },
+        {
+          "token": "keyboard",
+          "stem": "keyboard",
+          "status": "ONLINE / NEW",
+          "span": [
+            257,
+            265
+          ]
+        },
+        {
+          "token": "events",
+          "stem": "event",
+          "status": "ONLINE / NEW",
+          "span": [
+            266,
+            272
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_assembly_workbench",
+          "reason": "stem:built",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet07_cognitive_hard_cut",
+          "reason": "action:show state changing",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "unlocked",
+          "action": "show state changing",
+          "span": [
+            48,
+            56
+          ]
+        },
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            195,
+            199
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_reveal",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:opened",
+          "recommended_widgets": [
+            "cueReveal",
+            "maskedEditorialReveal"
+          ],
+          "widget_cooldowns": {},
+          "note": "Start the entrance on the spoken reveal cue.",
+          "span": [
+            195,
+            199
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 7.02,
+            "end": 21.76,
+            "precision": "line"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 7.02,
+        "end": 21.76,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "No keylogging. No reading your chats.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "keylogging",
+          "stem": "keylog",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            13
+          ]
+        },
+        {
+          "token": "reading",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            25
+          ]
+        },
+        {
+          "token": "chats",
+          "stem": "chat",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            36
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 22.22,
+        "end": 23.82,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "But here is where it crossed the line.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "crossed",
+          "stem": "cros",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            28
+          ]
+        },
+        {
+          "token": "line",
+          "stem": "line",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 24.5,
+        "end": 26.02,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Addy Osmani confirmed it was an anti-fraud test targeting account farms \u2014 shipped with zero disclosure, and zero opt-out.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Addy",
+          "stem": "addy",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "Osmani",
+          "stem": "osmani",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "confirmed",
+          "stem": "confirm",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            21
+          ]
+        },
+        {
+          "token": "anti",
+          "stem": "anti",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            36
+          ]
+        },
+        {
+          "token": "fraud",
+          "stem": "fraud",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            42
+          ]
+        },
+        {
+          "token": "test",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "targeting",
+          "stem": "target",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            57
+          ]
+        },
+        {
+          "token": "account",
+          "stem": "account",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            65
+          ]
+        },
+        {
+          "token": "farms",
+          "stem": "farm",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            71
+          ]
+        },
+        {
+          "token": "shipped",
+          "stem": "ship",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            81
+          ]
+        },
+        {
+          "token": "disclosure",
+          "stem": "disclosure",
+          "status": "ONLINE / NEW",
+          "span": [
+            92,
+            102
+          ]
+        },
+        {
+          "token": "opt",
+          "stem": "opt",
+          "status": "ONLINE / NEW",
+          "span": [
+            113,
+            116
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.02,
+        "end": 32.56,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "After the backlash, Anthropic killed the trigger and pulled the binary in version 20.3155.2.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "backlash",
+          "stem": "backlash",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            18
+          ]
+        },
+        {
+          "token": "Anthropic",
+          "stem": "anthropic",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            29
+          ]
+        },
+        {
+          "token": "killed",
+          "stem": "kil",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            36
+          ]
+        },
+        {
+          "token": "trigger",
+          "stem": "trigger",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            48
+          ]
+        },
+        {
+          "token": "binary",
+          "stem": "binary",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            70
+          ]
+        },
+        {
+          "token": "version",
+          "stem": "version",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            81
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "pulled",
+          "action": "show the physical action",
+          "span": [
+            53,
+            59
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 32.66,
+        "end": 36.595,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Anti-fraud is fair. Secretly auditing a developer's machine is not.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Anti",
+          "stem": "anti",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "fraud",
+          "stem": "fraud",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "fair",
+          "stem": "fair",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "token": "Secretly",
+          "stem": "secretly",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            28
+          ]
+        },
+        {
+          "token": "auditing",
+          "stem": "audit",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            37
+          ]
+        },
+        {
+          "token": "developer's",
+          "stem": "developer",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            51
+          ]
+        },
+        {
+          "token": "machine",
+          "stem": "machine",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.716,
+        "end": 41.36,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 9,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 6,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

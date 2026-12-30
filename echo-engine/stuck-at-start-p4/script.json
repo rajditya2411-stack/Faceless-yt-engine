@@ -1,0 +1,105 @@
+{
+  "title": "ECHO Video #1 — Part 4: The 20-Second Wall",
+  "picture": "16:9",
+  "voice": "omnivoice-nishi",
+  "audioSource": "assets/vo_p4.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.0,
+  "gap": 0.0,
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "library:shared_beyond_these_walls",
+        "at": 0.0,
+        "end": 31.8,
+        "gain_db": -22.5,
+        "fade": 0.5
+      },
+      {
+        "id": "echo_tension",
+        "at": 31.1,
+        "end": 53.9,
+        "gain_db": -22.0,
+        "fade": 0.5
+      },
+      {
+        "id": "library:shared_filaments",
+        "at": 53.3,
+        "end": 78.4,
+        "gain_db": -22.0,
+        "fade": 0.6
+      }
+    ]
+  },
+  "quality": {
+    "format": "echo-editorial",
+    "story_family_id": "echo-stuck-at-start-line",
+    "revision_id": "p4-v1-toll4-20-second-wall"
+  },
+  "lines": [
+    {
+      "text": "Toll four: The 20-Second Wall."
+    },
+    {
+      "text": "Twenty seconds can kill a habit you genuinely want to build."
+    },
+    {
+      "text": "The experiment is Shawn Achor's, from The Happiness Advantage."
+    },
+    {
+      "text": "He wanted to practice guitar nightly after work."
+    },
+    {
+      "text": "Four days in, he quit."
+    },
+    {
+      "text": "Why? The guitar sat inside a closet — twenty seconds from his couch."
+    },
+    {
+      "text": "Watch what two dollars changed."
+    },
+    {
+      "text": "He bought a two-dollar stand and put the guitar in his living room."
+    },
+    {
+      "text": "Same guy. Same motivation."
+    },
+    {
+      "text": "This time, he played twenty-one days straight."
+    },
+    {
+      "text": "Willpower doesn't break mid-habit — it breaks at the entrance fee: activation energy."
+    },
+    {
+      "text": "Twenty seconds sounds tiny at noon. At nine PM, on empty, it's a brick wall."
+    },
+    {
+      "text": "Achor flipped it on distractions too: pull the TV remote batteries out and stash them twenty seconds away. Suddenly you stop watching junk by accident."
+    },
+    {
+      "text": "Stop asking, How do I stay stronger at nine PM?"
+    },
+    {
+      "text": "Start asking, How do I rig the room at nine AM?"
+    },
+    {
+      "text": "Build a zero-click setup."
+    },
+    {
+      "text": "Before logging off, leave tomorrow's first step open — notebook flat, pen resting on it, file open to the exact line."
+    },
+    {
+      "text": "Make good habits cost zero seconds — put twenty seconds before distractions."
+    },
+    {
+      "text": "You've cleared the room and crushed the friction."
+    },
+    {
+      "text": "Yet one final toll ambushes you the second you begin: your brain starts negotiating."
+    }
+  ]
+}

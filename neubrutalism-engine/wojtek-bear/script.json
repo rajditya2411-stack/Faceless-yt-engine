@@ -1,0 +1,21 @@
+{
+  "title": "The Brown Bear Who Served in WWII",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This brown bear became an official World War II corporal." },
+    { "text": "In April 1942, Polish soldiers in Iran adopted an orphaned Syrian brown bear cub and named him Wojtek." },
+    { "text": "When ships banned pets, the 22nd Artillery Supply Company officially enlisted him with a rank and serial number." },
+    { "text": "At the 1944 Battle of Monte Cassino, Wojtek hauled 100-pound crates of artillery shells without dropping one." },
+    { "text": "Promoted to corporal, he became his unit's official emblem before retiring to Scotland's Edinburgh Zoo." },
+    { "text": "Nobody at the front lines believed their eyes when" }
+  ]
+}

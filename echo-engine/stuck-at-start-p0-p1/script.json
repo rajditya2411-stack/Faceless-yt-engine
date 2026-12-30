@@ -1,0 +1,111 @@
+{
+  "title": "ECHO Video #1 — Why Smart People Stay Stuck at the Start Line (Parts 0–1)",
+  "picture": "16:9",
+  "voice": "omnivoice-nishi",
+  "audioSource": "assets/vo_p0_p1_v4.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.0,
+  "gap": 0.0,
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "echo_tension",
+        "at": 0.0,
+        "end": 21.8,
+        "gain_db": -22.0,
+        "fade": 0.45
+      },
+      {
+        "id": "library:shared_passage_of_time",
+        "at": 21.1,
+        "end": 69.2,
+        "gain_db": -22.0,
+        "fade": 0.65
+      },
+      {
+        "id": "library:shared_filaments",
+        "at": 68.5,
+        "end": 91.45,
+        "gain_db": -21.5,
+        "fade": 0.65
+      }
+    ]
+  },
+  "quality": {
+    "format": "echo-editorial",
+    "story_family_id": "echo-stuck-at-start-line",
+    "revision_id": "p0-p1-v4-toll1"
+  },
+  "lines": [
+    {
+      "text": "Three months later, the project's still at zero — and you're not lazy."
+    },
+    {
+      "text": "You're smart, organized, and paying five invisible tolls at the start line."
+    },
+    {
+      "text": "Every time you sit down, your brain charges one — and sends you back to the couch."
+    },
+    {
+      "text": "In seven minutes, we're breaking all five so you finally finish what you start."
+    },
+    {
+      "text": "Toll one: The Blank-Page Threat."
+    },
+    {
+      "text": "Open a blank doc for twenty minutes — and three seconds later, you're cleaning folders?"
+    },
+    {
+      "text": "That isn't distraction."
+    },
+    {
+      "text": "The study is Fuschia Sirois and Timothy Pychyl's, from 2013."
+    },
+    {
+      "text": "They flipped the laziness myth upside down."
+    },
+    {
+      "text": "Here's what's actually happening."
+    },
+    {
+      "text": "Procrastination isn't a time-management failure. It's a mood-repair shortcut."
+    },
+    {
+      "text": "When a task feels vague, hard, or tied to your ego — what if this is mediocre? — your brain detects emotional threat."
+    },
+    {
+      "text": "So it grabs the fastest painkiller: walk away."
+    },
+    {
+      "text": "Instant relief for present you. Compounded guilt for future you."
+    },
+    {
+      "text": "That's why smart people stall on projects they care about most — higher standards, louder alarm."
+    },
+    {
+      "text": "Stop asking, How do I stop being lazy?"
+    },
+    {
+      "text": "Start asking, What feeling am I dodging?"
+    },
+    {
+      "text": "Then kill the alarm with a ninety-second trash draft."
+    },
+    {
+      "text": "Set a timer for ninety seconds and write the worst version on purpose. Zero polish. Zero judgment."
+    },
+    {
+      "text": "Once the page stops looking dangerous, the alarm shuts off — and momentum takes over."
+    },
+    {
+      "text": "Okay — you beat the blank-page threat and started."
+    },
+    {
+      "text": "Then why do you still miss deadlines on projects you actually want to finish?"
+    }
+  ]
+}

@@ -1,0 +1,2000 @@
+{
+  "version": 1,
+  "city": "Rookwater",
+  "units": "m",
+  "coordinate_system": "X east, Y north, Z up; GLB (x,z,-y)",
+  "bounds": [
+    -480,
+    -360,
+    480,
+    360
+  ],
+  "canal": {
+    "bounds": [
+      -18,
+      -360,
+      18,
+      360
+    ],
+    "surface_z": 0
+  },
+  "districts": [
+    {
+      "id": "freight",
+      "name": "Freight Basin",
+      "bounds": [
+        -480,
+        -360,
+        -18,
+        -180
+      ],
+      "z": 4.6,
+      "palette": "Brick sheds, rust steel, blue loading doors",
+      "program": "A southern canal yard and service bridge approach"
+    },
+    {
+      "id": "commons",
+      "name": "Brick Commons",
+      "bounds": [
+        -480,
+        -180,
+        -18,
+        0
+      ],
+      "z": 4.6,
+      "palette": "Red clay apartments, pale lintels, green courts",
+      "program": "Dense courtyard housing and corner shops"
+    },
+    {
+      "id": "civic",
+      "name": "Clock Crown",
+      "bounds": [
+        -480,
+        0,
+        -18,
+        180
+      ],
+      "z": 4.6,
+      "palette": "Honey limestone, copper roofs, amber public lamps",
+      "program": "Town Hall, the clock and a stepped public square"
+    },
+    {
+      "id": "ridge",
+      "name": "Reservoir Ridge",
+      "bounds": [
+        -480,
+        180,
+        -18,
+        360
+      ],
+      "z": 4.6,
+      "palette": "Slate and sandstone, concrete terraces",
+      "program": "Upland reservoir, low houses and planted walks"
+    },
+    {
+      "id": "yards",
+      "name": "Old Workshops",
+      "bounds": [
+        18,
+        -360,
+        480,
+        -180
+      ],
+      "z": 0.8,
+      "palette": "Patina sawtooth roofs, ivory clerestories, orange ironwork",
+      "program": "Tram depot and the replacement school"
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern Steps",
+      "bounds": [
+        18,
+        -180,
+        480,
+        0
+      ],
+      "z": 0.8,
+      "palette": "Teal siding, ochre porches, cream rails",
+      "program": "Terraced homes, the shelter and the midnight evacuation"
+    },
+    {
+      "id": "school",
+      "name": "School Ward",
+      "bounds": [
+        18,
+        0,
+        480,
+        180
+      ],
+      "z": 0.8,
+      "palette": "Blue brick, pale stone, warm windows",
+      "program": "School, sports court and the redevelopment lot"
+    },
+    {
+      "id": "glass",
+      "name": "North Glass",
+      "bounds": [
+        18,
+        180,
+        480,
+        360
+      ],
+      "z": 0.8,
+      "palette": "Green glazing, pale concrete, dark slate roofs",
+      "program": "Market greenhouse, ferry yard and the north crossing"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "freight-11",
+      "district": "freight",
+      "envelope": [
+        -472,
+        -351,
+        -398,
+        -279.0
+      ],
+      "use": "A southern canal yard and service bridge approach",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "freight-12",
+      "district": "freight",
+      "envelope": [
+        -472,
+        -261.0,
+        -398,
+        -189
+      ],
+      "use": "A southern canal yard and service bridge approach",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "freight-21",
+      "district": "freight",
+      "envelope": [
+        -382,
+        -351,
+        -228,
+        -279.0
+      ],
+      "use": "A southern canal yard and service bridge approach",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "freight-22",
+      "district": "freight",
+      "envelope": [
+        -382,
+        -261.0,
+        -228,
+        -189
+      ],
+      "use": "A southern canal yard and service bridge approach",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "freight-31",
+      "district": "freight",
+      "envelope": [
+        -212,
+        -351,
+        -82,
+        -279.0
+      ],
+      "use": "A southern canal yard and service bridge approach",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "freight-32",
+      "district": "freight",
+      "envelope": [
+        -212,
+        -261.0,
+        -82,
+        -189
+      ],
+      "use": "A southern canal yard and service bridge approach",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "freight-41",
+      "district": "freight",
+      "envelope": [
+        -66,
+        -351,
+        -26,
+        -279.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "freight-42",
+      "district": "freight",
+      "envelope": [
+        -66,
+        -261.0,
+        -26,
+        -189
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "commons-11",
+      "district": "commons",
+      "envelope": [
+        -472,
+        -171,
+        -398,
+        -99.0
+      ],
+      "use": "Dense courtyard housing and corner shops",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "commons-12",
+      "district": "commons",
+      "envelope": [
+        -472,
+        -81.0,
+        -398,
+        -9
+      ],
+      "use": "Dense courtyard housing and corner shops",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "commons-21",
+      "district": "commons",
+      "envelope": [
+        -382,
+        -171,
+        -228,
+        -99.0
+      ],
+      "use": "Dense courtyard housing and corner shops",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "commons-22",
+      "district": "commons",
+      "envelope": [
+        -382,
+        -81.0,
+        -228,
+        -9
+      ],
+      "use": "Dense courtyard housing and corner shops",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "commons-31",
+      "district": "commons",
+      "envelope": [
+        -212,
+        -171,
+        -82,
+        -99.0
+      ],
+      "use": "Dense courtyard housing and corner shops",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "commons-32",
+      "district": "commons",
+      "envelope": [
+        -212,
+        -81.0,
+        -82,
+        -9
+      ],
+      "use": "Dense courtyard housing and corner shops",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "commons-41",
+      "district": "commons",
+      "envelope": [
+        -66,
+        -171,
+        -26,
+        -99.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "commons-42",
+      "district": "commons",
+      "envelope": [
+        -66,
+        -81.0,
+        -26,
+        -9
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "civic-11",
+      "district": "civic",
+      "envelope": [
+        -472,
+        9,
+        -398,
+        81.0
+      ],
+      "use": "Town Hall, the clock and a stepped public square",
+      "height_range_m": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "civic-12",
+      "district": "civic",
+      "envelope": [
+        -472,
+        99.0,
+        -398,
+        171
+      ],
+      "use": "Town Hall, the clock and a stepped public square",
+      "height_range_m": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "civic-21",
+      "district": "civic",
+      "envelope": [
+        -382,
+        9,
+        -228,
+        81.0
+      ],
+      "use": "Town Hall, the clock and a stepped public square",
+      "height_range_m": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "civic-22",
+      "district": "civic",
+      "envelope": [
+        -382,
+        99.0,
+        -228,
+        171
+      ],
+      "use": "Town Hall, the clock and a stepped public square",
+      "height_range_m": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "civic-31",
+      "district": "civic",
+      "envelope": [
+        -212,
+        9,
+        -82,
+        81.0
+      ],
+      "use": "Town Hall, the clock and a stepped public square",
+      "height_range_m": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "civic-32",
+      "district": "civic",
+      "envelope": [
+        -212,
+        99.0,
+        -82,
+        171
+      ],
+      "use": "Town Hall, the clock and a stepped public square",
+      "height_range_m": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "civic-41",
+      "district": "civic",
+      "envelope": [
+        -66,
+        9,
+        -26,
+        81.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "civic-42",
+      "district": "civic",
+      "envelope": [
+        -66,
+        99.0,
+        -26,
+        171
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "ridge-11",
+      "district": "ridge",
+      "envelope": [
+        -472,
+        189,
+        -398,
+        261.0
+      ],
+      "use": "Upland reservoir, low houses and planted walks",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "ridge-12",
+      "district": "ridge",
+      "envelope": [
+        -472,
+        279.0,
+        -398,
+        351
+      ],
+      "use": "Upland reservoir, low houses and planted walks",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "ridge-21",
+      "district": "ridge",
+      "envelope": [
+        -382,
+        189,
+        -228,
+        261.0
+      ],
+      "use": "Upland reservoir, low houses and planted walks",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "ridge-22",
+      "district": "ridge",
+      "envelope": [
+        -382,
+        279.0,
+        -228,
+        351
+      ],
+      "use": "Upland reservoir, low houses and planted walks",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "ridge-31",
+      "district": "ridge",
+      "envelope": [
+        -212,
+        189,
+        -82,
+        261.0
+      ],
+      "use": "Upland reservoir, low houses and planted walks",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "ridge-32",
+      "district": "ridge",
+      "envelope": [
+        -212,
+        279.0,
+        -82,
+        351
+      ],
+      "use": "Upland reservoir, low houses and planted walks",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "ridge-41",
+      "district": "ridge",
+      "envelope": [
+        -66,
+        189,
+        -26,
+        261.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "ridge-42",
+      "district": "ridge",
+      "envelope": [
+        -66,
+        279.0,
+        -26,
+        351
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "yards-11",
+      "district": "yards",
+      "envelope": [
+        26,
+        -351,
+        66,
+        -279.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "yards-12",
+      "district": "yards",
+      "envelope": [
+        26,
+        -261.0,
+        66,
+        -189
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "yards-21",
+      "district": "yards",
+      "envelope": [
+        82,
+        -351,
+        212,
+        -279.0
+      ],
+      "use": "Tram depot and the replacement school",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "yards-22",
+      "district": "yards",
+      "envelope": [
+        82,
+        -261.0,
+        212,
+        -189
+      ],
+      "use": "Tram depot and the replacement school",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "yards-31",
+      "district": "yards",
+      "envelope": [
+        228,
+        -351,
+        382,
+        -279.0
+      ],
+      "use": "Tram depot and the replacement school",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "yards-32",
+      "district": "yards",
+      "envelope": [
+        228,
+        -261.0,
+        382,
+        -189
+      ],
+      "use": "Tram depot and the replacement school",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "yards-41",
+      "district": "yards",
+      "envelope": [
+        398,
+        -351,
+        472,
+        -279.0
+      ],
+      "use": "Tram depot and the replacement school",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "yards-42",
+      "district": "yards",
+      "envelope": [
+        398,
+        -261.0,
+        472,
+        -189
+      ],
+      "use": "Tram depot and the replacement school",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "lantern-11",
+      "district": "lantern",
+      "envelope": [
+        26,
+        -171,
+        66,
+        -99.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "lantern-12",
+      "district": "lantern",
+      "envelope": [
+        26,
+        -81.0,
+        66,
+        -9
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "lantern-21",
+      "district": "lantern",
+      "envelope": [
+        82,
+        -171,
+        212,
+        -99.0
+      ],
+      "use": "Terraced homes, the shelter and the midnight evacuation",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "lantern-22",
+      "district": "lantern",
+      "envelope": [
+        82,
+        -81.0,
+        212,
+        -9
+      ],
+      "use": "Terraced homes, the shelter and the midnight evacuation",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "lantern-31",
+      "district": "lantern",
+      "envelope": [
+        228,
+        -171,
+        382,
+        -99.0
+      ],
+      "use": "Terraced homes, the shelter and the midnight evacuation",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "lantern-32",
+      "district": "lantern",
+      "envelope": [
+        228,
+        -81.0,
+        382,
+        -9
+      ],
+      "use": "Terraced homes, the shelter and the midnight evacuation",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "lantern-41",
+      "district": "lantern",
+      "envelope": [
+        398,
+        -171,
+        472,
+        -99.0
+      ],
+      "use": "Terraced homes, the shelter and the midnight evacuation",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "lantern-42",
+      "district": "lantern",
+      "envelope": [
+        398,
+        -81.0,
+        472,
+        -9
+      ],
+      "use": "Terraced homes, the shelter and the midnight evacuation",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "school-11",
+      "district": "school",
+      "envelope": [
+        26,
+        9,
+        66,
+        81.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "school-12",
+      "district": "school",
+      "envelope": [
+        26,
+        99.0,
+        66,
+        171
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "school-21",
+      "district": "school",
+      "envelope": [
+        82,
+        9,
+        212,
+        81.0
+      ],
+      "use": "School, sports court and the redevelopment lot",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "school-22",
+      "district": "school",
+      "envelope": [
+        82,
+        99.0,
+        212,
+        171
+      ],
+      "use": "School, sports court and the redevelopment lot",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "school-31",
+      "district": "school",
+      "envelope": [
+        228,
+        9,
+        382,
+        81.0
+      ],
+      "use": "School, sports court and the redevelopment lot",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "school-32",
+      "district": "school",
+      "envelope": [
+        228,
+        99.0,
+        382,
+        171
+      ],
+      "use": "School, sports court and the redevelopment lot",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "school-41",
+      "district": "school",
+      "envelope": [
+        398,
+        9,
+        472,
+        81.0
+      ],
+      "use": "School, sports court and the redevelopment lot",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "school-42",
+      "district": "school",
+      "envelope": [
+        398,
+        99.0,
+        472,
+        171
+      ],
+      "use": "School, sports court and the redevelopment lot",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "glass-11",
+      "district": "glass",
+      "envelope": [
+        26,
+        189,
+        66,
+        261.0
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "glass-12",
+      "district": "glass",
+      "envelope": [
+        26,
+        279.0,
+        66,
+        351
+      ],
+      "use": "quay and small service plots",
+      "height_range_m": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "glass-21",
+      "district": "glass",
+      "envelope": [
+        82,
+        189,
+        212,
+        261.0
+      ],
+      "use": "Market greenhouse, ferry yard and the north crossing",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "glass-22",
+      "district": "glass",
+      "envelope": [
+        82,
+        279.0,
+        212,
+        351
+      ],
+      "use": "Market greenhouse, ferry yard and the north crossing",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "glass-31",
+      "district": "glass",
+      "envelope": [
+        228,
+        189,
+        382,
+        261.0
+      ],
+      "use": "Market greenhouse, ferry yard and the north crossing",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "glass-32",
+      "district": "glass",
+      "envelope": [
+        228,
+        279.0,
+        382,
+        351
+      ],
+      "use": "Market greenhouse, ferry yard and the north crossing",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "glass-41",
+      "district": "glass",
+      "envelope": [
+        398,
+        189,
+        472,
+        261.0
+      ],
+      "use": "Market greenhouse, ferry yard and the north crossing",
+      "height_range_m": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "glass-42",
+      "district": "glass",
+      "envelope": [
+        398,
+        279.0,
+        472,
+        351
+      ],
+      "use": "Market greenhouse, ferry yard and the north crossing",
+      "height_range_m": [
+        3,
+        12
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "north-south-w390",
+      "width": 10,
+      "points": [
+        [
+          -390,
+          -360,
+          4.6
+        ],
+        [
+          -390,
+          -270,
+          4.6
+        ],
+        [
+          -390,
+          -90,
+          4.6
+        ],
+        [
+          -390,
+          90,
+          4.6
+        ],
+        [
+          -390,
+          270,
+          4.6
+        ],
+        [
+          -390,
+          360,
+          4.6
+        ]
+      ]
+    },
+    {
+      "id": "north-south-w220",
+      "width": 10,
+      "points": [
+        [
+          -220,
+          -360,
+          4.6
+        ],
+        [
+          -220,
+          -270,
+          4.6
+        ],
+        [
+          -220,
+          -90,
+          4.6
+        ],
+        [
+          -220,
+          90,
+          4.6
+        ],
+        [
+          -220,
+          270,
+          4.6
+        ],
+        [
+          -220,
+          360,
+          4.6
+        ]
+      ]
+    },
+    {
+      "id": "north-south-w74",
+      "width": 12,
+      "points": [
+        [
+          -74,
+          -360,
+          4.6
+        ],
+        [
+          -74,
+          -270,
+          4.6
+        ],
+        [
+          -74,
+          -90,
+          4.6
+        ],
+        [
+          -74,
+          90,
+          4.6
+        ],
+        [
+          -74,
+          270,
+          4.6
+        ],
+        [
+          -74,
+          360,
+          4.6
+        ]
+      ]
+    },
+    {
+      "id": "north-south-e74",
+      "width": 12,
+      "points": [
+        [
+          74,
+          -360,
+          0.8
+        ],
+        [
+          74,
+          -270,
+          0.8
+        ],
+        [
+          74,
+          -140,
+          0.8
+        ],
+        [
+          74,
+          -90,
+          0.8
+        ],
+        [
+          74,
+          90,
+          0.8
+        ],
+        [
+          74,
+          270,
+          0.8
+        ],
+        [
+          74,
+          360,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "north-south-e220",
+      "width": 10,
+      "points": [
+        [
+          220,
+          -360,
+          0.8
+        ],
+        [
+          220,
+          -270,
+          0.8
+        ],
+        [
+          220,
+          -140,
+          0.8
+        ],
+        [
+          220,
+          -90,
+          0.8
+        ],
+        [
+          220,
+          90,
+          0.8
+        ],
+        [
+          220,
+          270,
+          0.8
+        ],
+        [
+          220,
+          360,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "north-south-e390",
+      "width": 10,
+      "points": [
+        [
+          390,
+          -360,
+          0.8
+        ],
+        [
+          390,
+          -270,
+          0.8
+        ],
+        [
+          390,
+          -90,
+          0.8
+        ],
+        [
+          390,
+          90,
+          0.8
+        ],
+        [
+          390,
+          270,
+          0.8
+        ],
+        [
+          390,
+          360,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "service-bridge",
+      "width": 11,
+      "points": [
+        [
+          -480,
+          -270,
+          4.6
+        ],
+        [
+          -390,
+          -270,
+          4.6
+        ],
+        [
+          -220,
+          -270,
+          4.6
+        ],
+        [
+          -74,
+          -270,
+          4.6
+        ],
+        [
+          -18,
+          -270,
+          4.8
+        ],
+        [
+          18,
+          -270,
+          4.8
+        ],
+        [
+          74,
+          -270,
+          0.8
+        ],
+        [
+          220,
+          -270,
+          0.8
+        ],
+        [
+          390,
+          -270,
+          0.8
+        ],
+        [
+          480,
+          -270,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "quay-cross-w90",
+      "width": 10,
+      "points": [
+        [
+          -480,
+          -90,
+          4.6
+        ],
+        [
+          -390,
+          -90,
+          4.6
+        ],
+        [
+          -220,
+          -90,
+          4.6
+        ],
+        [
+          -74,
+          -90,
+          4.6
+        ],
+        [
+          -21,
+          -90,
+          4.6
+        ]
+      ]
+    },
+    {
+      "id": "quay-cross-e90",
+      "width": 10,
+      "points": [
+        [
+          21,
+          -90,
+          0.8
+        ],
+        [
+          74,
+          -90,
+          0.8
+        ],
+        [
+          220,
+          -90,
+          0.8
+        ],
+        [
+          390,
+          -90,
+          0.8
+        ],
+        [
+          480,
+          -90,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "signal-bridge",
+      "width": 15,
+      "points": [
+        [
+          -480,
+          90,
+          4.6
+        ],
+        [
+          -390,
+          90,
+          4.6
+        ],
+        [
+          -220,
+          90,
+          4.6
+        ],
+        [
+          -74,
+          90,
+          4.6
+        ],
+        [
+          -18,
+          90,
+          4.8
+        ],
+        [
+          18,
+          90,
+          4.8
+        ],
+        [
+          74,
+          90,
+          0.8
+        ],
+        [
+          220,
+          90,
+          0.8
+        ],
+        [
+          390,
+          90,
+          0.8
+        ],
+        [
+          480,
+          90,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "north-bridge",
+      "width": 12,
+      "points": [
+        [
+          -480,
+          270,
+          4.6
+        ],
+        [
+          -390,
+          270,
+          4.6
+        ],
+        [
+          -220,
+          270,
+          4.6
+        ],
+        [
+          -74,
+          270,
+          4.6
+        ],
+        [
+          -18,
+          270,
+          4.8
+        ],
+        [
+          18,
+          270,
+          4.8
+        ],
+        [
+          74,
+          270,
+          0.8
+        ],
+        [
+          220,
+          270,
+          0.8
+        ],
+        [
+          390,
+          270,
+          0.8
+        ],
+        [
+          480,
+          270,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "lantern-porch-lane",
+      "width": 5.5,
+      "points": [
+        [
+          55,
+          -140,
+          0.8
+        ],
+        [
+          74,
+          -140,
+          0.8
+        ],
+        [
+          114,
+          -140,
+          0.8
+        ],
+        [
+          220,
+          -140,
+          0.8
+        ]
+      ]
+    }
+  ],
+  "bridges": [
+    {
+      "id": "service-bridge",
+      "y": -270,
+      "use": "road/pedestrian",
+      "clear_width": 11,
+      "deck_z": 4.8,
+      "profile": [
+        [
+          -74,
+          4.6
+        ],
+        [
+          -18,
+          4.8
+        ],
+        [
+          18,
+          4.8
+        ],
+        [
+          74,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "signal-bridge",
+      "y": 90,
+      "use": "tram/road/pedestrian",
+      "clear_width": 15,
+      "deck_z": 4.8,
+      "profile": [
+        [
+          -74,
+          4.6
+        ],
+        [
+          -18,
+          4.8
+        ],
+        [
+          18,
+          4.8
+        ],
+        [
+          74,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "north-bridge",
+      "y": 270,
+      "use": "road/pedestrian",
+      "clear_width": 12,
+      "deck_z": 4.8,
+      "profile": [
+        [
+          -74,
+          4.6
+        ],
+        [
+          -18,
+          4.8
+        ],
+        [
+          18,
+          4.8
+        ],
+        [
+          74,
+          0.8
+        ]
+      ]
+    }
+  ],
+  "story_sites": [
+    {
+      "id": "school-site",
+      "district": "school",
+      "anchor": [
+        126,
+        119,
+        0.8
+      ],
+      "size": [
+        32,
+        25
+      ],
+      "parts": [
+        1,
+        6
+      ],
+      "entry": [
+        126,
+        106.5,
+        0.8
+      ],
+      "camera": [
+        114,
+        97,
+        2.25
+      ],
+      "states": [
+        "lit-school",
+        "cleared-lot"
+      ],
+      "build": "Changeable fence, yard, classroom window and cleared ground with the same curb and yellow boundary."
+    },
+    {
+      "id": "town-hall",
+      "district": "civic",
+      "anchor": [
+        -139,
+        132,
+        4.6
+      ],
+      "size": [
+        35,
+        27
+      ],
+      "parts": [
+        2
+      ],
+      "entry": [
+        -139,
+        118.5,
+        4.6
+      ],
+      "camera": [
+        -151,
+        106,
+        6.05
+      ],
+      "states": [
+        "map-on",
+        "map-off"
+      ],
+      "build": "Clock above a public display, stairs, plaza, amber colonnade and illuminated map with an independently removable street label."
+    },
+    {
+      "id": "lantern-shelter",
+      "district": "lantern",
+      "anchor": [
+        62,
+        -127,
+        0.8
+      ],
+      "size": [
+        6,
+        3
+      ],
+      "parts": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "entry": [
+        62,
+        -125.5,
+        0.8
+      ],
+      "camera": [
+        66,
+        -121,
+        2.15
+      ],
+      "states": [
+        "quiet",
+        "flashing",
+        "boarding"
+      ],
+      "build": "Glass shelter, bench, rail edge, amber light, clear walk toward the platform and lantern-green curb markers."
+    },
+    {
+      "id": "nell-house",
+      "district": "lantern",
+      "anchor": [
+        95,
+        -127,
+        0.8
+      ],
+      "size": [
+        12,
+        13
+      ],
+      "parts": [
+        2,
+        5
+      ],
+      "entry": [
+        95,
+        -133.5,
+        0.8
+      ],
+      "camera": [
+        87,
+        -142,
+        2.25
+      ],
+      "states": [
+        "kitchen-lit",
+        "door-open"
+      ],
+      "build": "One furnished kitchen, street-facing window, raised porch, side path and positions for the map drawer, coat hook and shoes."
+    },
+    {
+      "id": "tram",
+      "district": "lantern",
+      "anchor": [
+        48,
+        -127,
+        0.8
+      ],
+      "size": [
+        3,
+        11
+      ],
+      "parts": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "entry": [
+        49.5,
+        -127,
+        0.8
+      ],
+      "camera": [
+        54,
+        -121,
+        2.25
+      ],
+      "states": [
+        "doors-closed",
+        "doors-open",
+        "school-display",
+        "lantern-display"
+      ],
+      "build": "Movable tram with independent doors, destination housing, handrail, benches, windows and driver's console. Origin at floor centre."
+    },
+    {
+      "id": "bridge-overlook",
+      "district": "school",
+      "anchor": [
+        96,
+        90,
+        0.8
+      ],
+      "size": [
+        16,
+        14
+      ],
+      "parts": [
+        4
+      ],
+      "entry": [
+        96,
+        97,
+        0.8
+      ],
+      "camera": [
+        28,
+        84,
+        5.6
+      ],
+      "states": [
+        "night"
+      ],
+      "build": "Signal Bridge eastern approach and bell. Preserve a south-facing sightline along the east quay toward the marked roofs."
+    },
+    {
+      "id": "lantern-evacuation",
+      "district": "lantern",
+      "anchor": [
+        132,
+        -119,
+        0.8
+      ],
+      "size": [
+        112,
+        52
+      ],
+      "parts": [
+        5,
+        6
+      ],
+      "entry": [
+        132,
+        -145,
+        0.8
+      ],
+      "camera": [
+        116,
+        -154,
+        2.25
+      ],
+      "states": [
+        "quiet",
+        "occupied",
+        "evacuated"
+      ],
+      "build": "Repeatable house modules with occupied windows and openable foreground doors, marked curb, upper-road rig silhouettes and an unobstructed route to the shelter."
+    },
+    {
+      "id": "tram-workshop",
+      "district": "yards",
+      "anchor": [
+        114,
+        -237,
+        0.8
+      ],
+      "size": [
+        30,
+        21
+      ],
+      "parts": [
+        6
+      ],
+      "entry": [
+        99,
+        -237,
+        0.8
+      ],
+      "camera": [
+        85,
+        -227,
+        2.25
+      ],
+      "states": [
+        "service-shed",
+        "morning-classroom"
+      ],
+      "build": "Sawtooth shed with large rail-facing windows, movable desks, chalkboard and unobstructed view from the tram."
+    }
+  ],
+  "tram_route": [
+    [
+      114,
+      -237,
+      0.8
+    ],
+    [
+      48,
+      -237,
+      0.8
+    ],
+    [
+      48,
+      -127,
+      0.8
+    ],
+    [
+      74,
+      72,
+      0.8
+    ],
+    [
+      18,
+      90,
+      4.8
+    ],
+    [
+      -18,
+      90,
+      4.8
+    ],
+    [
+      -74,
+      90,
+      4.6
+    ],
+    [
+      -18,
+      90,
+      4.8
+    ],
+    [
+      18,
+      90,
+      4.8
+    ],
+    [
+      74,
+      108,
+      0.8
+    ],
+    [
+      48,
+      119,
+      0.8
+    ],
+    [
+      122,
+      119,
+      0.8
+    ]
+  ],
+  "first_block": {
+    "id": "lantern-pilot",
+    "covered_blocks": [
+      "lantern-11",
+      "lantern-21"
+    ],
+    "decision": "review street-level corridor before expanding",
+    "extent": [
+      20,
+      -176,
+      114,
+      -93
+    ],
+    "camera": [
+      72,
+      -137,
+      2.25
+    ],
+    "target": [
+      92,
+      -131,
+      2.05
+    ],
+    "note": "Build the shelter and Nell's house as one hero street segment spanning the quay plots and first house frontage."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "emotional-reaction",
+  "engine": "roblox",
+  "cooldown_window": 0,
+  "cooldown_active_archetypes": {},
+  "summary": {
+    "total_beats": 1,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": []
+  },
+  "beats": [
+    {
+      "text": "Something moved.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_matched_specimens_card",
+          "reason": "action:show before and after",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "moved",
+          "action": "show before and after",
+          "span": [
+            10,
+            15
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "character-roblox-3d-v1",
+    "observed_stories": 4,
+    "reviewed_risks": [],
+    "findings": [],
+    "visual_demand": []
+  }
+}

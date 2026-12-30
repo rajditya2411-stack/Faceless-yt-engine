@@ -1,0 +1,129 @@
+{
+  "title": "ECHO Video #1 — Part 5: The If–Then Switch + Master Closer",
+  "picture": "16:9",
+  "voice": "omnivoice-nishi",
+  "audioSource": "assets/vo_p5.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.0,
+  "gap": 0.0,
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "library:shared_beyond_these_walls",
+        "at": 0.0,
+        "end": 46.2,
+        "gain_db": -22.5,
+        "fade": 0.5
+      },
+      {
+        "id": "echo_tension",
+        "at": 45.6,
+        "end": 55.6,
+        "gain_db": -22.0,
+        "fade": 0.4
+      },
+      {
+        "id": "library:shared_filaments",
+        "at": 55.0,
+        "end": 95.9,
+        "gain_db": -21.5,
+        "fade": 0.6
+      }
+    ]
+  },
+  "quality": {
+    "format": "echo-editorial",
+    "story_family_id": "echo-stuck-at-start-line",
+    "revision_id": "p5-v1-toll5-if-then-closer"
+  },
+  "lines": [
+    {
+      "text": "Toll five: The If-Then Switch."
+    },
+    {
+      "text": "Can one sentence more than double your follow-through?"
+    },
+    {
+      "text": "The study is Peter Gollwitzer and Veronika Brandstatter's — 1997, Study 2."
+    },
+    {
+      "text": "Before Christmas break, they gave students an easy-to-forget task: write a Christmas Eve report and mail it within forty-eight hours."
+    },
+    {
+      "text": "Everyone meant to do it."
+    },
+    {
+      "text": "Look at the split."
+    },
+    {
+      "text": "Normal goal only? Just thirty-two percent mailed it in."
+    },
+    {
+      "text": "One extra sentence locking in when, where, and how they'd start?"
+    },
+    {
+      "text": "Seventy-one percent."
+    },
+    {
+      "text": "Not a fluke."
+    },
+    {
+      "text": "In 2006, Gollwitzer and Sheeran pooled ninety-four studies across over eight thousand people — same jump."
+    },
+    {
+      "text": "Psychologists call it an implementation intention — an If-Then switch."
+    },
+    {
+      "text": "Because I'll do it tomorrow leaves the hardest choice open: when tomorrow begins."
+    },
+    {
+      "text": "Whenever your brain negotiates now versus later, later wins."
+    },
+    {
+      "text": "Shut the courtroom down."
+    },
+    {
+      "text": "Stop asking, Do I feel like starting?"
+    },
+    {
+      "text": "Start asking, Did the cue just fire?"
+    },
+    {
+      "text": "Write one exact If-Then switch: If I finish my morning coffee, then I open the draft and write for ten minutes."
+    },
+    {
+      "text": "When the cue hits, skip the mood check. Just run the program."
+    },
+    {
+      "text": "Screenshot this five-toll pass before you close the tab."
+    },
+    {
+      "text": "One: ninety-second trash draft."
+    },
+    {
+      "text": "Two: multiply by one-point-six."
+    },
+    {
+      "text": "Three: three-filter cap for thirty days."
+    },
+    {
+      "text": "Four: zero-click setup."
+    },
+    {
+      "text": "Five: one If-Then switch."
+    },
+    {
+      "text": "Send this to a smart friend stuck at zero — because you were never lazy."
+    },
+    {
+      "text": "You were just paying five invisible tolls at the start line."
+    },
+    {
+      "text": "Now cross it."
+    }
+  ]
+}

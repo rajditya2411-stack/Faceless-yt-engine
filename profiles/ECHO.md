@@ -1,0 +1,23 @@
+# ECHO with Brutalist
+
+Choose ECHO when viewers can follow a mechanism, comparison, clue or line of type without actor performance. **Channel positioning (mandatory):** ECHO is **applied everyday psychology** — spotting hidden mental programs around us and giving people something practical to **build, decide, or improve** with psychology. Focus on **work, focus, learning, habits, procrastination, self-control, communication, confidence, negotiation, and decision-making**. **No relationship/dating/crush/ex/texting-anxiety lane** — keep the psychological sharpness and self-recognition, never the romance niche.
+
+Use the [canonical skill](../echo-engine/SKILL.md) for picture and type identity. Record engine `echo` and format `echo-editorial` in the brief. The approved release target may be `echo vids` when specified. Preserve existing deliveries and approved copy during revisions.
+
+**Learned production targets (distilled from top-performing cuts + Ralston / Ronny Mitchell / Kallaway / `@bitterbuilds`):**
+- **Applied psychology to build & get better (anti-textbook):** Never lecture phenomena like a school glossary (*"Today let's learn the X Effect"*). Use real psychology/history as a **tool/weapon**:
+  1. **Hook + Counterposition (Kallaway + Ronny):** Align spoken, visual, and text hook in sec 0–2 with a bold flip (*"You don't have a discipline problem. You have an open-loop problem."*).
+  2. **Pop-Quiz / Real Proof (`@bitterbuilds` + Curiosity Gap):** Drop a concrete, surprising real-world story/test before explaining the principle.
+  3. **Mechanism as a Tool (Caleb Ralston):** One crisp, usable mental rule — zero academic padding.
+  4. **Identity Reframe (`@bitterbuilds` flip):** *"Stop asking X → start asking Y."* Removes self-blame and shifts how the viewer sees themselves.
+  5. **Action Closer + Share/Loop (Kallaway):** One immediate move that loops straight back into the opening line and earns saves/shares.
+- **Pacing & voiceover:** Aim for **6 lines, 70–98 words, 33–40 s, 120–145 WPM** using the user's **ElevenLabs Nishi** voicenote in `echo vns/`. Avoid rushed reads or bloated 45–60 s scripts.
+- **Visual rhythm & fluid motion graphics:** Target **40–50% open kinetic typography** (`captionOwner: 'motion'`), restrained **3-color Ink / Paper / Signal alternation**, **fluid motion graphics over rigid box/table layouts** (spring physics, parabolic arcs, sheared slashes, chisel highlight sweeps, broken-ring callbacks, live cursors), real within-shot action (`lumaΔ >= 1.2`), `endHold <= 1.0 s`, and zero clipped text outside `[0, 656.25, 1080, 607.5]`.
+
+**Voiceover rule (mandatory):** Always use the user's **ElevenLabs voicenote** placed in `echo vns/` for ECHO videos — never silently default to Kokoro TTS. Before generating audio or rendering, check `echo vns/` for the matching episode voiceover; if it is missing, share the exact narration script and ask the user to generate and drop the ElevenLabs MP3 in `echo vns/` (only fall back to Kokoro if the user explicitly asks).
+
+**Audio / BGM rule (mandatory — voice-relative balance):** Use [`bgm-engine`](../bgm-engine/SKILL.md) on every new ECHO video. Pick a **Type 1 full-reel bed** (`script.json` `"bgm": { "bed": "echo_pulse" | "echo_drift" | "echo_tension" | "echo_clarity" | "library:<id>", "segments": [...] }`) and **Type 2 targeted cues** (`story.js` `cues: [{ t, type, gain }]`). **Always balance relative to actual narration RMS** (never hardcode raw BGM dB — quiet voices like Nishi `-24 dB` get buried by loud beds): normalize narration to `~-17.5 dB` RMS, match BGM **`~13 dB` under narration** (`~-30.5 dB` RMS) with a **`-4 dB` EQ carve @ `1.2 kHz`** and gentle `threshold=0.04:ratio=3.0` sidechain ducking, and keep un-ducked Type-2 SFX peaks around **`-10.5 dB`** (zero comedy/cartoon SFX).
+
+**Caption & kinetic typography rule (mandatory):** Use **stylised** captions **only** when a visual element is on screen (silhouette, widgets, B-roll, or screenshots). When nothing else is on screen, do **not** add filler visuals or B-roll just to cover empty space — use kinetic typography (`captionOwner: 'motion'`) to carry the spoken line directly without a duplicate caption bar. Explicitly decide per line in `production/shot-plan.md` which lines need visuals/B-roll and which stay open with kinetic type.
+
+Use the [director](../echo-engine/DIRECTOR.md) to choose an action, [motion guide](../echo-engine/MOTION.md) to build it and [boundary](../echo-engine/boundary.md) to review it against [provisional benchmarks](../BENCHMARK/BENCHMARK_TRACKER.md#echo--brutalist). Compare the hardest explanation and next major beat to a different recent ECHO story.

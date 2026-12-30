@@ -1,0 +1,325 @@
+{
+  "title": "The Dry Footprint \u2014 Part 2",
+  "renderer": "threejs",
+  "renderProfile": "production",
+  "duration": 54.5,
+  "frames": 1635,
+  "audio": "data/mix.wav",
+  "captionTop": 932,
+  "quality": {
+    "format": "character-roblox-3d-v1",
+    "autoFaces": true,
+    "shotCache": false,
+    "cleanup": true
+  },
+  "cast": [
+    "kiran",
+    "edda",
+    "malik"
+  ],
+  "sculta": {
+    "generation": "9377d1a8251041338282a48cc1867eb1",
+    "variant": "street"
+  },
+  "cuts": [
+    0,
+    108,
+    182,
+    244,
+    300,
+    360,
+    420,
+    480,
+    602,
+    780,
+    845,
+    920,
+    1076,
+    1238,
+    1316,
+    1394
+  ],
+  "tenseCuts": [
+    300,
+    420,
+    480,
+    602,
+    780,
+    845,
+    1238
+  ],
+  "samples": [
+    42,
+    146,
+    212,
+    272,
+    330,
+    390,
+    450,
+    540,
+    690,
+    812,
+    882,
+    995,
+    1155,
+    1276,
+    1354,
+    1510,
+    1605
+  ],
+  "lines": [
+    {
+      "at": 0.18,
+      "dur": 5.593,
+      "text": "Last night, bone-dry footprints climbed through pouring rain to my door\u2014wearing my coat.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 6.323,
+      "dur": 3.338,
+      "text": "I grabbed the lamp and climbed. They passed my room.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 10.111,
+      "dur": 3.371,
+      "text": "They led straight to the attic Edda always keeps padlocked.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 14.202,
+      "dur": 5.498,
+      "text": "Inside wasn't a ghost. Two flat iron boot-plates glowed red on the stove.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 20.35,
+      "dur": 5.203,
+      "text": "Beside them lay a dredge-boat debt warrant\u2014bearing my name, stamped VOID.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 26.433,
+      "dur": 3.792,
+      "text": "Wet boots creaked behind me. I spun around with the lamp.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 30.845,
+      "dur": 4.647,
+      "text": "Edda wasn't haunting Lamp Stair. She invented the rule ten years ago.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 36.071,
+      "dur": 4.828,
+      "text": "When Selwick stares at the cobbles, nobody sees who slips past the watch.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 41.519,
+      "dur": 4.477,
+      "text": "At the Fish Sheds, Malik heard me splash\u2014and turned his lantern away.",
+      "speaker": "kiran"
+    },
+    {
+      "at": 46.747,
+      "dur": 4.957,
+      "text": "I caught the dawn boat. Behind me, one last dry print steamed.",
+      "speaker": "kiran"
+    }
+  ],
+  "captions": [
+    {
+      "start": 5,
+      "end": 45,
+      "text": "Last night, bone-dry"
+    },
+    {
+      "start": 45,
+      "end": 98,
+      "text": "footprints climbed through"
+    },
+    {
+      "start": 98,
+      "end": 142,
+      "text": "pouring rain to my door\u2014"
+    },
+    {
+      "start": 142,
+      "end": 176,
+      "text": "wearing my coat."
+    },
+    {
+      "start": 190,
+      "end": 225,
+      "text": "I grabbed the lamp"
+    },
+    {
+      "start": 225,
+      "end": 250,
+      "text": "and climbed."
+    },
+    {
+      "start": 250,
+      "end": 292,
+      "text": "They passed my room."
+    },
+    {
+      "start": 303,
+      "end": 334,
+      "text": "They led straight"
+    },
+    {
+      "start": 334,
+      "end": 362,
+      "text": "to the attic Edda"
+    },
+    {
+      "start": 362,
+      "end": 407,
+      "text": "always keeps padlocked."
+    },
+    {
+      "start": 426,
+      "end": 477,
+      "text": "Inside wasn't a ghost."
+    },
+    {
+      "start": 477,
+      "end": 537,
+      "text": "Two flat iron boot-plates"
+    },
+    {
+      "start": 537,
+      "end": 593,
+      "text": "glowed red on the stove."
+    },
+    {
+      "start": 610,
+      "end": 645,
+      "text": "Beside them lay a"
+    },
+    {
+      "start": 645,
+      "end": 702,
+      "text": "dredge-boat debt warrant\u2014"
+    },
+    {
+      "start": 702,
+      "end": 737,
+      "text": "bearing my name,"
+    },
+    {
+      "start": 737,
+      "end": 769,
+      "text": "stamped VOID."
+    },
+    {
+      "start": 793,
+      "end": 829,
+      "text": "Wet boots creaked"
+    },
+    {
+      "start": 829,
+      "end": 878,
+      "text": "behind me. I spun around"
+    },
+    {
+      "start": 878,
+      "end": 909,
+      "text": "with the lamp."
+    },
+    {
+      "start": 925,
+      "end": 969,
+      "text": "Edda wasn't haunting"
+    },
+    {
+      "start": 969,
+      "end": 1019,
+      "text": "Lamp Stair. She invented"
+    },
+    {
+      "start": 1019,
+      "end": 1067,
+      "text": "the rule ten years ago."
+    },
+    {
+      "start": 1082,
+      "end": 1127,
+      "text": "When Selwick stares at"
+    },
+    {
+      "start": 1127,
+      "end": 1177,
+      "text": "the cobbles, nobody sees"
+    },
+    {
+      "start": 1177,
+      "end": 1229,
+      "text": "who slips past the watch."
+    },
+    {
+      "start": 1246,
+      "end": 1280,
+      "text": "At the Fish Sheds,"
+    },
+    {
+      "start": 1280,
+      "end": 1324,
+      "text": "Malik heard me splash\u2014"
+    },
+    {
+      "start": 1324,
+      "end": 1368,
+      "text": "and turned his lantern"
+    },
+    {
+      "start": 1368,
+      "end": 1382,
+      "text": "away."
+    },
+    {
+      "start": 1402,
+      "end": 1458,
+      "text": "I caught the dawn boat."
+    },
+    {
+      "start": 1458,
+      "end": 1504,
+      "text": "Behind me, one last"
+    },
+    {
+      "start": 1504,
+      "end": 1554,
+      "text": "dry print steamed."
+    }
+  ],
+  "sounds": [
+    [
+      490,
+      1980,
+      0.25,
+      0.04
+    ],
+    [
+      620,
+      160,
+      0.35,
+      0.05
+    ],
+    [
+      846,
+      68,
+      0.55,
+      0.06
+    ],
+    [
+      1316,
+      2120,
+      0.2,
+      0.04
+    ]
+  ]
+}

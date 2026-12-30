@@ -1,0 +1,312 @@
+{
+  "units": "m",
+  "up": "Z",
+  "sha256": "2834ab3166bbd1fc9891ddf08c95a16a9189e83e3647414b19dd42c49df43948",
+  "materials": {
+    "part_0": "wood",
+    "part_1": "wood",
+    "part_2": "wood",
+    "part_3": "wood",
+    "part_4": "wood",
+    "part_5": "wood",
+    "part_6": "wood",
+    "part_7": "wood",
+    "part_8": "wood",
+    "part_9": "wood",
+    "part_10": "wood",
+    "part_11": "wood",
+    "part_12": "wood",
+    "part_13": "wood",
+    "part_14": "wood",
+    "part_15": "wood",
+    "part_16": "wood",
+    "part_17": "wood",
+    "part_18": "wood",
+    "rear": "concrete",
+    "part_20": "concrete",
+    "part_21": "concrete",
+    "part_22": "wood",
+    "part_23": "wood",
+    "part_24": "wood",
+    "part_25": "wood",
+    "part_26": "wood",
+    "part_27": "wood",
+    "part_28": "wood",
+    "part_29": "wood",
+    "part_30": "wood",
+    "part_31": "wood",
+    "part_32": "wood",
+    "part_33": "wood",
+    "part_34": "wood",
+    "part_35": "wood",
+    "part_36": "wood",
+    "part_37": "wood",
+    "part_38": "wood",
+    "part_39": "wood",
+    "part_40": "wood",
+    "part_41": "wood",
+    "part_42": "wood",
+    "part_43": "wood",
+    "part_44": "wood",
+    "part_45": "wood",
+    "part_46": "wood",
+    "part_47": "wood",
+    "window": "wood",
+    "pane": "glass",
+    "part_50": "wood",
+    "part_51": "wood",
+    "part_52": "wood",
+    "part_53": "wood",
+    "sill": "wood",
+    "drape_0": "fabric",
+    "drape_1": "fabric",
+    "drape_2": "fabric",
+    "drape_3": "fabric",
+    "drape_4": "fabric",
+    "drape_5": "fabric",
+    "drape_6": "fabric",
+    "drape_7": "fabric",
+    "part_63": "metal",
+    "board": "wood",
+    "part_65": "plastic",
+    "part_66": "wood",
+    "part_67": "plastic",
+    "part_68": "plastic",
+    "part_69": "plastic",
+    "part_70": "plastic",
+    "part_71": "plastic",
+    "part_72": "plastic",
+    "part_73": "plastic",
+    "part_74": "plastic",
+    "part_75": "plastic",
+    "part_76": "plastic",
+    "part_77": "plastic",
+    "part_78": "plastic",
+    "part_79": "plastic",
+    "part_80": "plastic",
+    "part_81": "plastic",
+    "part_82": "plastic",
+    "part_83": "plastic",
+    "part_84": "plastic",
+    "part_85": "wood",
+    "part_86": "metal",
+    "part_87": "metal",
+    "part_88": "metal",
+    "part_89": "metal",
+    "part_90": "fabric",
+    "part_91": "wood",
+    "part_92": "wood",
+    "part_93": "wood",
+    "part_94": "metal",
+    "part_95": "metal",
+    "part_96": "metal",
+    "part_97": "metal",
+    "part_98": "wood",
+    "part_99": "metal",
+    "part_100": "metal",
+    "part_101": "metal",
+    "part_102": "metal",
+    "part_103": "fabric",
+    "part_104": "wood",
+    "part_105": "wood",
+    "part_106": "wood",
+    "part_107": "metal",
+    "part_108": "metal",
+    "part_109": "metal",
+    "part_110": "metal",
+    "part_111": "wood",
+    "part_112": "metal",
+    "part_113": "metal",
+    "part_114": "metal",
+    "part_115": "metal",
+    "part_116": "fabric",
+    "part_117": "wood",
+    "part_118": "wood",
+    "part_119": "wood",
+    "part_120": "metal",
+    "part_121": "metal",
+    "part_122": "metal",
+    "part_123": "metal",
+    "part_124": "wood",
+    "part_125": "metal",
+    "part_126": "metal",
+    "part_127": "metal",
+    "part_128": "metal",
+    "part_129": "fabric",
+    "part_130": "wood",
+    "part_131": "wood",
+    "part_132": "wood",
+    "part_133": "metal",
+    "part_134": "metal",
+    "part_135": "metal",
+    "part_136": "metal",
+    "part_137": "wood",
+    "part_138": "metal",
+    "part_139": "metal",
+    "part_140": "metal",
+    "part_141": "metal",
+    "part_142": "fabric",
+    "part_143": "wood",
+    "part_144": "wood",
+    "part_145": "wood",
+    "part_146": "metal",
+    "part_147": "metal",
+    "part_148": "metal",
+    "part_149": "metal",
+    "part_150": "wood",
+    "part_151": "metal",
+    "part_152": "metal",
+    "part_153": "metal",
+    "part_154": "metal",
+    "part_155": "fabric",
+    "part_156": "wood",
+    "part_157": "wood",
+    "part_158": "wood",
+    "part_159": "metal",
+    "part_160": "metal",
+    "part_161": "metal",
+    "part_162": "metal",
+    "desk": "wood",
+    "part_164": "fabric",
+    "part_165": "plastic",
+    "part_166": "fabric",
+    "part_167": "plastic",
+    "part_168": "fabric",
+    "part_169": "plastic",
+    "part_170": "fabric",
+    "part_171": "plastic",
+    "part_172": "fabric",
+    "part_173": "plastic",
+    "part_174": "fabric",
+    "part_175": "plastic",
+    "part_176": "fabric",
+    "part_177": "plastic",
+    "drawer": "wood",
+    "drawer_grip": "metal"
+  },
+  "collision": [
+    "rear",
+    "part_20",
+    "part_21",
+    "part_85",
+    "part_92",
+    "part_98",
+    "part_105",
+    "part_111",
+    "part_118",
+    "part_124",
+    "part_131",
+    "part_137",
+    "part_144",
+    "part_150",
+    "part_157",
+    "desk",
+    "drawer"
+  ],
+  "sockets": {
+    "threshold": [
+      0,
+      0,
+      0
+    ],
+    "lead": [
+      0.91,
+      1.67,
+      0
+    ],
+    "grip": [
+      -0.6,
+      1.87,
+      0.65
+    ]
+  },
+  "props": {
+    "desk": [
+      -1,
+      2.32,
+      0.5
+    ],
+    "drawer": [
+      -0.6,
+      1.94,
+      0.65
+    ]
+  },
+  "moving": {
+    "drape_0": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_1": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_2": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_3": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_4": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_5": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_6": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drape_7": {
+      "translation": [
+        0.035,
+        -0.052,
+        0
+      ]
+    },
+    "drawer": {
+      "translation": [
+        0,
+        -0.32,
+        0
+      ]
+    }
+  },
+  "camera_route": [
+    [
+      0,
+      -3.2,
+      1.6
+    ],
+    [
+      0.24,
+      -2.9,
+      1.5
+    ]
+  ]
+}

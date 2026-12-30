@@ -1,0 +1,21 @@
+{
+  "title": "The Teenager Who Crashed MySpace",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This teenager hacked MySpace for one million friends." },
+    { "text": "On October 4, 2005, 19-year-old coder Samy Kamkar slipped hidden JavaScript onto his MySpace profile to gain a few friends." },
+    { "text": "Anyone who viewed his page automatically sent him a friend request and copied the code onto their own profile." },
+    { "text": "Every infected profile also added the phrase, \"but most of all, Samy is my hero,\" sparking history's fastest-spreading worm." },
+    { "text": "Within 20 hours, one million users were infected, MySpace crashed offline, and the Secret Service raided his home." },
+    { "text": "Social media security changed forever after" }
+  ]
+}

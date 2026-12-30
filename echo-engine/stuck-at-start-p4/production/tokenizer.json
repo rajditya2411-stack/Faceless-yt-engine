@@ -1,0 +1,2067 @@
+{
+  "title": "ECHO Video #1 — Part 4: The 20-Second Wall",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "echo_sheet03_dual_track_chrono_ruler": [
+      "stuck-at-start-p0-p1",
+      "stuck-at-start-p3"
+    ],
+    "echo_kinetic_04b_wiper_underline": [
+      "stuck-at-start-p0-p1",
+      "stuck-at-start-p3"
+    ],
+    "echo_kinetic_04a_masked_wipe": [
+      "stuck-at-start-p0-p1",
+      "stuck-at-start-p3"
+    ],
+    "echo_kinetic_01a_velocity_pop": [
+      "stuck-at-start-p0-p1"
+    ],
+    "echo_paired_valuation": [
+      "stuck-at-start-p3"
+    ],
+    "echo_kinetic_02a_contrast_slam": [
+      "stuck-at-start-p3"
+    ],
+    "echo_brain_replay": [
+      "stuck-at-start-p3"
+    ]
+  },
+  "summary": {
+    "total_beats": 20,
+    "library_archetypes_matched": [
+      "echo_kinetic_04a_masked_wipe",
+      "echo_sheet03_dual_track_chrono_ruler",
+      "echo_sheet03_matched_specimens_card",
+      "echo_sheet03_paired_valuation_ledger",
+      "echo_paired_valuation",
+      "echo_kinetic_04b_wiper_underline",
+      "echo_kinetic_01b_snap_trail"
+    ],
+    "cooldown_warnings": [
+      "echo_sheet03_dual_track_chrono_ruler",
+      "echo_paired_valuation"
+    ],
+    "online_new_tokens": [
+      "Toll",
+      "Wall",
+      "kill",
+      "habit",
+      "genuinely",
+      "build",
+      "experiment",
+      "Shawn",
+      "Achor's",
+      "Happiness",
+      "Advantage",
+      "practice",
+      "guitar",
+      "nightly",
+      "quit",
+      "guitar",
+      "sat",
+      "closet",
+      "couch",
+      "Watch",
+      "stand",
+      "guitar",
+      "living",
+      "room",
+      "guy",
+      "motivation",
+      "time",
+      "played",
+      "straight",
+      "Willpower",
+      "doesn't",
+      "break",
+      "mid",
+      "habit",
+      "entrance",
+      "fee",
+      "activation",
+      "energy",
+      "sounds",
+      "noon",
+      "empty",
+      "brick",
+      "wall",
+      "Achor",
+      "distractions",
+      "pull",
+      "remote",
+      "batteries",
+      "stash",
+      "stop",
+      "watching",
+      "junk",
+      "accident",
+      "Stop",
+      "asking",
+      "stay",
+      "stronger",
+      "Start",
+      "asking",
+      "rig",
+      "room",
+      "Build",
+      "click",
+      "setup",
+      "logging",
+      "leave",
+      "tomorrow's",
+      "step",
+      "notebook",
+      "flat",
+      "pen",
+      "resting",
+      "file",
+      "line",
+      "good",
+      "habits",
+      "cost",
+      "distractions",
+      "You've",
+      "cleared",
+      "room",
+      "crushed",
+      "friction",
+      "final",
+      "toll",
+      "ambushes",
+      "begin",
+      "brain",
+      "starts",
+      "negotiating"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Toll four: The 20-Second Wall.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "20-second",
+          "span": [
+            15,
+            24
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:four+seconds",
+          "signals": [
+            "stem:seconds",
+            "pair:four+seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 40,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Toll",
+          "stem": "toll",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "Wall",
+          "stem": "wall",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            29
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.0,
+        "end": 2.3,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Twenty seconds can kill a habit you genuinely want to build.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "twenty seconds",
+          "span": [
+            0,
+            14
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "kill",
+          "stem": "kill",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "habit",
+          "stem": "habit",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ]
+        },
+        {
+          "token": "genuinely",
+          "stem": "genuinely",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            45
+          ]
+        },
+        {
+          "token": "build",
+          "stem": "build",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 2.3,
+        "end": 6.0,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The experiment is Shawn Achor's, from The Happiness Advantage.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "experiment",
+          "stem": "experiment",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            14
+          ]
+        },
+        {
+          "token": "Shawn",
+          "stem": "shawn",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ]
+        },
+        {
+          "token": "Achor's",
+          "stem": "achor",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            31
+          ]
+        },
+        {
+          "token": "Happiness",
+          "stem": "happiness",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            51
+          ]
+        },
+        {
+          "token": "Advantage",
+          "stem": "advantage",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            61
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 6.6,
+        "end": 9.9,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He wanted to practice guitar nightly after work.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "practice",
+          "stem": "practice",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            21
+          ]
+        },
+        {
+          "token": "guitar",
+          "stem": "guitar",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            28
+          ]
+        },
+        {
+          "token": "nightly",
+          "stem": "nightly",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            36
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.54,
+        "end": 13.22,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Four days in, he quit.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "four days",
+          "span": [
+            0,
+            9
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "quit",
+          "stem": "quit",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            21
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 13.72,
+        "end": 15.04,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Why? The guitar sat inside a closet — twenty seconds from his couch.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "twenty seconds",
+          "span": [
+            38,
+            52
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "guitar",
+          "stem": "guitar",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            15
+          ]
+        },
+        {
+          "token": "sat",
+          "stem": "sat",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            19
+          ]
+        },
+        {
+          "token": "closet",
+          "stem": "closet",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            35
+          ]
+        },
+        {
+          "token": "couch",
+          "stem": "couch",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.64,
+        "end": 19.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Watch what two dollars changed.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "two dollars",
+          "span": [
+            11,
+            22
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_matched_specimens_card",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "action:show before and after",
+          "signals": [
+            "action:show before and after",
+            "metric:currency"
+          ],
+          "recommended_widgets": [
+            "matchedSpecimensCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Dual-origin comparison card (Specimen A Labored vs Specimen B Factory Control).",
+          "span": null,
+          "score": 24,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "signals": [
+            "metric:currency"
+          ],
+          "recommended_widgets": [
+            "pairedValuationLedger"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Paired baseline bar chart with diagonal delta badge and 2-column ledger cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Watch",
+          "stem": "watch",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "changed",
+          "action": "show before and after",
+          "span": [
+            23,
+            30
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.98,
+        "end": 21.28,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He bought a two-dollar stand and put the guitar in his living room.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "two-dollar",
+          "span": [
+            12,
+            22
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "signals": [
+            "metric:currency"
+          ],
+          "recommended_widgets": [
+            "pairedValuationLedger"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Paired baseline bar chart with diagonal delta badge and 2-column ledger cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "stand",
+          "stem": "stand",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            28
+          ]
+        },
+        {
+          "token": "guitar",
+          "stem": "guitar",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            47
+          ]
+        },
+        {
+          "token": "living",
+          "stem": "liv",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            61
+          ]
+        },
+        {
+          "token": "room",
+          "stem": "room",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            66
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "bought",
+          "action": "show a handoff",
+          "span": [
+            3,
+            9
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "echo_sheet06_endpoint_contact_acknowledge",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "action:show a handoff",
+          "signals": [
+            "action:show a handoff"
+          ],
+          "recommended_widgets": [
+            "endpointContactAcknowledge"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 06 (echo-engine/core/motion_sheet5_6_7.js): Feeder stem contact into padlock latch with SHA-256 verification seal.",
+          "span": null,
+          "score": 24,
+          "role": "choreography",
+          "timing": {
+            "start": 21.98,
+            "end": 25.68,
+            "precision": "line"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.98,
+        "end": 25.68,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Same guy. Same motivation.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "guy",
+          "stem": "guy",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            8
+          ]
+        },
+        {
+          "token": "motivation",
+          "stem": "motivation",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            25
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 26.24,
+        "end": 27.54,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "This time, he played twenty-one days straight.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "twenty-one days",
+          "span": [
+            21,
+            36
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:one",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "played",
+          "stem": "play",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ]
+        },
+        {
+          "token": "straight",
+          "stem": "straight",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            45
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.58,
+        "end": 30.64,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Willpower doesn't break mid-habit — it breaks at the entrance fee: activation energy.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Willpower",
+          "stem": "willpower",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            9
+          ]
+        },
+        {
+          "token": "doesn't",
+          "stem": "doesnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            17
+          ]
+        },
+        {
+          "token": "break",
+          "stem": "break",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ]
+        },
+        {
+          "token": "mid",
+          "stem": "mid",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            27
+          ]
+        },
+        {
+          "token": "habit",
+          "stem": "habit",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ]
+        },
+        {
+          "token": "entrance",
+          "stem": "entrance",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            61
+          ]
+        },
+        {
+          "token": "fee",
+          "stem": "fee",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            65
+          ]
+        },
+        {
+          "token": "activation",
+          "stem": "activation",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            77
+          ]
+        },
+        {
+          "token": "energy",
+          "stem": "energy",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            84
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "stem:fee",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 31.4,
+        "end": 36.1,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Twenty seconds sounds tiny at noon. At nine PM, on empty, it's a brick wall.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "twenty seconds",
+          "span": [
+            0,
+            14
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "sounds",
+          "stem": "sound",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            21
+          ]
+        },
+        {
+          "token": "noon",
+          "stem": "noon",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        },
+        {
+          "token": "empty",
+          "stem": "empty",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            56
+          ]
+        },
+        {
+          "token": "brick",
+          "stem": "brick",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ]
+        },
+        {
+          "token": "wall",
+          "stem": "wall",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            75
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.1,
+        "end": 40.72,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Achor flipped it on distractions too: pull the TV remote batteries out and stash them twenty seconds away. Suddenly you stop watching junk by accident.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "twenty seconds",
+          "span": [
+            86,
+            100
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_01b_snap_trail",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:suddenly",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticSnapTrail"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01B (echo-engine/core/kinetic_typography.js): Downward snap with 3-line motion trail and left accent bar on Paper.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Achor",
+          "stem": "achor",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "distractions",
+          "stem": "distraction",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            32
+          ]
+        },
+        {
+          "token": "pull",
+          "stem": "pull",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            42
+          ]
+        },
+        {
+          "token": "remote",
+          "stem": "remote",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            56
+          ]
+        },
+        {
+          "token": "batteries",
+          "stem": "battery",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            66
+          ]
+        },
+        {
+          "token": "stash",
+          "stem": "stash",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            80
+          ]
+        },
+        {
+          "token": "stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            120,
+            124
+          ]
+        },
+        {
+          "token": "watching",
+          "stem": "watch",
+          "status": "ONLINE / NEW",
+          "span": [
+            125,
+            133
+          ]
+        },
+        {
+          "token": "junk",
+          "stem": "junk",
+          "status": "ONLINE / NEW",
+          "span": [
+            134,
+            138
+          ]
+        },
+        {
+          "token": "accident",
+          "stem": "accident",
+          "status": "ONLINE / NEW",
+          "span": [
+            142,
+            150
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "flipped",
+          "action": "show the physical action",
+          "span": [
+            6,
+            13
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 40.72,
+        "end": 50.0,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Stop asking, How do I stay stronger at nine PM?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "stay",
+          "stem": "stay",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            26
+          ]
+        },
+        {
+          "token": "stronger",
+          "stem": "stronger",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            35
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 50.74,
+        "end": 53.509,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Start asking, How do I rig the room at nine AM?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Start",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            12
+          ]
+        },
+        {
+          "token": "rig",
+          "stem": "rig",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            26
+          ]
+        },
+        {
+          "token": "room",
+          "stem": "room",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            35
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 53.54,
+        "end": 56.448,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Build a zero-click setup.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Build",
+          "stem": "build",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "click",
+          "stem": "click",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ]
+        },
+        {
+          "token": "setup",
+          "stem": "setup",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 56.48,
+        "end": 58.18,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Before logging off, leave tomorrow's first step open — notebook flat, pen resting on it, file open to the exact line.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "logging",
+          "stem": "log",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            14
+          ]
+        },
+        {
+          "token": "leave",
+          "stem": "leave",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "tomorrow's",
+          "stem": "tomorrow",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            36
+          ]
+        },
+        {
+          "token": "step",
+          "stem": "step",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "notebook",
+          "stem": "notebook",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            63
+          ]
+        },
+        {
+          "token": "flat",
+          "stem": "flat",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            68
+          ]
+        },
+        {
+          "token": "pen",
+          "stem": "pen",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            73
+          ]
+        },
+        {
+          "token": "resting",
+          "stem": "rest",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            81
+          ]
+        },
+        {
+          "token": "file",
+          "stem": "file",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            93
+          ]
+        },
+        {
+          "token": "line",
+          "stem": "line",
+          "status": "ONLINE / NEW",
+          "span": [
+            112,
+            116
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            48,
+            52
+          ]
+        },
+        {
+          "token": "open",
+          "action": "show the physical action",
+          "span": [
+            94,
+            98
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 58.84,
+        "end": 65.12,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Make good habits cost zero seconds — put twenty seconds before distractions.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "zero seconds",
+          "span": [
+            22,
+            34
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "twenty seconds",
+          "span": [
+            41,
+            55
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p0-p1",
+            "stuck-at-start-p3"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "good",
+          "stem": "good",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "habits",
+          "stem": "habit",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            16
+          ]
+        },
+        {
+          "token": "cost",
+          "stem": "cost",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            21
+          ]
+        },
+        {
+          "token": "distractions",
+          "stem": "distraction",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            75
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 65.72,
+        "end": 69.74,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "You've cleared the room and crushed the friction.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "You've",
+          "stem": "youve",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "cleared",
+          "stem": "clear",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            14
+          ]
+        },
+        {
+          "token": "room",
+          "stem": "room",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "crushed",
+          "stem": "crush",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            35
+          ]
+        },
+        {
+          "token": "friction",
+          "stem": "friction",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 70.48,
+        "end": 72.58,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Yet one final toll ambushes you the second you begin: your brain starts negotiating.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:seconds",
+          "signals": [
+            "stem:seconds"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": [
+            36,
+            42
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            4,
+            7
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "final",
+          "stem": "final",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ]
+        },
+        {
+          "token": "toll",
+          "stem": "toll",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "token": "ambushes",
+          "stem": "ambush",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            27
+          ]
+        },
+        {
+          "token": "begin",
+          "stem": "begin",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            52
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            64
+          ]
+        },
+        {
+          "token": "starts",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            71
+          ]
+        },
+        {
+          "token": "negotiating",
+          "stem": "negotiat",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            83
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 73.14,
+        "end": 77.78,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 21,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 0.5,
+        "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+        "project": "illusion-of-transparency",
+        "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+        "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e"
+      },
+      {
+        "code": "long_low_change_hold",
+        "check": "Review long holds and time meaningful state changes to the narration.",
+        "at": 11.848,
+        "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+        "project": "sunk-cost-fallacy",
+        "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+        "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47"
+      }
+    ],
+    "findings": [
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 14,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 11,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

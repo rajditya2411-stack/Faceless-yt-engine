@@ -1,0 +1,43 @@
+{
+ "duration": 34.22,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This Florida city declared war on America for one minute.",
+   "start": 0.4,
+   "end": 3.273
+  },
+  {
+   "i": 1,
+   "text": "In 1982, a federal border patrol roadblock choked off the only highway into Key West, paralyzing tourism.",
+   "start": 3.573,
+   "end": 10.494
+  },
+  {
+   "i": 2,
+   "text": "When Washington ignored their pleas, the mayor declared independence and founded the Conch Republic.",
+   "start": 10.794,
+   "end": 15.584
+  },
+  {
+   "i": 3,
+   "text": "He declared war by breaking stale Cuban bread over a naval officer's head, then promptly surrendered 60 seconds later.",
+   "start": 15.884,
+   "end": 22.363
+  },
+  {
+   "i": 4,
+   "text": "Key West immediately demanded one billion dollars in foreign aid to rebuild, embarrassing officials into tearing down the roadblock.",
+   "start": 22.663,
+   "end": 29.95
+  },
+  {
+   "i": 5,
+   "text": "And to this day, locals still wave their rebel flag because",
+   "start": 30.25,
+   "end": 33.02
+  }
+ ]
+}

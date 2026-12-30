@@ -1,0 +1,22 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    42,
+    60,
+    62,
+    100,
+    125,
+    16
+  ],
+  "mode": "imported",
+  "voice": "elevenlabs_habib",
+  "speed": 1.0,
+  "source_path": "c:\\Users\\inatel\\Documents\\GitHub\\faceless-shorts-skill\\Dexon vns\\ElevenLabs_2026-12-29T13_16_28_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "source_sha256": "f14d0921828090b93a392a65e0c39ee9435690fa6d319831572ada387c19768b",
+  "voice_sha256": "8eb89560e695ad0a94384869ed90eac4c058257df620d40638709d3d6a92ca63",
+  "files": {
+    "narration.wav": "4f8905e312d4894fd1fe5b325904ed8777ceb93fe3143748d2c25e76e9fa9eee",
+    "lines.json": "c9fd2e0ddbbf6a70926bbe927443406d055c3d7d8384d1f2387cb3d5e7ebc257",
+    "words.json": "d8ecb7e9c6de61ef16464ea06e7b1e7aed33090dab2d2f3ad6ad3982c30a1bb4"
+  }
+}

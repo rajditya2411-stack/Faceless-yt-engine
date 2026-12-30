@@ -1,0 +1,30 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    57,
+    62,
+    64,
+    80,
+    83,
+    100,
+    104,
+    181,
+    188,
+    219,
+    222,
+    54,
+    135,
+    156
+  ],
+  "mode": "imported",
+  "voice": "omnivoice-nishi",
+  "source_path": "assets/vo_p0_p1_v4.wav",
+  "source_sha256": "66d377f9b247c365e952d46cc5cf9b31b4ebd70ce7b78d99cac830451c68fbe5",
+  "voice_sha256": "2dfee3807bfbac352f6340ba09fcfd1bcff0f269ab17df0039c86d4829803966",
+  "echo_reuse_sha256": "cc850999d66fc307c1a84dd4f1494b147a72c8425abf91ba9bed2ae48bc4fb64",
+  "files": {
+    "narration.wav": "66d377f9b247c365e952d46cc5cf9b31b4ebd70ce7b78d99cac830451c68fbe5",
+    "lines.json": "c88c50a15d9d0459802bd5a7a02d295ba71806b43fe63695697f7adf35fbd32c",
+    "words.json": "47a29326a3d55b4ad84f2ab6a7d783856e410a2fa73858115089ca6348d0b3ce"
+  }
+}

@@ -1,0 +1,1636 @@
+{
+  "title": "ECHO Video #1 \u2014 Part 2: The Planning Illusion",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "kineticvelocitypop": [
+      "illusion-of-transparency"
+    ],
+    "kineticcontrastslam": [
+      "illusion-of-transparency"
+    ],
+    "kineticstrikereplace": [
+      "illusion-of-transparency"
+    ],
+    "kineticstampreframe": [
+      "illusion-of-transparency"
+    ],
+    "kineticopposinglockup": [
+      "illusion-of-transparency"
+    ],
+    "echo_kinetic_04a_masked_wipe": [
+      "open-loop-start"
+    ],
+    "echo_kinetic_02b_split_compare": [
+      "open-loop-start"
+    ],
+    "echo_kinetic_04b_wiper_underline": [
+      "open-loop-start"
+    ],
+    "echo_missing_join": [
+      "open-loop-start"
+    ]
+  },
+  "summary": {
+    "total_beats": 21,
+    "library_archetypes_matched": [
+      "echo_sheet03_dual_track_chrono_ruler",
+      "echo_paired_valuation",
+      "echo_kinetic_03a_strike_replace",
+      "echo_sheet03_paired_valuation_ledger",
+      "echo_kinetic_04b_wiper_underline"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "Quick",
+      "quiz",
+      "wrong",
+      "deadline",
+      "study",
+      "Roger",
+      "Buehler",
+      "Dale",
+      "Griffin",
+      "Michael",
+      "Ross's",
+      "asked",
+      "honors",
+      "students",
+      "finish",
+      "senior",
+      "thesis",
+      "best",
+      "guess",
+      "point",
+      "check",
+      "reality",
+      "point",
+      "finished",
+      "time",
+      "worst",
+      "case",
+      "guesses",
+      "college",
+      "students",
+      "Sydney",
+      "Opera",
+      "House",
+      "promised",
+      "Planning",
+      "Fallacy",
+      "plan",
+      "brain",
+      "runs",
+      "View",
+      "fantasy",
+      "Tuesday",
+      "nothing",
+      "breaks",
+      "interrupts",
+      "energy",
+      "dips",
+      "Worse",
+      "Color",
+      "coding",
+      "schedule",
+      "triggers",
+      "fake",
+      "relief",
+      "organizing",
+      "feels",
+      "progress",
+      "equation",
+      "kills",
+      "illusion",
+      "Stop",
+      "asking",
+      "finish",
+      "Start",
+      "asking",
+      "time",
+      "Outside",
+      "View",
+      "point",
+      "rule",
+      "honest",
+      "estimate",
+      "Multiply",
+      "point",
+      "feels",
+      "painfully",
+      "slow",
+      "good",
+      "plan",
+      "survives",
+      "real",
+      "life",
+      "timeline's",
+      "honest",
+      "smart",
+      "people",
+      "freeze",
+      "weeks",
+      "picking",
+      "path"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Quick quiz. How wrong is your next deadline?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Quick",
+          "stem": "quick",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "quiz",
+          "stem": "quiz",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            10
+          ]
+        },
+        {
+          "token": "wrong",
+          "stem": "wrong",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ]
+        },
+        {
+          "token": "deadline",
+          "stem": "deadline",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            43
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "stem:deadline",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "The study is Roger Buehler, Dale Griffin, and Michael Ross's \u2014 1994.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1994",
+          "span": [
+            63,
+            67
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "study",
+          "stem": "study",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "Roger",
+          "stem": "roger",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ]
+        },
+        {
+          "token": "Buehler",
+          "stem": "buehler",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            26
+          ]
+        },
+        {
+          "token": "Dale",
+          "stem": "dale",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            32
+          ]
+        },
+        {
+          "token": "Griffin",
+          "stem": "griffin",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            40
+          ]
+        },
+        {
+          "token": "Michael",
+          "stem": "michael",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            53
+          ]
+        },
+        {
+          "token": "Ross's",
+          "stem": "ross",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:year",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "They asked honors students: When will you finish your senior thesis?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "asked",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "honors",
+          "stem": "honor",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            17
+          ]
+        },
+        {
+          "token": "students",
+          "stem": "student",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            26
+          ]
+        },
+        {
+          "token": "finish",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ]
+        },
+        {
+          "token": "senior",
+          "stem": "senior",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ]
+        },
+        {
+          "token": "thesis",
+          "stem": "thesi",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Their best guess? Thirty-three point nine days.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "nine days",
+          "span": [
+            37,
+            46
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "best",
+          "stem": "best",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            10
+          ]
+        },
+        {
+          "token": "guess",
+          "stem": "guess",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ]
+        },
+        {
+          "token": "point",
+          "stem": "point",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            36
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Now check reality.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "check",
+          "stem": "check",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "reality",
+          "stem": "reality",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            17
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "It took fifty-five point five days.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "five days",
+          "span": [
+            25,
+            34
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "point",
+          "stem": "point",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Only thirty percent finished on time. Even worst-case guesses missed.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "thirty percent",
+          "span": [
+            5,
+            19
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_kinetic_03a_strike_replace",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:missing",
+          "signals": [
+            "stem:missing"
+          ],
+          "recommended_widgets": [
+            "kineticStrikeReplace"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (03A): Horizontal accent strike bar across struck word with clipped rising replacement below.",
+          "span": [
+            62,
+            68
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "finished",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            28
+          ]
+        },
+        {
+          "token": "time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            36
+          ]
+        },
+        {
+          "token": "worst",
+          "stem": "worst",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ]
+        },
+        {
+          "token": "case",
+          "stem": "case",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ]
+        },
+        {
+          "token": "guesses",
+          "stem": "guess",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            61
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "stat_growth_chart",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Just college students?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "college",
+          "stem": "college",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "students",
+          "stem": "student",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            21
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "The Sydney Opera House was promised in four years for seven million dollars.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "four years",
+          "span": [
+            39,
+            49
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "seven million dollars",
+          "span": [
+            54,
+            75
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "pairedValuationCompare"
+          ],
+          "widget_cooldowns": {},
+          "note": "Optional lead: show paired values on a common baseline with matching units instead of generic progress bars.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "signals": [
+            "metric:currency"
+          ],
+          "recommended_widgets": [
+            "pairedValuationLedger"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Paired baseline bar chart with diagonal delta badge and 2-column ledger cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Sydney",
+          "stem": "sydney",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ]
+        },
+        {
+          "token": "Opera",
+          "stem": "opera",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ]
+        },
+        {
+          "token": "House",
+          "stem": "house",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            22
+          ]
+        },
+        {
+          "token": "promised",
+          "stem": "promis",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            35
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "finance_money_kpi",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "It opened over fourteen years later \u2014 at a hundred and two million.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "fourteen years",
+          "span": [
+            15,
+            29
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        },
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "opened",
+          "action": "show the physical action",
+          "span": [
+            3,
+            9
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "That's the Planning Fallacy.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Planning",
+          "stem": "plan",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            19
+          ]
+        },
+        {
+          "token": "Fallacy",
+          "stem": "fallacy",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "When you plan, your brain runs the Inside View \u2014 a fantasy Tuesday where nothing breaks, nobody interrupts, and energy never dips.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "plan",
+          "stem": "plan",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            13
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "runs",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ]
+        },
+        {
+          "token": "View",
+          "stem": "view",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ]
+        },
+        {
+          "token": "fantasy",
+          "stem": "fantasy",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ]
+        },
+        {
+          "token": "Tuesday",
+          "stem": "tuesday",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            66
+          ]
+        },
+        {
+          "token": "nothing",
+          "stem": "noth",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            80
+          ]
+        },
+        {
+          "token": "breaks",
+          "stem": "break",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            87
+          ]
+        },
+        {
+          "token": "interrupts",
+          "stem": "interrupt",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            106
+          ]
+        },
+        {
+          "token": "energy",
+          "stem": "energy",
+          "status": "ONLINE / NEW",
+          "span": [
+            112,
+            118
+          ]
+        },
+        {
+          "token": "dips",
+          "stem": "dip",
+          "status": "ONLINE / NEW",
+          "span": [
+            125,
+            129
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Worse? Color-coding that schedule triggers fake relief \u2014 so organizing feels like progress.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Worse",
+          "stem": "worse",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "Color",
+          "stem": "color",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            12
+          ]
+        },
+        {
+          "token": "coding",
+          "stem": "cod",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "schedule",
+          "stem": "schedule",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            33
+          ]
+        },
+        {
+          "token": "triggers",
+          "stem": "trigger",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            42
+          ]
+        },
+        {
+          "token": "fake",
+          "stem": "fake",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "relief",
+          "stem": "relief",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            54
+          ]
+        },
+        {
+          "token": "organizing",
+          "stem": "organiz",
+          "status": "ONLINE / NEW",
+          "span": [
+            60,
+            70
+          ]
+        },
+        {
+          "token": "feels",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            76
+          ]
+        },
+        {
+          "token": "progress",
+          "stem": "progress",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            90
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "One equation kills the illusion.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            0,
+            3
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "equation",
+          "stem": "equation",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            12
+          ]
+        },
+        {
+          "token": "kills",
+          "stem": "kill",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            18
+          ]
+        },
+        {
+          "token": "illusion",
+          "stem": "illusion",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            31
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Stop asking, How fast could I finish this?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "finish",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            36
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Start asking, How long did it take last time?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Start",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            12
+          ]
+        },
+        {
+          "token": "time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            44
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Use the Outside View \u2014 and the one point six rule.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            31,
+            34
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Outside",
+          "stem": "outside",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            15
+          ]
+        },
+        {
+          "token": "View",
+          "stem": "view",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            20
+          ]
+        },
+        {
+          "token": "point",
+          "stem": "point",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ]
+        },
+        {
+          "token": "rule",
+          "stem": "rule",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            49
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Take your honest estimate. Multiply by one point six.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            39,
+            42
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "honest",
+          "stem": "honest",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            16
+          ]
+        },
+        {
+          "token": "estimate",
+          "stem": "estimate",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            25
+          ]
+        },
+        {
+          "token": "Multiply",
+          "stem": "multiply",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            35
+          ]
+        },
+        {
+          "token": "point",
+          "stem": "point",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "If it feels painfully slow, good. Now your plan survives real life.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "feels",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            11
+          ]
+        },
+        {
+          "token": "painfully",
+          "stem": "painfully",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            21
+          ]
+        },
+        {
+          "token": "slow",
+          "stem": "slow",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            26
+          ]
+        },
+        {
+          "token": "good",
+          "stem": "good",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            32
+          ]
+        },
+        {
+          "token": "plan",
+          "stem": "plan",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "survives",
+          "stem": "survive",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            56
+          ]
+        },
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            61
+          ]
+        },
+        {
+          "token": "life",
+          "stem": "life",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            66
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "Your timeline's finally honest.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "timeline's",
+          "stem": "timeline",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            15
+          ]
+        },
+        {
+          "token": "honest",
+          "stem": "honest",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "stem:timeline",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    },
+    {
+      "text": "So why do smart people freeze for weeks before picking one path?",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            55,
+            58
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "smart",
+          "stem": "smart",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            15
+          ]
+        },
+        {
+          "token": "people",
+          "stem": "people",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            22
+          ]
+        },
+        {
+          "token": "freeze",
+          "stem": "freeze",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            29
+          ]
+        },
+        {
+          "token": "weeks",
+          "stem": "week",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ]
+        },
+        {
+          "token": "picking",
+          "stem": "pick",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            54
+          ]
+        },
+        {
+          "token": "path",
+          "stem": "path",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            63
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": []
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 21,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 0.5,
+        "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+        "project": "illusion-of-transparency",
+        "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+        "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e"
+      },
+      {
+        "code": "long_low_change_hold",
+        "check": "Review long holds and time meaningful state changes to the narration.",
+        "at": 11.848,
+        "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+        "project": "sunk-cost-fallacy",
+        "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+        "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47"
+      }
+    ],
+    "findings": [
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 14,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 11,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

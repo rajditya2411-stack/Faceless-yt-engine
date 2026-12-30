@@ -1,0 +1,1029 @@
+{
+  "title": "The Brown Bear Who Served in WWII",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "alert_rejection",
+      "artifact_parcel"
+    ],
+    "cooldown_warnings": [
+      "timeline_span",
+      "alert_rejection"
+    ],
+    "online_new_tokens": [
+      "brown",
+      "bear",
+      "official",
+      "World",
+      "War",
+      "corporal",
+      "April",
+      "Polish",
+      "soldiers",
+      "Iran",
+      "adopted",
+      "orphaned",
+      "Syrian",
+      "brown",
+      "bear",
+      "cub",
+      "named",
+      "Wojtek",
+      "ships",
+      "pets",
+      "22nd",
+      "Artillery",
+      "Supply",
+      "Company",
+      "officially",
+      "enlisted",
+      "rank",
+      "serial",
+      "number",
+      "Battle",
+      "Monte",
+      "Cassino",
+      "Wojtek",
+      "hauled",
+      "crates",
+      "artillery",
+      "shells",
+      "Promoted",
+      "corporal",
+      "unit's",
+      "official",
+      "emblem",
+      "retiring",
+      "Scotland's",
+      "Edinburgh",
+      "Zoo",
+      "front",
+      "lines",
+      "believed",
+      "eyes"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This brown bear became an official World War II corporal.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "brown",
+          "stem": "brown",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bear",
+          "stem": "bear",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "official",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "World",
+          "stem": "world",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "War",
+          "stem": "war",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            44
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "corporal",
+          "stem": "corporal",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            56
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.491,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In April 1942, Polish soldiers in Iran adopted an orphaned Syrian brown bear cub and named him Wojtek.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1942",
+          "span": [
+            9,
+            13
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "April",
+          "stem": "april",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Polish",
+          "stem": "polish",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            21
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "soldiers",
+          "stem": "soldier",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            30
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Iran",
+          "stem": "iran",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            38
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "adopted",
+          "stem": "adopt",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            46
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "orphaned",
+          "stem": "orphan",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Syrian",
+          "stem": "syrian",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            65
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "brown",
+          "stem": "brown",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            71
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "bear",
+          "stem": "bear",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            76
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "cub",
+          "stem": "cub",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "named",
+          "stem": "nam",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            90
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Wojtek",
+          "stem": "wojtek",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            101
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.611,
+        "end": 10.573,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "When ships banned pets, the 22nd Artillery Supply Company officially enlisted him with a rank and serial number.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "alert_rejection",
+          "category": "notifications",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "stem:banned",
+          "recommended_widgets": [
+            "alertBubble",
+            "microTagPill",
+            "actionBannerStrip"
+          ],
+          "widget_cooldowns": {
+            "actionBannerStrip": [
+              "video-15"
+            ]
+          },
+          "note": "High-contrast conflict/alert beat.",
+          "span": [
+            11,
+            17
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "ships",
+          "stem": "ship",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "pets",
+          "stem": "pet",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "22nd",
+          "stem": "22nd",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            32
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Artillery",
+          "stem": "artillery",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Supply",
+          "stem": "supply",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            49
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Company",
+          "stem": "company",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            57
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "officially",
+          "stem": "officially",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            68
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "enlisted",
+          "stem": "enlist",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            77
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "rank",
+          "stem": "rank",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            93
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "serial",
+          "stem": "serial",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            104
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "number",
+          "stem": "number",
+          "status": "ONLINE / NEW",
+          "span": [
+            105,
+            111
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.693,
+        "end": 16.897,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "At the 1944 Battle of Monte Cassino, Wojtek hauled 100-pound crates of artillery shells without dropping one.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "1944",
+          "span": [
+            7,
+            11
+          ]
+        },
+        {
+          "kind": "dimensions",
+          "value": "100-pound",
+          "span": [
+            51,
+            60
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "artifact_parcel",
+          "category": "evidence",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:crate",
+          "recommended_widgets": [
+            "parcelCargoKit"
+          ],
+          "widget_cooldowns": {},
+          "note": "",
+          "span": [
+            61,
+            67
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Battle",
+          "stem": "battle",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            18
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Monte",
+          "stem": "monte",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            27
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Cassino",
+          "stem": "cassino",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            35
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Wojtek",
+          "stem": "wojtek",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            43
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "hauled",
+          "stem": "haul",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "crates",
+          "stem": "crate",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ],
+          "action": "Find or draw the literal story evidence."
+        },
+        {
+          "token": "artillery",
+          "stem": "artillery",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            80
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "shells",
+          "stem": "shell",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            87
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "crates",
+          "concept": "crate",
+          "category": "story objects",
+          "span": [
+            61,
+            67
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "physical_proof_reference",
+          "reason": "stem:crate",
+          "story_examples": {},
+          "reference_hints": [
+            "redWagon",
+            "lotteryTicket",
+            "auctionGavel",
+            "invisiblePedestal"
+          ]
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "dropping",
+          "action": "show change in magnitude",
+          "span": [
+            96,
+            104
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 17.017,
+        "end": 24.457,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Promoted to corporal, he became his unit's official emblem before retiring to Scotland's Edinburgh Zoo.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Promoted",
+          "stem": "promot",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "corporal",
+          "stem": "corporal",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            20
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "unit's",
+          "stem": "unit",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            42
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "official",
+          "stem": "official",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            51
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "emblem",
+          "stem": "emblem",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            58
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "retiring",
+          "stem": "retir",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            74
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Scotland's",
+          "stem": "scotland",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            88
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Edinburgh",
+          "stem": "edinburgh",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            98
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "Zoo",
+          "stem": "zoo",
+          "status": "ONLINE / NEW",
+          "span": [
+            99,
+            102
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 24.577,
+        "end": 30.15,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Nobody at the front lines believed their eyes when",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "front",
+          "stem": "front",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "lines",
+          "stem": "line",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "believed",
+          "stem": "believ",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        },
+        {
+          "token": "eyes",
+          "stem": "eye",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            45
+          ],
+          "action": "Verify relevance before commissioning artwork."
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.27,
+        "end": 32.373,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 5,
+    "findings": [
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats.",
+        "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+        "examples": [
+          {
+            "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+            "kind": "released",
+            "project": "myspace-samy-worm",
+            "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+            "shot": "S02_HiddenScript",
+            "seconds": 8.64
+          },
+          {
+            "event": "293d01ef40f84fb48320fd8b63365900:finish",
+            "kind": "candidate",
+            "project": "rose-bowl-hack-neu-v2",
+            "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+            "shot": "S03_HeistSheets",
+            "seconds": 14.733
+          },
+          {
+            "event": "22383d2ff1dd495dbe11116d4f22ed9e:finish",
+            "kind": "candidate",
+            "project": "library-showcase",
+            "sha256": "fdcfaad92a9fb91dc009cac6821db137cc5efc82234fd137e82027b39c10ce93",
+            "shot": "S03",
+            "seconds": 11.94
+          }
+        ]
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone.",
+        "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+        "examples": [
+          {
+            "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+            "kind": "released",
+            "project": "myspace-samy-worm",
+            "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+            "shot": "S01_Hook",
+            "seconds": 1.749
+          },
+          {
+            "event": "293d01ef40f84fb48320fd8b63365900:finish",
+            "kind": "candidate",
+            "project": "rose-bowl-hack-neu-v2",
+            "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+            "shot": "S01_Hook",
+            "seconds": 2.075
+          }
+        ]
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "panel_safe_zone_risk",
+          "owner": "gateway",
+          "stories": 2,
+          "status": "recurring",
+          "guidance": "Check transformed panel edges and required text against the safe zone.",
+          "verification": "Test the safe-area check with a camera transform and a panel that straddles its edge.",
+          "examples": [
+            {
+              "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+              "kind": "released",
+              "project": "myspace-samy-worm",
+              "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+              "shot": "S01_Hook",
+              "seconds": 1.749
+            },
+            {
+              "event": "293d01ef40f84fb48320fd8b63365900:finish",
+              "kind": "candidate",
+              "project": "rose-bowl-hack-neu-v2",
+              "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+              "shot": "S01_Hook",
+              "seconds": 2.075
+            }
+          ],
+          "area": "gateway",
+          "level": "review",
+          "at": 1.749,
+          "scope": "neubrutalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "owner": "library",
+          "stories": 3,
+          "status": "recurring",
+          "guidance": "Vary the dominant evidence layout between adjacent beats.",
+          "verification": "Exercise deliberately repeated and deliberately distinct compositions in each style.",
+          "examples": [
+            {
+              "event": "release:aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7:G:\\GitHub\\faceless-shorts-skill\\YT-videos\\24-the-teenager-who-crashed-myspace.mp4",
+              "kind": "released",
+              "project": "myspace-samy-worm",
+              "sha256": "aaae64a39fe9c6650cffa1833e11c7d52f4109efbea9221154514b30253b3fd7",
+              "shot": "S02_HiddenScript",
+              "seconds": 8.64
+            },
+            {
+              "event": "293d01ef40f84fb48320fd8b63365900:finish",
+              "kind": "candidate",
+              "project": "rose-bowl-hack-neu-v2",
+              "sha256": "0190f623caee9a65162f8ba8a95e76160bcdf3e70a7157cb4a51987e8b655dda",
+              "shot": "S03_HeistSheets",
+              "seconds": 14.733
+            },
+            {
+              "event": "22383d2ff1dd495dbe11116d4f22ed9e:finish",
+              "kind": "candidate",
+              "project": "library-showcase",
+              "sha256": "fdcfaad92a9fb91dc009cac6821db137cc5efc82234fd137e82027b39c10ce93",
+              "shot": "S03",
+              "seconds": 11.94
+            }
+          ],
+          "area": "library",
+          "level": "review",
+          "at": 8.64,
+          "scope": "neubrutalism/characterless",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

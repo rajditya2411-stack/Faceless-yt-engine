@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "file": "peter_gollwitzer.png",
+      "url": "https://www.socmot.uni-konstanz.de/sites/default/files/users/user1/gollwitzer4.jpg",
+      "captured_at": "2026-12-29T07:13:08.517915+00:00",
+      "sha256": "ae59592d670b2cc19cdb9c8ced9189cc8b5501f577b74391252aaaaec46f2212",
+      "source_dims": [
+        300,
+        202
+      ],
+      "crop_rect": [
+        52,
+        0,
+        254,
+        202
+      ],
+      "shot": "P5_S03_GollwitzerPlate",
+      "purpose": "Official Univ. of Konstanz B&W portrait of Peter M. Gollwitzer",
+      "redactions": []
+    },
+    {
+      "file": "veronika_brandstaetter.png",
+      "url": "https://loop.frontiersin.org/images/profile/343254/203",
+      "captured_at": "2026-12-29T07:13:08.517915+00:00",
+      "sha256": "27cda44968c118cb07dbc2ba6566c177b4cacc55e37a0ea44e063e8b1bdfbee5",
+      "source_dims": [
+        203,
+        203
+      ],
+      "crop_rect": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "shot": "P5_S03_GollwitzerPlate",
+      "purpose": "Official Frontiers/Loop UZH B&W portrait of Veronika Brandstaetter-Morawietz",
+      "redactions": []
+    }
+  ]
+}

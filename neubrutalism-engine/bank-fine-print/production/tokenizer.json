@@ -1,0 +1,900 @@
+{
+  "title": "The Man Who Rewrote His Bank's Fine Print",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "bordershiftmap": [
+      "video-14"
+    ],
+    "borderstone": [
+      "video-14"
+    ],
+    "tractorsilhouette": [
+      "video-14"
+    ],
+    "statcard": [
+      "video-14"
+    ],
+    "activityfeedcard": [
+      "video-14"
+    ],
+    "notificationtoast": [
+      "video-14"
+    ],
+    "progressbar": [
+      "video-14"
+    ],
+    "invisiblepedestal": [
+      "video-15"
+    ],
+    "auctiongavel": [
+      "video-15"
+    ],
+    "certificatedoc": [
+      "video-15"
+    ],
+    "brutalwindow": [
+      "video-15"
+    ],
+    "bentostat": [
+      "video-15"
+    ],
+    "stackedbannerlist": [
+      "video-15"
+    ],
+    "actionbannerstrip": [
+      "video-15"
+    ],
+    "minitelemetry": [
+      "video-15"
+    ],
+    "tickerstrip": [
+      "video-15"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "stat_growth_chart",
+      "document_permit",
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "cooldown_warnings": [
+      "stat_growth_chart",
+      "document_permit",
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "online_new_tokens": [
+      "rewrote",
+      "bank's",
+      "contract",
+      "interest",
+      "Russian",
+      "businessman",
+      "Dmitry",
+      "Agarkov",
+      "credit card",
+      "offer",
+      "Tinkoff",
+      "Credit",
+      "Systems",
+      "paperwork",
+      "matched",
+      "font",
+      "terms",
+      "interest",
+      "added",
+      "ruble",
+      "penalty",
+      "bank",
+      "Tinkoff",
+      "signed",
+      "reading",
+      "Russian",
+      "judge",
+      "ruled",
+      "altered",
+      "contract",
+      "valid",
+      "forcing",
+      "bank",
+      "court",
+      "settlement",
+      "Bank",
+      "executives",
+      "started",
+      "reading"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This man rewrote his bank's contract to zero percent interest.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "zero percent",
+          "span": [
+            40,
+            52
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "miniTelemetry",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "miniTelemetry": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "document_permit",
+          "category": "files",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "stem:contract",
+          "recommended_widgets": [
+            "brutalWindow"
+          ],
+          "widget_cooldowns": {
+            "brutalWindow": [
+              "video-15"
+            ]
+          },
+          "note": "Document/legal/bureaucracy object insert.",
+          "span": [
+            28,
+            36
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "rewrote",
+          "stem": "rewrote",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            16
+          ]
+        },
+        {
+          "token": "bank's",
+          "stem": "bank",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            27
+          ]
+        },
+        {
+          "token": "contract",
+          "stem": "contract",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            36
+          ]
+        },
+        {
+          "token": "interest",
+          "stem": "interest",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            61
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "contract",
+          "concept": "contract",
+          "category": "paperwork",
+          "span": [
+            28,
+            36
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.244,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 2008, Russian businessman Dmitry Agarkov received a credit card offer in the mail from Tinkoff Credit Systems.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2008",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Russian",
+          "stem": "russian",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            16
+          ]
+        },
+        {
+          "token": "businessman",
+          "stem": "businessman",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            28
+          ]
+        },
+        {
+          "token": "Dmitry",
+          "stem": "dmitry",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            35
+          ]
+        },
+        {
+          "token": "Agarkov",
+          "stem": "agarkov",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "credit card",
+          "stem": "credit card",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            66
+          ]
+        },
+        {
+          "token": "offer",
+          "stem": "offer",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            72
+          ]
+        },
+        {
+          "token": "Tinkoff",
+          "stem": "tinkoff",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            97
+          ]
+        },
+        {
+          "token": "Credit",
+          "stem": "credit",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            104
+          ]
+        },
+        {
+          "token": "Systems",
+          "stem": "system",
+          "status": "ONLINE / NEW",
+          "span": [
+            105,
+            112
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "credit card",
+          "concept": "credit card",
+          "category": "paperwork",
+          "span": [
+            55,
+            66
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "received",
+          "action": "show a handoff",
+          "span": [
+            44,
+            52
+          ]
+        },
+        {
+          "token": "mail",
+          "action": "show a handoff",
+          "span": [
+            80,
+            84
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.364,
+        "end": 10.066,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He scanned the paperwork, matched the tiny font, and changed the terms to zero interest and no fees.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "stem:fee",
+          "recommended_widgets": [
+            "statBadge",
+            "bentoStat",
+            "actionBannerStrip"
+          ],
+          "widget_cooldowns": {
+            "bentoStat": [
+              "video-15"
+            ],
+            "actionBannerStrip": [
+              "video-15"
+            ]
+          },
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": [
+            95,
+            99
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "paperwork",
+          "stem": "paperwork",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            24
+          ]
+        },
+        {
+          "token": "matched",
+          "stem": "match",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            33
+          ]
+        },
+        {
+          "token": "font",
+          "stem": "font",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "terms",
+          "stem": "term",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ]
+        },
+        {
+          "token": "interest",
+          "stem": "interest",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            87
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "scanned",
+          "action": "show the physical action",
+          "span": [
+            3,
+            10
+          ]
+        },
+        {
+          "token": "changed",
+          "action": "show before and after",
+          "span": [
+            53,
+            60
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.186,
+        "end": 15.356,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He even added a six-million-ruble penalty if the bank canceled—and Tinkoff signed it without reading.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "added",
+          "stem": "ad",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            13
+          ]
+        },
+        {
+          "token": "ruble",
+          "stem": "ruble",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ]
+        },
+        {
+          "token": "penalty",
+          "stem": "penalty",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            41
+          ]
+        },
+        {
+          "token": "bank",
+          "stem": "bank",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ]
+        },
+        {
+          "token": "Tinkoff",
+          "stem": "tinkoff",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            74
+          ]
+        },
+        {
+          "token": "signed",
+          "stem": "sign",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ]
+        },
+        {
+          "token": "reading",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            100
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "canceled",
+          "action": "show state changing",
+          "span": [
+            54,
+            62
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.476,
+        "end": 20.845,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In 2013, a Russian judge ruled the altered contract valid, forcing the bank into an out-of-court settlement.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2013",
+          "span": [
+            3,
+            7
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15",
+            "video-14"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "hudHeader",
+            "stackedBannerList",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "stackedBannerList": [
+              "video-15"
+            ],
+            "progressBar": [
+              "video-14"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "document_permit",
+          "category": "files",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-15"
+          ],
+          "reason": "stem:contract",
+          "recommended_widgets": [
+            "brutalWindow"
+          ],
+          "widget_cooldowns": {
+            "brutalWindow": [
+              "video-15"
+            ]
+          },
+          "note": "Document/legal/bureaucracy object insert.",
+          "span": [
+            43,
+            51
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Russian",
+          "stem": "russian",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            18
+          ]
+        },
+        {
+          "token": "judge",
+          "stem": "judge",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        },
+        {
+          "token": "ruled",
+          "stem": "rul",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ]
+        },
+        {
+          "token": "altered",
+          "stem": "alter",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            42
+          ]
+        },
+        {
+          "token": "contract",
+          "stem": "contract",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            51
+          ]
+        },
+        {
+          "token": "valid",
+          "stem": "valid",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            57
+          ]
+        },
+        {
+          "token": "forcing",
+          "stem": "forc",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            66
+          ]
+        },
+        {
+          "token": "bank",
+          "stem": "bank",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            75
+          ]
+        },
+        {
+          "token": "court",
+          "stem": "court",
+          "status": "ONLINE / NEW",
+          "span": [
+            91,
+            96
+          ]
+        },
+        {
+          "token": "settlement",
+          "stem": "settlement",
+          "status": "ONLINE / NEW",
+          "span": [
+            97,
+            107
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "contract",
+          "concept": "contract",
+          "category": "paperwork",
+          "span": [
+            43,
+            51
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.965,
+        "end": 27.441,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Bank executives finally started reading their own mail after",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Bank",
+          "stem": "bank",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "executives",
+          "stem": "executive",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            15
+          ]
+        },
+        {
+          "token": "started",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            31
+          ]
+        },
+        {
+          "token": "reading",
+          "stem": "read",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "mail",
+          "action": "show a handoff",
+          "span": [
+            50,
+            54
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.561,
+        "end": 30.697,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 6,
+    "findings": [
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      },
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone."
+      },
+      {
+        "code": "busy_side_regions",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Keep secondary background detail subordinate to the central evidence."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "busy_side_regions",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "area": "gateway",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

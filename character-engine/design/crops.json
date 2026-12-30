@@ -1,0 +1,31 @@
+{
+  "poses": ["neutral", "listening", "speaking", "concerned", "startled", "inspecting", "pointing", "walkingAway"],
+  "cast": {
+    "femaleLead": {
+      "sheet": "female-lead-pose-sheet-01.png",
+      "bounds": [[169,15,300,434],[596,16,763,434],[1037,17,1175,435],[1461,15,1609,435],[115,463,327,872],[565,584,769,861],[1005,459,1255,872],[1471,463,1630,873]]
+    },
+    "maleLead": {
+      "sheet": "male-lead-pose-sheet-01.png",
+      "bounds": [[154,13,289,430],[596,14,733,430],[1026,14,1179,430],[1473,14,1624,430],[100,471,345,873],[560,626,774,872],[991,457,1274,873],[1481,457,1631,872]]
+    },
+    "recurringWoman": {
+      "sheet": "recurring-woman-pose-sheet-01.png",
+      "bounds": [[158,17,287,433],[592,24,720,432],[1033,18,1217,433],[1485,18,1629,433],[109,468,305,871],[546,586,802,865],[989,460,1264,872],[1483,466,1650,872]]
+    },
+    "recurringMan": {
+      "sheet": "recurring-man-pose-sheet-01.png",
+      "bounds": [[184,9,337,439],[588,9,736,440],[1026,10,1175,439],[1454,9,1611,438],[126,454,343,878],[565,608,776,876],[995,451,1262,877],[1467,452,1604,876]]
+    }
+  },
+  "districtSheets": {
+    "district-exteriors-02.png": ["district.intersection", "apartment.entrance", "annex.frontage", "cafe.storefront", "garage.ramp", "district.serviceAlley"],
+    "district-interiors-02.png": ["apartment.lobby", "apartment.livingRoom", "annex.reception", "annex.recordsRoom", "cafe.interior", "garage.deck"]
+  },
+  "portraitPlates": {
+    "annex.basement": "dry-footprint-basement-02.png",
+    "annex.basementWet": "dry-footprint-basement-wet-01.png",
+    "annex.sprinkler": "dry-footprint-sprinkler-01.png",
+    "annex.grille": "dry-footprint-grille-01.png"
+  }
+}

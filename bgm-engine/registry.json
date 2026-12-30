@@ -1,0 +1,159 @@
+{
+  "version": "bgm-engine-v1",
+  "sample_rate": 48000,
+  "policy": {
+    "no_comedy_sfx": true,
+    "banned_styles": ["boing", "cartoon", "laugh_track", "vine_boom", "fart", "slide_whistle", "airhorn", "honk", "duck_quack", "chipmunk"],
+    "voice_carve_hz": [300, 3000],
+    "default_bed_gain_db": {
+      "echo": -22.5,
+      "dexon": -21.5
+    },
+    "default_cue_gain_range_db": [-16.0, -9.0]
+  },
+  "beds": [
+    {
+      "id": "echo_pulse",
+      "type": "bed",
+      "channels": ["echo"],
+      "default_for": ["echo"],
+      "bpm": 96,
+      "key": "D minor",
+      "mood": "introspective, focused, subtle urgency",
+      "description": "Warm sub-bass heartbeat pulse with muffled analog clockwork tick and dark felt pad — engages within 0.25s.",
+      "recommended_gain_db": -22.5,
+      "use_when": "Default full-reel underscore for ECHO applied-psychology Spot-to-Build shorts."
+    },
+    {
+      "id": "echo_drift",
+      "type": "bed",
+      "channels": ["echo"],
+      "bpm": 84,
+      "key": "A minor",
+      "mood": "calm, reflective, late-night clarity",
+      "description": "Minimalist dark ambient drone with slow-breathing filtered pad and sparse felt-piano harmonics.",
+      "recommended_gain_db": -23.5,
+      "use_when": "Reflective self-recognition reels, mindset reframes, and calm cognitive biases."
+    },
+    {
+      "id": "echo_tension",
+      "type": "bed",
+      "channels": ["echo"],
+      "bpm": 108,
+      "key": "C minor",
+      "mood": "uneasy, high-stakes, rising curiosity",
+      "description": "Subtle Shepard-style harmonic tension bed with tight dry metronome tick and muted bar-1 thump.",
+      "recommended_gain_db": -21.5,
+      "use_when": "Full-reel or segment bed for stress, procrastination, spotlight anxiety, loss aversion, or decision traps."
+    },
+    {
+      "id": "echo_clarity",
+      "type": "bed",
+      "channels": ["echo"],
+      "bpm": 100,
+      "key": "F major / D minor",
+      "mood": "clean, constructive, forward momentum",
+      "description": "Warm minimal marimba/felt-harmonic arpeggio over a light air bed with zero muddy mids.",
+      "recommended_gain_db": -22.5,
+      "use_when": "Full-reel or payoff-segment bed for actionable overrides, habit systems, and building better."
+    },
+    {
+      "id": "dexon_newsroom",
+      "type": "bed",
+      "channels": ["dexon", "minimalism"],
+      "default_for": ["dexon", "minimalism"],
+      "bpm": 118,
+      "key": "E minor",
+      "mood": "investigative, urgent, razor-clean",
+      "description": "Tight newsroom synth pulse with muted 16th-note clock tick, clean sub anchor, and quiet server-room harmonic hum.",
+      "recommended_gain_db": -21.5,
+      "use_when": "Default full-reel underscore for DEXON breaking AI and tech news drops."
+    },
+    {
+      "id": "dexon_benchmark",
+      "type": "bed",
+      "channels": ["dexon", "minimalism"],
+      "bpm": 124,
+      "key": "G minor",
+      "mood": "analytical, crisp, energetic",
+      "description": "Minimal analog plucked sequence with tight percussive sub pulse designed for fast spec breakdowns.",
+      "recommended_gain_db": -21.5,
+      "use_when": "Model benchmarks, GitHub repo tests, latency/throughput comparisons, and workflow upgrades."
+    },
+    {
+      "id": "dexon_verdict",
+      "type": "bed",
+      "channels": ["dexon", "minimalism"],
+      "bpm": 92,
+      "key": "B minor",
+      "mood": "cold, authoritative, skeptical",
+      "description": "Restrained low editorial drone with sparse sonar/glass pulse leaving wide silence around the verdict.",
+      "recommended_gain_db": -22.0,
+      "use_when": "Full-reel or segment bed for 'The catch?', gated/invite-only launches, safety thresholds, and closing verdicts."
+    },
+    {
+      "id": "dexon_signal",
+      "type": "bed",
+      "channels": ["dexon", "minimalism"],
+      "bpm": 106,
+      "key": "D minor",
+      "mood": "sleek, tech-noir, deep focus",
+      "description": "Warm filtered saw-sub drone with sparse high-frequency data shimmer well above vocal fundamentals.",
+      "recommended_gain_db": -23.0,
+      "use_when": "Evidence deep-dives, architecture explainers, and source-screenshot walkthroughs."
+    }
+  ],
+  "cues": [
+    { "id": "whoosh_tight", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.28, "recommended_gain_db": -12, "use_when": "Fast slide cuts, B-roll swaps, card entrances." },
+    { "id": "whoosh_low", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.42, "recommended_gain_db": -11, "use_when": "Major scene changes, camera pullbacks, scale shifts." },
+    { "id": "shutter_snap", "type": "cue", "category": "transition", "channels": ["dexon", "echo"], "duration": 0.22, "recommended_gain_db": -11, "use_when": "Screenshot captures, proof flashes, source lock-ons." },
+    { "id": "wipe_clean", "type": "cue", "category": "transition", "channels": ["dexon", "echo"], "duration": 0.26, "recommended_gain_db": -12, "use_when": "shutterWipe16x9 and Ink↔Paper polarity flips." },
+    { "id": "riser_short", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.75, "recommended_gain_db": -13, "use_when": "0.5-0.8s lead-in before a stat, reveal, or 'Look deeper.' pivot." },
+    { "id": "riser_tension", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 1.60, "recommended_gain_db": -14, "use_when": "Pre-climax tension build leading into the effect name or 'The catch?'." },
+    { "id": "reverse_swell", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.55, "recommended_gain_db": -13, "use_when": "Pulls viewer into a match cut, rehook question, or scene flip." },
+
+    { "id": "sub_drop", "type": "cue", "category": "impact", "channels": ["echo", "dexon"], "duration": 0.70, "recommended_gain_db": -10, "use_when": "Shocking metric, 5x throughput reveal, or thesis drop." },
+    { "id": "boom_soft", "type": "cue", "category": "impact", "channels": ["echo", "dexon"], "duration": 0.95, "recommended_gain_db": -10, "use_when": "Opening hook anchor or final verdict landing." },
+    { "id": "thump_editorial", "type": "cue", "category": "impact", "channels": ["echo", "dexon"], "duration": 0.20, "recommended_gain_db": -11, "use_when": "Kinetic word slam or subtle beat-1 emphasis without muddying voice." },
+    { "id": "hit_verdict", "type": "cue", "category": "impact", "channels": ["dexon", "echo"], "duration": 0.55, "recommended_gain_db": -10, "use_when": "Vermilion caveat, 'INVITE ONLY', or authoritative judgment." },
+    { "id": "strike_slash", "type": "cue", "category": "impact", "channels": ["echo", "dexon"], "duration": 0.16, "recommended_gain_db": -12, "use_when": "kineticStrikeReplace strikethrough or debunking a myth/claim." },
+    { "id": "slam_stamp", "type": "cue", "category": "impact", "channels": ["dexon", "echo"], "duration": 0.26, "recommended_gain_db": -11, "use_when": "Stamped status badges, 'VERIFIED', 'GATED', or proof seals." },
+
+    { "id": "key_tick", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.06, "recommended_gain_db": -15, "use_when": "Micro-reveal for bullet rows, line counts, and rapid text pops." },
+    { "id": "type_mech", "type": "cue", "category": "ui_tech", "channels": ["dexon", "echo"], "duration": 0.12, "recommended_gain_db": -14, "use_when": "Typing commands, URLs, repo names, or terminal input." },
+    { "id": "cursor_click", "type": "cue", "category": "ui_tech", "channels": ["dexon", "echo"], "duration": 0.05, "recommended_gain_db": -14, "use_when": "Minimal UI clicks, highlights, checkboxes, and focus snaps." },
+    { "id": "scroll_blip", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.08, "recommended_gain_db": -15, "use_when": "Code diff scrolling, timeline scrubbers, or stepper movement." },
+    { "id": "data_ping", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.28, "recommended_gain_db": -13, "use_when": "Verified number, benchmark win, or Cobalt metric confirmation." },
+    { "id": "glitch_micro", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.09, "recommended_gain_db": -14, "use_when": "Breaking news flash, critical error, or unexpected reversal (restrained)." },
+    { "id": "card_deal", "type": "cue", "category": "ui_tech", "channels": ["dexon", "echo"], "duration": 0.14, "recommended_gain_db": -13, "use_when": "releaseBrief, sourceVerdict, or stiff evidence-card entrance." },
+    { "id": "scan_sweep", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.45, "recommended_gain_db": -14, "use_when": "Cobalt/Vermilion underline sweep across a verified source screenshot." },
+    { "id": "terminal_lock", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.24, "recommended_gain_db": -13, "use_when": "Workflow step completion or verified end-of-trace lock." },
+
+    { "id": "tick_clock", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.07, "recommended_gain_db": -14, "use_when": "Time pressure, waiting, elapsed seconds, or countdown tension." },
+    { "id": "heartbeat_sub", "type": "cue", "category": "mechanism", "channels": ["echo"], "duration": 0.52, "recommended_gain_db": -11, "use_when": "Stress spike, arousal jump, or physiological cue." },
+    { "id": "switch_toggle", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.11, "recommended_gain_db": -12, "use_when": "Hardware toggle flips, default-off switches, mindset overrides." },
+    { "id": "metal_latch", "type": "cue", "category": "mechanism", "channels": ["echo"], "duration": 0.20, "recommended_gain_db": -12, "use_when": "Locking mechanisms, deadbolts, mental traps snapping shut." },
+    { "id": "paper_slide", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.28, "recommended_gain_db": -13, "use_when": "Archival paper swaps, receipt slips, specimen cards." },
+    { "id": "ink_mark", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.24, "recommended_gain_db": -13, "use_when": "Felt-tip underline, diagram annotation, or circle highlight." },
+    { "id": "glass_chime", "type": "cue", "category": "mechanism", "channels": ["echo"], "duration": 0.65, "recommended_gain_db": -13, "use_when": "Insight moment when naming the psychological effect." },
+    { "id": "resolve_tone", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 1.10, "recommended_gain_db": -12, "use_when": "Clean closing reframe or 'Spot the script. Run the override.' landing." },
+    { "id": "bell_soft", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.60, "recommended_gain_db": -13, "use_when": "Subtle chapter marker or cited study arrival." }
+  ],
+  "aliases": {
+    "whoosh": "whoosh_tight",
+    "shutter": "shutter_snap",
+    "type": "type_mech",
+    "click": "cursor_click",
+    "tap": "key_tick",
+    "pop": "cursor_click",
+    "slide": "paper_slide",
+    "thump": "thump_editorial",
+    "thud": "thump_editorial",
+    "slam": "slam_stamp",
+    "stamp": "slam_stamp",
+    "boom": "boom_soft",
+    "riser": "riser_short",
+    "bell": "bell_soft",
+    "cash": "data_ping"
+  }
+}

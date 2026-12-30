@@ -1,0 +1,35 @@
+{
+  "title": "City Boss Battle",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.18,
+  "outro": 0.28,
+  "gap": 0.15,
+  "music": "groove",
+  "lines": [
+    {
+      "text": "When a flaming asteroid blasted straight through Main Street,",
+      "caps": "When a *flaming asteroid | blasted *straight through | Main *Street,"
+    },
+    {
+      "text": "every alert window on the grid flashed bright red.",
+      "caps": "every *alert window | on the *grid | flashed *bright red."
+    },
+    {
+      "text": "Then a giant hand dropped out of the clouds like a boss fight!",
+      "caps": "Then a *giant hand | dropped out of | the *clouds like | a *boss fight!"
+    },
+    {
+      "text": "And before anyone could blink, a towering monster crushed the skyline.",
+      "caps": "And before *anyone | could *blink, | a towering *monster | crushed the *skyline."
+    },
+    {
+      "text": "Danger level spiked past nine thousand, so they sprinted for cover.",
+      "caps": "Danger level *spiked | past *nine thousand, | so they *sprinted for cover."
+    },
+    {
+      "text": "And that's what happens in this city",
+      "caps": "And that's *what happens | in *this city"
+    }
+  ]
+}

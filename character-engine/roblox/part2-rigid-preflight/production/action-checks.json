@@ -1,0 +1,81 @@
+{
+  "limbs": "rigid",
+  "shots": [
+    {
+      "start": 0,
+      "checks": [
+        {
+          "type": "walk",
+          "label": "Kiran climbs a real tread",
+          "actor": "kiran",
+          "axis": "y",
+          "frames": [
+            0,
+            48
+          ],
+          "minMetres": 0.17
+        }
+      ]
+    },
+    {
+      "start": 48,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Kiran pushes door",
+          "actor": "kiran",
+          "hand": "left",
+          "anchor": "door-handle",
+          "frames": [
+            55,
+            96
+          ]
+        },
+        {
+          "type": "motion",
+          "label": "door leaf swings",
+          "anchor": "door-handle",
+          "frames": [
+            63,
+            96
+          ],
+          "minMetres": 0.16
+        }
+      ]
+    },
+    {
+      "start": 96,
+      "checks": [
+        {
+          "type": "contact",
+          "label": "Edda grips tongs",
+          "actor": "edda",
+          "hand": "right",
+          "anchor": "tongs-grip",
+          "frames": [
+            96,
+            144
+          ]
+        },
+        {
+          "type": "alignment",
+          "label": "Tongs stay on the plate",
+          "anchor": "tongs-tip",
+          "target": "plate",
+          "frames": [96, 144]
+        },
+        {
+          "type": "motion",
+          "label": "plate rises off cobbles",
+          "anchor": "plate",
+          "axis": "y",
+          "frames": [
+            120,
+            144
+          ],
+          "minMetres": 0.11
+        }
+      ]
+    }
+  ]
+}

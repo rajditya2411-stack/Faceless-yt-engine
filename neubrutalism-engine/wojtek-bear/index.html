@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>The Great Canadian Maple Syrup Heist — Neubrutalism</title>
+  <style>
+    @font-face { font-family: 'Archivo'; font-weight: 800; src: url('../assets/fonts/archivo-800.ttf'); }
+    @font-face { font-family: 'Archivo'; font-weight: 900; src: url('../assets/fonts/archivo-800.ttf'); }
+    @font-face { font-family: 'Anton'; font-weight: 400; src: url('../assets/fonts/anton-400.ttf'); }
+    @font-face { font-family: 'Inter'; font-weight: 800; src: url('../assets/fonts/Inter-ExtraBold.otf'); }
+    @font-face { font-family: 'Inter'; font-weight: 900; src: url('../assets/fonts/Inter-Black.otf'); }
+    @font-face { font-family: 'FreeMono'; font-weight: 700; src: url('../assets/fonts/FreeMonoBold.ttf'); }
+    html, body { margin: 0; background: #111111; height: 100%; display: flex; align-items: center; justify-content: center; }
+    canvas { display: block; height: 100vh; width: auto; background: #FFFDF5; }
+    body.capture canvas { height: auto; }
+    #play { position: fixed; font: 900 28px Archivo, Inter, sans-serif; padding: 16px 36px; border: 4px solid #111111; border-radius: 14px; background: #E8FF2A; color: #111111; box-shadow: 6px 6px 0 #111111; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <button id="play" hidden>PLAY PREVIEW</button>
+  <script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+  <script type="module" src="story.js"></script>
+</body>
+</html>

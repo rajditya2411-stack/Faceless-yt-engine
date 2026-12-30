@@ -1,0 +1,14 @@
+{
+  "seed": 1407,
+  "triangle_limit": 20000,
+  "shops": {
+    "Bindery": {"center": 270.5, "width": 37, "height": 11, "bays": 9, "trim": "teal", "roof": "stepped"},
+    "P": {"center": 300, "width": 16, "height": 10, "trim": "plum", "roof": "flat"},
+    "Cafe": {"center": 329.5, "width": 37, "height": 8, "bays": 9, "trim": "coral", "roof": "flat"}
+  },
+  "views": {
+    "overview": [960,540,[315,322,18],[300,286,10],42],
+    "street": [960,540,[309,297,7.52],[299,288,8.15],58],
+    "entrance": [540,960,[300.65,292,7.34],[300,287.85,7.43],61]
+  }
+}

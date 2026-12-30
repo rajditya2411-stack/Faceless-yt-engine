@@ -1,0 +1,13 @@
+{
+  "times": [1.5, 5.4, 7.1, 12.7, 13.5, 18.0, 23.8, 24.9, 25.7, 27.2, 29.4, 31.9, 34.1, 42.5, 44.3, 45.1, 46.0, 48.3, 52.0],
+  "faces": {
+    "kiran": [7.1, 27.2],
+    "edda": [29.4],
+    "malik": [42.5]
+  },
+  "faceExclusions": [
+    { "actor": "kiran", "frames": [420, 480], "reason": "Wide back view entering attic toward stove" },
+    { "actor": "kiran", "frames": [1076, 1238], "reason": "High wide exterior escape" },
+    { "actor": "kiran", "frames": [1367, 1500], "reason": "Slip past rear-profile and boat stern departure" }
+  ]
+}

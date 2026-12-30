@@ -1,0 +1,35 @@
+{
+  "title": "Faking a Traffic Jam With 99 Phones",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "groove",
+  "lines": [
+    {
+      "text": "This guy caused a fake traffic jam using a red wagon.",
+      "caps": "This guy *caused | a *fake traffic jam | using a *red wagon."
+    },
+    {
+      "text": "In 2020, Berlin artist Simon Weckert wanted to prove how easily map apps control real-world streets.",
+      "caps": "In *2020, | Berlin artist *Simon Weckert | wanted to *prove | how easily *map apps | control *real-world streets."
+    },
+    {
+      "text": "He loaded ninety-nine second-hand smartphones running Google Maps into a little red handcart and walked slowly down empty roads.",
+      "caps": "He loaded *ninety-nine | second-hand *smartphones | running *Google Maps | into a little *red handcart | and walked *slowly | down *empty roads."
+    },
+    {
+      "text": "Google's servers saw ninety-nine slow-moving devices clustered together and turned the empty streets dark red.",
+      "caps": "Google's *servers saw | *ninety-nine slow-moving | *devices clustered together | and turned the *empty streets | *dark red."
+    },
+    {
+      "text": "Real drivers got rerouted away from completely empty roads, even right outside Google's Berlin office.",
+      "caps": "Real *drivers got | *rerouted away | from completely *empty roads, | even right *outside | Google's *Berlin office."
+    },
+    {
+      "text": "So next time your GPS reroutes you, remember",
+      "caps": "So *next time | your *GPS | *reroutes you, | *remember"
+    }
+  ]
+}

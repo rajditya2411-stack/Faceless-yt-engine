@@ -1,0 +1,67 @@
+{
+ "duration": 25.118,
+ "voice": "am_fenrir",
+ "speed": 1.03,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every night at exactly 2:13, the elevator in my building stops on the thirteenth floor.",
+   "start": 0.14,
+   "end": 5.668
+  },
+  {
+   "i": 1,
+   "text": "There's just one problem.",
+   "start": 5.968,
+   "end": 7.169
+  },
+  {
+   "i": 2,
+   "text": "My building only has twelve floors.",
+   "start": 7.449,
+   "end": 9.244
+  },
+  {
+   "i": 3,
+   "text": "Yesterday, I finally got inside and waited.",
+   "start": 9.624,
+   "end": 12.121
+  },
+  {
+   "i": 4,
+   "text": "At 2:13, the elevator started moving up.",
+   "start": 12.441,
+   "end": 14.992
+  },
+  {
+   "i": 5,
+   "text": "The doors opened.",
+   "start": 15.312,
+   "end": 16.263
+  },
+  {
+   "i": 6,
+   "text": "There was a hallway, twelve apartments, and a bulletin board.",
+   "start": 16.643,
+   "end": 19.679
+  },
+  {
+   "i": 7,
+   "text": "Pinned to it was a missing person poster.",
+   "start": 19.979,
+   "end": 22.024
+  },
+  {
+   "i": 8,
+   "text": "It had my picture.",
+   "start": 22.364,
+   "end": 23.342
+  },
+  {
+   "i": 9,
+   "text": "And tomorrow's date.",
+   "start": 23.722,
+   "end": 24.718
+  }
+ ]
+}

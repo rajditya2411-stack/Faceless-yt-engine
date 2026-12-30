@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js Roblox Cinematic"
+  short_description: "Direct and verify experimental Three.js block-actor reels"
+  default_prompt: "Use $threejs-roblox-cinematic to plan and test a Three.js reel without switching the production renderer."

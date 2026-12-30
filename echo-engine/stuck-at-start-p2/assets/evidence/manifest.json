@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "file": "buehler.png",
+      "url": "https://buehler.socialpsychology.org/",
+      "captured_at": "2026-12-27T19:03:06.985064+05:30",
+      "sha256": "eb8f69f30c95a0265c9b9170514ba1cd7d8289944a22df77ff5088184077e041",
+      "source_dims": [
+        384,
+        384
+      ],
+      "crop_rect": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "shot": "P2_S02_StudyTrio",
+      "purpose": "Social Psychology Network portrait of Dr. Roger Buehler (Wilfrid Laurier Univ., Buehler et al. 1994)",
+      "redactions": []
+    },
+    {
+      "file": "griffin.png",
+      "url": "https://www.biorgpartnership.com/dale-griffin",
+      "captured_at": "2026-12-27T19:03:06.985064+05:30",
+      "sha256": "4076396f455498d9498824e9fc78163434195c7d790d70a02adb8c022a22cf33",
+      "source_dims": [
+        384,
+        384
+      ],
+      "crop_rect": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "shot": "P2_S02_StudyTrio",
+      "purpose": "BIOrg Partnership portrait of Dr. Dale Griffin (UBC Sauder, Buehler et al. 1994)",
+      "redactions": []
+    },
+    {
+      "file": "ross.png",
+      "url": "https://uwaterloo.ca/psychology/contacts/michael-ross",
+      "captured_at": "2026-12-27T19:03:06.985064+05:30",
+      "sha256": "749806bd43999423034ce8dd399e8b7f14a0614f681272287fb2cddabd756d08",
+      "source_dims": [
+        384,
+        384
+      ],
+      "crop_rect": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "shot": "P2_S02_StudyTrio",
+      "purpose": "University of Waterloo official portrait of Dr. Michael Ross (Buehler et al. 1994)",
+      "redactions": []
+    },
+    {
+      "file": "opera_house.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+      "captured_at": "2026-12-27T19:03:06.985064+05:30",
+      "sha256": "42bd40449244d4cdb5c257c2f34eeb20aec8d505cfbd0423d1806d95fec8e0b9",
+      "source_dims": [
+        1000,
+        540
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1000,
+        540
+      ],
+      "shot": "P2_S07_OperaHouse",
+      "purpose": "Wikimedia Commons architectural photograph of Sydney Opera House (cropped & Ink/Paper duotone)",
+      "redactions": []
+    }
+  ]
+}

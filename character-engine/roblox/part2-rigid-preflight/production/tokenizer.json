@@ -1,0 +1,22 @@
+{
+  "title": "The Dry Footprint Part 2 contact rehearsal",
+  "engine": "roblox",
+  "cooldown_window": 0,
+  "cooldown_active_archetypes": {},
+  "summary": {
+    "total_beats": 0,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": []
+  },
+  "beats": [],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "character-roblox-3d-v1",
+    "observed_stories": 5,
+    "reviewed_risks": [],
+    "findings": [],
+    "visual_demand": []
+  }
+}

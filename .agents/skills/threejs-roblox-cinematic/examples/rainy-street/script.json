@@ -1,0 +1,33 @@
+{
+  "title": "rainy-street",
+  "renderer": "threejs",
+  "renderProfile": "production",
+  "quality": {
+    "format": "character-roblox-3d-v1"
+  },
+  "frames": 60,
+  "cuts": [
+    0,
+    30
+  ],
+  "samples": [
+    0,
+    12,
+    22,
+    29,
+    30,
+    34,
+    43,
+    59
+  ],
+  "cast": [
+    "ivo"
+  ],
+  "sculta": {
+    "generation": "9377d1a8251041338282a48cc1867eb1",
+    "variant": "street"
+  },
+  "lines": [],
+  "sounds": [],
+  "captions": []
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "engine": "echo",
+    "video": "default-effect",
+    "project": "echo-engine/default-effect",
+    "candidate": "",
+    "sources": {
+      "index.html": "f56a50894c2029114602bcfe79c40323be2a59c632b191ffe7154f6c17c90330",
+      "story.js": "6426640a1ce560555899e5870f956a40a2f363347025d08f9a5282c46310fc4b"
+    }
+  },
+  {
+    "engine": "minimalism",
+    "video": "ada-cypher-stitch",
+    "project": "minimalism-engine/ada-cypher-stitch",
+    "candidate": "",
+    "sources": {
+      "index.html": "ad8659f35afd02bb85ddc4e5edfad1119ccb92d93fe18c5dcc6fe44efe61d8be",
+      "story.js": "87915c7c6c429661d942b2ff04f4eba583fdbdfd58968b49d1d3623fcf5595b3"
+    }
+  },
+  {
+    "engine": "minimalism",
+    "video": "ada-launch",
+    "project": "minimalism-engine/ada-launch",
+    "candidate": "",
+    "sources": {
+      "index.html": "3bc18ecf8828d34a95510b2096a853b3fa0a0c65c5bc55acbe0291f1b3b3e6c0",
+      "story.js": "84a6b5da63e0086134ce7f13a11a2e80a041febbdd54c5ee32aac11a95a4828a"
+    }
+  },
+  {
+    "engine": "minimalism",
+    "video": "cypher-pilot",
+    "project": "minimalism-engine/cypher-pilot",
+    "candidate": "",
+    "sources": {
+      "index.html": "3bc18ecf8828d34a95510b2096a853b3fa0a0c65c5bc55acbe0291f1b3b3e6c0",
+      "run-result.js": "a451e095f9722add43e4ff5827ffa67c3dae61676648effd48c59d34e0e56180",
+      "story.js": "d8bc998a844e26b0e16405bf8f46923360b75a0e2a196488399168d48406e2de"
+    }
+  },
+  {
+    "engine": "minimalism",
+    "video": "gpt-ada-voyager",
+    "project": "minimalism-engine/gpt-ada-voyager",
+    "candidate": "",
+    "sources": {
+      "index.html": "bc101247bb91132cf7ad3e02766b09f9f21f71b96eaf376eec46dfc575932bbc",
+      "story.js": "eca07de8bd1467f9dfd8c1c4e2a4a5b06cc46c7082ad92231a61d2a7b9b0b758"
+    }
+  },
+  {
+    "engine": "minimalism",
+    "video": "opus56",
+    "project": "minimalism-engine/opus56",
+    "candidate": "",
+    "sources": {}
+  },
+  {
+    "engine": "echo",
+    "video": "rejection-sensitivity",
+    "project": "echo-engine/rejection-sensitivity",
+    "candidate": "",
+    "sources": {
+      "index.html": "f8ff1e99867b8513e8df146a0352e06bedecd03fb3efb4ef8b0f10a5ee86dd1a",
+      "story.js": "75c82aeba9b83adb23fe49834aea4a24a096af01f48443369d99929783124b07"
+    }
+  }
+]

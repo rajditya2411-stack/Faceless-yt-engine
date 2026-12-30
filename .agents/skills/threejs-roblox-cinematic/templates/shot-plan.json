@@ -1,0 +1,18 @@
+[
+  {
+    "type": "dolly-in",
+    "subject": "maya",
+    "frames": [
+      0,
+      30
+    ]
+  },
+  {
+    "type": "reaction",
+    "subject": "maya",
+    "frames": [
+      30,
+      60
+    ]
+  }
+]

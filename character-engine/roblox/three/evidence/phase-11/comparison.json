@@ -1,0 +1,71 @@
+{
+  "webgl": {
+    "packet": "render-hmv7dol3",
+    "path": "trial vids/roblox--after-hours-webgl--render-hmv7dol3.mp4",
+    "video": "c71c2327aba206aae99edb047c86bb2c4cddd5f225604c05e47fa4aa84984d8c",
+    "feedback": "ffb03778232389bc28bd2d14c6c6f52719d72fcb8faddb09a3debc78955335b9",
+    "pcm": "38f13d40cd9e6ba9d789496c2611800cb1e3c5e26e267c054d89d0fed81e7257",
+    "contactMaxMetres": 5.551115123125783e-17,
+    "frames": 186,
+    "checks": {
+      "media_integrity": "pass",
+      "edit_diagnostics": "pass",
+      "captions": "pass",
+      "canvas": "pass"
+    },
+    "totalSeconds": 33.791736499988474,
+    "preflightSeconds": 9.48919069999829,
+    "cacheHits": 0,
+    "faces": {}
+  },
+  "threejs": {
+    "packet": "render-5lgop94f",
+    "path": "trial vids/roblox--after-hours--render-5lgop94f.mp4",
+    "video": "465770b09ce17f657419a4cf01f448a8cd6be0a0afa0bcd0c694cb819be7904a",
+    "feedback": "fce1311d4e88b6deae1a2b4955389cee335a3f77d9c7df2b393c43f707b0d4f4",
+    "pcm": "38f13d40cd9e6ba9d789496c2611800cb1e3c5e26e267c054d89d0fed81e7257",
+    "contactMaxMetres": 5.551115123125783e-17,
+    "frames": 186,
+    "checks": {
+      "media_integrity": "pass",
+      "edit_diagnostics": "pass",
+      "captions": "pass",
+      "canvas": "pass"
+    },
+    "totalSeconds": 37.226003999996465,
+    "preflightSeconds": 11.46898229996441,
+    "cacheHits": 0,
+    "faces": {
+      "leon@117": {
+        "head_eye_0": 111,
+        "head_eye_1": 110,
+        "mouth": 136
+      },
+      "leon@123": {
+        "head_eye_0": 120,
+        "head_eye_1": 114,
+        "mouth": 140
+      },
+      "mara@156": {
+        "head_eye_0": 315,
+        "head_eye_1": 331,
+        "mouth": 389
+      },
+      "mara@174": {
+        "head_eye_0": 818,
+        "head_eye_1": 838,
+        "mouth": 2266
+      },
+      "mara@183": {
+        "head_eye_0": 1016,
+        "head_eye_1": 1052,
+        "mouth": 2791
+      }
+    }
+  },
+  "phoneRGB": {
+    "mean": 0.3323410051329705,
+    "peak": 0.5758770576131687,
+    "worstFrame": 38
+  }
+}

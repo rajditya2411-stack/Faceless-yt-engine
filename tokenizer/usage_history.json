@@ -1,0 +1,226 @@
+{
+  "videos": [
+    {
+      "video_id": "missing-floor",
+      "engine": "neubrutalism",
+      "archetypes": [
+        "grid"
+      ]
+    },
+    {
+      "video_id": "pratfall-effect",
+      "engine": "echo",
+      "archetypes": [
+        "echo_kinetic_02a_contrast_slam",
+        "echo_sheet03_dual_track_chrono_ruler",
+        "echo_kinetic_04b_wiper_underline",
+        "echo_kinetic_03b_stamp_reframe",
+        "echo_sheet08_two_thought_reveal_caption",
+        "echo_kinetic_03a_strike_replace"
+      ]
+    },
+    {
+      "video_id": "spotlight-effect",
+      "engine": "echo",
+      "archetypes": [
+        "echo_kinetic_04a_masked_wipe",
+        "echo_sheet03_dual_track_chrono_ruler",
+        "echo_sheet08_signal_marker_caption",
+        "echo_sheet05_staggered_parsing",
+        "echo_brain_replay",
+        "echo_kinetic_04b_wiper_underline",
+        "echo_sheet03_matched_specimens_card",
+        "echo_kinetic_02b_split_compare",
+        "echo_sheet04_research_source_crop",
+        "echo_kinetic_01a_velocity_pop",
+        "echo_kinetic_03b_stamp_reframe",
+        "echo_sheet08_two_thought_reveal_caption",
+        "echo_kinetic_03a_strike_replace",
+        "echo_kinetic_05b_opposing_lockup"
+      ]
+    },
+    {
+      "video_id": "ben-franklin-effect",
+      "engine": "echo",
+      "archetypes": [
+        "echo_kinetic_04b_wiper_underline",
+        "echo_kinetic_03b_stamp_reframe",
+        "echo_sheet08_two_thought_reveal_caption",
+        "echo_kinetic_03a_strike_replace"
+      ]
+    },
+    {
+      "video_id": "psychological-reactance",
+      "engine": "echo",
+      "archetypes": [
+        "kineticVelocityPop",
+        "kineticSnapTrail",
+        "kineticContrastSlam",
+        "kineticStrikeReplace",
+        "kineticStampReframe",
+        "kineticMaskedWipe",
+        "kineticOpposingLockup"
+      ]
+    },
+    {
+      "video_id": "rejection-sensitivity",
+      "engine": "echo",
+      "archetypes": [
+        "echo_kinetic_04b_wiper_underline",
+        "echo_sheet03_dual_track_chrono_ruler",
+        "echo_kinetic_01b_snap_trail",
+        "echo_kinetic_03b_stamp_reframe",
+        "echo_sheet08_two_thought_reveal_caption",
+        "echo_kinetic_03a_strike_replace"
+      ]
+    },
+    {
+      "video_id": "cypher-pilot",
+      "engine": "minimalism",
+      "archetypes": [
+        "timeline_span"
+      ]
+    },
+    {
+      "video_id": "opus56",
+      "engine": "minimalism",
+      "archetypes": [
+        "stat_growth_chart"
+      ]
+    },
+    {
+      "video_id": "ada-launch",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "ada-cypher-acceptance",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "ada-cypher-stitch",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "gpt-ada-voyager",
+      "engine": "minimalism",
+      "archetypes": [
+        "stat_growth_chart"
+      ]
+    },
+    {
+      "video_id": "illusion-of-transparency",
+      "engine": "echo",
+      "archetypes": [
+        "kineticVelocityPop",
+        "kineticContrastSlam",
+        "kineticStrikeReplace",
+        "kineticStampReframe",
+        "kineticOpposingLockup"
+      ]
+    },
+    {
+      "video_id": "opus-5-6-launch",
+      "engine": "minimalism",
+      "archetypes": [
+        "finance_money_kpi",
+        "stat_growth_chart"
+      ]
+    },
+    {
+      "video_id": "eim1-wedding",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "china-robots",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "open-loop-start",
+      "engine": "echo",
+      "archetypes": [
+        "echo_kinetic_04a_masked_wipe",
+        "echo_kinetic_02b_split_compare",
+        "echo_kinetic_04b_wiper_underline",
+        "echo_missing_join"
+      ]
+    },
+    {
+      "video_id": "us-chip-security-act",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "ai-startup-graveyard",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "antigravity-apps",
+      "engine": "minimalism",
+      "archetypes": [
+        "phone"
+      ]
+    },
+    {
+      "video_id": "opus-5-6-sabotage",
+      "engine": "minimalism",
+      "archetypes": [
+        "alert_rejection"
+      ]
+    },
+    {
+      "video_id": "stuck-at-start-p0-p1",
+      "engine": "echo",
+      "archetypes": [
+        "echo_sheet03_dual_track_chrono_ruler",
+        "echo_kinetic_04b_wiper_underline",
+        "echo_kinetic_04a_masked_wipe",
+        "echo_kinetic_01a_velocity_pop"
+      ]
+    },
+    {
+      "video_id": "stuck-at-start-p3",
+      "engine": "echo",
+      "archetypes": [
+        "echo_paired_valuation",
+        "echo_kinetic_02a_contrast_slam",
+        "echo_kinetic_04b_wiper_underline",
+        "echo_sheet03_dual_track_chrono_ruler",
+        "echo_kinetic_04a_masked_wipe",
+        "echo_brain_replay"
+      ]
+    },
+    {
+      "video_id": "stuck-at-start-p4",
+      "engine": "echo",
+      "archetypes": [
+        "echo_kinetic_04a_masked_wipe",
+        "echo_sheet03_dual_track_chrono_ruler",
+        "echo_sheet03_matched_specimens_card",
+        "echo_sheet03_paired_valuation_ledger",
+        "echo_paired_valuation",
+        "echo_kinetic_04b_wiper_underline",
+        "echo_kinetic_01b_snap_trail"
+      ]
+    }
+  ]
+}

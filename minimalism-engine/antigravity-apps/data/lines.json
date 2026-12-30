@@ -1,0 +1,35 @@
+{
+ "duration": 25.173,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Google just let AI agents ship live full-stack web apps \u2014 zero cloud console required.",
+   "start": 0.04,
+   "end": 4.16
+  },
+  {
+   "i": 1,
+   "text": "It's called Antigravity Apps, connecting Google Antigravity straight to Cloud Run. Prompt from desktop, CLI, or phone, and your agent builds it and deploys straight to a live .cloud.run URL.",
+   "start": 4.54,
+   "end": 13.22
+  },
+  {
+   "i": 2,
+   "text": "Eligible personal plans get a no-cost Starter Tier \u2014 no credit card, up to 10 live apps at once.",
+   "start": 13.68,
+   "end": 17.94
+  },
+  {
+   "i": 3,
+   "text": "Paired with the new December 21st Android and iOS app, Remote Agents keep building even after you shut your laptop.",
+   "start": 18.32,
+   "end": 23.0
+  },
+  {
+   "i": 4,
+   "text": "One prompt. Live URL.",
+   "start": 23.5,
+   "end": 24.74
+  }
+ ]
+}

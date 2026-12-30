@@ -1,0 +1,34 @@
+{
+  "version": "echo-signature-v1",
+  "duration": 4.80,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "corridor": { "x": 656, "y": 0, "w": 608, "h": 1080 },
+  "voiceover_source": "echo vns/ElevenLabs_2026-12-29T07_09_31_Nishi - Hindi-English & Storytelling _pvc_s50_sim75_v4.mp3",
+  "line": "Hi, I'm Echo, and I've been studying you.",
+  "words": [
+    { "w": "Hi,", "s": 0.00, "e": 0.44 },
+    { "w": "I'm", "s": 0.84, "e": 1.14 },
+    { "w": "Echo,", "s": 1.14, "e": 1.38 },
+    { "w": "and", "s": 1.72, "e": 2.48 },
+    { "w": "I've", "s": 2.48, "e": 2.96 },
+    { "w": "been", "s": 2.96, "e": 3.06 },
+    { "w": "studying", "s": 3.06, "e": 3.54 },
+    { "w": "you.", "s": 3.54, "e": 3.90 }
+  ],
+  "cues": [
+    { "t": 0.00, "type": "whoosh_tight", "gain": 0.30, "note": "Signal hairline split open on Hi" },
+    { "t": 0.02, "type": "switch_toggle", "gain": 0.34, "note": "Corner caliper brackets snap in" },
+    { "t": 0.84, "type": "key_tick", "gain": 0.28, "note": "I'm shift up" },
+    { "t": 1.12, "type": "sub_drop", "gain": 0.48, "note": "ECHO wordmark lock slam" },
+    { "t": 1.14, "type": "thump_editorial", "gain": 0.36, "note": "Sharp orange plate stamp" },
+    { "t": 1.44, "type": "metal_latch", "gain": 0.26, "note": "Echo frames snap back & lock" },
+    { "t": 1.72, "type": "paper_slide", "gain": 0.24, "note": "ECHO slides up, observation frame expands" },
+    { "t": 2.48, "type": "type_mech", "gain": 0.22, "note": "I've been stamp" },
+    { "t": 3.04, "type": "scan_sweep", "gain": 0.32, "note": "Signal scanbar sweeps pattern matrix on studying" },
+    { "t": 3.52, "type": "sub_drop", "gain": 0.50, "note": "YOU. heavy editorial lock" },
+    { "t": 3.54, "type": "hit_verdict", "gain": 0.38, "note": "Reticle clamp + status active" },
+    { "t": 3.96, "type": "resolve_tone", "gain": 0.28, "note": "Low authoritative ring-out" }
+  ]
+}

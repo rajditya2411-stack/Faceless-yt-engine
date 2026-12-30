@@ -1,0 +1,43 @@
+{
+ "duration": 29.144,
+ "voice": "am_puck",
+ "speed": 1.13,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This man cost an airline twenty-one million dollars legally.",
+   "start": 0.18,
+   "end": 3.307
+  },
+  {
+   "i": 1,
+   "text": "In 1987, American Airlines sold Steve Rothstein a lifetime unlimited first-class pass for two hundred fifty thousand dollars.",
+   "start": 3.457,
+   "end": 11.776
+  },
+  {
+   "i": 2,
+   "text": "He treated planes like city buses, flying to Paris just for lunch.",
+   "start": 11.926,
+   "end": 15.308
+  },
+  {
+   "i": 3,
+   "text": "He racked up ten million miles across ten thousand flights, costing them twenty-one million dollars.",
+   "start": 15.458,
+   "end": 20.572
+  },
+  {
+   "i": 4,
+   "text": "Desperate to stop the bleeding in 2008, the airline revoked his pass right at the boarding gate.",
+   "start": 20.722,
+   "end": 25.855
+  },
+  {
+   "i": 5,
+   "text": "And airlines never offered unlimited passes again after",
+   "start": 26.005,
+   "end": 28.714
+  }
+ ]
+}

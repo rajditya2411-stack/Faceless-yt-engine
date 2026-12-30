@@ -1,0 +1,10 @@
+{
+  "script_voice_sha256": "288e536b1cf6f8481e45a2da09e4da4823091e29705925dcdedb16cbbcce3c40",
+  "source": {
+    "narration.wav": "7b46caf94d77987fb05504f69f59bc003057055bc12540d86c61a05c9c4c35f2",
+    "lines.json": "80fed3139dd4e74b62acf1b345c460346b72349c4cbc251a9338db6c3d724b7d",
+    "words.json": "417883568e207805b607566f72459640d870971f2ba67cdafe2ca989fefcf0ea"
+  },
+  "mix_sha256": "ab4c0df3ded86e821ca3d430fc4044bc73fddc8efcda294bd088dbd5737d4107",
+  "voice_offset_seconds": 0.2
+}

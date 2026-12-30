@@ -1,0 +1,20 @@
+{
+  "advisory": true,
+  "engine": "roblox",
+  "revision_id": "6685724601c79517f268d5943bc3aff02be9986c5be7ad1177dde6f6911b1d76",
+  "checks": [],
+  "findings": [
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "S09",
+      "at": 23.033,
+      "evidence": {
+        "start": 20.066666666666666,
+        "end": 26.0,
+        "max_changed_fraction": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After Hours | Renderer comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#0e141a;color:#edece4;font:16px/1.5 system-ui;width:min(96%,960px)}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+h1{font:normal 2rem Georgia;margin:.6rem 0}small,output,figcaption{color:#f3c672;font:14px monospace}
+main{display:flex;justify-content:center;gap:10px}figure{margin:0;width:min(48%,35vh)}video{display:block;width:100%;background:#04070a}figcaption{text-align:center;padding:.45rem}
+button,a{font:inherit;color:inherit}button{cursor:pointer;background:#1f2a35;padding:7px 12px;border:1px solid #435362;border-radius:6px}
+button:hover,button:focus-visible{background:#405566}#play{background:#eab966;color:#141e25;min-width:85px}
+input{accent-color:#efbb68;width:100%;margin:14px 0}p{color:#becad2}footer{border-top:1px solid #303b44;padding:12px 0;font-size:14px}
+</style>
+<header><h1>After Hours</h1><small>SELWICK / 186 FRAMES / 30 FPS</small></header>
+<main>
+<figure><figcaption>01 &nbsp; WebGL</figcaption><video playsinline preload="auto" id="left" src="../../../../../trial%20vids/roblox--after-hours-webgl--render-hmv7dol3.mp4"></video></figure>
+<figure><figcaption>02 &nbsp; Three.js</figcaption><video playsinline muted preload="auto" id="right" src="../../../../../trial%20vids/roblox--after-hours--render-5lgop94f.mp4"></video></figure>
+</main>
+<input id="bar" type="range" min="0" max="185" value="0" aria-label="Frame">
+<nav><button id="play">Play</button><button id="prev">−1 frame</button><button id="next">+1 frame</button><output id="time">000 / 185</output>
+<button data-frame="44">Seal</button><button data-frame="80">Grip</button><button data-frame="117">Offer</button><button data-frame="145">Key</button><button data-frame="174">Reaction</button></nav>
+<p id="note">Both videos use the same audio. Only WebGL plays sound. Use the arrow keys to step or the space bar to pause.</p>
+<footer><a href="matched.jpg">Matched frames</a><a href="comparison.json">Checks and hashes</a><a href="benchmark.json">Benchmark</a><a href="AUDIT.md">Audit</a></footer>
+<script>
+const get=id=>document.getElementById(id);
+const a=get('left'),b=get('right'),bar=get('bar'),play=get('play');
+function show(n){bar.value=n;get('time').value=String(n).padStart(3,'0')+' / 185'}
+function pause(){a.pause();b.pause();play.textContent='Play'}
+function seek(n){pause();n=Math.max(0,Math.min(185,n));a.currentTime=b.currentTime=(n+.25)/30;show(n)}
+function tick(){
+ if(a.paused)return;
+ if(Math.abs(a.currentTime-b.currentTime)>.055&&!b.seeking)b.currentTime=a.currentTime;
+ show(Math.min(185,Math.floor(a.currentTime*30)));requestAnimationFrame(tick)
+}
+play.onclick=async()=>{
+ if(!a.paused)return pause();
+ if(a.ended||+bar.value===185)seek(0);
+ b.currentTime=a.currentTime;
+ try{await Promise.all([a.play(),b.play()]);play.textContent='Pause';tick()}
+ catch{pause();get('note').textContent='Open this file from its original folder with both staged MP4s in trial vids.'}
+};
+a.onended=()=>{pause();show(185)};
+bar.oninput=()=>seek(+bar.value);
+get('prev').onclick=()=>seek(+bar.value-1);get('next').onclick=()=>seek(+bar.value+1);
+document.querySelectorAll('[data-frame]').forEach(el=>el.onclick=()=>seek(+el.dataset.frame));
+document.onkeydown=e=>{
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(+bar.value+(e.key==='ArrowRight'?1:-1))}
+ if(e.code==='Space'){e.preventDefault();play.click()}
+};
+</script></html>

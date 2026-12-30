@@ -1,0 +1,1 @@
+Sculta strict export: 332 watertight parts, no non-manifold or boundary edges

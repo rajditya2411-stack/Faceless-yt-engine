@@ -1,0 +1,32 @@
+{
+  "title": "The 60-Second Secession War",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "music": "brutal",
+  "lines": [
+    {
+      "text": "This Florida city declared war on America for one minute.",
+      "caps": "This *Florida city | declared *war on America | for *one minute."
+    },
+    {
+      "text": "In 1982, a federal border patrol roadblock choked off the only highway into Key West, paralyzing tourism.",
+      "caps": "In *1982, a federal *border patrol roadblock | choked off the only *highway into Key West, | paralyzing *tourism."
+    },
+    {
+      "text": "When Washington ignored their pleas, the mayor declared independence and founded the Conch Republic.",
+      "caps": "When Washington *ignored their pleas, | the mayor declared *independence | and founded the *Conch Republic."
+    },
+    {
+      "text": "He declared war by breaking stale Cuban bread over a naval officer's head, then promptly surrendered 60 seconds later.",
+      "caps": "He *declared war | by breaking *stale Cuban bread | over a naval officer's head, | then promptly *surrendered 60 seconds later."
+    },
+    {
+      "text": "Key West immediately demanded one billion dollars in foreign aid to rebuild, embarrassing officials into tearing down the roadblock.",
+      "caps": "Key West immediately demanded | *one billion dollars in foreign aid | to rebuild, embarrassing officials | into *tearing down the roadblock."
+    },
+    {
+      "text": "And to this day, locals still wave their rebel flag because",
+      "caps": "And to this day, | locals still *wave their rebel flag | because"
+    }
+  ]
+}

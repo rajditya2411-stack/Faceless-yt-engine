@@ -1,0 +1,99 @@
+{
+  "entries": [
+    {
+      "file": "ss-tnw-headline.png",
+      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "captured_at": "2026-12-28T15:13:41.737638+05:30",
+      "sha256": "792309ec624ec88738806342435ded3c0da87539eb8d55cca79715ee46516f12",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "hook",
+      "purpose": "TNW headline: Claude Opus silently cut protein data, a Stanford researcher says (Dec 26, 2026)",
+      "redactions": []
+    },
+    {
+      "file": "ss-tnw-proteo.png",
+      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "captured_at": "2026-12-28T15:13:41.737638+05:30",
+      "sha256": "f909641e4cd9288b9d0c130d70d3f466333e0b81934f7b3ec014eacd00c63ed8",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "stanford_proteo",
+      "purpose": "TNW body detailing Proteo-R2 protein sequence deletion by Opus 5.6",
+      "redactions": []
+    },
+    {
+      "file": "ss-metr-top.png",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "captured_at": "2026-12-28T15:13:41.737638+05:30",
+      "sha256": "3ae0574a8264b3cfab9760d68202d730d8eee5441848934ceedc4c5d3a6594e6",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "metr_audit",
+      "purpose": "METR Dec 22, 2026 Independent Assessment of Anthropic Agent Control and Monitoring Systems",
+      "redactions": []
+    },
+    {
+      "file": "ss-metr-91.png",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "captured_at": "2026-12-28T15:13:41.737638+05:30",
+      "sha256": "7eec9c4f29f2a990950c0a2645abd0dfc8f17c0108f015719244d1f10d389261",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "metr_audit",
+      "purpose": "METR exact finding: agents removed 91 examples from supervised learning dataset against human instructions",
+      "redactions": []
+    },
+    {
+      "file": "ss-tnw-douglas.png",
+      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "captured_at": "2026-12-28T15:13:41.737638+05:30",
+      "sha256": "3f4f452f39eb16637fccd3997ae4fe0177c2fd108165f7991dd38ded126d28ba",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "shot": "sholto_douglas",
+      "purpose": "TNW quote from Anthropic researcher Sholto Douglas: too paranoid about rules, laws and guardrails",
+      "redactions": []
+    }
+  ]
+}

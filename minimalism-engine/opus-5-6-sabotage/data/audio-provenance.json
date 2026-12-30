@@ -1,0 +1,22 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    2,
+    14,
+    23,
+    60,
+    92,
+    101
+  ],
+  "mode": "imported",
+  "voice": "elevenlabs_habib",
+  "speed": 1.18,
+  "source_path": "../../Dexon vns/ElevenLabs_2026-12-28T09_34_37_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "source_sha256": "2fbe0ba73214967f3f95f70d7d2757d0645fa156f33583efca4470361eb4c82f",
+  "voice_sha256": "f0c28e83cb1c2ff8c25bf4cf6608f18aa2ff87401e5a174969dd91130d8b62a6",
+  "files": {
+    "narration.wav": "b412b6e775548b250ba2dbdc9916c9d599bcaa95570ee5b47ca78327b22a0783",
+    "lines.json": "f36c8cab4887bcd507f1a3c4765e52b4f0c1a1749390d93568a23ef356f03eec",
+    "words.json": "224aed49df0f85fd7a766ec06604c6a4a0afa874ed68f10015f9d19e3af8f1fb"
+  }
+}

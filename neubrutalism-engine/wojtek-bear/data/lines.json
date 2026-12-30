@@ -1,0 +1,43 @@
+{
+ "duration": 32.673,
+ "voice": "am_puck",
+ "speed": 1.14,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This brown bear became an official World War II corporal.",
+   "start": 0.12,
+   "end": 3.491
+  },
+  {
+   "i": 1,
+   "text": "In April 1942, Polish soldiers in Iran adopted an orphaned Syrian brown bear cub and named him Wojtek.",
+   "start": 3.611,
+   "end": 10.573
+  },
+  {
+   "i": 2,
+   "text": "When ships banned pets, the 22nd Artillery Supply Company officially enlisted him with a rank and serial number.",
+   "start": 10.693,
+   "end": 16.897
+  },
+  {
+   "i": 3,
+   "text": "At the 1944 Battle of Monte Cassino, Wojtek hauled 100-pound crates of artillery shells without dropping one.",
+   "start": 17.017,
+   "end": 24.457
+  },
+  {
+   "i": 4,
+   "text": "Promoted to corporal, he became his unit's official emblem before retiring to Scotland's Edinburgh Zoo.",
+   "start": 24.577,
+   "end": 30.15
+  },
+  {
+   "i": 5,
+   "text": "Nobody at the front lines believed their eyes when",
+   "start": 30.27,
+   "end": 32.373
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "ECHO Video #1 — Part 3: The Best-Option Freeze",
+  "picture": "16:9",
+  "voice": "omnivoice-nishi",
+  "audioSource": "assets/vo_p3.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.0,
+  "gap": 0.0,
+  "foley": true,
+  "captionPaging": "pause-aware",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "library:shared_passage_of_time",
+        "at": 0.0,
+        "end": 35.9,
+        "gain_db": -22.0,
+        "fade": 0.5
+      },
+      {
+        "id": "echo_tension",
+        "at": 35.2,
+        "end": 53.8,
+        "gain_db": -22.0,
+        "fade": 0.55
+      },
+      {
+        "id": "echo_clarity",
+        "at": 53.1,
+        "end": 80.6,
+        "gain_db": -22.0,
+        "fade": 0.6
+      }
+    ]
+  },
+  "quality": {
+    "format": "echo-editorial",
+    "story_family_id": "echo-stuck-at-start-line",
+    "revision_id": "p3-v1-toll3-best-option-freeze"
+  },
+  "lines": [
+    {
+      "text": "Toll three: The Best-Option Freeze."
+    },
+    {
+      "text": "Wait — doesn't hunting for the best option make you more successful?"
+    },
+    {
+      "text": "The study is Sheena Iyengar, Rachael Wells, and Barry Schwartz's — 2006."
+    },
+    {
+      "text": "They tracked graduating seniors job-hunting: exhaustive perfection hunters versus people who picked good enough."
+    },
+    {
+      "text": "Here's the catch."
+    },
+    {
+      "text": "The perfection hunters landed roughly twenty percent higher starting salaries."
+    },
+    {
+      "text": "Big win — until you check the cost."
+    },
+    {
+      "text": "They felt worse, stressed more, and drowned in regret over skipped offers."
+    },
+    {
+      "text": "The team called them Maximizers — versus Satisficers."
+    },
+    {
+      "text": "And intelligence makes this brutal."
+    },
+    {
+      "text": "A sharp brain invents one more variable, one more tool to compare, one more excuse to wait."
+    },
+    {
+      "text": "Research wears the costume of responsibility — so you spend three weeks picking a hammer instead of building the table."
+    },
+    {
+      "text": "Thirty seconds breaks the loop."
+    },
+    {
+      "text": "Stop asking, Which option is best?"
+    },
+    {
+      "text": "Start asking, Which option clears my bar?"
+    },
+    {
+      "text": "Run a three-filter cap."
+    },
+    {
+      "text": "Write three must-have criteria first."
+    },
+    {
+      "text": "Lock the first option passing all three for thirty days — close every other tab."
+    },
+    {
+      "text": "A good choice shipped today beats a perfect choice rotting in bookmarks."
+    },
+    {
+      "text": "Your choice is locked and your timeline is real."
+    },
+    {
+      "text": "So why do you still skip work at nine PM?"
+    },
+    {
+      "text": "The blocker isn't inside your head."
+    }
+  ]
+}

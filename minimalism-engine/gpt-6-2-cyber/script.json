@@ -1,0 +1,56 @@
+{
+  "title": "DEXON | GPT-6.2 Cyber — Binary Exploits & Patching, Gated Behind Daybreak Red",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-27T07_50_44_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.18,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "library:dexon_crypto",
+    "bed_gain_db": -20.5,
+    "start_s": 0.0,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 34.0,
+        "end": 46.0,
+        "gain_db": -19.5,
+        "fade": 0.45
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-gpt-6-2-cyber",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "OpenAI just shipped a model that can hack compiled software — and patch it without seeing a single line of source code."
+    },
+    {
+      "text": "It's called GPT-6.2 Cyber, released December 21st."
+    },
+    {
+      "text": "On ExploitBench Plus — building working Chrome and V8 exploits from real bugs — it hit 82.7%."
+    },
+    {
+      "text": "Compare that to 71.2% for GPT-6.3 Astra, 63.5% for Gemini Titanium, and 36.5% for Claude Mythos 5.2 — using over five times fewer tokens than Gemini."
+    },
+    {
+      "text": "And then it stopped being just an audit tool."
+    },
+    {
+      "text": "Feed it raw firmware or a compiled router binary, and it chains bugs, builds a fix, and verifies the exploit fails."
+    },
+    {
+      "text": "You can't use it. It's rated Critical, locked behind Daybreak Red and Amazon Bedrock for vetted defenders."
+    },
+    {
+      "text": "The patch window for unpatched hardware just shrank to hours."
+    }
+  ]
+}

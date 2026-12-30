@@ -1,0 +1,34 @@
+{
+  "title": "The Fake Emperor Who Printed Money",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    {
+      "text": "A bankrupt man declared himself Emperor and printed his own money."
+    },
+    {
+      "text": "In eighteen fifty-nine, Joshua Norton sent a proclamation to a San Francisco newspaper. The paper printed it."
+    },
+    {
+      "text": "Norton had no official power. But the city still played along, and newspapers published his decrees."
+    },
+    {
+      "text": "When he needed cash, he issued his own notes. He signed them Norton the First, Emperor."
+    },
+    {
+      "text": "Some San Francisco businesses accepted the notes. When Norton died in eighteen eighty, thousands turned out for his funeral."
+    },
+    {
+      "text": "That is how, in San Francisco,"
+    }
+  ],
+  "quality": {
+    "format": "characterless"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

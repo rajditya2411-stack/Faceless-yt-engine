@@ -1,0 +1,95 @@
+{
+  "kept": [
+    {
+      "engine": "roblox",
+      "video": "part2-rigid-preflight",
+      "project": "character-engine/roblox/part2-rigid-preflight",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "phase10-rehearsal",
+      "project": "character-engine/roblox/phase10-rehearsal",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "the-dry-footprint-p2-threejs",
+      "project": "character-engine/roblox/the-dry-footprint-p2-threejs",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "the-dry-footprint-p2-threejs-action-checked",
+      "project": "character-engine/roblox/the-dry-footprint-p2-threejs-action-checked",
+      "candidate": ""
+    },
+    {
+      "engine": "roblox",
+      "video": "the-dry-footprint-p2-threejs-rigid",
+      "project": "character-engine/roblox/the-dry-footprint-p2-threejs-rigid",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--eim1-wedding--staging.mp4",
+      "project": "minimalism-engine/eim1-wedding",
+      "candidate": "minimalism-engine/eim1-wedding/renders/gateway/render-n08vcbcc"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--us-chip-security-act--staging.mp4",
+      "project": "minimalism-engine/us-chip-security-act",
+      "candidate": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--ai-startup-graveyard--staging.mp4",
+      "project": "minimalism-engine/ai-startup-graveyard",
+      "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc"
+    },
+    {
+      "engine": "echo",
+      "video": "rosy-retrospection",
+      "project": "echo-engine/rosy-retrospection",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "default-effect-autoplay",
+      "project": "echo-engine/default-effect-autoplay",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "trial vids/echo--illusion-of-transparency--v1.mp4",
+      "project": "echo-engine/illusion-of-transparency",
+      "candidate": "echo-engine/illusion-of-transparency/renders/gateway/render-zlak5s2i"
+    },
+    {
+      "engine": "echo",
+      "video": "open-loop-start",
+      "project": "echo-engine/open-loop-start",
+      "candidate": ""
+    },
+    {
+      "engine": "echo",
+      "video": "trial vids/echo--stuck-at-start-p0-p1--render-0dawspfl.mp4",
+      "project": "echo-engine/stuck-at-start-p0-p1",
+      "candidate": "echo-engine/stuck-at-start-p0-p1/renders/gateway/render-0dawspfl"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--obscura--staging.mp4",
+      "project": "minimalism-engine/obscura",
+      "candidate": ""
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--gpt-6-2-cyber--staging.mp4",
+      "project": "minimalism-engine/gpt-6-2-cyber",
+      "candidate": ""
+    }
+  ],
+  "retiring": []
+}

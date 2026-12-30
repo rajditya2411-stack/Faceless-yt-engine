@@ -1,0 +1,2033 @@
+{
+  "title": "ECHO Video #1 — Why Smart People Stay Stuck at the Start Line (Parts 0–1)",
+  "engine": "echo",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "echo_paired_valuation": [
+      "stuck-at-start-p3",
+      "stuck-at-start-p4"
+    ],
+    "echo_kinetic_02a_contrast_slam": [
+      "stuck-at-start-p3"
+    ],
+    "echo_kinetic_04b_wiper_underline": [
+      "stuck-at-start-p3",
+      "stuck-at-start-p4"
+    ],
+    "echo_sheet03_dual_track_chrono_ruler": [
+      "stuck-at-start-p3",
+      "stuck-at-start-p4"
+    ],
+    "echo_kinetic_04a_masked_wipe": [
+      "stuck-at-start-p3",
+      "stuck-at-start-p4"
+    ],
+    "echo_brain_replay": [
+      "stuck-at-start-p3"
+    ],
+    "echo_sheet03_matched_specimens_card": [
+      "stuck-at-start-p4"
+    ],
+    "echo_sheet03_paired_valuation_ledger": [
+      "stuck-at-start-p4"
+    ],
+    "echo_kinetic_01b_snap_trail": [
+      "stuck-at-start-p4"
+    ]
+  },
+  "summary": {
+    "total_beats": 22,
+    "library_archetypes_matched": [
+      "echo_sheet03_dual_track_chrono_ruler",
+      "echo_kinetic_04b_wiper_underline",
+      "echo_kinetic_04a_masked_wipe",
+      "echo_kinetic_01a_velocity_pop"
+    ],
+    "cooldown_warnings": [
+      "echo_sheet03_dual_track_chrono_ruler"
+    ],
+    "online_new_tokens": [
+      "project's",
+      "you're",
+      "lazy",
+      "You're",
+      "smart",
+      "organized",
+      "paying",
+      "invisible",
+      "tolls",
+      "start",
+      "line",
+      "time",
+      "sit",
+      "brain",
+      "charges",
+      "sends",
+      "couch",
+      "we're",
+      "breaking",
+      "finish",
+      "start",
+      "Toll",
+      "Blank",
+      "Page",
+      "Threat",
+      "blank",
+      "doc",
+      "you're",
+      "cleaning",
+      "folders",
+      "isn't",
+      "distraction",
+      "study",
+      "Fuschia",
+      "Sirois",
+      "Timothy",
+      "Pychyl's",
+      "laziness",
+      "myth",
+      "upside",
+      "happening",
+      "Procrastination",
+      "isn't",
+      "time",
+      "management",
+      "failure",
+      "mood",
+      "repair",
+      "shortcut",
+      "task",
+      "feels",
+      "vague",
+      "hard",
+      "tied",
+      "ego",
+      "mediocre",
+      "emotional",
+      "threat",
+      "grabs",
+      "fastest",
+      "painkiller",
+      "walk",
+      "Instant",
+      "relief",
+      "present",
+      "Compounded",
+      "guilt",
+      "future",
+      "smart",
+      "people",
+      "stall",
+      "projects",
+      "care",
+      "higher",
+      "standards",
+      "louder",
+      "alarm",
+      "Stop",
+      "asking",
+      "lazy",
+      "Start",
+      "asking",
+      "feeling",
+      "dodging",
+      "kill",
+      "alarm",
+      "trash",
+      "draft",
+      "timer",
+      "write",
+      "worst",
+      "version",
+      "purpose",
+      "polish",
+      "judgment",
+      "page",
+      "stops",
+      "looking",
+      "dangerous",
+      "alarm",
+      "shuts",
+      "momentum",
+      "takes",
+      "Okay",
+      "beat",
+      "blank",
+      "page",
+      "threat",
+      "started",
+      "miss",
+      "deadlines",
+      "projects",
+      "finish"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Three months later, the project's still at zero — and you're not lazy.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "three months",
+          "span": [
+            0,
+            12
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3",
+            "stuck-at-start-p4"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "project's",
+          "stem": "project",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            33
+          ]
+        },
+        {
+          "token": "you're",
+          "stem": "youre",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ]
+        },
+        {
+          "token": "lazy",
+          "stem": "lazy",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            69
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 3.8,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "You're smart, organized, and paying five invisible tolls at the start line.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "You're",
+          "stem": "youre",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "smart",
+          "stem": "smart",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            12
+          ]
+        },
+        {
+          "token": "organized",
+          "stem": "organiz",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            23
+          ]
+        },
+        {
+          "token": "paying",
+          "stem": "pay",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            35
+          ]
+        },
+        {
+          "token": "invisible",
+          "stem": "invisible",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            50
+          ]
+        },
+        {
+          "token": "tolls",
+          "stem": "toll",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            56
+          ]
+        },
+        {
+          "token": "start",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            69
+          ]
+        },
+        {
+          "token": "line",
+          "stem": "line",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            74
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.5,
+        "end": 8.46,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Every time you sit down, your brain charges one — and sends you back to the couch.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            44,
+            47
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            10
+          ]
+        },
+        {
+          "token": "sit",
+          "stem": "sit",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            18
+          ]
+        },
+        {
+          "token": "brain",
+          "stem": "brain",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ]
+        },
+        {
+          "token": "charges",
+          "stem": "charge",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            43
+          ]
+        },
+        {
+          "token": "sends",
+          "stem": "send",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            59
+          ]
+        },
+        {
+          "token": "couch",
+          "stem": "couch",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            81
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 9.02,
+        "end": 13.32,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In seven minutes, we're breaking all five so you finally finish what you start.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "seven minutes",
+          "span": [
+            3,
+            16
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3",
+            "stuck-at-start-p4"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "we're",
+          "stem": "were",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ]
+        },
+        {
+          "token": "breaking",
+          "stem": "break",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            32
+          ]
+        },
+        {
+          "token": "finish",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            63
+          ]
+        },
+        {
+          "token": "start",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            78
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 13.98,
+        "end": 18.44,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Toll one: The Blank-Page Threat.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:one",
+          "signals": [
+            "stem:one"
+          ],
+          "recommended_widgets": [
+            "kineticWiperUnderline"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04B): Left-to-right vertical accent wiper reveal leaving a crisp 5px hard underline.",
+          "span": [
+            5,
+            8
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Toll",
+          "stem": "toll",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "Blank",
+          "stem": "blank",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "token": "Page",
+          "stem": "page",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ]
+        },
+        {
+          "token": "Threat",
+          "stem": "threat",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.16,
+        "end": 21.26,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Open a blank doc for twenty minutes — and three seconds later, you're cleaning folders?",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "twenty minutes",
+          "span": [
+            21,
+            35
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "three seconds",
+          "span": [
+            42,
+            55
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3",
+            "stuck-at-start-p4"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "blank",
+          "stem": "blank",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            12
+          ]
+        },
+        {
+          "token": "doc",
+          "stem": "doc",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            16
+          ]
+        },
+        {
+          "token": "you're",
+          "stem": "youre",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ]
+        },
+        {
+          "token": "cleaning",
+          "stem": "clean",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            78
+          ]
+        },
+        {
+          "token": "folders",
+          "stem": "folder",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            86
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:opened",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        },
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "Open",
+          "action": "show the physical action",
+          "span": [
+            0,
+            4
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.88,
+        "end": 26.48,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That isn't distraction.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "distraction",
+          "stem": "distraction",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            22
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 27.04,
+        "end": 28.26,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The study is Fuschia Sirois and Timothy Pychyl's, from 2013.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2013",
+          "span": [
+            55,
+            59
+          ]
+        }
+      ],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "study",
+          "stem": "study",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "Fuschia",
+          "stem": "fuschia",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            20
+          ]
+        },
+        {
+          "token": "Sirois",
+          "stem": "siroi",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            27
+          ]
+        },
+        {
+          "token": "Timothy",
+          "stem": "timothy",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ]
+        },
+        {
+          "token": "Pychyl's",
+          "stem": "pychyl",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:year",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 28.94,
+        "end": 32.84,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "They flipped the laziness myth upside down.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "laziness",
+          "stem": "laziness",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            25
+          ]
+        },
+        {
+          "token": "myth",
+          "stem": "myth",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ]
+        },
+        {
+          "token": "upside",
+          "stem": "upside",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "flipped",
+          "action": "show the physical action",
+          "span": [
+            5,
+            12
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 33.68,
+        "end": 35.9,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Here's what's actually happening.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:actually",
+          "signals": [
+            "stem:actually"
+          ],
+          "recommended_widgets": [
+            "kineticVelocityPop"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01A (echo-engine/core/kinetic_typography.js): Word-by-word velocity pop inside accent pill with 4 corner brackets.",
+          "span": [
+            14,
+            22
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "happening",
+          "stem": "happen",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            32
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.56,
+        "end": 38.2,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Procrastination isn't a time-management failure. It's a mood-repair shortcut.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Procrastination",
+          "stem": "procrastination",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            15
+          ]
+        },
+        {
+          "token": "isn't",
+          "stem": "isnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ]
+        },
+        {
+          "token": "time",
+          "stem": "time",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            28
+          ]
+        },
+        {
+          "token": "management",
+          "stem": "management",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            39
+          ]
+        },
+        {
+          "token": "failure",
+          "stem": "failure",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            47
+          ]
+        },
+        {
+          "token": "mood",
+          "stem": "mood",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            60
+          ]
+        },
+        {
+          "token": "repair",
+          "stem": "repair",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ]
+        },
+        {
+          "token": "shortcut",
+          "stem": "shortcut",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            76
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 38.84,
+        "end": 43.06,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "When a task feels vague, hard, or tied to your ego — what if this is mediocre? — your brain detects emotional threat.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "pair:your brain+detects",
+          "signals": [
+            "pair:your brain+detects"
+          ],
+          "recommended_widgets": [
+            "kineticVelocityPop"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01A (echo-engine/core/kinetic_typography.js): Word-by-word velocity pop inside accent pill with 4 corner brackets.",
+          "span": [
+            81,
+            99
+          ],
+          "score": 40,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "task",
+          "stem": "task",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            11
+          ]
+        },
+        {
+          "token": "feels",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "vague",
+          "stem": "vague",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ]
+        },
+        {
+          "token": "hard",
+          "stem": "hard",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            29
+          ]
+        },
+        {
+          "token": "tied",
+          "stem": "tied",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            38
+          ]
+        },
+        {
+          "token": "ego",
+          "stem": "ego",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            50
+          ]
+        },
+        {
+          "token": "mediocre",
+          "stem": "mediocre",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            77
+          ]
+        },
+        {
+          "token": "emotional",
+          "stem": "emotional",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            109
+          ]
+        },
+        {
+          "token": "threat",
+          "stem": "threat",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            116
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 43.78,
+        "end": 50.18,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "So it grabs the fastest painkiller: walk away.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "grabs",
+          "stem": "grab",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            11
+          ]
+        },
+        {
+          "token": "fastest",
+          "stem": "fastest",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            23
+          ]
+        },
+        {
+          "token": "painkiller",
+          "stem": "painkiller",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            34
+          ]
+        },
+        {
+          "token": "walk",
+          "stem": "walk",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            40
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 50.7,
+        "end": 53.22,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Instant relief for present you. Compounded guilt for future you.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Instant",
+          "stem": "instant",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "relief",
+          "stem": "relief",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            14
+          ]
+        },
+        {
+          "token": "present",
+          "stem": "present",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            26
+          ]
+        },
+        {
+          "token": "Compounded",
+          "stem": "compound",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            42
+          ]
+        },
+        {
+          "token": "guilt",
+          "stem": "guilt",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ]
+        },
+        {
+          "token": "future",
+          "stem": "future",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 54.14,
+        "end": 57.3,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That's why smart people stall on projects they care about most — higher standards, louder alarm.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "smart",
+          "stem": "smart",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            16
+          ]
+        },
+        {
+          "token": "people",
+          "stem": "people",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            23
+          ]
+        },
+        {
+          "token": "stall",
+          "stem": "stall",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            29
+          ]
+        },
+        {
+          "token": "projects",
+          "stem": "project",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            41
+          ]
+        },
+        {
+          "token": "care",
+          "stem": "care",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            51
+          ]
+        },
+        {
+          "token": "higher",
+          "stem": "higher",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            71
+          ]
+        },
+        {
+          "token": "standards",
+          "stem": "standard",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            81
+          ]
+        },
+        {
+          "token": "louder",
+          "stem": "louder",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            89
+          ]
+        },
+        {
+          "token": "alarm",
+          "stem": "alarm",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            95
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 57.86,
+        "end": 63.32,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Stop asking, How do I stop being lazy?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Stop",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "lazy",
+          "stem": "lazy",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 64.12,
+        "end": 65.82,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Start asking, What feeling am I dodging?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Start",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "asking",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            12
+          ]
+        },
+        {
+          "token": "feeling",
+          "stem": "feel",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            26
+          ]
+        },
+        {
+          "token": "dodging",
+          "stem": "dodg",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            39
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 66.42,
+        "end": 68.38,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then kill the alarm with a ninety-second trash draft.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "ninety-second",
+          "span": [
+            27,
+            40
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3",
+            "stuck-at-start-p4"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "kill",
+          "stem": "kill",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "alarm",
+          "stem": "alarm",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "token": "trash",
+          "stem": "trash",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            46
+          ]
+        },
+        {
+          "token": "draft",
+          "stem": "draft",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            52
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 69.06,
+        "end": 71.9,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Set a timer for ninety seconds and write the worst version on purpose. Zero polish. Zero judgment.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "ninety seconds",
+          "span": [
+            16,
+            30
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "signals": [
+            "stem:seconds",
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "kineticMaskedWipe"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01 (04A): Baseline clip-mask reveal paired with a top-right telemetry chip and L-shaped leader line.",
+          "span": null,
+          "score": 20,
+          "role": "kinetic-caption"
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "category": "comparison",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "stuck-at-start-p3",
+            "stuck-at-start-p4"
+          ],
+          "reason": "metric:duration",
+          "signals": [
+            "metric:duration"
+          ],
+          "recommended_widgets": [
+            "dualTrackChronoRuler"
+          ],
+          "widget_cooldowns": {},
+          "note": "Sheet 03 (echo-engine/core/comparison_sheet3.js): Fixed constant-anchor top track paired with chronological tick ruler & milestone cards.",
+          "span": null,
+          "score": 20,
+          "role": "evidence"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "timer",
+          "stem": "timer",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            11
+          ]
+        },
+        {
+          "token": "write",
+          "stem": "write",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ]
+        },
+        {
+          "token": "worst",
+          "stem": "worst",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            50
+          ]
+        },
+        {
+          "token": "version",
+          "stem": "version",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ]
+        },
+        {
+          "token": "purpose",
+          "stem": "purpose",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            69
+          ]
+        },
+        {
+          "token": "polish",
+          "stem": "polish",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            82
+          ]
+        },
+        {
+          "token": "judgment",
+          "stem": "judgment",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            97
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 72.42,
+        "end": 77.74,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Once the page stops looking dangerous, the alarm shuts off — and momentum takes over.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "page",
+          "stem": "page",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            13
+          ]
+        },
+        {
+          "token": "stops",
+          "stem": "stop",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "token": "looking",
+          "stem": "look",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        },
+        {
+          "token": "dangerous",
+          "stem": "dangerou",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            37
+          ]
+        },
+        {
+          "token": "alarm",
+          "stem": "alarm",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ]
+        },
+        {
+          "token": "shuts",
+          "stem": "shut",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            54
+          ]
+        },
+        {
+          "token": "momentum",
+          "stem": "momentum",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            73
+          ]
+        },
+        {
+          "token": "takes",
+          "stem": "take",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            79
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 78.34,
+        "end": 83.18,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Okay — you beat the blank-page threat and started.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Okay",
+          "stem": "okay",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "beat",
+          "stem": "beat",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ]
+        },
+        {
+          "token": "blank",
+          "stem": "blank",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            25
+          ]
+        },
+        {
+          "token": "page",
+          "stem": "page",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ]
+        },
+        {
+          "token": "threat",
+          "stem": "threat",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ]
+        },
+        {
+          "token": "started",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            49
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 83.7,
+        "end": 86.282,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then why do you still miss deadlines on projects you actually want to finish?",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "category": "captions",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:actually",
+          "signals": [
+            "stem:actually"
+          ],
+          "recommended_widgets": [
+            "kineticVelocityPop"
+          ],
+          "widget_cooldowns": {},
+          "note": "Kinetic Sheet 01A (echo-engine/core/kinetic_typography.js): Word-by-word velocity pop inside accent pill with 4 corner brackets.",
+          "span": [
+            53,
+            61
+          ],
+          "score": 10,
+          "role": "kinetic-caption"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "miss",
+          "stem": "miss",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            26
+          ]
+        },
+        {
+          "token": "deadlines",
+          "stem": "deadline",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            36
+          ]
+        },
+        {
+          "token": "projects",
+          "stem": "project",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ]
+        },
+        {
+          "token": "finish",
+          "stem": "finish",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            76
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "timeline_span",
+          "reason": "stem:deadline",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 86.34,
+        "end": 91.02,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "echo-editorial",
+    "observed_stories": 21,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 0.5,
+        "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+        "project": "illusion-of-transparency",
+        "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+        "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e"
+      },
+      {
+        "code": "long_low_change_hold",
+        "check": "Review long holds and time meaningful state changes to the narration.",
+        "at": 11.848,
+        "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+        "project": "sunk-cost-fallacy",
+        "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+        "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47"
+      }
+    ],
+    "findings": [
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 13,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 10,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 2,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

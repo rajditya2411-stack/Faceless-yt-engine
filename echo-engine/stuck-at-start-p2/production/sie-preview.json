@@ -1,0 +1,369 @@
+{
+  "advisory": true,
+  "engine": "echo",
+  "revision_id": "p2-v2-toll2-quiz",
+  "checks": [
+    {
+      "code": "cue_without_visible_change",
+      "check": "Call out the visible source, change, and destination at the spoken cue.",
+      "at": 0.5,
+      "observation": "Kinetic hook pop settled early in the declared voice_shook window; tighten qualityCues window onto the word pop frame in future cuts.",
+      "project": "illusion-of-transparency",
+      "sha256": "3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5",
+      "event": "sie-feedback:3bb6fcf2bf773d71753b88286bb8cb16c19ad4204c6da94fa0f4875f351111d5:0f8d99ef56a2fec33dcee0569f772794eb8ddf887f65c79d61683bc4a05f834e",
+      "result": "review",
+      "examples": [
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 18.439999999999998,
+          "evidence": {
+            "cue": "p2_s04_reality",
+            "bounds": [
+              680,
+              440,
+              560,
+              260
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 37.86000000000001,
+          "evidence": {
+            "cue": "p2_s08_label",
+            "bounds": [
+              680,
+              420,
+              560,
+              300
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 49.82,
+          "evidence": {
+            "cue": "p2_s10_fake",
+            "bounds": [
+              710,
+              330,
+              500,
+              200
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 53.82,
+          "evidence": {
+            "cue": "p2_s11_slash",
+            "bounds": [
+              680,
+              440,
+              560,
+              300
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 59.89,
+          "evidence": {
+            "cue": "p2_s12_reframe",
+            "bounds": [
+              680,
+              540,
+              560,
+              160
+            ]
+          }
+        },
+        {
+          "code": "cue_without_visible_change",
+          "dimension": "motion",
+          "level": "review",
+          "shot": null,
+          "at": 75.32,
+          "evidence": {
+            "cue": "p2_s15_freeze",
+            "bounds": [
+              700,
+              400,
+              520,
+              340
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "long_low_change_hold",
+      "check": "Review long holds and time meaningful state changes to the narration.",
+      "at": 11.848,
+      "observation": "S04_SunkLedger holds steady while stampOverlay settles on the right.",
+      "project": "sunk-cost-fallacy",
+      "sha256": "50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae",
+      "event": "sie-feedback:50ad234e5c80193647d916c14bedd1351daed8dca203335939a5dce07164f2ae:976a12eedccc8a7a5f1a5237c066a980f79b31780c39a9c850b38a8ea3a4bb47",
+      "result": "review",
+      "examples": [
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P2_S03_ThesisPredict",
+          "at": 14.072,
+          "evidence": {
+            "start": 10.442,
+            "end": 17.702,
+            "max_changed_fraction": 0.0341
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P2_S05_Actual55Days",
+          "at": 22.852,
+          "evidence": {
+            "start": 19.502,
+            "end": 26.202,
+            "max_changed_fraction": 0.0286
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P2_S07_OperaHouse",
+          "at": 32.362,
+          "evidence": {
+            "start": 27.822,
+            "end": 36.902,
+            "max_changed_fraction": 0.0437
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P2_S09_InsideView",
+          "at": 43.222,
+          "evidence": {
+            "start": 39.142,
+            "end": 47.302,
+            "max_changed_fraction": 0.0483
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P2_S13_Multiplier16",
+          "at": 64.302,
+          "evidence": {
+            "start": 60.922,
+            "end": 67.682,
+            "max_changed_fraction": 0.0265
+          }
+        },
+        {
+          "code": "long_low_change_hold",
+          "dimension": "editing",
+          "level": "review",
+          "shot": "P2_S14_HonestTimeline",
+          "at": 70.812,
+          "evidence": {
+            "start": 67.682,
+            "end": 73.942,
+            "max_changed_fraction": 0.0305
+          }
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P2_S03_ThesisPredict",
+      "at": 14.072,
+      "evidence": {
+        "start": 10.442,
+        "end": 17.702,
+        "max_changed_fraction": 0.0341
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P2_S05_Actual55Days",
+      "at": 22.852,
+      "evidence": {
+        "start": 19.502,
+        "end": 26.202,
+        "max_changed_fraction": 0.0286
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P2_S07_OperaHouse",
+      "at": 32.362,
+      "evidence": {
+        "start": 27.822,
+        "end": 36.902,
+        "max_changed_fraction": 0.0437
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P2_S09_InsideView",
+      "at": 43.222,
+      "evidence": {
+        "start": 39.142,
+        "end": 47.302,
+        "max_changed_fraction": 0.0483
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P2_S13_Multiplier16",
+      "at": 64.302,
+      "evidence": {
+        "start": 60.922,
+        "end": 67.682,
+        "max_changed_fraction": 0.0265
+      }
+    },
+    {
+      "code": "long_low_change_hold",
+      "dimension": "editing",
+      "level": "review",
+      "shot": "P2_S14_HonestTimeline",
+      "at": 70.812,
+      "evidence": {
+        "start": 67.682,
+        "end": 73.942,
+        "max_changed_fraction": 0.0305
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 18.439999999999998,
+      "evidence": {
+        "cue": "p2_s04_reality",
+        "bounds": [
+          680,
+          440,
+          560,
+          260
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 37.86000000000001,
+      "evidence": {
+        "cue": "p2_s08_label",
+        "bounds": [
+          680,
+          420,
+          560,
+          300
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 49.82,
+      "evidence": {
+        "cue": "p2_s10_fake",
+        "bounds": [
+          710,
+          330,
+          500,
+          200
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 53.82,
+      "evidence": {
+        "cue": "p2_s11_slash",
+        "bounds": [
+          680,
+          440,
+          560,
+          300
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 59.89,
+      "evidence": {
+        "cue": "p2_s12_reframe",
+        "bounds": [
+          680,
+          540,
+          560,
+          160
+        ]
+      }
+    },
+    {
+      "code": "cue_without_visible_change",
+      "dimension": "motion",
+      "level": "review",
+      "shot": null,
+      "at": 75.32,
+      "evidence": {
+        "cue": "p2_s15_freeze",
+        "bounds": [
+          700,
+          400,
+          520,
+          340
+        ]
+      }
+    }
+  ]
+}

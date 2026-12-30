@@ -1,0 +1,7 @@
+# Keep the render budget
+
+Measure on the intended machine. Record Chrome backend, profile, resolution, frame count, capture, encode, total time and cache hits. A software-only SwiftShader run and an Intel integrated run are different measurements. Compare the same scene, stage, frame count and output settings. Keep production capture at 720 × 1280 with 1080 × 1920 delivery for the standard comparison.
+
+Run python -B -m pipeline.roblox_benchmark then python -B -m pipeline.verify_roblox_benchmark from the root. For a forced software comparison set ROBLOX_SOFTWARE to 1 in that PowerShell session. The paired test uses three runs per renderer per scene, rebuilds shot JPEGs and may reuse prepared assets and same-pass stills. Require both median capture and total times at or below WebGL and check image and audio agreement. Read the [local results](../../../../character-engine/roblox/three/evidence/local/summary.json). These measure matching baseline scenes. Time enhanced shots separately.
+
+When slow, check whether capture or FFmpeg dominates. Pack static geometry once, instance repeated opaque props, reuse sets, limit moving shadow casters and narrow shadow radius. Remove unseen scenery, reduce particles and disable blur or bloom one at a time. Preserve acting and contact. Keep pure frame functions and shared draw calls for shot reuse. Arbitrary canvas overlays disable reuse. Record changes and repeat the same test. Never label a lower-resolution or cached run as full rebuild parity.

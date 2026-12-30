@@ -1,0 +1,120 @@
+{
+  "selwick-street": {
+    "result": {
+      "webgl": {
+        "file": "roblox--selwick-street--webgl--benchmark-2c0ab6273cc9.mp4",
+        "sha256": "2c0ab6273cc945c3ec561ae2e39c2a52e62fe143324738432ac6cb8ced1a99d1",
+        "audio": "cdceb34f8431f15f23638296253b4458541eec082d609d99bcc6210719b09b8d",
+        "median": {
+          "startup": 4.798864000000526,
+          "load": 1.51,
+          "render": 4.900817500019912,
+          "encode": 17.192925100040156,
+          "total": 34.059971300011966,
+          "meanMs": 34.358333332119166,
+          "p95Ms": 43.19999998807907,
+          "cpuPercent": 26.90566712249925
+        },
+        "peakBytes": 1268592640,
+        "minFreeBytes": 477790208,
+        "backend": "ANGLE (Intel, Intel(R) HD Graphics 520 (0x00001916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "passes": [
+          {
+            "render": 7.638224700000137,
+            "total": 80.88391680002678,
+            "frames": 108,
+            "swapInOut": [
+              0,
+              0
+            ]
+          },
+          {
+            "render": 4.900817500019912,
+            "total": 34.059971300011966,
+            "frames": 108,
+            "swapInOut": [
+              0,
+              0
+            ]
+          },
+          {
+            "render": 4.613477900042199,
+            "total": 21.19566460000351,
+            "frames": 108,
+            "swapInOut": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "threejs": {
+        "file": "roblox--selwick-street--threejs--benchmark-0a808924201b.mp4",
+        "sha256": "0a808924201b11acdbe4c4b7567e48d8817fae22f02a57d348a18b8229d547cf",
+        "audio": "cdceb34f8431f15f23638296253b4458541eec082d609d99bcc6210719b09b8d",
+        "median": {
+          "startup": 4.209926300020888,
+          "load": 1.8454000000357629,
+          "render": 4.023172400018666,
+          "encode": 15.55438950000098,
+          "total": 22.581894500006456,
+          "meanMs": 36.94374999900659,
+          "p95Ms": 56.89999997615814,
+          "cpuPercent": 34.87307054772463
+        },
+        "peakBytes": 1275564032,
+        "minFreeBytes": 435990528,
+        "backend": "ANGLE (Intel, Intel(R) HD Graphics 520 (0x00001916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "passes": [
+          {
+            "render": 6.219031899992842,
+            "total": 88.67914940003539,
+            "frames": 108,
+            "swapInOut": [
+              0,
+              0
+            ]
+          },
+          {
+            "render": 3.966149200045038,
+            "total": 22.581894500006456,
+            "frames": 108,
+            "swapInOut": [
+              0,
+              0
+            ]
+          },
+          {
+            "render": 4.023172400018666,
+            "total": 19.270862600009423,
+            "frames": 108,
+            "swapInOut": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "speedPass": true,
+    "fidelityPass": true,
+    "meanError": 0.12789883000042868,
+    "maxError": 0.2839431423611111,
+    "worstFrame": 14,
+    "frame20": {
+      "webgl": {
+        "calls": 116,
+        "triangles": 48580
+      },
+      "threejs": {
+        "frame": 8,
+        "calls": 49,
+        "triangles": 21848,
+        "points": 0,
+        "lines": 2304,
+        "geometries": 60,
+        "textures": 4
+      }
+    }
+  }
+}

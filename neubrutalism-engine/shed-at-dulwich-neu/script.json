@@ -1,0 +1,21 @@
+{
+  "title": "The Garden Shed Ranked London's #1 Restaurant",
+  "voice": "am_puck",
+  "speed": 1.14,
+  "lead": 0.12,
+  "outro": 0.18,
+  "gap": 0.12,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    { "text": "This writer turned his garden shed into London's top restaurant." },
+    { "text": "In April 2017, journalist Oobah Butler listed his cramped backyard shed on TripAdvisor as The Shed at Dulwich." },
+    { "text": "He posted fake five-star reviews and staged gourmet food photos using shaving foam, dishwasher tablets, and his own foot." },
+    { "text": "By November 2017, the imaginary appointment-only spot hit number one in London, flooding his burner phone with bookings." },
+    { "text": "He opened for one real night, serving ten guests disguised microwave meals—and some still praised the experience." },
+    { "text": "Internet foodies learned not to trust rankings when" }
+  ]
+}

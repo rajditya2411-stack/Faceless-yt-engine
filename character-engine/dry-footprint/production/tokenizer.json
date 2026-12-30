@@ -1,0 +1,461 @@
+{
+  "title": "The Dry Footprint",
+  "engine": "character",
+  "cooldown_window": 0,
+  "cooldown_active_archetypes": {},
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "soaked",
+      "Except",
+      "dry",
+      "woman",
+      "lead",
+      "detective",
+      "beside",
+      "boot",
+      "patch",
+      "dry",
+      "ran",
+      "followed",
+      "wall",
+      "directly",
+      "came",
+      "click",
+      "corner",
+      "loose",
+      "Hold",
+      "light",
+      "whispered"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The records basement was soaked.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "soaked",
+          "stem": "soak",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "motion_reveal",
+          "reason": "stem:recorded",
+          "story_examples": {},
+          "reference_hints": [
+            "cueReveal"
+          ]
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [
+        {
+          "id": "annex.basementWet",
+          "note": "Painted wet-floor variant of the records annex.",
+          "phrase": "records basement",
+          "path": "character-engine/backgrounds/annex.basementWet.png",
+          "span": [
+            4,
+            20
+          ],
+          "in_episode": true
+        }
+      ],
+      "timing": {
+        "start": 0.6,
+        "end": 2.124
+      }
+    },
+    {
+      "text": "Except for one footprint.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Except",
+          "stem": "except",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [
+        {
+          "id": "annex.basementWet",
+          "note": "The tread is part of this plate. Use a close crop to isolate it.",
+          "phrase": "footprint",
+          "path": "character-engine/backgrounds/annex.basementWet.png",
+          "span": [
+            15,
+            24
+          ],
+          "in_episode": true
+        }
+      ],
+      "timing": {
+        "start": 2.424,
+        "end": 3.682
+      }
+    },
+    {
+      "text": "That print's dry, the woman said.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "dry",
+          "stem": "dry",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            16
+          ]
+        },
+        {
+          "token": "woman",
+          "stem": "woman",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            27
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "print's",
+          "action": "show the physical action",
+          "span": [
+            5,
+            12
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [],
+      "timing": {
+        "start": 3.982,
+        "end": 5.496
+      }
+    },
+    {
+      "text": "The lead detective crouched beside it.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "lead",
+          "stem": "lead",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            8
+          ]
+        },
+        {
+          "token": "detective",
+          "stem": "detective",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            18
+          ]
+        },
+        {
+          "token": "beside",
+          "stem": "beside",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [
+        {
+          "id": "maleLead.inspecting",
+          "note": "Use this pose only when the speaking line refers to the male lead.",
+          "phrase": "crouched",
+          "path": "character-engine/poses/maleLead.inspecting.png",
+          "span": [
+            19,
+            27
+          ],
+          "in_episode": true
+        }
+      ],
+      "timing": {
+        "start": 5.796,
+        "end": 7.533
+      }
+    },
+    {
+      "text": "A boot had kept that patch dry while the sprinklers ran.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "boot",
+          "stem": "boot",
+          "status": "ONLINE / NEW",
+          "span": [
+            2,
+            6
+          ]
+        },
+        {
+          "token": "patch",
+          "stem": "patch",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            26
+          ]
+        },
+        {
+          "token": "dry",
+          "stem": "dry",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            30
+          ]
+        },
+        {
+          "token": "ran",
+          "stem": "ran",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            55
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [
+        {
+          "id": "annex.sprinkler",
+          "note": "The plate shows residual drips after the sprinkler shut off.",
+          "phrase": "sprinkler",
+          "path": "character-engine/backgrounds/annex.sprinkler.png",
+          "span": [
+            41,
+            51
+          ],
+          "in_episode": true
+        }
+      ],
+      "timing": {
+        "start": 7.833,
+        "end": 10.591
+      }
+    },
+    {
+      "text": "He followed the wall up. The print was directly below an air vent.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "followed",
+          "stem": "follow",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "wall",
+          "stem": "wall",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            20
+          ]
+        },
+        {
+          "token": "directly",
+          "stem": "directly",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            47
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "print",
+          "action": "show the physical action",
+          "span": [
+            29,
+            34
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [
+        {
+          "id": "annex.grille",
+          "note": "This insert depicts a loose corner. Check the scripted condition.",
+          "phrase": "air vent",
+          "path": "character-engine/backgrounds/annex.grille.png",
+          "span": [
+            57,
+            65
+          ],
+          "in_episode": true
+        }
+      ],
+      "timing": {
+        "start": 10.891,
+        "end": 14.801
+      }
+    },
+    {
+      "text": "Then came a click. One corner of the grille was loose.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "came",
+          "stem": "came",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "click",
+          "stem": "click",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            17
+          ]
+        },
+        {
+          "token": "corner",
+          "stem": "corner",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            29
+          ]
+        },
+        {
+          "token": "loose",
+          "stem": "loose",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            53
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [
+        {
+          "id": "annex.grille",
+          "note": "Wall grille insert with a raised screw and a loose corner.",
+          "phrase": "grille",
+          "path": "character-engine/backgrounds/annex.grille.png",
+          "span": [
+            37,
+            43
+          ],
+          "in_episode": true
+        }
+      ],
+      "timing": {
+        "start": 15.101,
+        "end": 17.81
+      }
+    },
+    {
+      "text": "Hold the light there, he whispered.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Hold",
+          "stem": "hold",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "light",
+          "stem": "light",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            14
+          ]
+        },
+        {
+          "token": "whispered",
+          "stem": "whisper",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "character_assets": [],
+      "timing": {
+        "start": 18.11,
+        "end": 19.48
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals."
+}

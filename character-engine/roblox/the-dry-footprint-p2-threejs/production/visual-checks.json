@@ -1,0 +1,14 @@
+{
+  "times": [1.4, 7.2, 11.2, 18.0, 23.0, 27.1, 29.4, 33.2, 38.5, 42.6, 45.1, 50.3],
+  "faces": {
+    "kiran": [7.2, 27.1],
+    "edda": [29.4],
+    "malik": [42.6]
+  },
+  "faceExclusions": [
+    { "actor": "kiran", "frames": [0, 182], "reason": "OTS back view entering doorway and floor insert" },
+    { "actor": "kiran", "frames": [420, 480], "reason": "Wide back view entering attic toward stove" },
+    { "actor": "kiran", "frames": [1076, 1238], "reason": "High wide exterior rear-three-quarter escape" },
+    { "actor": "kiran", "frames": [1394, 1635], "reason": "Stern-deck rear silhouette looking back at pier" }
+  ]
+}

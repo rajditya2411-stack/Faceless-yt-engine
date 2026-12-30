@@ -1,0 +1,33 @@
+{
+  "title": "object-handoff",
+  "renderer": "threejs",
+  "renderProfile": "production",
+  "quality": {
+    "format": "character-roblox-3d-v1"
+  },
+  "frames": 60,
+  "cuts": [
+    0,
+    30
+  ],
+  "samples": [
+    0,
+    12,
+    22,
+    29,
+    30,
+    34,
+    43,
+    59
+  ],
+  "cast": [
+    "mara",
+    "ivo"
+  ],
+  "rooms": [
+    "home"
+  ],
+  "lines": [],
+  "sounds": [],
+  "captions": []
+}

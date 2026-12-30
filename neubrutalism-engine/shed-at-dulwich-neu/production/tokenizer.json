@@ -1,0 +1,969 @@
+{
+  "title": "The Garden Shed Ranked London's #1 Restaurant",
+  "engine": "neubrutalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "brutalwindow": [
+      "video-33"
+    ],
+    "alertbubble": [
+      "video-33"
+    ],
+    "hudheader": [
+      "video-33"
+    ],
+    "timeline_span": [
+      "video-33"
+    ],
+    "progressbar": [
+      "video-33"
+    ],
+    "splitcompare": [
+      "video-33"
+    ],
+    "comparison_split": [
+      "video-33"
+    ],
+    "minitelemetry": [
+      "video-33"
+    ],
+    "checklistgrid": [
+      "video-33"
+    ],
+    "checklist_progress": [
+      "video-33"
+    ],
+    "tickerstrip": [
+      "video-33"
+    ],
+    "action_cta_band": [
+      "video-33"
+    ],
+    "drawcityworld": [
+      "video-33",
+      "video-34"
+    ],
+    "grid_state": [
+      "video-33"
+    ],
+    "bounded_progress": [
+      "video-33"
+    ],
+    "microtagpill": [
+      "video-34"
+    ],
+    "bentostat": [
+      "video-34"
+    ],
+    "drawillustratedmap": [
+      "video-34"
+    ],
+    "citygrid": [
+      "video-34"
+    ],
+    "nodegraph": [
+      "video-34"
+    ],
+    "network_hub": [
+      "video-34"
+    ],
+    "bezierconnector": [
+      "video-34"
+    ],
+    "system_wiring_connector": [
+      "video-34"
+    ],
+    "counter_and_rank": [
+      "video-34"
+    ],
+    "signal_trace": [
+      "video-34"
+    ]
+  },
+  "summary": {
+    "total_beats": 6,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "device_phone",
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [
+      "timeline_span",
+      "device_phone",
+      "stat_growth_chart"
+    ],
+    "online_new_tokens": [
+      "writer",
+      "garden",
+      "shed",
+      "London's",
+      "top",
+      "restaurant",
+      "April",
+      "journalist",
+      "Oobah",
+      "Butler",
+      "listed",
+      "cramped",
+      "backyard",
+      "shed",
+      "TripAdvisor",
+      "Dulwich",
+      "posted",
+      "fake",
+      "star",
+      "reviews",
+      "staged",
+      "gourmet",
+      "food",
+      "photos",
+      "shaving",
+      "foam",
+      "dishwasher",
+      "tablets",
+      "foot",
+      "November",
+      "imaginary",
+      "appointment",
+      "spot",
+      "number",
+      "London",
+      "flooding",
+      "burner",
+      "bookings",
+      "real",
+      "night",
+      "serving",
+      "guests",
+      "disguised",
+      "microwave",
+      "meals",
+      "praised",
+      "experience",
+      "Internet",
+      "foodies",
+      "trust"
+    ]
+  },
+  "beats": [
+    {
+      "text": "This writer turned his garden shed into London's top restaurant.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "writer",
+          "stem": "writer",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "garden",
+          "stem": "garden",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            29
+          ]
+        },
+        {
+          "token": "shed",
+          "stem": "shed",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            34
+          ]
+        },
+        {
+          "token": "London's",
+          "stem": "london",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ]
+        },
+        {
+          "token": "top",
+          "stem": "top",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            52
+          ]
+        },
+        {
+          "token": "restaurant",
+          "stem": "restaurant",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            63
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "restaurant",
+          "concept": "restaurant",
+          "category": "setting",
+          "span": [
+            53,
+            63
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.12,
+        "end": 3.215,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "In April 2017, journalist Oobah Butler listed his cramped backyard shed on TripAdvisor as The Shed at Dulwich.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2017",
+          "span": [
+            9,
+            13
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-33"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "stackedBannerList",
+            "hudHeader",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "hudHeader": [
+              "video-33"
+            ],
+            "progressBar": [
+              "video-33"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "April",
+          "stem": "april",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            8
+          ]
+        },
+        {
+          "token": "journalist",
+          "stem": "journalist",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            25
+          ]
+        },
+        {
+          "token": "Oobah",
+          "stem": "oobah",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            31
+          ]
+        },
+        {
+          "token": "Butler",
+          "stem": "butler",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            38
+          ]
+        },
+        {
+          "token": "listed",
+          "stem": "list",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            45
+          ]
+        },
+        {
+          "token": "cramped",
+          "stem": "cramp",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            57
+          ]
+        },
+        {
+          "token": "backyard",
+          "stem": "backyard",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            66
+          ]
+        },
+        {
+          "token": "shed",
+          "stem": "shed",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            71
+          ]
+        },
+        {
+          "token": "TripAdvisor",
+          "stem": "tripadvisor",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            86
+          ]
+        },
+        {
+          "token": "Dulwich",
+          "stem": "dulwich",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            109
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.335,
+        "end": 10.51,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He posted fake five-star reviews and staged gourmet food photos using shaving foam, dishwasher tablets, and his own foot.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "posted",
+          "stem": "post",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            9
+          ]
+        },
+        {
+          "token": "fake",
+          "stem": "fake",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            14
+          ]
+        },
+        {
+          "token": "star",
+          "stem": "star",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            24
+          ]
+        },
+        {
+          "token": "reviews",
+          "stem": "review",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            32
+          ]
+        },
+        {
+          "token": "staged",
+          "stem": "stag",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            43
+          ]
+        },
+        {
+          "token": "gourmet",
+          "stem": "gourmet",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            51
+          ]
+        },
+        {
+          "token": "food",
+          "stem": "food",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            56
+          ]
+        },
+        {
+          "token": "photos",
+          "stem": "photo",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            63
+          ]
+        },
+        {
+          "token": "shaving",
+          "stem": "shav",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            77
+          ]
+        },
+        {
+          "token": "foam",
+          "stem": "foam",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            82
+          ]
+        },
+        {
+          "token": "dishwasher",
+          "stem": "dishwasher",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            94
+          ]
+        },
+        {
+          "token": "tablets",
+          "stem": "tablet",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            102
+          ]
+        },
+        {
+          "token": "foot",
+          "stem": "foot",
+          "status": "ONLINE / NEW",
+          "span": [
+            116,
+            120
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.63,
+        "end": 17.454,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "By November 2017, the imaginary appointment-only spot hit number one in London, flooding his burner phone with bookings.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2017",
+          "span": [
+            12,
+            16
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-33"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "stackedBannerList",
+            "hudHeader",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "hudHeader": [
+              "video-33"
+            ],
+            "progressBar": [
+              "video-33"
+            ]
+          },
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "device_phone",
+          "category": "devices",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-33"
+          ],
+          "reason": "stem:phone",
+          "recommended_widgets": [
+            "brutalWindow"
+          ],
+          "widget_cooldowns": {
+            "brutalWindow": [
+              "video-33"
+            ]
+          },
+          "note": "Reusable device graphic; pair with radarPing or frequency/route visual depending on beat.",
+          "span": [
+            100,
+            105
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "November",
+          "stem": "november",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "imaginary",
+          "stem": "imaginary",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            31
+          ]
+        },
+        {
+          "token": "appointment",
+          "stem": "appointment",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            43
+          ]
+        },
+        {
+          "token": "spot",
+          "stem": "spot",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ]
+        },
+        {
+          "token": "number",
+          "stem": "number",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            64
+          ]
+        },
+        {
+          "token": "London",
+          "stem": "london",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            78
+          ]
+        },
+        {
+          "token": "flooding",
+          "stem": "flood",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            88
+          ]
+        },
+        {
+          "token": "burner",
+          "stem": "burner",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            99
+          ]
+        },
+        {
+          "token": "bookings",
+          "stem": "booking",
+          "status": "ONLINE / NEW",
+          "span": [
+            111,
+            119
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "phone",
+          "concept": "phone",
+          "category": "signal and hardware",
+          "span": [
+            100,
+            105
+          ],
+          "status": "LIBRARY",
+          "component": "prop",
+          "options": {
+            "kind": "phone"
+          }
+        }
+      ],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "hit",
+          "action": "show the physical action",
+          "span": [
+            54,
+            57
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [
+        {
+          "object": "phone",
+          "span": [
+            100,
+            105
+          ],
+          "component": "prop",
+          "fit": "literal_object",
+          "options": {
+            "kind": "phone"
+          },
+          "fit_rank": 3,
+          "timing": {
+            "start": 17.574,
+            "end": 25.181,
+            "precision": "line"
+          }
+        }
+      ],
+      "timing": {
+        "start": 17.574,
+        "end": 25.181,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "He opened for one real night, serving ten guests disguised microwave meals—and some still praised the experience.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            22
+          ]
+        },
+        {
+          "token": "night",
+          "stem": "night",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            28
+          ]
+        },
+        {
+          "token": "serving",
+          "stem": "serv",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            37
+          ]
+        },
+        {
+          "token": "guests",
+          "stem": "guest",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ]
+        },
+        {
+          "token": "disguised",
+          "stem": "disguis",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            58
+          ]
+        },
+        {
+          "token": "microwave",
+          "stem": "microwave",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            68
+          ]
+        },
+        {
+          "token": "meals",
+          "stem": "meal",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            74
+          ]
+        },
+        {
+          "token": "praised",
+          "stem": "prais",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            97
+          ]
+        },
+        {
+          "token": "experience",
+          "stem": "experience",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            112
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "opened",
+          "action": "show the physical action",
+          "span": [
+            3,
+            9
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_reveal",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:opened",
+          "recommended_widgets": [
+            "cueReveal",
+            "controlledStickerEntrance"
+          ],
+          "widget_cooldowns": {},
+          "note": "Start the entrance on the spoken reveal cue.",
+          "span": [
+            3,
+            9
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 25.301,
+            "end": 31.587,
+            "precision": "line"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.301,
+        "end": 31.587,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Internet foodies learned not to trust rankings when",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "video-33"
+          ],
+          "reason": "stem:rankings",
+          "recommended_widgets": [
+            "miniTelemetry",
+            "progressBar"
+          ],
+          "widget_cooldowns": {
+            "miniTelemetry": [
+              "video-33"
+            ],
+            "progressBar": [
+              "video-33"
+            ]
+          },
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": [
+            38,
+            46
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Internet",
+          "stem": "internet",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "token": "foodies",
+          "stem": "foody",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            16
+          ]
+        },
+        {
+          "token": "trust",
+          "stem": "trust",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            37
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 31.707,
+        "end": 34.025,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "characterless",
+    "observed_stories": 8,
+    "findings": [
+      {
+        "code": "panel_safe_zone_risk",
+        "owner": "gateway",
+        "stories": 5,
+        "status": "recurring",
+        "guidance": "Check transformed panel edges and required text against the safe zone."
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 4,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      },
+      {
+        "code": "busy_side_regions",
+        "owner": "library",
+        "stories": 3,
+        "status": "recurring",
+        "guidance": "Keep secondary background detail subordinate to the central evidence."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "busy_side_regions",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "panel_safe_zone_risk",
+          "area": "gateway",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

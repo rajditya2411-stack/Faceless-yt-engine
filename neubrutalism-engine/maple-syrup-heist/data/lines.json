@@ -1,0 +1,43 @@
+{
+ "duration": 41.315,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This heist stole $18.7 million of maple syrup.",
+   "start": 0.12,
+   "end": 4.122
+  },
+  {
+   "i": 1,
+   "text": "Quebec produces over 70 percent of the world's maple syrup and guards its surplus in a massive strategic reserve.",
+   "start": 4.242,
+   "end": 11.297
+  },
+  {
+   "i": 2,
+   "text": "Between 2011 and 2012, insiders snuck unmarked barrels from a Quebec warehouse to a remote sugar shack.",
+   "start": 11.417,
+   "end": 19.692
+  },
+  {
+   "i": 3,
+   "text": "They siphoned nearly 3,000 tons of syrup from 9,571 barrels, refilled them with water, and stacked them back inside.",
+   "start": 19.812,
+   "end": 29.034
+  },
+  {
+   "i": 4,
+   "text": "A July 2012 inspector finally noticed the weight mismatch, sparking arrests across Canada and the United States.",
+   "start": 29.154,
+   "end": 37.469
+  },
+  {
+   "i": 5,
+   "text": "Police launched the stickiest investigation in history after",
+   "start": 37.589,
+   "end": 41.015
+  }
+ ]
+}

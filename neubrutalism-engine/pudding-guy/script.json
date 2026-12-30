@@ -1,0 +1,34 @@
+{
+  "title": "The Pudding Guy Who Flew Free Forever",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "lead": 0.16,
+  "outro": 0.24,
+  "gap": 0.14,
+  "music": "none",
+  "lines": [
+    {
+      "text": "This engineer bought 12,150 pudding cups to fly free."
+    },
+    {
+      "text": "In May 1999, civil engineer David Phillips spotted a Healthy Choice promo offering 1,000 air miles per ten barcodes."
+    },
+    {
+      "text": "He raided ten California stores, spending $3,140 on 25-cent pudding cups and claiming he was prepping for Y2K."
+    },
+    {
+      "text": "Unable to peel every label himself, he donated the pudding to the Salvation Army so volunteers cut the codes."
+    },
+    {
+      "text": "He collected 1,253,000 frequent-flyer miles, lifetime Gold status, and an $815 tax write-off."
+    },
+    {
+      "text": "Corporate marketers panicked about fine print after"
+    }
+  ],
+  "quality": {
+    "format": "character-story"
+  },
+  "captionPaging": "pause-aware",
+  "foley": true
+}

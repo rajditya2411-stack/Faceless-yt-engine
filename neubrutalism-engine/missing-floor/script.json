@@ -1,0 +1,55 @@
+{
+  "title": "The Missing Floor",
+  "voice": "am_fenrir",
+  "speed": 1.03,
+  "lead": 0.14,
+  "outro": 0.20,
+  "gap": 0.25,
+  "music": "none",
+  "foley": true,
+  "quality": {
+    "format": "characterless"
+  },
+  "lines": [
+    {
+      "text": "Every night at exactly 2:13, the elevator in my building stops on the thirteenth floor.",
+      "gap": 0.30
+    },
+    {
+      "text": "There's just one problem.",
+      "gap": 0.28
+    },
+    {
+      "text": "My building only has twelve floors.",
+      "gap": 0.38
+    },
+    {
+      "text": "Yesterday, I finally got inside and waited.",
+      "gap": 0.32
+    },
+    {
+      "text": "At 2:13, the elevator started moving up.",
+      "gap": 0.32
+    },
+    {
+      "text": "The doors opened.",
+      "gap": 0.38
+    },
+    {
+      "text": "There was a hallway, twelve apartments, and a bulletin board.",
+      "gap": 0.30
+    },
+    {
+      "text": "Pinned to it was a missing person poster.",
+      "gap": 0.34
+    },
+    {
+      "text": "It had my picture.",
+      "gap": 0.38
+    },
+    {
+      "text": "And tomorrow's date.",
+      "gap": 0.20
+    }
+  ]
+}
