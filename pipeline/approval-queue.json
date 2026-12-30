@@ -489,11 +489,13 @@
       "revision": "v1",
       "video": "trial vids/dexon--adalflow-pypi-backdoor--render-jnuz3_9y.mp4",
       "sha256": "d76ba4dd152d821c55b58a704d1935e2c923539a132635bd09f2c40f3b35b7b4",
-      "sie_feedback_sha256": "4015a4874472cc373d289b28608b1ad71d79e4e3acf3327c0d54005e4b053c56",
-      "status": "unapproved",
-      "approved": false,
+      "sie_feedback_sha256": "f4f9aa99b1895c94c4eec4572fc72b85c246e9557769df5bf6d50488f5582657",
+      "status": "approved",
+      "approved": true,
       "created_at": "2026-12-30T13:11:00+00:00",
-      "notes": "DEXON serious tone supply-chain short, 1.14x Habib (38.501s, ~173 WPM, 110 spoken words), 6 real 2x SS (The Hacker News, GitHub SylphAI-Inc/AdalFlow, StepSecurity Compromised/Steals/Persistence/Recovery), bespoke import->4-vault drain + zzzz_adlrt.pth strike, 0 generated AI B-roll, graphics 100.0 / editing 100.0 / motion 88.89 / widgets 87.5, -13.9 LUFS / -2.2 dBFS TP, blackdetect 0."
+      "notes": "DEXON serious tone supply-chain short, 1.14x Habib (38.501s, ~173 WPM, 110 spoken words), 6 real 2x SS (The Hacker News, GitHub SylphAI-Inc/AdalFlow, StepSecurity Compromised/Steals/Persistence/Recovery), bespoke import->4-vault drain + zzzz_adlrt.pth strike, 0 generated AI B-roll, graphics 100.0 / editing 100.0 / motion 88.89 / widgets 87.5, -13.9 LUFS / -2.2 dBFS TP, blackdetect 0. UPLOADED, PROMOTED & PINNED as new active DEXON boundary (gateway/lessons.md).",
+      "promoted_path": "dexon vids/adalflow-pypi-backdoor.mp4",
+      "resolved_at": "2026-12-30T13:17:07.115353+00:00"
     }
   ]
 }
