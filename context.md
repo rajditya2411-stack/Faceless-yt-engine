@@ -1,9 +1,24 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2026-12-31 (End-of-Day Handoff — Start Here Next Chat)
+
+- **Completed & SIE-approved today (2026-12-31, both moved to `dexon vids/`, removed from `trial vids/`):**
+  - `demon-slayer-ai-movie` (`render-tpyujalx`, commit `d7cc227`): Quadruple `100.0`, `findings: []`, `39.333 s`, `1.12×` Habib VO.
+  - `gods-dont-give-gifts` (`render-31hqg53t`, commit `935f450`): `graphics 100.0` / `motion 100.0` / `editing 100.0` / `widgets 66.67` (`2` benign top-band continuity advisories dismissed & SIE-recorded, `model_eligible: true`, `32` checks), `42.236 s`, `1.20×` Habib VO, `-14.0 LUFS / -1.5 dBFS TP`.
+- **Next build ready (waiting for Habib VO in `Dexon vns/`):**
+  - **NSA / CISA / NIST Dec 30, 2026 Post-Quantum Cryptography Urgent Warning** — `112`-word script already drafted & fact-checked (`P-256` & `Ed25519` deprecated immediately → disallowed after **Dec 31, 2027**, 8 years early; AI labs math weaknesses; HNDL; no immediate widespread threat).
+  - **Other queued topics:** Decepticon AI (`github.com/BitterSecurity/Decepticon`), optional ECHO Video #1 Shorts (**Clip 4 *20-Second Wall***, **Bridge #3 *If–Then Switch***).
+- **Rolling 5-project window (`minimalism-engine/`):** `papercut-ai-chain`, `adalflow-pypi-backdoor`, `google-gemini-breach`, `demon-slayer-ai-movie`, `gods-dont-give-gifts` → **rotate `papercut-ai-chain` into `ARCHIVE.md` and delete before creating the next project.**
+- **Active DEXON boundary:** `adalflow-pypi-backdoor` (`render-jnuz3_9y`, pinned in `gateway/lessons.md`).
+- **Reusable fix from today:** `drawClippedSlab()` (`gods-dont-give-gifts/story.js`) clips text inside expanding bars to prevent pre-slam ghosting; always check `PAL.bg`/`PAL.evidenceInk` (`#111110`) vs `PAL.ink` (`#FFFFFF`), `captionOwner: 'ordinary' | 'motion'`, and `at:`.
+- **Trial & queue state:** `trial vids/` has **`1` unapproved item left** (`echo--clip1-blank-page-threat--9x16.mp4`). **`0` `.mp4` files** inside all active engine folders.
+- **Google Flow 1-week trial (`2026-12-30` → `2027-01-07`):** Review verdict due **`2027-01-07`** (logged in `context.md` only — not embedded in `SKILL.md`/`AGENTS.md`).
+- **Local untracked file:** `combined-readme.md` (code-verified architecture blueprint of private repos `Cosmo-brain`/`Mindmap` and `AGENT-RELAY`/`Agentrelay` v2.0.0, zero secrets) — left untracked for sharing with friend.
+
 ## 2026-12-31 (Latest) — DEXON *Gods Don't Give Gifts — First AI Theatrical Movie Rejected by Oscars* UPLOADED & PROMOTED (`render-31hqg53t`)
 
 - **Promoted in `dexon vids/` (removed from `trial vids/`):** [dexon vids/gods-dont-give-gifts.mp4](dexon%20vids/gods-dont-give-gifts.mp4) (`11,159,675 B`, `42.236 s`, `1,267` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.20×` Habib VO → ~`181 WPM`**, `128` Whisper words). Approved & SIE-approved.
-- **Hashes:** Video SHA-256 `75f1e897cb53672c4a5bd87ab7ff40ac5c06ee16b9614321e5b5b960316992e2` · `sie-feedback.json` SHA-256 `a159fbf511515ee4376776436744e5f12577f66cf1a01391fe4e7ce763390b1b`
+- **Hashes:** Video SHA-256 `75f1e897cb53672c4a5bd87ab7ff40ac5c06ee16b9614321e5b5b960316992e2` · `sie-feedback.json` SHA-256 `1403a5555bc5260b975b68b162b841d64b333af48d334c06bb77acf14b614cb5` (dismissed both benign advisories, `resolved_checks: 2`, `model_eligible: true`)
 - **Scores & QC:** **`graphics 100.0 (27/27)`**, **`motion 100.0 (8/8)`**, **`editing 100.0 (4/4)`**, `widgets 66.67 (4/6; 2 benign top-band editorial-continuity advisories on S07/S08)`, **`rounded_paths_observed: 0`**, **`caption_issues: []`**, **`-14.0 LUFS / -1.5 dBFS TP / LRA: 2.0 LU`**, **`blackdetect: 0`**, `hook_lead: 0.04 s`, `loop_silence: 0.416 s`.
 - **Visuals & Audio:** 9-scene `Dark ↔ Beige ↔ White` cut, **0 generated AI B-roll**, 6 real 2× retina primary captures (*IndieWire* Nov 23 Oscar ruling + crew paragraph + Dec 10 review, *Wikipedia* real theatrical poster + lead, *The Numbers* `107 min` / `Jan 22, 2027`), bespoke `100%` AI meter (`S02`), `35+` Cobalt crew dot-matrix + `10 MO` bar (`S05`), `≥ 75%` vs `100% AI` eligibility gate (`S07`), clipped-text split-verdict closer (`S09`, zero pre-slam ghosting!). BGM: `dexon_newsroom` (`-21.5 dB`) → `dexon_verdict` (`@ 27.5 s`, `-20.0 dB`) + `31` un-ducked Type-2 SFX cues.
 - **Retention:** Rotated `umber-finch` into `minimalism-engine/ARCHIVE.md` (rolling 5-project window preserved). **`0` `.mp4` files inside all active engine folders.**
