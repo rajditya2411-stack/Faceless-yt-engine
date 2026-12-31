@@ -1,0 +1,1002 @@
+{
+  "title": "DEXON | Gods Don't Give Gifts — First AI Movie in U.S. Theaters Rejected by Oscars",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "google-gemini-breach",
+      "demon-slayer-ai-movie"
+    ]
+  },
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [
+      "alert_rejection",
+      "stat_growth_chart",
+      "timeline_span"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "movie",
+      "real",
+      "theaters",
+      "Oscars",
+      "animation",
+      "called",
+      "Gods",
+      "Don't",
+      "Give",
+      "Gifts",
+      "theatrical",
+      "feature",
+      "generated",
+      "visuals",
+      "Zack",
+      "London",
+      "online",
+      "Gossip",
+      "Goblin",
+      "Fable",
+      "Studio",
+      "runs",
+      "wide",
+      "January",
+      "22nd",
+      "twist",
+      "wasn't",
+      "guy",
+      "typing",
+      "prompt",
+      "humans",
+      "voice",
+      "actors",
+      "composers",
+      "editors",
+      "working",
+      "Critics",
+      "tore",
+      "apart",
+      "IndieWire",
+      "called",
+      "amateurish",
+      "tediously",
+      "Academy",
+      "ruled",
+      "ineligible",
+      "Best",
+      "Animated",
+      "Feature",
+      "saying",
+      "movement",
+      "human",
+      "means",
+      "studio",
+      "appealing",
+      "future",
+      "cinema",
+      "world's",
+      "expensive",
+      "tech",
+      "demo"
+    ]
+  },
+  "beats": [
+    {
+      "text": "An AI movie just hit real U.S. theaters — and the Oscars already rejected it from animation.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "alert_rejection",
+          "category": "notifications",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:rejected",
+          "recommended_widgets": [
+            "notificationToast",
+            "trendPill",
+            "speechBubble"
+          ],
+          "widget_cooldowns": {},
+          "note": "High-contrast conflict/alert beat.",
+          "span": [
+            65,
+            73
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "movie",
+          "stem": "movie",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            11
+          ]
+        },
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            25
+          ]
+        },
+        {
+          "token": "theaters",
+          "stem": "theater",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            39
+          ]
+        },
+        {
+          "token": "Oscars",
+          "stem": "oscar",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            56
+          ]
+        },
+        {
+          "token": "animation",
+          "stem": "animation",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            91
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet07_cognitive_hard_cut",
+          "reason": "action:show state changing",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "hit",
+          "action": "show the physical action",
+          "span": [
+            17,
+            20
+          ]
+        },
+        {
+          "token": "rejected",
+          "action": "show state changing",
+          "span": [
+            65,
+            73
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.96,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It's called Gods Don't Give Gifts — the first theatrical feature with 100 percent AI-generated visuals.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "100 percent",
+          "span": [
+            70,
+            81
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            11
+          ]
+        },
+        {
+          "token": "Gods",
+          "stem": "god",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "token": "Don't",
+          "stem": "dont",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            22
+          ]
+        },
+        {
+          "token": "Give",
+          "stem": "give",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            27
+          ]
+        },
+        {
+          "token": "Gifts",
+          "stem": "gift",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ]
+        },
+        {
+          "token": "theatrical",
+          "stem": "theatrical",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            56
+          ]
+        },
+        {
+          "token": "feature",
+          "stem": "feature",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            64
+          ]
+        },
+        {
+          "token": "generated",
+          "stem": "generat",
+          "status": "ONLINE / NEW",
+          "span": [
+            85,
+            94
+          ]
+        },
+        {
+          "token": "visuals",
+          "stem": "visual",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            102
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_motion_mask",
+          "reason": "stem:it's called",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.66,
+        "end": 10.62,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Made by Zack London, known online as Gossip Goblin, with Fable Studio, it runs 107 minutes and opens wide January 22nd.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "107 minutes",
+          "span": [
+            79,
+            90
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Zack",
+          "stem": "zack",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            12
+          ]
+        },
+        {
+          "token": "London",
+          "stem": "london",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            19
+          ]
+        },
+        {
+          "token": "online",
+          "stem": "online",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            33
+          ]
+        },
+        {
+          "token": "Gossip",
+          "stem": "gossip",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            43
+          ]
+        },
+        {
+          "token": "Goblin",
+          "stem": "goblin",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ]
+        },
+        {
+          "token": "Fable",
+          "stem": "fable",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            62
+          ]
+        },
+        {
+          "token": "Studio",
+          "stem": "studio",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ]
+        },
+        {
+          "token": "runs",
+          "stem": "run",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            78
+          ]
+        },
+        {
+          "token": "wide",
+          "stem": "wide",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            105
+          ]
+        },
+        {
+          "token": "January",
+          "stem": "january",
+          "status": "ONLINE / NEW",
+          "span": [
+            106,
+            113
+          ]
+        },
+        {
+          "token": "22nd",
+          "stem": "22nd",
+          "status": "ONLINE / NEW",
+          "span": [
+            114,
+            118
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "opens",
+          "action": "show the physical action",
+          "span": [
+            95,
+            100
+          ]
+        }
+      ],
+      "choreography": [
+        {
+          "id": "motion_reveal",
+          "category": "motion",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:opened",
+          "recommended_widgets": [
+            "cueReveal",
+            "maskedEditorialReveal"
+          ],
+          "widget_cooldowns": {},
+          "note": "Start the entrance on the spoken reveal cue.",
+          "span": [
+            95,
+            100
+          ],
+          "score": 10,
+          "role": "choreography",
+          "timing": {
+            "start": 16.28,
+            "end": 16.5,
+            "precision": "word"
+          }
+        }
+      ],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 11.16,
+        "end": 18.06,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "But here's the twist. It wasn't one guy typing a prompt.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "twist",
+          "stem": "twist",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            20
+          ]
+        },
+        {
+          "token": "wasn't",
+          "stem": "wasnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ]
+        },
+        {
+          "token": "guy",
+          "stem": "guy",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            39
+          ]
+        },
+        {
+          "token": "typing",
+          "stem": "typ",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            46
+          ]
+        },
+        {
+          "token": "prompt",
+          "stem": "prompt",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 18.22,
+        "end": 20.78,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It took over 30 humans — voice actors, composers, and editors — working for 10 months.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "10 months",
+          "span": [
+            76,
+            85
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "humans",
+          "stem": "human",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            22
+          ]
+        },
+        {
+          "token": "voice",
+          "stem": "voice",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ]
+        },
+        {
+          "token": "actors",
+          "stem": "actor",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ]
+        },
+        {
+          "token": "composers",
+          "stem": "composer",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            48
+          ]
+        },
+        {
+          "token": "editors",
+          "stem": "editor",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            61
+          ]
+        },
+        {
+          "token": "working",
+          "stem": "work",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            71
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.14,
+        "end": 25.76,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Critics still tore it apart. IndieWire called it \"amateurish and tediously told.\"",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Critics",
+          "stem": "critic",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            7
+          ]
+        },
+        {
+          "token": "tore",
+          "stem": "tore",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "token": "apart",
+          "stem": "apart",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            27
+          ]
+        },
+        {
+          "token": "IndieWire",
+          "stem": "indiewire",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            38
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            45
+          ]
+        },
+        {
+          "token": "amateurish",
+          "stem": "amateurish",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            60
+          ]
+        },
+        {
+          "token": "tediously",
+          "stem": "tediously",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            74
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.8,
+        "end": 30.0,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then the Academy ruled it ineligible for Best Animated Feature — saying movement must be made \"by any human means.\"",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Academy",
+          "stem": "academy",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            16
+          ]
+        },
+        {
+          "token": "ruled",
+          "stem": "rul",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            22
+          ]
+        },
+        {
+          "token": "ineligible",
+          "stem": "ineligible",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            36
+          ]
+        },
+        {
+          "token": "Best",
+          "stem": "best",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            45
+          ]
+        },
+        {
+          "token": "Animated",
+          "stem": "animat",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            54
+          ]
+        },
+        {
+          "token": "Feature",
+          "stem": "feature",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            62
+          ]
+        },
+        {
+          "token": "saying",
+          "stem": "say",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            71
+          ]
+        },
+        {
+          "token": "movement",
+          "stem": "movement",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            80
+          ]
+        },
+        {
+          "token": "human",
+          "stem": "human",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            107
+          ]
+        },
+        {
+          "token": "means",
+          "stem": "mean",
+          "status": "ONLINE / NEW",
+          "span": [
+            108,
+            113
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.58,
+        "end": 35.56,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Now the studio is appealing. So is this the future of cinema — or just the world's most expensive tech demo?",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "studio",
+          "stem": "studio",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            14
+          ]
+        },
+        {
+          "token": "appealing",
+          "stem": "appeal",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            27
+          ]
+        },
+        {
+          "token": "future",
+          "stem": "future",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ]
+        },
+        {
+          "token": "cinema",
+          "stem": "cinema",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ]
+        },
+        {
+          "token": "world's",
+          "stem": "world",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            82
+          ]
+        },
+        {
+          "token": "expensive",
+          "stem": "expensive",
+          "status": "ONLINE / NEW",
+          "span": [
+            88,
+            97
+          ]
+        },
+        {
+          "token": "tech",
+          "stem": "tech",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            102
+          ]
+        },
+        {
+          "token": "demo",
+          "stem": "demo",
+          "status": "ONLINE / NEW",
+          "span": [
+            103,
+            107
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 36.1,
+        "end": 41.86,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 14,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 7,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

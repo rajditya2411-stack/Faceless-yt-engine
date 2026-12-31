@@ -528,6 +528,20 @@
       "notes": "DEXON serious tone AI film controversy short, 1.12x Habib (39.333s, ~171 WPM, 112 words), 3 real 2x press captures (TheWrap Dec 28, Cartoon Brew, Animation Magazine Dec 29), bespoke ~$2,000 / 1,519 / 4K stack (Kling 4.5 / Claude / Antigravity / Suno), rolling 17.0M+ counter, slashed X & YouTube takedown plates, @EZJIE2 quote card, 3 open kinetic beats, 0 generated AI B-roll, Quadruple 100.0, findings: [], -14.0 LUFS / -2.4 dBFS TP, blackdetect 0. UPLOADED, PROMOTED & SIE-approved.",
       "promoted_path": "dexon vids/demon-slayer-ai-movie.mp4",
       "resolved_at": "2026-12-31T09:01:06.319638+00:00"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "gods-dont-give-gifts",
+      "project": "gods-dont-give-gifts",
+      "packet": "minimalism-engine/gods-dont-give-gifts/renders/gateway/render-31hqg53t",
+      "revision": "v1",
+      "video": "trial vids/dexon--gods-dont-give-gifts--render-31hqg53t.mp4",
+      "sha256": "75f1e897cb53672c4a5bd87ab7ff40ac5c06ee16b9614321e5b5b960316992e2",
+      "sie_feedback_sha256": "a159fbf511515ee4376776436744e5f12577f66cf1a01391fe4e7ce763390b1b",
+      "status": "unapproved",
+      "approved": false,
+      "created_at": "2026-12-31T09:46:29.543875+00:00",
+      "notes": "DEXON serious tone AI cinema/Oscars short, 1.20x Habib (42.236s, 128 Whisper words), 6 real 2x press captures (IndieWire Nov 23 + crew + Dec 10 review, Wikipedia poster/lead, The Numbers), 0 AI B-roll, graphics 100.0 / motion 100.0 / editing 100.0 / widgets 66.67 (2 benign S07/S08 top-band continuity advisories), rounded_paths 0, -14.0 LUFS / -1.5 dBFS TP, blackdetect 0."
     }
   ]
 }

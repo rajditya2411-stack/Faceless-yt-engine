@@ -62,12 +62,6 @@
     },
     {
       "engine": "minimalism",
-      "video": "trial vids/minimalism--obscura--staging.mp4",
-      "project": "minimalism-engine/obscura",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
       "video": "trial vids/minimalism--gpt-6-2-cyber--staging.mp4",
       "project": "minimalism-engine/gpt-6-2-cyber",
       "candidate": ""
@@ -89,6 +83,12 @@
       "video": "trial vids/minimalism--demon-slayer-ai-movie--staging.mp4",
       "project": "minimalism-engine/demon-slayer-ai-movie",
       "candidate": "minimalism-engine/demon-slayer-ai-movie/renders/gateway/render-tpyujalx"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--gods-dont-give-gifts--staging.mp4",
+      "project": "minimalism-engine/gods-dont-give-gifts",
+      "candidate": "minimalism-engine/gods-dont-give-gifts/renders/gateway/render-31hqg53t"
     }
   ],
   "retiring": []

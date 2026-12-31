@@ -1,0 +1,53 @@
+{
+ "duration": 42.236,
+ "lines": [
+  {
+   "i": 0,
+   "text": "An AI movie just hit real U.S. theaters \u2014 and the Oscars already rejected it from animation.",
+   "start": 0.04,
+   "end": 4.96
+  },
+  {
+   "i": 1,
+   "text": "It's called Gods Don't Give Gifts \u2014 the first theatrical feature with 100 percent AI-generated visuals.",
+   "start": 5.66,
+   "end": 10.62
+  },
+  {
+   "i": 2,
+   "text": "Made by Zack London, known online as Gossip Goblin, with Fable Studio, it runs 107 minutes and opens wide January 22nd.",
+   "start": 11.16,
+   "end": 18.06
+  },
+  {
+   "i": 3,
+   "text": "But here's the twist. It wasn't one guy typing a prompt.",
+   "start": 18.22,
+   "end": 20.78
+  },
+  {
+   "i": 4,
+   "text": "It took over 30 humans \u2014 voice actors, composers, and editors \u2014 working for 10 months.",
+   "start": 21.14,
+   "end": 25.76
+  },
+  {
+   "i": 5,
+   "text": "Critics still tore it apart. IndieWire called it \"amateurish and tediously told.\"",
+   "start": 25.8,
+   "end": 30.0
+  },
+  {
+   "i": 6,
+   "text": "Then the Academy ruled it ineligible for Best Animated Feature \u2014 saying movement must be made \"by any human means.\"",
+   "start": 30.58,
+   "end": 35.56
+  },
+  {
+   "i": 7,
+   "text": "Now the studio is appealing. So is this the future of cinema \u2014 or just the world's most expensive tech demo?",
+   "start": 36.1,
+   "end": 41.86
+  }
+ ]
+}

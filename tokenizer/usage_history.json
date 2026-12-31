@@ -1,26 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "spotlight-effect",
-      "engine": "echo",
-      "archetypes": [
-        "echo_kinetic_04a_masked_wipe",
-        "echo_sheet03_dual_track_chrono_ruler",
-        "echo_sheet08_signal_marker_caption",
-        "echo_sheet05_staggered_parsing",
-        "echo_brain_replay",
-        "echo_kinetic_04b_wiper_underline",
-        "echo_sheet03_matched_specimens_card",
-        "echo_kinetic_02b_split_compare",
-        "echo_sheet04_research_source_crop",
-        "echo_kinetic_01a_velocity_pop",
-        "echo_kinetic_03b_stamp_reframe",
-        "echo_sheet08_two_thought_reveal_caption",
-        "echo_kinetic_03a_strike_replace",
-        "echo_kinetic_05b_opposing_lockup"
-      ]
-    },
-    {
       "video_id": "ben-franklin-effect",
       "engine": "echo",
       "archetypes": [
@@ -212,6 +192,13 @@
     },
     {
       "video_id": "demon-slayer-ai-movie",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "gods-dont-give-gifts",
       "engine": "minimalism",
       "archetypes": [
         "card"

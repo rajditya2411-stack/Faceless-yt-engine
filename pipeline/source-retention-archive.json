@@ -87,5 +87,12 @@
     "project": "minimalism-engine/ai-startup-graveyard",
     "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc",
     "sources": {}
+  },
+  {
+    "engine": "minimalism",
+    "video": "trial vids/minimalism--obscura--staging.mp4",
+    "project": "minimalism-engine/obscura",
+    "candidate": "",
+    "sources": {}
   }
 ]

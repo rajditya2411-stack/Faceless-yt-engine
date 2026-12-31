@@ -1,0 +1,103 @@
+{
+  "entries": [
+    {
+      "file": "ss-iw-oscar-head.png",
+      "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "781f0bde4e6a74f3267fb354d4be0a84cab578cbb5b51fe0bba98bf2e18dfd91",
+      "source_dims": [2560, 1440],
+      "crop_rect": [144, 950, 1574, 490],
+      "shot": "S01_hook",
+      "purpose": "IndieWire Nov 23 headline + gas-mask movie still",
+      "redactions": ["cookie/ad/sticky overlays hidden or cropped"]
+    },
+    {
+      "file": "ss-wikipedia.png",
+      "url": "https://en.wikipedia.org/wiki/Gods_Don%27t_Give_Gifts",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "97ae8efa90b8a568ab0a4e80ca809e23e1967c9c37567a5d0a94ab177a0752e4",
+      "source_dims": [2560, 1440],
+      "crop_rect": [1472, 500, 500, 742],
+      "shot": "S02_title",
+      "purpose": "Real theatrical release poster inside Wikipedia infobox",
+      "redactions": ["cropped strictly to poster frame"]
+    },
+    {
+      "file": "ss-wikipedia.png",
+      "url": "https://en.wikipedia.org/wiki/Gods_Don%27t_Give_Gifts",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "97ae8efa90b8a568ab0a4e80ca809e23e1967c9c37567a5d0a94ab177a0752e4",
+      "source_dims": [2560, 1440],
+      "crop_rect": [500, 405, 920, 470],
+      "shot": "S03_creator",
+      "purpose": "Wikipedia lead: Zack London / Gossip Goblin / Fable Studio",
+      "redactions": ["sidebar/top nav cropped out"]
+    },
+    {
+      "file": "ss-thenumbers.png",
+      "url": "https://www.the-numbers.com/movie/Gods-Dont-Give-Gifts-(2026)",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "e8f811bceb29f8eea98962f32edbb378c047308ee8dfdc1446b0326b62dc94e3",
+      "source_dims": [2560, 1440],
+      "crop_rect": [100, 380, 1420, 470],
+      "shot": "S03_creator",
+      "purpose": "The Numbers Movie Details: 107 minutes & January 22nd, 2027 wide release",
+      "redactions": ["right sidebar/footer cropped out"]
+    },
+    {
+      "file": "ss-iw-crew.png",
+      "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+      "captured_at": "2026-12-31T09:34:00+00:00",
+      "sha256": "b7f1be06e782cf13596a5bc8b8be3e0af9ec77d8021dd163d8fd62c85be3b048",
+      "source_dims": [2560, 1440],
+      "crop_rect": [260, 500, 1340, 420],
+      "shot": "S05_humans",
+      "purpose": "IndieWire paragraph: human team 30-35 people, composer, foley artist, voice actors",
+      "redactions": ["sticky nav & right sidebar/ad cropped out"]
+    },
+    {
+      "file": "ss-iw-review-head.png",
+      "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "e00a9bf4dc1441aa5c0ee8cb6f6a46517b31b758ec4d7f90f289dee4c68ab158",
+      "source_dims": [2560, 1440],
+      "crop_rect": [120, 390, 1620, 1050],
+      "shot": "S06_critics",
+      "purpose": "IndieWire Dec 10 film review headline + cyborg movie still",
+      "redactions": ["right sidebar cropped out"]
+    },
+    {
+      "file": "ss-iw-review-quote.png",
+      "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "ece26d5579ad8ca17af9ed72ec59d2dc9c1113b4c5f9224139b1106d334dfb14",
+      "source_dims": [2560, 1440],
+      "crop_rect": [260, 420, 1340, 520],
+      "shot": "S06_critics",
+      "purpose": "IndieWire review quote: amateurish and tediously told",
+      "redactions": ["audio player, related stories & sidebar cropped out"]
+    },
+    {
+      "file": "ss-iw-oscar-quote.png",
+      "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "ebff29fb0dca4f9a965c3184b11eba5d2778bd1ead4ed65ca95ea03c77403b5f",
+      "source_dims": [2560, 1440],
+      "crop_rect": [260, 260, 1340, 740],
+      "shot": "S07_academy",
+      "purpose": "Academy Best Animated Feature verbatim rule: by any human means",
+      "redactions": ["sticky nav & sidebar cropped out"]
+    },
+    {
+      "file": "ss-iw-oscar-quote.png",
+      "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+      "captured_at": "2026-12-31T09:32:00+00:00",
+      "sha256": "ebff29fb0dca4f9a965c3184b11eba5d2778bd1ead4ed65ca95ea03c77403b5f",
+      "source_dims": [2560, 1440],
+      "crop_rect": [260, 1020, 1340, 390],
+      "shot": "S08_appeal",
+      "purpose": "Edward Saatchi / Fable appeal & Apollo 10 1/2 precedent",
+      "redactions": ["sticky nav & sidebar cropped out"]
+    }
+  ]
+}

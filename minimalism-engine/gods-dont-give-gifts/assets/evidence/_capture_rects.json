@@ -1,0 +1,238 @@
+{
+  "official": {
+    "file": "ss-official.png",
+    "url": "https://godsdontgivegifts.com/",
+    "sha256": "27aa63a8cc6f4eba7be047e901d6a857b15d99f38709ff8992ae329d1f4dc8c5",
+    "bytes": 144530,
+    "scroll_y": 0,
+    "rects": {}
+  },
+  "futurism": {
+    "file": "ss-futurism.png",
+    "url": "https://futurism.com/future-society/review-fully-ai-movie-theaters",
+    "sha256": "72fccbe2f4ca1b3cb0f02c5bca47825d07f01ee5044ba093ac3a9f0f7479c0d7",
+    "bytes": 671942,
+    "scroll_y": 0,
+    "rects": {
+      "First Fully AI Movie": [
+        [
+          904,
+          708,
+          577,
+          112
+        ]
+      ],
+      "US Theaters": [
+        [
+          2053,
+          708,
+          374,
+          112
+        ]
+      ],
+      "Yikes": [
+        [
+          589,
+          804,
+          170,
+          112
+        ]
+      ]
+    }
+  },
+  "iw_oscar_head": {
+    "file": "ss-iw-oscar-head.png",
+    "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+    "sha256": "781f0bde4e6a74f3267fb354d4be0a84cab578cbb5b51fe0bba98bf2e18dfd91",
+    "bytes": 1221367,
+    "scroll_y": 0,
+    "rects": {
+      "Gods Don\u2019t Give Gifts": [
+        [
+          470,
+          460,
+          828,
+          104
+        ]
+      ],
+      "Gods Don't Give Gifts": [],
+      "Ineligible": [
+        [
+          1674,
+          460,
+          368,
+          104
+        ]
+      ],
+      "Animated Feature Oscar": [
+        [
+          843,
+          552,
+          942,
+          104
+        ]
+      ]
+    }
+  },
+  "iw_oscar_quote": {
+    "file": "ss-iw-oscar-quote.png",
+    "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+    "sha256": "ebff29fb0dca4f9a965c3184b11eba5d2778bd1ead4ed65ca95ea03c77403b5f",
+    "bytes": 550629,
+    "scroll_y": 1547,
+    "rects": {
+      "by any human means": [
+        [
+          1181,
+          495,
+          349,
+          42
+        ]
+      ],
+      "illusion of life": [
+        [
+          321,
+          495,
+          217,
+          42
+        ]
+      ],
+      "appeal": [
+        [
+          321,
+          1167,
+          105,
+          42
+        ],
+        [
+          1335,
+          1279,
+          123,
+          42
+        ]
+      ]
+    }
+  },
+  "iw_review_head": {
+    "file": "ss-iw-review-head.png",
+    "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/",
+    "sha256": "e00a9bf4dc1441aa5c0ee8cb6f6a46517b31b758ec4d7f90f289dee4c68ab158",
+    "bytes": 1044607,
+    "scroll_y": 0,
+    "rects": {
+      "Pure Misery": [],
+      "AI-Generated Movie": [
+        [
+          1939,
+          460,
+          121,
+          104
+        ],
+        [
+          144,
+          552,
+          667,
+          104
+        ]
+      ]
+    }
+  },
+  "iw_review_quote": {
+    "file": "ss-iw-review-quote.png",
+    "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/",
+    "sha256": "ece26d5579ad8ca17af9ed72ec59d2dc9c1113b4c5f9224139b1106d334dfb14",
+    "bytes": 843571,
+    "scroll_y": 869,
+    "rects": {
+      "amateurish and tediously told": [
+        [
+          365,
+          783,
+          474,
+          42
+        ]
+      ],
+      "without flow": [
+        [
+          1113,
+          783,
+          200,
+          42
+        ]
+      ]
+    }
+  },
+  "the_numbers": {
+    "file": "ss-thenumbers.png",
+    "url": "https://www.the-numbers.com/movie/Gods-Dont-Give-Gifts-(2026)",
+    "sha256": "e8f811bceb29f8eea98962f32edbb378c047308ee8dfdc1446b0326b62dc94e3",
+    "bytes": 178095,
+    "scroll_y": 462,
+    "rects": {
+      "107 minutes": [
+        [
+          560,
+          703,
+          153,
+          32
+        ]
+      ],
+      "January 22, 2027": [],
+      "January 22": [
+        [
+          560,
+          517,
+          139,
+          32
+        ]
+      ]
+    }
+  },
+  "wikipedia": {
+    "file": "ss-wikipedia.png",
+    "url": "https://en.wikipedia.org/wiki/Gods_Don%27t_Give_Gifts",
+    "sha256": "97ae8efa90b8a568ab0a4e80ca809e23e1967c9c37567a5d0a94ab177a0752e4",
+    "bytes": 729622,
+    "scroll_y": 0,
+    "rects": {
+      "Zack London": [
+        [
+          1680,
+          1298,
+          163,
+          32
+        ],
+        [
+          1680,
+          1351,
+          163,
+          32
+        ],
+        [
+          693,
+          479,
+          185,
+          34
+        ]
+      ],
+      "Gossip Goblin": [
+        [
+          923,
+          479,
+          201,
+          34
+        ]
+      ],
+      "Fable Studio": [
+        [
+          528,
+          635,
+          180,
+          34
+        ]
+      ],
+      "107 minutes": [],
+      "January 22, 2027": []
+    }
+  }
+}

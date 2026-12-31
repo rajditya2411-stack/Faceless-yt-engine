@@ -167,3 +167,8 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 25.17s · voice:elevenlabs_habib (1.18x) · sha:b64d27e8436e | **Output:** `dexon vids/antigravity-apps.mp4`
 - **Hook:** Google Antigravity Apps launch (5 official `antigravity.google` 2× screenshots, 0 generated B-roll).
 - **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-dofm88gp`). Rotated out for rolling 5-project window when `demon-slayer-ai-movie` entered.
+
+## `umber-finch` — DEXON | Umber Finch (`LiteLoaderCC` / Claude Device Check) (2026-12-31, `rotated`)
+- **Meta:** 41.61s · voice:elevenlabs_habib (1.22x) · sha:902c1d631170 | **Output:** `dexon vids/umber-finch.mp4`
+- **Hook:** Umber Finch AES padlock rail + live 153/136 64-cell telemetry matrix (Tom's Hardware + `LiteLoaderCC` GitHub, 0 generated B-roll).
+- **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-j8v_m3ar`). Rotated out for rolling 5-project window when `gods-dont-give-gifts` entered.

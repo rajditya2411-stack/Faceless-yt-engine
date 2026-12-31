@@ -1,0 +1,56 @@
+{
+  "title": "DEXON | Gods Don't Give Gifts — First AI Movie in U.S. Theaters Rejected by Oscars",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2026-12-31T09_21_57_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.2,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "dexon_newsroom",
+    "bed_gain_db": -21.5,
+    "start_s": 0.0,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 27.5,
+        "end": 44.0,
+        "gain_db": -20.0,
+        "fade": 0.45
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-gods-dont-give-gifts",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "An AI movie just hit real U.S. theaters — and the Oscars already rejected it from animation."
+    },
+    {
+      "text": "It's called Gods Don't Give Gifts — the first theatrical feature with 100 percent AI-generated visuals."
+    },
+    {
+      "text": "Made by Zack London, known online as Gossip Goblin, with Fable Studio, it runs 107 minutes and opens wide January 22nd."
+    },
+    {
+      "text": "But here's the twist. It wasn't one guy typing a prompt."
+    },
+    {
+      "text": "It took over 30 humans — voice actors, composers, and editors — working for 10 months."
+    },
+    {
+      "text": "Critics still tore it apart. IndieWire called it \"amateurish and tediously told.\""
+    },
+    {
+      "text": "Then the Academy ruled it ineligible for Best Animated Feature — saying movement must be made \"by any human means.\""
+    },
+    {
+      "text": "Now the studio is appealing. So is this the future of cinema — or just the world's most expensive tech demo?"
+    }
+  ]
+}
