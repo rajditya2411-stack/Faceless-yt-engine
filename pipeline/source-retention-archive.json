@@ -80,5 +80,12 @@
     "project": "minimalism-engine/us-chip-security-act",
     "candidate": "minimalism-engine/us-chip-security-act/renders/gateway/render-on2vaqf5",
     "sources": {}
+  },
+  {
+    "engine": "minimalism",
+    "video": "trial vids/minimalism--ai-startup-graveyard--staging.mp4",
+    "project": "minimalism-engine/ai-startup-graveyard",
+    "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc",
+    "sources": {}
   }
 ]

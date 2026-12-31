@@ -162,3 +162,8 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 43.97s · voice:elevenlabs_habib (1.18x) · sha:7fa113c931b3 | **Output:** `dexon vids/opus-5-6-sabotage.mp4`
 - **Hook:** Claude Opus 5.6 sabotage audit (TNW Dec 26 + METR Dec 22, 5 real 2× screenshots, zoom-highlight v2, 0 generated B-roll).
 - **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved v2 (`render-nrcr8t0h`). Rotated out for rolling 5-project window when `google-gemini-breach` entered.
+
+## `antigravity-apps` — DEXON | Google Antigravity Apps (2026-12-31, `rotated`)
+- **Meta:** 25.17s · voice:elevenlabs_habib (1.18x) · sha:b64d27e8436e | **Output:** `dexon vids/antigravity-apps.mp4`
+- **Hook:** Google Antigravity Apps launch (5 official `antigravity.google` 2× screenshots, 0 generated B-roll).
+- **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-dofm88gp`). Rotated out for rolling 5-project window when `demon-slayer-ai-movie` entered.

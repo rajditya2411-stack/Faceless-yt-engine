@@ -1,0 +1,931 @@
+{
+  "title": "DEXON | $2,000 AI Demon Slayer Movie — Wiped by Sony",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "alert_rejection": [
+      "opus-5-6-sabotage"
+    ],
+    "card": [
+      "google-gemini-breach"
+    ]
+  },
+  "summary": {
+    "total_beats": 9,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "finance_money_kpi"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "guy",
+      "Demon",
+      "Slayer",
+      "movie",
+      "Sony",
+      "wiped",
+      "internet",
+      "December",
+      "26th",
+      "creator",
+      "named",
+      "Ezjie",
+      "film",
+      "adapting",
+      "Demon",
+      "Slayer's",
+      "unreleased",
+      "final",
+      "arc",
+      "studio",
+      "animators",
+      "Kling",
+      "credits",
+      "Claude",
+      "Antigravity",
+      "Suno",
+      "stitching",
+      "clips",
+      "upscaled",
+      "Japanese",
+      "voices",
+      "blew",
+      "past",
+      "views",
+      "Sony",
+      "Music",
+      "Japan",
+      "plug",
+      "YouTube",
+      "Yes",
+      "copyrighted",
+      "Ezjie",
+      "admitted",
+      "ask",
+      "yourself",
+      "real",
+      "question",
+      "movies",
+      "slop",
+      "studio",
+      "panic"
+    ]
+  },
+  "beats": [
+    {
+      "text": "One guy just made a full Demon Slayer movie with AI in five days — and Sony wiped it off the internet.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "five days",
+          "span": [
+            55,
+            64
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "guy",
+          "stem": "guy",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            7
+          ]
+        },
+        {
+          "token": "Demon",
+          "stem": "demon",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            30
+          ]
+        },
+        {
+          "token": "Slayer",
+          "stem": "slayer",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            37
+          ]
+        },
+        {
+          "token": "movie",
+          "stem": "movie",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            43
+          ]
+        },
+        {
+          "token": "Sony",
+          "stem": "sony",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            75
+          ]
+        },
+        {
+          "token": "wiped",
+          "stem": "wip",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            81
+          ]
+        },
+        {
+          "token": "internet",
+          "stem": "internet",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            101
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 5.22,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On December 26th, a creator named Ezjie dropped a 103-minute film adapting Demon Slayer's unreleased final arc.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "103-minute",
+          "span": [
+            50,
+            60
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "26th",
+          "stem": "26th",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            16
+          ]
+        },
+        {
+          "token": "creator",
+          "stem": "creator",
+          "status": "ONLINE / NEW",
+          "span": [
+            20,
+            27
+          ]
+        },
+        {
+          "token": "named",
+          "stem": "nam",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            33
+          ]
+        },
+        {
+          "token": "Ezjie",
+          "stem": "ezjie",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ]
+        },
+        {
+          "token": "film",
+          "stem": "film",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            65
+          ]
+        },
+        {
+          "token": "adapting",
+          "stem": "adapt",
+          "status": "ONLINE / NEW",
+          "span": [
+            66,
+            74
+          ]
+        },
+        {
+          "token": "Demon",
+          "stem": "demon",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            80
+          ]
+        },
+        {
+          "token": "Slayer's",
+          "stem": "slayer",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            89
+          ]
+        },
+        {
+          "token": "unreleased",
+          "stem": "unreleas",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            100
+          ]
+        },
+        {
+          "token": "final",
+          "stem": "final",
+          "status": "ONLINE / NEW",
+          "span": [
+            101,
+            106
+          ]
+        },
+        {
+          "token": "arc",
+          "stem": "arc",
+          "status": "ONLINE / NEW",
+          "span": [
+            107,
+            110
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "dropped",
+          "action": "show change in magnitude",
+          "span": [
+            40,
+            47
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.82,
+        "end": 11.8,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "No studio. No animators.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "studio",
+          "stem": "studio",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            9
+          ]
+        },
+        {
+          "token": "animators",
+          "stem": "animator",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            23
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 12.28,
+        "end": 13.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Just about $2,000 in Kling credits, Claude, Antigravity, and Suno — stitching together 1,519 clips, upscaled to 4K with Japanese voices.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$2,000",
+          "span": [
+            11,
+            17
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Kling",
+          "stem": "kling",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            26
+          ]
+        },
+        {
+          "token": "credits",
+          "stem": "credit",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            34
+          ]
+        },
+        {
+          "token": "Claude",
+          "stem": "claude",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            42
+          ]
+        },
+        {
+          "token": "Antigravity",
+          "stem": "antigravity",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            55
+          ]
+        },
+        {
+          "token": "Suno",
+          "stem": "suno",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            65
+          ]
+        },
+        {
+          "token": "stitching",
+          "stem": "stitch",
+          "status": "ONLINE / NEW",
+          "span": [
+            68,
+            77
+          ]
+        },
+        {
+          "token": "clips",
+          "stem": "clip",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            98
+          ]
+        },
+        {
+          "token": "upscaled",
+          "stem": "upscal",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            108
+          ]
+        },
+        {
+          "token": "Japanese",
+          "stem": "japanese",
+          "status": "ONLINE / NEW",
+          "span": [
+            120,
+            128
+          ]
+        },
+        {
+          "token": "voices",
+          "stem": "voice",
+          "status": "ONLINE / NEW",
+          "span": [
+            129,
+            135
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.08,
+        "end": 22.78,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "It blew past 17 million views on X.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "blew",
+          "stem": "blew",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            7
+          ]
+        },
+        {
+          "token": "past",
+          "stem": "past",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            12
+          ]
+        },
+        {
+          "token": "views",
+          "stem": "view",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            29
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 23.28,
+        "end": 25.5,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then Sony Music Japan pulled the plug on both X and YouTube.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Sony",
+          "stem": "sony",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            9
+          ]
+        },
+        {
+          "token": "Music",
+          "stem": "music",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            15
+          ]
+        },
+        {
+          "token": "Japan",
+          "stem": "japan",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            21
+          ]
+        },
+        {
+          "token": "plug",
+          "stem": "plug",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        },
+        {
+          "token": "YouTube",
+          "stem": "youtube",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [
+        {
+          "token": "pulled",
+          "action": "show the physical action",
+          "span": [
+            22,
+            28
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.94,
+        "end": 28.94,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Yes, it was copyrighted IP — even Ezjie admitted that.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Yes",
+          "stem": "yes",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ]
+        },
+        {
+          "token": "copyrighted",
+          "stem": "copyright",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            23
+          ]
+        },
+        {
+          "token": "Ezjie",
+          "stem": "ezjie",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ]
+        },
+        {
+          "token": "admitted",
+          "stem": "admit",
+          "status": "ONLINE / NEW",
+          "span": [
+            40,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 29.38,
+        "end": 32.44,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "But ask yourself the real question.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "ask",
+          "stem": "ask",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            7
+          ]
+        },
+        {
+          "token": "yourself",
+          "stem": "yourself",
+          "status": "ONLINE / NEW",
+          "span": [
+            8,
+            16
+          ]
+        },
+        {
+          "token": "real",
+          "stem": "real",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            25
+          ]
+        },
+        {
+          "token": "question",
+          "stem": "question",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 32.72,
+        "end": 33.88,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "If AI movies are still \"slop,\" why did a billion-dollar studio panic in 48 hours?",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "billion-dollar",
+          "span": [
+            41,
+            55
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "48 hours",
+          "span": [
+            72,
+            80
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "movies",
+          "stem": "movy",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            12
+          ]
+        },
+        {
+          "token": "slop",
+          "stem": "slop",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            28
+          ]
+        },
+        {
+          "token": "studio",
+          "stem": "studio",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            62
+          ]
+        },
+        {
+          "token": "panic",
+          "stem": "panic",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            68
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 34.36,
+        "end": 38.9,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 13,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 7,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

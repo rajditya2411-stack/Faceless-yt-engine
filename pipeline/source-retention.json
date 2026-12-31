@@ -62,12 +62,6 @@
     },
     {
       "engine": "minimalism",
-      "video": "trial vids/minimalism--ai-startup-graveyard--staging.mp4",
-      "project": "minimalism-engine/ai-startup-graveyard",
-      "candidate": "minimalism-engine/ai-startup-graveyard/renders/gateway/render-_3gn3syc"
-    },
-    {
-      "engine": "minimalism",
       "video": "trial vids/minimalism--obscura--staging.mp4",
       "project": "minimalism-engine/obscura",
       "candidate": ""
@@ -89,6 +83,12 @@
       "video": "trial vids/minimalism--google-gemini-breach--staging.mp4",
       "project": "minimalism-engine/google-gemini-breach",
       "candidate": "minimalism-engine/google-gemini-breach/renders/gateway/render-bw_mtp4n"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/minimalism--demon-slayer-ai-movie--staging.mp4",
+      "project": "minimalism-engine/demon-slayer-ai-movie",
+      "candidate": "minimalism-engine/demon-slayer-ai-movie/renders/gateway/render-tpyujalx"
     }
   ],
   "retiring": []

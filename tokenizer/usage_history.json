@@ -1,18 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "pratfall-effect",
-      "engine": "echo",
-      "archetypes": [
-        "echo_kinetic_02a_contrast_slam",
-        "echo_sheet03_dual_track_chrono_ruler",
-        "echo_kinetic_04b_wiper_underline",
-        "echo_kinetic_03b_stamp_reframe",
-        "echo_sheet08_two_thought_reveal_caption",
-        "echo_kinetic_03a_strike_replace"
-      ]
-    },
-    {
       "video_id": "spotlight-effect",
       "engine": "echo",
       "archetypes": [
@@ -217,6 +205,13 @@
     },
     {
       "video_id": "google-gemini-breach",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "demon-slayer-ai-movie",
       "engine": "minimalism",
       "archetypes": [
         "card"
