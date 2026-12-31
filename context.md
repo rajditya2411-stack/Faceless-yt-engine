@@ -1,8 +1,8 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2026-12-31 (Latest) — DEXON *$2,000 AI Demon Slayer Movie — Wiped by Sony* Built & Staged (`render-tpyujalx`, Quadruple `100.0`, `findings: []`)
+## 2026-12-31 (Latest) — DEXON *$2,000 AI Demon Slayer Movie — Wiped by Sony* UPLOADED & PROMOTED (`render-tpyujalx`, Quadruple `100.0`, `findings: []`)
 
-- **Staged in `trial vids/` (awaiting user `uploaded` confirmation):** [trial vids/dexon--demon-slayer-ai-movie--render-tpyujalx.mp4](trial%20vids/dexon--demon-slayer-ai-movie--render-tpyujalx.mp4) (`6,424,150 B`, `39.333 s`, `1,180` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.12×` Habib VO → ~`171 WPM`**, `112` words)
+- **Promoted in `dexon vids/` (removed from `trial vids/`):** [dexon vids/demon-slayer-ai-movie.mp4](dexon%20vids/demon-slayer-ai-movie.mp4) (`6,424,150 B`, `39.333 s`, `1,180` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.12×` Habib VO → ~`171 WPM`**, `112` words). Approved & SIE-approved.
 - **Hashes:** Video SHA-256 `affe773907cda6708d8d4e9f5fa47e1463569bc652286827ee2680398e06088e` · `sie-feedback.json` SHA-256 `715f35aa78176618995665f771e44de87419598dc1a7f54f10ea8e8ea5d613f1`
 - **Scores & QC (Beats `adalflow` Boundary, Matches `google-gemini-breach`!):** **`graphics 100.0 (27/27)`**, **`motion 100.0 (9/9)`**, **`widgets 100.0 (8/8)`**, **`editing 100.0 (4/4)`**, **`findings: []`**, **`rounded_paths_observed: 0`**, **`caption_issues: []`**, **`-14.0 LUFS / -2.4 dBFS TP / LRA: 2.0 LU`**, **`blackdetect: 0`**, `hook_lead: 0.04 s`, `loop_silence: 0.465 s`.
 - **Visuals & Audio:** 9-scene `Dark ↔ White ↔ Beige` cut, **0 generated AI B-roll**, 3 real 2× press captures (*TheWrap* Dec 28, *Cartoon Brew*, *Animation Magazine* Dec 29), bespoke `KLING 4.5 / CLAUDE / ANTIGRAVITY / SUNO` stack + `~$2,000 / 1,519 / 4K` rail (`S04`), rolling `17.0M+` counter (`S05`), slashed `X` + `YOUTUBE` takedown plates (`S06`), `@EZJIE2` quote card (`S07`), 3 open kinetic beats (`S03`, `S08`, `S09`). BGM: `dexon_signal` (`-21.5 dB`) → `dexon_verdict` (`@ 25.0 s`, `-20.0 dB`) + `28` un-ducked Type-2 SFX cues.

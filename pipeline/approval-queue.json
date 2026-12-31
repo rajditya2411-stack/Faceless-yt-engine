@@ -522,10 +522,12 @@
       "video": "trial vids/dexon--demon-slayer-ai-movie--render-tpyujalx.mp4",
       "sha256": "affe773907cda6708d8d4e9f5fa47e1463569bc652286827ee2680398e06088e",
       "sie_feedback_sha256": "715f35aa78176618995665f771e44de87419598dc1a7f54f10ea8e8ea5d613f1",
-      "status": "unapproved",
-      "approved": false,
+      "status": "approved",
+      "approved": true,
       "created_at": "2026-12-31T08:48:00+00:00",
-      "notes": "DEXON serious tone AI film controversy short, 1.12x Habib (39.333s, ~171 WPM, 112 words), 3 real 2x press captures (TheWrap Dec 28, Cartoon Brew, Animation Magazine Dec 29), bespoke ~$2,000 / 1,519 / 4K stack (Kling 4.5 / Claude / Antigravity / Suno), rolling 17.0M+ counter, slashed X & YouTube takedown plates, @EZJIE2 quote card, 3 open kinetic beats, 0 generated AI B-roll, Quadruple 100.0, findings: [], -14.0 LUFS / -2.4 dBFS TP, blackdetect 0."
+      "notes": "DEXON serious tone AI film controversy short, 1.12x Habib (39.333s, ~171 WPM, 112 words), 3 real 2x press captures (TheWrap Dec 28, Cartoon Brew, Animation Magazine Dec 29), bespoke ~$2,000 / 1,519 / 4K stack (Kling 4.5 / Claude / Antigravity / Suno), rolling 17.0M+ counter, slashed X & YouTube takedown plates, @EZJIE2 quote card, 3 open kinetic beats, 0 generated AI B-roll, Quadruple 100.0, findings: [], -14.0 LUFS / -2.4 dBFS TP, blackdetect 0. UPLOADED, PROMOTED & SIE-approved.",
+      "promoted_path": "dexon vids/demon-slayer-ai-movie.mp4",
+      "resolved_at": "2026-12-31T09:01:06.319638+00:00"
     }
   ]
 }
