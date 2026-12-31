@@ -537,11 +537,13 @@
       "revision": "v1",
       "video": "trial vids/dexon--gods-dont-give-gifts--render-31hqg53t.mp4",
       "sha256": "75f1e897cb53672c4a5bd87ab7ff40ac5c06ee16b9614321e5b5b960316992e2",
-      "sie_feedback_sha256": "a159fbf511515ee4376776436744e5f12577f66cf1a01391fe4e7ce763390b1b",
-      "status": "unapproved",
-      "approved": false,
+      "sie_feedback_sha256": "1403a5555bc5260b975b68b162b841d64b333af48d334c06bb77acf14b614cb5",
+      "status": "approved",
+      "approved": true,
       "created_at": "2026-12-31T09:46:29.543875+00:00",
-      "notes": "DEXON serious tone AI cinema/Oscars short, 1.20x Habib (42.236s, 128 Whisper words), 6 real 2x press captures (IndieWire Nov 23 + crew + Dec 10 review, Wikipedia poster/lead, The Numbers), 0 AI B-roll, graphics 100.0 / motion 100.0 / editing 100.0 / widgets 66.67 (2 benign S07/S08 top-band continuity advisories), rounded_paths 0, -14.0 LUFS / -1.5 dBFS TP, blackdetect 0."
+      "notes": "DEXON serious tone AI cinema/Oscars short, 1.20x Habib (42.236s, 128 Whisper words), 6 real 2x press captures (IndieWire Nov 23 + crew + Dec 10 review, Wikipedia poster/lead, The Numbers), 0 AI B-roll, graphics 100.0 / motion 100.0 / editing 100.0 / widgets 66.67 (2 benign S07/S08 top-band continuity advisories), rounded_paths 0, -14.0 LUFS / -1.5 dBFS TP, blackdetect 0. UPLOADED, PROMOTED & SIE-approved (both benign repeated_panel_placement advisories dismissed).",
+      "promoted_path": "dexon vids/gods-dont-give-gifts.mp4",
+      "resolved_at": "2026-12-31T09:56:35.734944+00:00"
     }
   ]
 }

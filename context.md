@@ -1,8 +1,8 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2026-12-31 (Latest) — DEXON *Gods Don't Give Gifts — First AI Theatrical Movie Rejected by Oscars* Built & Staged (`render-31hqg53t`)
+## 2026-12-31 (Latest) — DEXON *Gods Don't Give Gifts — First AI Theatrical Movie Rejected by Oscars* UPLOADED & PROMOTED (`render-31hqg53t`)
 
-- **Staged in `trial vids/` (awaiting user `uploaded` confirmation):** [trial vids/dexon--gods-dont-give-gifts--render-31hqg53t.mp4](trial%20vids/dexon--gods-dont-give-gifts--render-31hqg53t.mp4) (`11,159,675 B`, `42.236 s`, `1,267` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.20×` Habib VO → ~`181 WPM`**, `128` Whisper words)
+- **Promoted in `dexon vids/` (removed from `trial vids/`):** [dexon vids/gods-dont-give-gifts.mp4](dexon%20vids/gods-dont-give-gifts.mp4) (`11,159,675 B`, `42.236 s`, `1,267` frames, `1080×1920 @ 30 fps`, H.264 + `48 kHz` stereo AAC, **`1.20×` Habib VO → ~`181 WPM`**, `128` Whisper words). Approved & SIE-approved.
 - **Hashes:** Video SHA-256 `75f1e897cb53672c4a5bd87ab7ff40ac5c06ee16b9614321e5b5b960316992e2` · `sie-feedback.json` SHA-256 `a159fbf511515ee4376776436744e5f12577f66cf1a01391fe4e7ce763390b1b`
 - **Scores & QC:** **`graphics 100.0 (27/27)`**, **`motion 100.0 (8/8)`**, **`editing 100.0 (4/4)`**, `widgets 66.67 (4/6; 2 benign top-band editorial-continuity advisories on S07/S08)`, **`rounded_paths_observed: 0`**, **`caption_issues: []`**, **`-14.0 LUFS / -1.5 dBFS TP / LRA: 2.0 LU`**, **`blackdetect: 0`**, `hook_lead: 0.04 s`, `loop_silence: 0.416 s`.
 - **Visuals & Audio:** 9-scene `Dark ↔ Beige ↔ White` cut, **0 generated AI B-roll**, 6 real 2× retina primary captures (*IndieWire* Nov 23 Oscar ruling + crew paragraph + Dec 10 review, *Wikipedia* real theatrical poster + lead, *The Numbers* `107 min` / `Jan 22, 2027`), bespoke `100%` AI meter (`S02`), `35+` Cobalt crew dot-matrix + `10 MO` bar (`S05`), `≥ 75%` vs `100% AI` eligibility gate (`S07`), clipped-text split-verdict closer (`S09`, zero pre-slam ghosting!). BGM: `dexon_newsroom` (`-21.5 dB`) → `dexon_verdict` (`@ 27.5 s`, `-20.0 dB`) + `31` un-ducked Type-2 SFX cues.
