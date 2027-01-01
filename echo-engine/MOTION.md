@@ -88,6 +88,20 @@ For the human_algorithmm channel, start the hook on a story-specific specimen wi
 | --- | --- |
 | Set up a thought with no useful cutaway | Bring in short phrase groups at their spoken entries. Use left-aligned Barlow Condensed, Ink on Paper or Paper on Ink, and one large line for the thought that matters. |
 | Change or contradict an idea | Hard cut, mask in the replacement, or sweep a flat Signal strip through the key word using the clipped `word-strike` effect. Keep both sides of the moving edge readable. |
+
+## Micro-editing craft additions (from Reel 2 analysis, `@HARSHIT_NAGVANVATS`)
+
+Keep ECHO's flat `0px` corners and `Ink #111110 / Paper #F1EFE8 / Signal #F0784A` discipline — adapt these **motion, pacing, and perceptual-detail techniques**:
+1. **Accent-Flash Kinetic Word Pop:** Bring hero emphasis words in over `4–6f` with a tight Signal flash/horizontal wipe settling crisp — distinguish connecting words (small, calm) from anchor words (oversized, Signal).
+2. **Search-Bar Typing Opener → 3-Card Teaser:** When opening with an everyday question (*"Why do smart people…"*), type the query with `apple_keyboard` SFX and fan 3 minimal teaser cards below.
+3. **Curved-Path Host Labels (sparingly):** Arc short phrases above circular brain/self nodes to vary horizontal typography rhythm.
+4. **Radial Icon Orbit Wheel:** Circle a central habit/mind diagram with a thin progress arc and orbiting trigger icons synced to `gear_click` SFX.
+5. **Absorbing Node Metaphor:** Connect a subject node to a flat 2D brain/mechanism and fly trigger icons *inside* the diagram on the exact syllable explaining subconscious absorption.
+6. **Self-Demonstrating Callouts & Intentional Micro-Pause:** Match audio & visual literally to the spoken word (waveform + playhead on audio/tension beats, dashed Signal crop-marquee on focus beats, dual `| |` pause bars + **one intentional `0.20–0.35 s` silence/BGM dip** before a verdict or reframe).
+7. **Waveform Beat-Stack Triad:** Use dot strips → equalizer bars (*rhythm/habit*) → ECG spike (*arousal/emotion*) flanking a central silhouette on a subtle architectural grid.
+8. **Monochrome → Signal-Color Climax Flip:** Stage *stuck / ordinary / old-habit* plates in flat muted monochrome, then expand full-bleed with **Signal `#F0784A` pop** on the breakthrough frame.
+9. **Live Split Equation (`X = Y` → `X ≠ Y`):** Animate a mini timeline/effort block on the left vs. actual outcome on the right, flipping `=` → `≠` on the counterposition cue.
+10. **Ultra-Faint Technical Grid:** Give Paper/Ink analytical beats a whisper-light (`4–6%` opacity) blueprint grid so flat negative space reads architectural rather than empty.
 | Land a final word or number | Use one short scale snap or a hard underline, then let it settle. Reuse a visual edge or baseline on the next cut if it connects the ideas. |
 | Show a measured comparison or physical proof | Leave the active evidence clear and retain ordinary captions. |
 

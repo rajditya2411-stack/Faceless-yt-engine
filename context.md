@@ -1,6 +1,18 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2027-01-01 (Latest — `optimus-gen-3` v2 Frame-0 `9:16` Hook Rebuilt + `dexon_ai` Studio Audit Learnings Amended)
+## 2027-01-01 (Latest — 3 Reference Reels Integrated + Deep Brand Psychology, Color Science & 11-Video Audit Complete)
+
+- **Part 1 — Three Reference Reels Processed & Deleted from `Downloads`:**
+  1. **SFX reel (`@SUBHANGFX82`):** Added **5 genuinely missing** studio SFX to `bgm-engine/` (`low_rise`, `inertia_ramp`, `apple_keyboard`, `glass_shine`, `gear_click`; `riser` already existed as `riser_short`/`riser_tension`). Verified all 5 synthesize & cache cleanly at `48 kHz`, `-1.2 dBFS`, zero NaNs.
+  2. **Editing reel (`@HARSHIT_NAGVANVATS`):** Added all 10 micro-editing upgrades (accent-flash word pop, search-bar typing opener, curved host labels, radial icon orbit wheel, absorbing node metaphor, self-demonstrating callouts + `200–350 ms` micro-pause, waveform triad, monochrome→color climax flip, `X ≠ Y` split equation, faint blueprint grid) into `minimalism-engine/EDITORIAL.md` & `echo-engine/MOTION.md`.
+  3. **Script reel (`@DEVESHVINODSHARMA` — `TRAP` Formula):** Amended `scriptwriter-skill/SKILL.md` with **`T`ease & Payoff / `R`e-hook every `15–20 s` / `A`nswer Late / `P`ush to Next** (ECHO primary testbed; newsroom-safe DEXON secondary testbed).
+  - Deleted all 3 WhatsApp MP4s from `C:\Users\inatel\Downloads` (unrelated MP4s untouched).
+- **Part 2 — Deep Primary-Source Research + Quantitative Audit of 11 Shipped Videos (`6` DEXON, `5` ECHO):**
+  - Sources verified live via `browser` + web search: `nngroup.com` (Layer-Cake, Dark Mode vs Light Mode, Visual Hierarchy, Glanceable Fonts / MIT AgeLab), Ehrenberg-Bass DBAs (`marketingscience.info`), *Science* (2009), *Frontiers in Psychology* (2016), *BMC Neuroscience* (2006), *Frontiers in Human Neuroscience* (2024), *Perception* (2024), *Scientific Reports* (2024), *BMC Medical Education* (2025), *YouTube Official Blog* (2025).
+  - **Key discoveries:** Dark-void Frame 0 (`73–99%` black pixels across letterboxed Shorts vs `optimus-v2` **`20.2%` dark / `28.9%` vivid**); blank Frame 0s on ECHO `bridge1` (`99.4%` empty Paper) & `bridge2` (`97.5%` dark); ECHO DBA dilution across Orange/Crimson/Violet; **7 WCAG 2.1 contrast failures** fixed additively in `minimalism-engine/core/draw.js` & `echo-engine/core/theme.js`; **`0` pauses `≥ 180 ms`** in all 6 DEXON shorts; condensed font **`+11.2%`** reading-time cost.
+  - Updated `profiles/ECHO.md`, `profiles/DEXON.md`, `scriptwriter-skill/SKILL.md`, and `gateway/lessons.md` (**Lesson #09**).
+
+## 2027-01-01 (Earlier — `optimus-gen-3` v2 Frame-0 `9:16` Hook Rebuilt + `dexon_ai` Studio Audit Learnings Amended)
 
 - **Rebuilt & replaced `dexon vids/optimus-gen-3.mp4` (old `df078755...` deleted):** [dexon vids/optimus-gen-3.mp4](dexon%20vids/optimus-gen-3.mp4) (`8,052,531 B`, **`33.967 s`**, `1,019` frames, `1080×1920 @ 30 fps`, H.264 High + `48 kHz` stereo AAC, **`-13.9 LUFS / -2.3 dBFS TP / LRA: 1.5 LU`**, **`blackdetect: 0`**).
   - **New SHA-256:** `9c76dd1f7895e62a6fe98ddd06185f919f5f7d528950cf4b6e8190f14f94a6ac`

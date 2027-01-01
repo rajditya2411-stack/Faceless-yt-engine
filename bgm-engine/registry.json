@@ -111,6 +111,8 @@
     { "id": "riser_short", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.75, "recommended_gain_db": -13, "use_when": "0.5-0.8s lead-in before a stat, reveal, or 'Look deeper.' pivot." },
     { "id": "riser_tension", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 1.60, "recommended_gain_db": -14, "use_when": "Pre-climax tension build leading into the effect name or 'The catch?'." },
     { "id": "reverse_swell", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.55, "recommended_gain_db": -13, "use_when": "Pulls viewer into a match cut, rehook question, or scene flip." },
+    { "id": "low_rise", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.90, "recommended_gain_db": -12, "use_when": "Deep warm sub-bass swell building anticipation into a key stat, paradox, or thesis drop." },
+    { "id": "inertia_ramp", "type": "cue", "category": "transition", "channels": ["echo", "dexon"], "duration": 0.68, "recommended_gain_db": -11, "use_when": "Velocity-ramped air sweep with damped sub landing for zoom punches, morphing cards, and radial transitions." },
 
     { "id": "sub_drop", "type": "cue", "category": "impact", "channels": ["echo", "dexon"], "duration": 0.70, "recommended_gain_db": -10, "use_when": "Shocking metric, 5x throughput reveal, or thesis drop." },
     { "id": "boom_soft", "type": "cue", "category": "impact", "channels": ["echo", "dexon"], "duration": 0.95, "recommended_gain_db": -10, "use_when": "Opening hook anchor or final verdict landing." },
@@ -128,6 +130,8 @@
     { "id": "card_deal", "type": "cue", "category": "ui_tech", "channels": ["dexon", "echo"], "duration": 0.14, "recommended_gain_db": -13, "use_when": "releaseBrief, sourceVerdict, or stiff evidence-card entrance." },
     { "id": "scan_sweep", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.45, "recommended_gain_db": -14, "use_when": "Cobalt/Vermilion underline sweep across a verified source screenshot." },
     { "id": "terminal_lock", "type": "cue", "category": "ui_tech", "channels": ["dexon"], "duration": 0.24, "recommended_gain_db": -13, "use_when": "Workflow step completion or verified end-of-trace lock." },
+    { "id": "apple_keyboard", "type": "cue", "category": "ui_tech", "channels": ["dexon", "echo"], "duration": 0.55, "recommended_gain_db": -14, "use_when": "Soft rapid laptop scissor-switch typing burst for live search bars, prompts, URLs, and queries." },
+    { "id": "glass_shine", "type": "cue", "category": "ui_tech", "channels": ["dexon", "echo"], "duration": 0.48, "recommended_gain_db": -13, "use_when": "Crystalline high-frequency shimmer sweep for hero reveals, badge highlights, and glass sheen passes." },
 
     { "id": "tick_clock", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.07, "recommended_gain_db": -14, "use_when": "Time pressure, waiting, elapsed seconds, or countdown tension." },
     { "id": "heartbeat_sub", "type": "cue", "category": "mechanism", "channels": ["echo"], "duration": 0.52, "recommended_gain_db": -11, "use_when": "Stress spike, arousal jump, or physiological cue." },
@@ -138,6 +142,7 @@
     { "id": "glass_chime", "type": "cue", "category": "mechanism", "channels": ["echo"], "duration": 0.65, "recommended_gain_db": -13, "use_when": "Insight moment when naming the psychological effect." },
     { "id": "resolve_tone", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 1.10, "recommended_gain_db": -12, "use_when": "Clean closing reframe or 'Spot the script. Run the override.' landing." },
     { "id": "bell_soft", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.60, "recommended_gain_db": -13, "use_when": "Subtle chapter marker or cited study arrival." }
+    ,{ "id": "gear_click", "type": "cue", "category": "mechanism", "channels": ["echo", "dexon"], "duration": 0.42, "recommended_gain_db": -13, "use_when": "Rapid metallic watch-gear ratchet burst for orbiting wheels, rotary counters, sliders, and mechanical progressions." }
   ],
   "aliases": {
     "whoosh": "whoosh_tight",

@@ -15,10 +15,11 @@ export const PAL = {
   burnt: '#A63E24',
   onBurnt: '#F5F2E9',
   altBlue: '#5B8DB8',
-  // Sheet 02 Accent Color Groups (opt-in alternatives to Signal Orange)
+  // Sheet 02 Accent Color Groups (secondary DATA-CODING ONLY — never replace Signal Orange as ECHO's hero brand DBA!)
   clinicalBlue: '#4A8FE7',
   onClinicalBlue: '#111110',
   cortisolCrimson: '#B92B27',
+  cortisolOnDark: '#EB5E57', // WCAG 5.64:1 on #111110 (up from 3.09:1!)
   onCortisolCrimson: '#F1EFE8',
   neuralViolet: '#9D8DF1',
   onNeuralViolet: '#111110',
@@ -47,7 +48,7 @@ export const ECHO_ACCENT_GROUPS = Object.freeze({
     label: 'Cortisol Crimson',
     accent: PAL.cortisolCrimson,
     onAccent: PAL.onCortisolCrimson,
-    darkText: PAL.cortisolCrimson,
+    darkText: PAL.cortisolOnDark,
     lightText: PAL.cortisolCrimson,
   }),
   neuralViolet: Object.freeze({

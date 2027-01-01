@@ -36,6 +36,8 @@ Fires **only** at exact timestamps in `story.js` `cues: [{ t, type, gain }]`.
 | `riser_short` | 0.75s | ECHO, DEXON | Lead-in before a stat, reveal, or `"Look deeper."` |
 | `riser_tension` | 1.60s | ECHO, DEXON | Pre-climax build into effect name or `"The catch?"` |
 | `reverse_swell` | 0.55s | ECHO, DEXON | Pull into a match cut or rehook question |
+| `low_rise` | 0.90s | ECHO, DEXON | Deep warm sub-bass swell into a key stat, paradox, or thesis drop |
+| `inertia_ramp` | 0.68s | ECHO, DEXON | Velocity-ramped whoosh w/ damped sub settle for zooms & morph cards |
 
 ### Impacts & Emphasis
 | ID | Dur | Channels | Use When |
@@ -59,6 +61,8 @@ Fires **only** at exact timestamps in `story.js` `cues: [{ t, type, gain }]`.
 | `card_deal` | 0.14s | DEXON, ECHO | `releaseBrief`, `sourceVerdict`, evidence plate snap |
 | `scan_sweep` | 0.45s | DEXON | Underline sweep over a verified screenshot clause |
 | `terminal_lock` | 0.24s | DEXON | Workflow step completion / verified trace lock |
+| `apple_keyboard` | 0.55s | DEXON, ECHO | Soft rapid laptop scissor-switch typing burst (search bars, URLs, queries) |
+| `glass_shine` | 0.48s | DEXON, ECHO | Crystalline high-frequency shimmer for hero reveals & badge highlights |
 
 ### Clock / Tension / Mechanism (`ECHO` primary)
 | ID | Dur | Channels | Use When |
@@ -72,6 +76,7 @@ Fires **only** at exact timestamps in `story.js` `cues: [{ t, type, gain }]`.
 | `glass_chime` | 0.65s | ECHO | Insight moment / naming the psychology effect |
 | `resolve_tone` | 1.10s | ECHO, DEXON | Closing reframe / practical override landing |
 | `bell_soft` | 0.60s | ECHO, DEXON | Chapter marker or cited study arrival |
+| `gear_click` | 0.42s | ECHO, DEXON | Rapid metallic watch-gear ratchet burst (orbiting wheels, counters, sliders) |
 
 ---
 

@@ -182,3 +182,17 @@ Every 30–35s video MUST contain at least:
   3. **Mandatory Packaging:** Always ship a clear concrete **Title** (zero vague `"???"`), a **2-line factual Description** with core keywords, and **`<= 3` clean Hashtags**.
   4. **Upload Spacing (preserve high volume):** Space same-day uploads **`6–10 hours` apart** so each Short completes its initial test wave (`~100 → 200 → 500 → 1K+`).
   5. **Review Loop:** Check YouTube Studio read-only on a ~48-hour cadence (`Stayed ≥ 70–75%`, `APV ≥ 65–85%`) — treat `< 50%` Stayed as a hook/idea issue and low APV as a body-pacing issue.
+
+---
+
+## Lesson #09: Brand Visual/Audio Audit — Dark-Void Frame 0, Blank ECHO Entries, WCAG Failures, DBA Dilution & Zero Micro-Pauses (2027-01-01)
+
+- **Evidence:** Quantitative + visual audit of **11 shipped videos** (`6` DEXON + `5` ECHO) cross-referenced against verified `nngroup.com`, Ehrenberg-Bass (`marketingscience.info`), *Science* (2009), *BMC Neuroscience* (2006), *Frontiers in Human Neuroscience* (2024), *Perception* (2024), *Scientific Reports* (2024), *YouTube Official Blog* (2025), and exact WCAG 2.1 contrast math.
+- **Measured Mistakes:**
+  1. **Dark-void Frame 0 (`73%–99%` black pixels):** Letterboxed `openai-codex` (`81.3%` dark, `0.6%` vivid → `23.4%` Stayed), `ai-graveyard` (`72.9%` dark, `19.46 s` avg shot → `12.1%` Stayed), `umber-finch` (`79.8%` dark, `1.1%` vivid → `38.9%` Stayed despite `86.8%` APV), ECHO `illusion-transp` (`99.2%` dark, luma `6.0`), `benchmark-default` (`96.4%` dark). Contrast: `optimus-v2` full-bleed `9:16` = **`20.2%` dark / `28.9%` vivid / luma `80.0`**.
+  2. **Blank Frame `0.00 s` in ECHO `9:16`:** `bridge1-9x16` opened on `99.4%` empty Paper; `bridge2-9x16` opened on `97.5%` dark void + tiny cursor.
+  3. **ECHO Brand DBA Dilution:** Rotating `Signal Orange` → `Crimson/Blue` → `Neural Violet/Blue` across episodes breaks Ehrenberg-Bass *Uniqueness + Fame* memory structures.
+  4. **WCAG 2.1 Contrast Failures:** DEXON `vermilion` on `beige` (`2.99:1` FAIL), `cobalt` on `dark` (`3.69:1` + chromostereopsis), `cobalt` on `beige` (`3.50:1`), `vermilion` on `dark`/`white` (`4.32/4.37:1`); ECHO `signal` on `paper` (`2.44:1` FAIL), `neuralViolet` on `paper` (`2.43:1` FAIL), `cortisolCrimson` on `ink` (`3.09:1`).
+  5. **Zero Dramatic Micro-Pauses (`≥ 180 ms`):** ALL `6` DEXON videos + ECHO `bridge2` + `illusion-transp` recorded **`0` pauses `≥ 180 ms`**.
+  6. **Condensed Font Penalty:** MIT AgeLab showed condensed widths add **`+11.2%` reading time** (`p < 0.01`).
+- **Fixes Enforced Going Forward:** Full-bleed `< 45%` dark non-blank Frame 0s; Signal Orange `#F0784A` (`#A63E24` text on Paper) locked as ECHO's 80%+ DBA; WCAG AA tokens (`cobaltOnDark #6B9BFF`, `cobaltOnBeige #1443C4`, `vermilionOnDark #FF644D`, `vermilionOnWhite #C92A15`, `cortisolOnDark #EB5E57`) wired into `core/draw.js` & `core/theme.js`; regular-width mixed-case captions (`ALL-CAPS` only on `1–3` word stamps); `1–2` deliberate `200–350 ms` micro-pauses per Short; `TRAP` formula + 5 new `bgm-engine` SFX (`low_rise`, `inertia_ramp`, `apple_keyboard`, `glass_shine`, `gear_click`).

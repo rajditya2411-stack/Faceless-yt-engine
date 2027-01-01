@@ -12,6 +12,8 @@ function palette({ black, white, beige, muted, lifted, rule, caveat, subtle, mid
     terraDark: black, terra: vermilion, terraLight: caveat, terraTint: warm,
     accent: beige, accentText: black, secondary: muted,
     beige, mid, cobalt, vermilion, verified: cobalt, caveat,
+    cobaltTextDark: '#6B9BFF', cobaltTextBeige: '#1443C4',
+    vermilionTextDark: '#FF644D', vermilionTextWhite: '#C92A15',
     tint, tintInk: black, roseBg: warm, roseInk: vermilion,
     tooltipBg: black, tooltipInk: white, tooltipMuted: muted,
     bar1: cobalt, bar2: black, bar3: muted, arcInactive: rule,
@@ -39,7 +41,11 @@ export const ACCENTS = Object.freeze({
   white: '#FFFFFF',
   beige: '#E6D3B5',
   cobalt: '#1F5EFF',
+  cobaltOnDark: '#6B9BFF',     // WCAG 6.98:1 on #111110 (no chromostereopsis!)
+  cobaltOnBeige: '#1443C4',    // WCAG 5.46:1 on #E6D3B5
   vermilion: '#E03A24',
+  vermilionOnDark: '#FF644D',  // WCAG 6.46:1 on #111110
+  vermilionOnWhite: '#C92A15', // WCAG 5.49:1 on #FFFFFF (always box stamps on Beige!)
 });
 
 export function accentColor(tone = 'beige') {

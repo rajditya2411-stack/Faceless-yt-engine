@@ -61,3 +61,17 @@ Write one row per beat with the viewer question, primary object, supporting laye
 Use one of three arrangements. For a test or comparison, coordinate two or three widgets with shared labels and one moving emphasis. For a release or walkthrough, pair one large capture or widget with kinetic type. For a personal judgment, pair the seated silhouette with the script’s strongest supporting element when available. Until the asset arrives, keep the center clear on presenter beats. Use full-picture evidence on cutaways. Keep a single reading order. A full-screen receipt with a moving underline can stand alone. Avoid repeating the same sentence in headline, widget and subtitles. Never put a title, watermark or captions in the black bars.
 
 For a model release distinguish the publisher's claim, a proposed test and a measured result in both voice and image. The [Opus cut](opus56/production/shot-plan.md) uses an illustrative chart and an independently calculable answer. Never stage a fake chat reply.
+
+## Micro-editing craft additions (from Reel 2 analysis, `@HARSHIT_NAGVANVATS`)
+
+Keep DEXON's strict `0px` corners, flat hard shadows, and Stitch `13631307084182798015` palette — adapt the **motion grammar, surface craft, and audio-visual timing**:
+1. **Accent-Flash Kinetic Word Entrance:** Hero keywords snap in inside `4–6f` with a brief accent flash (Warm Beige / Cobalt / Vermilion) sharpening cleanly to crisp solid type — zero permanent glow blur.
+2. **Search-Bar Typing Opener → 3-Card Proof Fan-Out:** For query-led news (*"Why did X…"*), type the headline question into a flat query bar with `apple_keyboard` SFX and fan out 3 miniature receipt cards underneath.
+3. **Curved-Path Host Labels (sparingly):** Arc short connector phrases around a seated silhouette or circular hardware cutout to break monotonous horizontal rows.
+4. **Radial Icon Orbit Wheel:** Surround a core model/repo circle with a sweeping progress arc + 4–5 tool/evidence nodes snapping in on `gear_click` SFX.
+5. **Absorbing Node Metaphor:** Route icons/claims along crisp hairlines *into* the target chip/system diagram so the viewer literally watches the input enter the mechanism.
+6. **Self-Demonstrating Callouts & Micro-Pause Rhythm:** Demonstrate the spoken editing/proof concept on its exact syllable — live waveform + playhead spike, vertical wipe bar, dashed Vermilion crop-marquee zoom, and **at least 1 intentional `0.20–0.35 s` dramatic BGM micro-pause (`| |`)** right before the core verdict or missing-proof twist.
+7. **Waveform Beat-Stack Triad:** Flanking a central object on a subtle blueprint grid, transition dot ticks → live equalizer bars (rhythm/throughput) → spike line (anomaly/emotion).
+8. **Monochrome → Full-Color Climax Flip:** Hold *before / claim / broken* states desaturated monochrome inside a constrained plate, then expand to **full accent color + scale snap** strictly on the *verified breakthrough / payoff* frame.
+9. **Live Split Equation (`X = Y` → `X ≠ Y`):** Pair an animated mini process/timeline on the left with the outcome plate on the right and flip `=` to `≠` on the counterposition word.
+10. **Faint Blueprint Grid Surface:** Replace dead empty white/paper fields behind data beats with a ultra-faint technical grid (`~4–6%` opacity) so negative space reads engineered, not blank.

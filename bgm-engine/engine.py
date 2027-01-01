@@ -346,6 +346,59 @@ def synthesize_cue(cue_id: str, *, sr: int = DEFAULT_SR, duration: float | None 
         env = np.clip(t / 0.035, 0, 1) * np.exp(-t / 0.48)
         chord = (0.45 * np.sin(2 * np.pi * 220 * t) + 0.32 * np.sin(2 * np.pi * 329.63 * t) + 0.23 * np.sin(2 * np.pi * 440 * t))
         y = _plate_verb(_fft_filter(env * chord, sr, low_hz=90, high_hz=2600), sr, 0.65, 0.28)
+    elif resolved == "low_rise":
+        # Deep resonant sub-bass harmonic swell building smoothly without harsh top fizz
+        env = (u ** 2.15) * np.clip((1.0 - u) / 0.04, 0.0, 1.0)
+        f = 48.0 * (3.6 ** (u ** 1.15))
+        sub = np.sin(2 * np.pi * np.cumsum(f) / sr)
+        h2 = 0.34 * np.sin(2 * np.pi * np.cumsum(f * 2.0) / sr)
+        air = 0.16 * _fft_filter(pink, sr, low_hz=90, high_hz=680)
+        y = _soft_clip(env * (sub + h2 + air), 1.25)
+    elif resolved == "inertia_ramp":
+        # Velocity-ramped ease-in-out whoosh terminating in a damped low-end settle
+        speed = np.sin(np.pi * np.clip(u, 0.0, 1.0)) ** 1.8
+        air = _fft_filter(pink, sr, low_hz=180, high_hz=4200) * speed
+        sweep_f = 130.0 + 980.0 * (u ** 2.2) * np.clip(1.0 - (u - 0.72) * 2.4, 0.18, 1.0)
+        body = 0.28 * speed * np.sin(2 * np.pi * np.cumsum(sweep_f) / sr)
+        t_hit = np.maximum(0.0, t - 0.68 * dur)
+        hit = np.where(t >= 0.68 * dur, np.exp(-t_hit / 0.075) * np.sin(2 * np.pi * np.cumsum(115.0 * np.exp(-t_hit / 0.05) + 46.0) / sr), 0.0)
+        y = _soft_clip(0.76 * air + body + 0.62 * hit, 1.2)
+    elif resolved == "apple_keyboard":
+        # Crisp low-travel laptop scissor-switch burst (softer, faster than mechanical thock)
+        offsets = [0.0, 0.088, 0.162, 0.268, 0.348, 0.432]
+        y = np.zeros(n, dtype=np.float64)
+        for idx_k, off in enumerate(offsets):
+            tk = t - off
+            mask = tk >= 0.0
+            tk_s = np.maximum(0.0, tk)
+            scale = 0.85 + 0.15 * ((idx_k * 37) % 5) / 4.0
+            pitch = 1650.0 + 180.0 * ((idx_k * 19) % 3 - 1)
+            tap = np.exp(-tk_s / 0.0038) * (0.58 * _fft_filter(white, sr, low_hz=1400, high_hz=6800) + 0.30 * np.sin(2 * np.pi * pitch * tk_s))
+            thock = np.exp(-tk_s / 0.0085) * 0.22 * np.sin(2 * np.pi * 430.0 * tk_s)
+            y += np.where(mask, scale * (tap + thock), 0.0)
+    elif resolved == "glass_shine":
+        # Crystalline high-frequency sheen sweep + clean airy chime glisten
+        env = np.sin(np.pi * np.clip(u, 0.0, 1.0)) ** 1.3
+        shimmer = _fft_filter(white, sr, low_hz=3200, high_hz=11500) * env * 0.34
+        ping_env = np.clip(t / 0.014, 0.0, 1.0) * np.exp(-t / 0.17)
+        p1 = 0.46 * np.sin(2 * np.pi * 2489.0 * t)   # D#7 / crisp glass
+        p2 = 0.30 * np.sin(2 * np.pi * 3729.3 * t)
+        p3 = 0.22 * np.sin(2 * np.pi * 4978.0 * t)
+        y = _plate_verb(shimmer + ping_env * (p1 + p2 + p3), sr, 0.38, 0.24)
+    elif resolved == "gear_click":
+        # Rapid damped metallic watch-gear ratchet burst for orbiting wheels / counters
+        n_clicks = 8
+        y = np.zeros(n, dtype=np.float64)
+        for idx_g in range(n_clicks):
+            off = 0.012 + idx_g * 0.044
+            tg = t - off
+            mask = tg >= 0.0
+            tg_s = np.maximum(0.0, tg)
+            env_g = 0.72 + 0.28 * (idx_g / max(1, n_clicks - 1))
+            click_hz = 2500.0 + idx_g * 120.0
+            metal = np.exp(-tg_s / 0.0032) * (0.58 * np.sin(2 * np.pi * click_hz * tg_s) + 0.42 * _fft_filter(white, sr, low_hz=2200, high_hz=8800))
+            detent = np.exp(-tg_s / 0.0065) * 0.26 * np.sin(2 * np.pi * 760.0 * tg_s)
+            y += np.where(mask, env_g * (metal + detent), 0.0)
     else:  # bell_soft
         env = np.exp(-t / 0.22) * np.clip(t / 0.003, 0, 1)
         y = env * (0.58 * np.sin(2 * np.pi * 1396.9 * t) + 0.26 * np.sin(2 * np.pi * 2793.8 * t) + 0.16 * np.sin(2 * np.pi * 3729.0 * t))
