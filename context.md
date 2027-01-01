@@ -1,6 +1,17 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2027-01-01 (Latest — BOTH UPLOADED, PROMOTED, SIE-APPROVED & `openai-codex-leak` PINNED AS NEW ACTIVE BOUNDARY)
+## 2027-01-01 (Latest — `optimus-gen-3` v2 Frame-0 `9:16` Hook Rebuilt + `dexon_ai` Studio Audit Learnings Amended)
+
+- **Rebuilt & replaced `dexon vids/optimus-gen-3.mp4` (old `df078755...` deleted):** [dexon vids/optimus-gen-3.mp4](dexon%20vids/optimus-gen-3.mp4) (`8,052,531 B`, **`33.967 s`**, `1,019` frames, `1080×1920 @ 30 fps`, H.264 High + `48 kHz` stereo AAC, **`-13.9 LUFS / -2.3 dBFS TP / LRA: 1.5 LU`**, **`blackdetect: 0`**).
+  - **New SHA-256:** `9c76dd1f7895e62a6fe98ddd06185f919f5f7d528950cf4b6e8190f14f94a6ac`
+  - **Hook v2 (`0.000 → 4.433 s`, `133` frames, zero black bars):** Visual Hook `02` (Split Vertical — real Tesla 1v1 soccer duel top half lifted so full ball clears slab + real blue couch carry in Fremont bottom half + centered `#E6D3B5` **`REAL OR DEMO?`** slab visible at `t = 0.0 s` + Vermilion `UNVERIFIED` stamp slamming on `"autonomous."` + tightened `1.18×` Habib VO `"After Tesla's remote-controlled robot demos, they claim Gen 3 is fully autonomous."` + `dexon_newsroom` + 3 un-ducked earshot SFX cues + word-synced `focus` captions), spliced seamlessly onto crisp white `S02_demos` (`5.600 s`, 80 ms before `"Two"`). **`0` `.mp4` files inside all active engine folders.**
+- **`dexon_ai` YouTube Studio baseline (`UC4AFkqt2I75GWDBpxHF3Y0Q`, audited read-only `2027-01-01 ~16:25 IST`):**
+  - Channel (Dec 4–31): `5` subs (`+4`), `6,946` views, `17.6` watch hrs, `1.7K` monthly audience (`99%` new), **`80.1%` mobile**, top demo `Male 25–34`. Averages: **`41.8%` Stayed to watch** (target `75%+`), **`52.8%` APV** (`0:21` AVD, target `85%+`).
+  - Today's OpenAI Codex Leak (`oDBkMFnSBS0`, empty description, `2h 13m` old): `298` views, **`23.4%` Stayed / `76.6%` Swiped**, `0:13` AVD, `20.0%` of Search was `"shinchan funny shorts"`. Strong body baselines (`Umber Finch` `86.8%` APV buried by 3-upload Dec 28 cluster; `Gemini 4 carbon` `60.1%` Stayed / `69.8%` APV; `Is this cinema ??` `65.6%` APV).
+- **Learnings amended across repo:** `profiles/DEXON.md`, `minimalism-engine/SKILL.md`, `gateway/lessons.md` (Lesson #08), `scriptwriter-skill/SKILL.md` (Frame-0 `9:16` Speed-Breaker hook, Full Script → `10`-Hook Shootout, `6–10 hr` same-day upload spacing, mandatory Title + 2-line Description + `<=3` hashtags, `Stayed ≥ 75%` / `APV ≥ 85%` targets). Separate `script-engine` explicitly deferred for now.
+- **Follow-up plan (~48 hrs):** Log back into `studio.youtube.com` read-only and compare **OpenAI Codex Leak (`oDBkMFnSBS0`)** vs **Optimus Gen 3 v2** retention curves & `Stayed to watch`!
+
+## 2027-01-01 (Earlier — BOTH UPLOADED, PROMOTED, SIE-APPROVED & `openai-codex-leak` PINNED AS NEW ACTIVE BOUNDARY)
 
 - **Promoted to `dexon vids/` (removed from `trial vids/`, both `sie approve` recorded with `model_eligible: true`):**
   1. **`openai-codex-leak`** (`render-_hsem3s9`) — **NEW ACTIVE DEXON BOUNDARY** (pinned in `gateway/lessons.md`, demoting `adalflow-pypi-backdoor` to Prior Boundary): [dexon vids/openai-codex-leak.mp4](dexon%20vids/openai-codex-leak.mp4) (`6,925,734 B`, `41.405 s`, **`1.24×` Habib VO → ~`178 WPM`**, `123` words, `serious` controversial tone, no heavy Claude comparison). SHA-256 `f7f02e7ac6ff30edb004b8a70b5697536d1337b407c1b9e48544d4f1060c93e1` · `sie-feedback.json` SHA-256 `edf17e4de1b248d4a2ac7195f314ff454e7b0ac5f1717c629452564f1581c829`. Scores: **`graphics 100.0 (24/24)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, `motion 80.0 (4/5; benign s06_safe_strip bounds dilution dismissed & SIE-recorded)`, `rounded_paths_observed: 0`, **`-14.0 LUFS / -1.9 dBFS TP / LRA: 1.4 LU`**, `blackdetect: 0`.

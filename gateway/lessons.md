@@ -162,3 +162,23 @@ Every 30–35s video MUST contain at least:
   1. **`real_ss` first:** Use the real screenshot/asset (and a second real SS for follow-up beats of the same subject). Never generate B-roll when a real SS exists.
   2. **`kinetic_type` second:** When no real SS fits, use open kinetic typography (`captionOwner: 'motion'`) — do not float a small filler widget over the previous beat's B-roll.
   3. **`generated_broll` last resort only:** Generate AI B-roll solely for beats where nothing real exists to capture **and** kinetic typography cannot carry that line.
+
+---
+
+## Lesson #08: Tiny Letterboxed Frame-0 Hook, Empty Descriptions & Same-Day Upload Clustering (`dexon_ai` Studio Audit, 2027-01-01)
+
+- **Source / Verified Evidence:** Read-only YouTube Studio audit of `dexon_ai` (`UC4AFkqt2I75GWDBpxHF3Y0Q`, Dec 4–31, 2026 → `2027-01-01 ~16:25 IST`) paired with Kreator Iyan's *Stop Uploading Daily Shorts* (`youtu.be/rq1jsPjFtnY`).
+- **Channel Baseline:** `5` subs (`+4` in 28d), `6,946` views, `17.6` watch hrs, `1.7K` monthly audience (`99%` new), **`80.1%` mobile phone**, top demo `Male 25–34`. Channel averages: **`41.8%` Stayed to watch** (target `75%+`), **`52.8%` APV** (`0:21` AVD, `2,641` engaged views; target `85%+`).
+- **Exact Video Diagnostics:**
+  - `OpenAI Codex Leak` (`oDBkMFnSBS0`, `"just a bug or a spyware??  #ai #chatgpt #openai"`, `2h 13m` old, **empty description**): `298` views, `69` engaged, **`23.4%` Stayed / `76.6%` Swiped away**, `0:13` AVD, `91.3%` Shorts feed / `1.7%` Search — **`20.0%` of Search was `"shinchan funny shorts"`** due to the missing description.
+  - Strong storytelling / retention baselines (proving body edits already work): `Claude code was spying on us ???` (Umber Finch: **`86.8%` APV**, `0:36` AVD, but buried at `39` views on **Dec 28** when **3 Shorts** uploaded the same day: `opus 5.6`, `Antigravity`, `Claude code`); `Gemini 4 carbon got leaked ??` (`1,118` views, **`60.1%` Stayed**, **`69.8%` APV**); `Is this cinema ??` (`65.6%` APV, `35.8%` Stayed); `AI startup graveyard` (`63.6%` APV, **`12.1%` Stayed**); `Eim1 wedding` (`425` views, **`11.6%` Stayed**, `34.8%` APV); `Anime or AI ???` (`1,327` views, `59.0%` Stayed, `54.4%` APV); `china robots` (`1,207` views, `41.3%` Stayed, `41.1%` APV); `Attackers hacked printers??` (`67.6%` Stayed, `35` views); `GPT 6.2 cyber` (`36.0%` Stayed, `58.0%` APV, `29` views).
+- **Root Causes:**
+  1. **Seconds `0–2` unreadable on mobile:** Opening on tiny white browser screenshots trapped inside `656px` black letterbox bars with delayed stamps failed to stop cold mobile thumbs (`80.1%` phone), dropping `Stayed to watch` to `11.6%–35.8%` despite `63%–87%` APV on the rest of the edit.
+  2. **Missing descriptions & vague `"???"` titles:** Left Shorts search/topic classification unanchored (literally matching `"shinchan funny shorts"`).
+  3. **Same-day upload clustering:** Uploading 3 Shorts in one day (Dec 28) cut off active test waves before winners climbed (`Umber Finch` stalled at `39` views despite `86.8%` APV).
+- **Prevention (Mandatory Across DEXON & Scriptwriting):**
+  1. **Frame-0 Mobile Speed-Breaker Hook (`0–4.5 s`):** Open cold Shorts with a full-bleed `9:16` (or bold high-contrast macro) hero visual + massive `3–4 word` Beige `#E6D3B5` headline slab **visible from `t = 0.0 s`** before cutting into centered `16:9` proof scenes (`S02+`).
+  2. **Full Script First → `10`-Hook Shootout:** Draft the complete factual script first, then write **10 distinct opening hooks** and pick the sharpest cold-feed thumb-stopper before recording VO.
+  3. **Mandatory Packaging:** Always ship a clear concrete **Title** (zero vague `"???"`), a **2-line factual Description** with core keywords, and **`<= 3` clean Hashtags**.
+  4. **Upload Spacing (preserve high volume):** Space same-day uploads **`6–10 hours` apart** so each Short completes its initial test wave (`~100 → 200 → 500 → 1K+`).
+  5. **Review Loop:** Check YouTube Studio read-only on a ~48-hour cadence (`Stayed ≥ 70–75%`, `APV ≥ 65–85%`) — treat `< 50%` Stayed as a hook/idea issue and low APV as a body-pacing issue.
