@@ -1,35 +1,47 @@
 {
   "title": "DEXON | Tesla Optimus Gen 3 — Autonomous Demo or Missing Proof?",
   "voice": "elevenlabs_habib",
-  "audioSource": "../../Dexon vns/ElevenLabs_2027-01-01T07_27_08_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
-  "speed": 1.14,
+  "audioSource": "assets/audio/optimus-v3-vo-master.wav",
+  "speed": 1.0,
   "lead": 0.0,
   "outro": 0.35,
   "gap": 0.0,
   "foley": true,
-  "picture": "16:9",
+  "picture": "9:16",
   "bgm": {
-    "bed": "dexon_newsroom",
-    "bed_gain_db": -21.5,
-    "start_s": 0.0,
+    "bed": "none",
     "segments": [
       {
+        "id": "dexon_newsroom",
+        "at": 0.0,
+        "end": 15.86,
+        "gain_db": -21.0,
+        "fade": 0.16
+      },
+      {
         "id": "dexon_verdict",
-        "at": 17.6,
-        "end": 36.5,
+        "at": 16.42,
+        "end": 31.42,
         "gain_db": -20.0,
-        "fade": 0.45
+        "fade": 0.18
+      },
+      {
+        "id": "dexon_verdict",
+        "at": 31.88,
+        "end": 34.0,
+        "gain_db": -19.5,
+        "fade": 0.12
       }
     ]
   },
   "quality": {
     "format": "dexon-editorial-v1",
     "story_family_id": "dexon-optimus-gen-3",
-    "revision_id": "v1"
+    "revision_id": "v3-vertical"
   },
   "lines": [
     {
-      "text": "Tesla just dropped a two-minute thirty-nine second Optimus Gen 3 video — claiming zero remote control."
+      "text": "After Tesla's remote-controlled robot demos, they claim Gen 3 is fully autonomous."
     },
     {
       "text": "Two robots play one-on-one soccer on turf, climb dirt slopes, carry a couch, and sort groceries."

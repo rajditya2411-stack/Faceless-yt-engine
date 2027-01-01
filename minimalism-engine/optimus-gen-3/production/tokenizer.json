@@ -3,14 +3,12 @@
   "engine": "minimalism",
   "cooldown_window": 2,
   "cooldown_active_archetypes": {
-    "card": [
-      "gods-dont-give-gifts"
-    ],
     "device_computer": [
       "openai-codex-leak"
     ],
     "timeline_span": [
-      "openai-codex-leak"
+      "openai-codex-leak",
+      "optimus-gen-3"
     ]
   },
   "summary": {
@@ -22,12 +20,14 @@
       "timeline_span"
     ],
     "online_new_tokens": [
-      "Tesla",
-      "Optimus",
+      "Tesla's",
+      "remote-controlled",
+      "robot",
+      "demos",
+      "claim",
       "Gen",
-      "video",
-      "claiming",
-      "remote control",
+      "fully",
+      "autonomous",
       "robots",
       "play",
       "soccer",
@@ -78,62 +78,53 @@
   },
   "beats": [
     {
-      "text": "Tesla just dropped a two-minute thirty-nine second Optimus Gen 3 video — claiming zero remote control.",
-      "metrics": [
+      "text": "After Tesla's remote-controlled robot demos, they claim Gen 3 is fully autonomous.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
         {
-          "kind": "duration",
-          "value": "two-minute",
+          "token": "Tesla's",
+          "stem": "tesla",
+          "status": "ONLINE / NEW",
           "span": [
-            21,
+            6,
+            13
+          ]
+        },
+        {
+          "token": "remote-controlled",
+          "stem": "remote control",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
             31
           ]
         },
         {
-          "kind": "duration",
-          "value": "thirty-nine second",
-          "span": [
-            32,
-            50
-          ]
-        }
-      ],
-      "library_matches": [
-        {
-          "id": "timeline_span",
-          "category": "time",
-          "status": "LIBRARY [COOLDOWN]",
-          "cooldown_videos": [
-            "openai-codex-leak"
-          ],
-          "reason": "metric:duration",
-          "recommended_widgets": [
-            "swissHudHeader",
-            "activityFeedCard"
-          ],
-          "widget_cooldowns": {},
-          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
-          "span": null,
-          "score": 20,
-          "role": "support"
-        }
-      ],
-      "online_tokens": [
-        {
-          "token": "Tesla",
-          "stem": "tesla",
+          "token": "robot",
+          "stem": "robot",
           "status": "ONLINE / NEW",
           "span": [
-            0,
-            5
+            32,
+            37
           ]
         },
         {
-          "token": "Optimus",
-          "stem": "optimu",
+          "token": "demos",
+          "stem": "demo",
           "status": "ONLINE / NEW",
           "span": [
-            51,
-            58
+            38,
+            43
+          ]
+        },
+        {
+          "token": "claim",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            50,
+            55
           ]
         },
         {
@@ -141,13 +132,13 @@
           "stem": "gen",
           "status": "ONLINE / NEW",
           "span": [
-            59,
-            62
+            56,
+            59
           ]
         },
         {
-          "token": "video",
-          "stem": "video",
+          "token": "fully",
+          "stem": "fully",
           "status": "ONLINE / NEW",
           "span": [
             65,
@@ -155,71 +146,34 @@
           ]
         },
         {
-          "token": "claiming",
-          "stem": "claim",
+          "token": "autonomous",
+          "stem": "autonomou",
           "status": "ONLINE / NEW",
           "span": [
-            73,
+            71,
             81
-          ]
-        },
-        {
-          "token": "remote control",
-          "stem": "remote control",
-          "status": "ONLINE / NEW",
-          "span": [
-            87,
-            101
           ]
         }
       ],
       "visual_tokens": [
         {
-          "token": "remote control",
+          "token": "remote-controlled",
           "concept": "remote control",
           "category": "signal and hardware",
           "span": [
-            87,
-            101
+            14,
+            31
           ],
           "status": "ONLINE / NEW"
         }
       ],
-      "reference_matches": [
-        {
-          "id": "echo_sheet03_baseline_delta_strip",
-          "reason": "action:show change in magnitude",
-          "story_examples": {},
-          "reference_hints": []
-        },
-        {
-          "id": "echo_sheet03_dual_track_chrono_ruler",
-          "reason": "metric:duration",
-          "story_examples": {},
-          "reference_hints": []
-        },
-        {
-          "id": "echo_kinetic_04a_masked_wipe",
-          "reason": "pair:two+seconds",
-          "story_examples": {},
-          "reference_hints": []
-        }
-      ],
-      "action_cues": [
-        {
-          "token": "dropped",
-          "action": "show change in magnitude",
-          "span": [
-            11,
-            18
-          ]
-        }
-      ],
+      "reference_matches": [],
+      "action_cues": [],
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
         "start": 0.04,
-        "end": 5.14,
+        "end": 4.08,
         "precision": "line"
       }
     },
@@ -341,8 +295,8 @@
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
-        "start": 5.68,
-        "end": 10.5,
+        "start": 4.54,
+        "end": 9.34,
         "precision": "line"
       }
     },
@@ -419,8 +373,8 @@
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
-        "start": 11.14,
-        "end": 14.88,
+        "start": 9.98,
+        "end": 13.7,
         "precision": "line"
       }
     },
@@ -481,8 +435,8 @@
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
-        "start": 15.22,
-        "end": 19.36,
+        "start": 14.04,
+        "end": 18.12,
         "precision": "line"
       }
     },
@@ -588,8 +542,8 @@
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
-        "start": 19.82,
-        "end": 25.8,
+        "start": 18.66,
+        "end": 24.64,
         "precision": "line"
       }
     },
@@ -611,7 +565,8 @@
           "category": "time",
           "status": "LIBRARY [COOLDOWN]",
           "cooldown_videos": [
-            "openai-codex-leak"
+            "openai-codex-leak",
+            "optimus-gen-3"
           ],
           "reason": "metric:year",
           "recommended_widgets": [
@@ -723,8 +678,8 @@
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
-        "start": 25.84,
-        "end": 31.46,
+        "start": 25.1,
+        "end": 30.28,
         "precision": "line"
       }
     },
@@ -783,8 +738,8 @@
       "choreography": [],
       "asset_recommendations": [],
       "timing": {
-        "start": 31.94,
-        "end": 34.8,
+        "start": 30.78,
+        "end": 33.62,
         "precision": "line"
       }
     }
@@ -829,7 +784,7 @@
         {
           "code": "cue_without_visible_change",
           "area": "engine",
-          "reviewed_training_stories": 3,
+          "reviewed_training_stories": 5,
           "ranking_basis": "rules"
         },
         {

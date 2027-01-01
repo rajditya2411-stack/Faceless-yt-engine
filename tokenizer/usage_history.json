@@ -193,7 +193,8 @@
       "video_id": "optimus-gen-3",
       "engine": "minimalism",
       "archetypes": [
-        "timeline_span"
+        "card",
+        "audio"
       ]
     }
   ]

@@ -1,6 +1,16 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2027-01-01 (Latest — `minimalism-engine` & `gateway/` READY for Full `9:16` + Stitch `13228698327301296925` — **START HERE NEXT CHAT**)
+## 2027-01-01 (Latest — `optimus-gen-3` v3 Full-Bleed `9:16` BUILT & STAGED in `trial vids/` — `render-xmckztt3`)
+
+- **Staged pending approval (`uploaded` swaps out `dexon vids/optimus-gen-3.mp4` v2 `9c76dd1f...` & runs `sie approve`):** [trial vids/dexon--optimus-gen-3--render-xmckztt3--v3-9x16.mp4](trial%20vids/dexon--optimus-gen-3--render-xmckztt3--v3-9x16.mp4) (`12,906,252 B`, **`33.967 s`**, `1,019` frames, `1080×1920 @ 30 fps`, H.264 `yuv420p` + `48 kHz` AAC, **`dexon-vertical-v1` `[0,0,1080,1920]` — ZERO black bars!**).
+- **Hashes:** Candidate SHA-256 `fd9fb0164bc7f7f22d8e810b8584162cf9ce51233ece383386bd5b0bd7247a05` · `sie-feedback.json` SHA-256 `6bf62cb2ebc44fdb5cc63288de1f900d1645cf930187df476a62612f1220fe7f` (`1` benign wide-bounds `s06_err_row` advisory @ `23.98 s`, `unresolved` pending approval).
+- **Two-part VO (zero VO regeneration):** Hook v2 (`1.18×`, `0.000→4.433 s`) + Body v1 (`1.14×`, sliced @ `5.600 s`) → self-contained `assets/audio/optimus-v3-vo-master.wav` (`33.965 s`, `-17.36 dB` active RMS, `98` Whisper words).
+- **First full showcase of Stitch `13228698327301296925` (`01–06`) + Reel-2 motion kit + WCAG AA + `bgm-engine` micro-pauses:**
+  - `S01_hook` (Split-Vertical Hero, **Frame-0 `luma 80.1 / 28.6% dark / 30.2% vivid`**) → `S02_tasks_orbit` (`radialOrbitWheel` + `dualSourceSwap`, `gear_click`) → `S03_recovery` (Beige `ssZoomFrame` + `cropMarqueeZoom` + 3-step recovery stack) → `S04_rehook` (`captionOwner: 'motion'`, `accentFlashWord`, `pauseBarsOverlay`, **`184 ms` BGM dip** + `low_rise`) → `S05_quote_audit` (Teslarati unclipped + white `pressQuoteCard`, `glass_shine`) → `S06_split_eq` (vertical `X ≠ Y` split equation, `#FF644D` WCAG AA) → `S07_fremont_2027` (`2027` `rollLockCounter` + `waveformTriad` + ad-free Fremont SS + tall 3-tier rail) → `S08_verdict` (Warm Beige, flush `strikeSlash`, **`226 ms` BGM dip** + `STILL A DEMO.` + `#FFFFFF`-boxed stamp + `pushToNextBar` `OpenAI Codex Leak →`).
+- **Gateway & Audio QC:** **`graphics 100.0 (24/24)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, `motion 87.5 (7/8)`, `rounded_paths_observed: 0`, `caption_issues: []`, **`-14.01 LUFS / -1.86 dBFS TP / LRA: 1.40 LU`**, `hook_lead: 0.04 s`, `loop_silence: 0.385 s`, `0` AI B-roll.
+- **Unapproved queue:** `2` (`echo--clip1-blank-page-threat--9x16.mp4` + `dexon--optimus-gen-3--render-xmckztt3--v3-9x16.mp4`). **Engine MP4 count:** `0`.
+
+## 2027-01-01 (Earlier — `minimalism-engine` & `gateway/` READY for Full `9:16` + Stitch `13228698327301296925`)
 
 > **NEXT CHAT QUICK-START:** Rebuild **`optimus-gen-3`** full-bleed **`9:16`** (`"picture": "9:16"`, **keeping the exact v2 `0.000 → 4.433 s` Split-Vertical Hook + existing `1.14×` Habib VO — NO VO regeneration!**), restaging `S02+` into full `1080×1920` using **Stitch `13228698327301296925` (`01–06`)** + the new `dexon-motion.js` / `dexon-widgets.js` primitives + **1–2 deliberate `200–350 ms` micro-pauses** + `low_rise` / `inertia_ramp` / `gear_click` / `glass_shine` SFX! Then swap out `dexon vids/optimus-gen-3.mp4` (`9c76dd1f...`) cleanly.
 
