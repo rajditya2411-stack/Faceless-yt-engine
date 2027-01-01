@@ -1,0 +1,305 @@
+{
+  "gh_head": {
+    "file": "ss-gh-71902.png",
+    "sha256": "898e3db6e1155d98ca31fe03f6c8a9629201aee03f58f67db89d85265a9df50f",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content \u00b7 Issue #71902 \u00b7 openai/codex",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "source_dims": [
+      2560,
+      1440
+    ],
+    "rects": {
+      "codex_turn_diff_event": [],
+      "analytics disabled": [
+        {
+          "x": 48,
+          "y": 380,
+          "w": 1696.09375,
+          "h": 166
+        }
+      ],
+      "raw Git diffs": [
+        {
+          "x": 674.0625,
+          "y": 380,
+          "w": 337.625,
+          "h": 86
+        }
+      ],
+      "credential-shaped": [
+        {
+          "x": 594.21875,
+          "y": 460,
+          "w": 508.21875,
+          "h": 86
+        }
+      ]
+    },
+    "imgs": [
+      {
+        "src": "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+        "w": 480,
+        "h": 300,
+        "alt": ""
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/51090576?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@DennisFury"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/211057355?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@ChrisAwad-1"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/122024116?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@brt16"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/7135902?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@darlingm"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/7135902?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@darlingm"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/172836555?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@jagoff2"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/7135902?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@darlingm"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/259118481?v=4&size=48",
+        "w": 420,
+        "h": 420,
+        "alt": "@stillcuriouscat"
+      },
+      {
+        "src": "https://avatars.githubusercontent.com/u/7135902?s=64&v=4",
+        "w": 420,
+        "h": 420,
+        "alt": "@darlingm"
+      }
+    ],
+    "text_sample": "Skip to content\nNavigation Menu\nProducts\nDevelopers\nBusinesses\nResources\nPricing\nSearch\n/\nSign in\nSign up\nopenai\ncodex\nRepository navigation\nCode\nIssues\n5k+\n\u00a0(5k+)\nPull requests\n158\n\u00a0(158)\nDiscussions\nActions\nSecurity and quality\n1\n\u00a0(1)\nInsights\nCodex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content\n\u00a0#71902\nNew issue\nBacklog\nDescription\njimmykane\nopened \n\nI was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verify what happens in the current desktop release.\n\nI reproduced the behavior on a fresh, isolated installation. Codex sent raw diff content from files that were already modified or untracked before the task. This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account. In two separate turns, the model request itself reported that the native analytics client was disabled, while the separate diff analytics request still went through and received HTTP 200.\n\nEnvironment\nOfficial ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019\nBundled Codex CLI 0.180.0-alpha.5.1\nDisposable Debian 13 Docker container with no host file mounts\nOrdinary ChatGPT device authorization and local Codex tasks\nTested on December 30, 2026\n\nI also compared the relevant production functions against the macOS release of the same version. The Git status parser, analytics serializer, eligibility helper, capture predicate and review-mode resolver were byte-identical across the two packages. The live tests below were performed on Linux.\n\nHow I reproduced it\n\nI created a disposable Git repository with a c"
+  },
+  "gh_body": {
+    "file": "ss-gh-body.png",
+    "sha256": "898e3db6e1155d98ca31fe03f6c8a9629201aee03f58f67db89d85265a9df50f",
+    "found": "{\"payload\":{\"issueViewerRoute\":{\"data\":{\"repository\":{\"id\":\"R_kgDOOYsS4Q\",\"isOwnerEnterpriseManaged\":false,\"owner\":{\"__typename\":\"Organization\",\"userNameDisplayConfiguration\":\"HANDLE\",\"id\":\"MDEyOk9yZ2",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content \u00b7 Issue #71902 \u00b7 openai/codex",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "source_dims": [
+      2560,
+      1440
+    ],
+    "rects": {
+      "codex_turn_diff_event": [],
+      "analytics-events": [],
+      "enabled = false": [],
+      "untracked": [
+        {
+          "x": 1643.90625,
+          "y": 950,
+          "w": 123.1875,
+          "h": 38
+        }
+      ]
+    }
+  },
+  "mooth_head": {
+    "file": "ss-mooth-head.png",
+    "sha256": "96f4b0d0f6b2bb06187c96d3809d977e00b092e55d7a159c1d669d98116ffba6",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off \u00b7 Mooth",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source_dims": [
+      2560,
+      1440
+    ],
+    "rects": {
+      "ChatGPT": [
+        {
+          "x": 600,
+          "y": 376,
+          "w": 255.875,
+          "h": 78
+        }
+      ],
+      "opt-out": [],
+      "privacy": [
+        {
+          "x": 600,
+          "y": 670.75,
+          "w": 98,
+          "h": 34
+        },
+        {
+          "x": 191.40625,
+          "y": 1159,
+          "w": 97.25,
+          "h": 34
+        }
+      ],
+      "uncommitted": [],
+      "codex_turn_diff_event": []
+    },
+    "imgs": [
+      {
+        "src": "https://mooth.ai/site-assets/_next/image?url=%2Fsite-assets%2F_next%2Fstatic%2Fmedia%2Fcover.2-xvfue89_drc.webp&w=1920&q=75",
+        "w": 566,
+        "h": 354,
+        "alt": "A ChatGPT window with two privacy toggle switches turned off while a coral turn_"
+      }
+    ],
+    "text_sample": "Skip to content\nFeatures\nPricing\nBlog\nDocs\nCompany\nSign in\nDownload\nBlog\nChatGPT Desktop uploads local code with training and analytics off\nClark Holton\nFollow @Mooth1119\n\nPrivacy\nDec 31, 2026\n9 min read\n\nCopy as Markdown\nLive reproduction and intercepted traffic\nExecutive summary\nWhy model traffic looks clean while local files still leave the host\nHow both privacy switches fail together\nMulti-turn verification: external terminal edits are captured too\nReal-world impact and observation boundaries\nMitigations and remediation guidance\nTested build\n\nPicture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi. You do not ask the assistant to read any file, and it edits zero lines of code.\n\nTwo seconds later, your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint. The server replies HTTP 200, confirming one event accepted and zero skipped.\n\nThrough static reverse engineering of the Electron bundles in ChatGPT Desktop (26.1218.102019) on macOS arm64 and HTTPS traffic interception inside an isolated virtual machine, we confirmed that both privacy controls fail together. In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.\n\nLive reproduction and intercepted traffic\n\nBefore diving into the code, look"
+  },
+  "mooth_payload": {
+    "file": "ss-mooth-payload.png",
+    "sha256": "96f4b0d0f6b2bb06187c96d3809d977e00b092e55d7a159c1d669d98116ffba6",
+    "found": "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"ChatGPT Desktop uploads local code with training and analytics off\",\"description\":\"ChatGPT Desktop 26.1218.102019 ignores training an",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off \u00b7 Mooth",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source_dims": [
+      2560,
+      1440
+    ],
+    "rects": {
+      "codex_turn_diff_event": [],
+      ".env": [],
+      "1 MiB": [],
+      "1,048,576": [],
+      "256": [],
+      "hi": [
+        {
+          "x": 78.90625,
+          "y": 1040.25,
+          "w": 23.375,
+          "h": 34
+        }
+      ]
+    }
+  },
+  "mooth_openai": {
+    "file": "ss-mooth-openai.png",
+    "sha256": "96f4b0d0f6b2bb06187c96d3809d977e00b092e55d7a159c1d669d98116ffba6",
+    "found": null,
+    "title": "ChatGPT Desktop uploads local code with training and analytics off \u00b7 Mooth",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source_dims": [
+      2560,
+      1440
+    ],
+    "rects": {
+      "unfortunate mistake": [],
+      "June": [],
+      "Sottiaux": [],
+      "CLI": [],
+      "Zero Data Retention": [],
+      "training": [
+        {
+          "x": 883.65625,
+          "y": 462.375,
+          "w": 204.8125,
+          "h": 78
+        }
+      ]
+    }
+  },
+  "mooth_env": {
+    "file": "ss-mooth-env.png",
+    "sha256": "81b0f85f3fe6c45542202d8c716ef0f5579516ecc413c5fb2a03757bbddc4163",
+    "found": ".env.local",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off \u00b7 Mooth",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source_dims": [
+      2560,
+      1440
+    ],
+    "rects": {
+      ".env": [
+        {
+          "x": 611.6875,
+          "y": 284.65625,
+          "w": 64.3125,
+          "h": 34
+        }
+      ],
+      ".env.local": [
+        {
+          "x": 611.6875,
+          "y": 284.65625,
+          "w": 160.78125,
+          "h": 34
+        }
+      ],
+      "API": [],
+      "unignored": [],
+      "untracked": [
+        {
+          "x": 1293.5,
+          "y": 228.65625,
+          "w": 144.6875,
+          "h": 34
+        }
+      ]
+    }
+  }
+}

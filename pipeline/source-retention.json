@@ -62,18 +62,6 @@
     },
     {
       "engine": "minimalism",
-      "video": "trial vids/minimalism--gpt-6-2-cyber--staging.mp4",
-      "project": "minimalism-engine/gpt-6-2-cyber",
-      "candidate": ""
-    },
-    {
-      "engine": "minimalism",
-      "video": "trial vids/minimalism--adalflow-pypi-backdoor--staging.mp4",
-      "project": "minimalism-engine/adalflow-pypi-backdoor",
-      "candidate": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y"
-    },
-    {
-      "engine": "minimalism",
       "video": "trial vids/minimalism--google-gemini-breach--staging.mp4",
       "project": "minimalism-engine/google-gemini-breach",
       "candidate": "minimalism-engine/google-gemini-breach/renders/gateway/render-bw_mtp4n"
@@ -89,6 +77,18 @@
       "video": "trial vids/minimalism--gods-dont-give-gifts--staging.mp4",
       "project": "minimalism-engine/gods-dont-give-gifts",
       "candidate": "minimalism-engine/gods-dont-give-gifts/renders/gateway/render-31hqg53t"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/dexon--openai-codex-leak--staging.mp4",
+      "project": "minimalism-engine/openai-codex-leak",
+      "candidate": "minimalism-engine/openai-codex-leak/renders/gateway/render-_hsem3s9"
+    },
+    {
+      "engine": "minimalism",
+      "video": "trial vids/dexon--optimus-gen-3--staging.mp4",
+      "project": "minimalism-engine/optimus-gen-3",
+      "candidate": "minimalism-engine/optimus-gen-3/renders/gateway/render-35swcjiu"
     }
   ],
   "retiring": []

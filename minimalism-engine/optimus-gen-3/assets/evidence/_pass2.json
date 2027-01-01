@@ -1,0 +1,179 @@
+{
+  "teslarati_imgs": [
+    {
+      "src": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-soccer-scaled.jpg",
+      "w": 1280,
+      "h": 720,
+      "alt": "Two Tesla Optimus Gen 3 robots playing soccer with a ball in front of a goal"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    },
+    {
+      "src": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-carrying-couch.jpg",
+      "w": 1280,
+      "h": 720,
+      "alt": "Two Tesla Optimus Gen 3 humanoid robots carrying a blue couch across a factory floor"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0008/6058/6043/files/golden-cybercab-san-francisco.jpg?v=1798677651",
+      "w": 1200,
+      "h": 630,
+      "alt": "New Year, New Beginnings. Drive into 2027 with savings for safe drivers. Check your price with Lemonade."
+    }
+  ],
+  "teslarati_fremont": {
+    "hit": {
+      "needle": "Fremont",
+      "text": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+      "y": -918
+    },
+    "rects": {
+      "Fremont": [
+        [
+          781,
+          333,
+          363,
+          166
+        ],
+        [
+          1992,
+          1132,
+          130,
+          38
+        ]
+      ],
+      "2027": [],
+      "20,000": [],
+      "leased": [],
+      "Model S": [],
+      "no teleop": []
+    }
+  },
+  "humanoids_imgs": [
+    {
+      "src": "https://www.humanoidsdaily.com/_next/image?url=https%3A%2F%2F7jopx6ax2qhwmgqx.public.blob.vercel-storage.com%2Fimages%2Foptimus-gen-3-soccer-duel-UI4Ls4Eqyji8GDINDEiPC2isbaDFp5.webp&w=1920&q=75",
+      "w": 849,
+      "h": 478,
+      "alt": "Two Optimus Gen 3 robots with champagne-colored chests and arms and black legs contest a soccer ball on artificial turf."
+    }
+  ],
+  "humanoids_tasks": {
+    "hit": {
+      "needle": "groceries",
+      "text": "Tesla has shown Optimus Gen 3 for the first time. In a video posted on X on December 31, two of the robots play one-on-one soccer outdoors, and others carry a sofa, pick an apple off the floor and move groceries from she",
+      "y": 780.75
+    },
+    "rects": {
+      "soccer": [
+        [
+          1126,
+          371,
+          106,
+          46
+        ]
+      ],
+      "sofa": [
+        [
+          496,
+          434,
+          72,
+          46
+        ]
+      ],
+      "couch": [],
+      "groceries": [
+        [
+          1190,
+          434,
+          151,
+          46
+        ]
+      ],
+      "lemons": [],
+      "ball": [],
+      "teleop": [
+        [
+          593,
+          1025,
+          86,
+          38
+        ]
+      ]
+    }
+  },
+  "humanoids_specs": {
+    "hit": {
+      "needle": "late 2027",
+      "text": "Tesla Begins Optimus Production in Fremont, Targets Customer Deliveries in Late 2027",
+      "y": 7752.0625
+    },
+    "rects": {
+      "battery": [],
+      "payload": [],
+      "pricing": [],
+      "sale": [],
+      "specifications": [],
+      "2027": [
+        [
+          775,
+          344,
+          74,
+          40
+        ]
+      ],
+      "independent": [],
+      "teleop": [],
+      "Fremont": [
+        [
+          777,
+          300,
+          122,
+          40
+        ]
+      ]
+    }
+  },
+  "extra_saved": [
+    {
+      "file": "photo-hd-0.webp",
+      "src": "https://www.humanoidsdaily.com/_next/image?url=https%3A%2F%2F7jopx6ax2qhwmgqx.public.blob.vercel-storage.com%2Fimages%2Foptimus-gen-3-soccer-duel-UI4Ls4Eqyji8GDINDEiPC2isbaDFp5.webp&w=1920&q=75",
+      "alt": "Two Optimus Gen 3 robots with champagne-colored chests and arms and black legs contest a soccer ball on artificial turf.",
+      "w": 849,
+      "h": 478
+    }
+  ]
+}

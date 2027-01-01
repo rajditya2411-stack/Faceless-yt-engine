@@ -1,0 +1,47 @@
+{
+ "duration": 41.405,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You turned off analytics. OpenAI's Codex desktop app uploaded your secret files anyway.",
+   "start": 0.04,
+   "end": 4.34
+  },
+  {
+   "i": 1,
+   "text": "Security firm Mooth and GitHub issue 71902 caught the macOS and Linux app sending uncommitted code through a hidden event called codex_turn_diff_event.",
+   "start": 4.96,
+   "end": 14.028
+  },
+  {
+   "i": 2,
+   "text": "Inside a Git repo, even typing \"hi\" could push up to one megabyte per turn \u2014 including unignored .env keys.",
+   "start": 14.34,
+   "end": 19.96
+  },
+  {
+   "i": 3,
+   "text": "And it wasn't caught overnight. This shipped back in June.",
+   "start": 20.42,
+   "end": 22.7
+  },
+  {
+   "i": 4,
+   "text": "OpenAI lead Thibault Sottiaux calls it \"a pretty unfortunate mistake\" \u2014 saying a separate code path missed the opt-out switch, servers now drop the data, and nothing trained on it.",
+   "start": 23.28,
+   "end": 31.38
+  },
+  {
+   "i": 5,
+   "text": "CLI, API, and Zero Data Retention users were safe.",
+   "start": 31.82,
+   "end": 34.24
+  },
+  {
+   "i": 6,
+   "text": "Still \u2014 if an opt-out toggle can fail silently for six months, what is \"privacy\" even worth? Rotate your .env keys today.",
+   "start": 34.86,
+   "end": 41.18
+  }
+ ]
+}

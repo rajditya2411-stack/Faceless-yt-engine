@@ -158,7 +158,9 @@ export function strikeSlash(ctx, p = 1, opts = {}) {
     opts.drawTarget(ctx, dimPhase, textColor);
   } else if (opts.text) {
     const font = opts.font ?? `800 32px ${FONT.display}`;
-    fitText(ctx, opts.text, x, y + h / 2 + 1, w || 900, font, textColor, opts.align ?? 'left', 'middle');
+    const align = opts.align ?? 'left';
+    const tx = align === 'center' ? x + w / 2 : align === 'right' ? x + w : x;
+    fitText(ctx, opts.text, tx, y + h / 2 + 1, w || 900, font, textColor, align, 'middle');
   }
 
   if (slashPhase > 0.005) {

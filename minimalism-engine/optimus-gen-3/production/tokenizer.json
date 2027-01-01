@@ -1,0 +1,844 @@
+{
+  "title": "DEXON | Tesla Optimus Gen 3 — Autonomous Demo or Missing Proof?",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "gods-dont-give-gifts"
+    ],
+    "device_computer": [
+      "openai-codex-leak"
+    ],
+    "timeline_span": [
+      "openai-codex-leak"
+    ]
+  },
+  "summary": {
+    "total_beats": 7,
+    "library_archetypes_matched": [
+      "timeline_span"
+    ],
+    "cooldown_warnings": [
+      "timeline_span"
+    ],
+    "online_new_tokens": [
+      "Tesla",
+      "Optimus",
+      "Gen",
+      "video",
+      "claiming",
+      "remote control",
+      "robots",
+      "play",
+      "soccer",
+      "turf",
+      "climb",
+      "dirt",
+      "slopes",
+      "carry",
+      "couch",
+      "sort",
+      "groceries",
+      "Tesla",
+      "mistake",
+      "misses",
+      "ball",
+      "adjusts",
+      "picks",
+      "huge",
+      "jump",
+      "balance",
+      "recovery",
+      "Tesla",
+      "independent",
+      "verification",
+      "teleop",
+      "claim",
+      "battery",
+      "life",
+      "payload",
+      "rating",
+      "error",
+      "rate",
+      "Early",
+      "production",
+      "starts",
+      "Fremont",
+      "enterprise",
+      "deliveries",
+      "targeted",
+      "late",
+      "likely",
+      "leased",
+      "Impressive",
+      "demo",
+      "outsiders",
+      "test"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Tesla just dropped a two-minute thirty-nine second Optimus Gen 3 video — claiming zero remote control.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "two-minute",
+          "span": [
+            21,
+            31
+          ]
+        },
+        {
+          "kind": "duration",
+          "value": "thirty-nine second",
+          "span": [
+            32,
+            50
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "openai-codex-leak"
+          ],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Tesla",
+          "stem": "tesla",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "Optimus",
+          "stem": "optimu",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            58
+          ]
+        },
+        {
+          "token": "Gen",
+          "stem": "gen",
+          "status": "ONLINE / NEW",
+          "span": [
+            59,
+            62
+          ]
+        },
+        {
+          "token": "video",
+          "stem": "video",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ]
+        },
+        {
+          "token": "claiming",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            73,
+            81
+          ]
+        },
+        {
+          "token": "remote control",
+          "stem": "remote control",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            101
+          ]
+        }
+      ],
+      "visual_tokens": [
+        {
+          "token": "remote control",
+          "concept": "remote control",
+          "category": "signal and hardware",
+          "span": [
+            87,
+            101
+          ],
+          "status": "ONLINE / NEW"
+        }
+      ],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_04a_masked_wipe",
+          "reason": "pair:two+seconds",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "dropped",
+          "action": "show change in magnitude",
+          "span": [
+            11,
+            18
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 5.14,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Two robots play one-on-one soccer on turf, climb dirt slopes, carry a couch, and sort groceries.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "robots",
+          "stem": "robot",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            10
+          ]
+        },
+        {
+          "token": "play",
+          "stem": "play",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ]
+        },
+        {
+          "token": "soccer",
+          "stem": "soccer",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            33
+          ]
+        },
+        {
+          "token": "turf",
+          "stem": "turf",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            41
+          ]
+        },
+        {
+          "token": "climb",
+          "stem": "climb",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            48
+          ]
+        },
+        {
+          "token": "dirt",
+          "stem": "dirt",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            53
+          ]
+        },
+        {
+          "token": "slopes",
+          "stem": "slope",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            60
+          ]
+        },
+        {
+          "token": "carry",
+          "stem": "carry",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            67
+          ]
+        },
+        {
+          "token": "couch",
+          "stem": "couch",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            75
+          ]
+        },
+        {
+          "token": "sort",
+          "stem": "sort",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            85
+          ]
+        },
+        {
+          "token": "groceries",
+          "stem": "grocery",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            95
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 5.68,
+        "end": 10.5,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Tesla even left a mistake in: one misses a ball, adjusts, and picks it up.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Tesla",
+          "stem": "tesla",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "mistake",
+          "stem": "mistake",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            25
+          ]
+        },
+        {
+          "token": "misses",
+          "stem": "miss",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            40
+          ]
+        },
+        {
+          "token": "ball",
+          "stem": "ball",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            47
+          ]
+        },
+        {
+          "token": "adjusts",
+          "stem": "adjust",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            56
+          ]
+        },
+        {
+          "token": "picks",
+          "stem": "pick",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 11.14,
+        "end": 14.88,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "That's a huge jump in balance and recovery. Now — here's what Tesla left out.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "huge",
+          "stem": "huge",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            13
+          ]
+        },
+        {
+          "token": "jump",
+          "stem": "jump",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            18
+          ]
+        },
+        {
+          "token": "balance",
+          "stem": "balance",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            29
+          ]
+        },
+        {
+          "token": "recovery",
+          "stem": "recovery",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            42
+          ]
+        },
+        {
+          "token": "Tesla",
+          "stem": "tesla",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.22,
+        "end": 19.36,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Zero independent verification of that \"zero teleop\" claim. No battery life. No payload rating. No error rate.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "independent",
+          "stem": "independent",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            16
+          ]
+        },
+        {
+          "token": "verification",
+          "stem": "verification",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            29
+          ]
+        },
+        {
+          "token": "teleop",
+          "stem": "teleop",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ]
+        },
+        {
+          "token": "claim",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            57
+          ]
+        },
+        {
+          "token": "battery",
+          "stem": "battery",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            69
+          ]
+        },
+        {
+          "token": "life",
+          "stem": "life",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            74
+          ]
+        },
+        {
+          "token": "payload",
+          "stem": "payload",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            86
+          ]
+        },
+        {
+          "token": "rating",
+          "stem": "rat",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            93
+          ]
+        },
+        {
+          "token": "error",
+          "stem": "error",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            103
+          ]
+        },
+        {
+          "token": "rate",
+          "stem": "rate",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            108
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 19.82,
+        "end": 25.8,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Early production starts in Fremont, with enterprise deliveries targeted for late 2027 — likely leased first.",
+      "metrics": [
+        {
+          "kind": "year",
+          "value": "2027",
+          "span": [
+            81,
+            85
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY [COOLDOWN]",
+          "cooldown_videos": [
+            "openai-codex-leak"
+          ],
+          "reason": "metric:year",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Early",
+          "stem": "early",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "production",
+          "stem": "production",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            16
+          ]
+        },
+        {
+          "token": "starts",
+          "stem": "start",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            23
+          ]
+        },
+        {
+          "token": "Fremont",
+          "stem": "fremont",
+          "status": "ONLINE / NEW",
+          "span": [
+            27,
+            34
+          ]
+        },
+        {
+          "token": "enterprise",
+          "stem": "enterprise",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            51
+          ]
+        },
+        {
+          "token": "deliveries",
+          "stem": "delivery",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            62
+          ]
+        },
+        {
+          "token": "targeted",
+          "stem": "target",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            71
+          ]
+        },
+        {
+          "token": "late",
+          "stem": "late",
+          "status": "ONLINE / NEW",
+          "span": [
+            76,
+            80
+          ]
+        },
+        {
+          "token": "likely",
+          "stem": "likely",
+          "status": "ONLINE / NEW",
+          "span": [
+            88,
+            94
+          ]
+        },
+        {
+          "token": "leased",
+          "stem": "leas",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            101
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.84,
+        "end": 31.46,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Impressive demo. Still a demo until outsiders test it.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Impressive",
+          "stem": "impressive",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            10
+          ]
+        },
+        {
+          "token": "demo",
+          "stem": "demo",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ]
+        },
+        {
+          "token": "outsiders",
+          "stem": "outsider",
+          "status": "ONLINE / NEW",
+          "span": [
+            36,
+            45
+          ]
+        },
+        {
+          "token": "test",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            50
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_02a_contrast_slam",
+          "reason": "stem:until",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 31.94,
+        "end": 34.8,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 16,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 8,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

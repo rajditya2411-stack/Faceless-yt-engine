@@ -1,0 +1,1031 @@
+{
+  "title": "DEXON | OpenAI Codex Desktop App Uploaded .env Secrets With Opt-Out Off",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "demon-slayer-ai-movie",
+      "gods-dont-give-gifts"
+    ]
+  },
+  "summary": {
+    "total_beats": 7,
+    "library_archetypes_matched": [
+      "device_computer",
+      "timeline_span"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "analytics",
+      "OpenAI's",
+      "Codex",
+      "app",
+      "uploaded",
+      "secret",
+      "files",
+      "anyway",
+      "Security",
+      "firm",
+      "Mooth",
+      "GitHub",
+      "issue",
+      "caught",
+      "macOS",
+      "Linux",
+      "app",
+      "sending",
+      "uncommitted",
+      "code",
+      "hidden",
+      "event",
+      "called",
+      "codex",
+      "turn",
+      "diff",
+      "Git",
+      "repo",
+      "typing",
+      "push",
+      "megabyte",
+      "turn",
+      "including",
+      "unignored",
+      "env",
+      "keys",
+      "wasn't",
+      "caught",
+      "overnight",
+      "shipped",
+      "June",
+      "OpenAI",
+      "lead",
+      "Thibault",
+      "Sottiaux",
+      "calls",
+      "pretty",
+      "unfortunate",
+      "mistake",
+      "saying",
+      "separate",
+      "code",
+      "path",
+      "missed",
+      "opt",
+      "switch",
+      "servers",
+      "data",
+      "nothing",
+      "trained",
+      "CLI",
+      "API",
+      "Data",
+      "Retention",
+      "users",
+      "safe",
+      "opt",
+      "toggle",
+      "fail",
+      "silently",
+      "privacy",
+      "worth",
+      "Rotate",
+      "env",
+      "keys"
+    ]
+  },
+  "beats": [
+    {
+      "text": "You turned off analytics. OpenAI's Codex desktop app uploaded your secret files anyway.",
+      "metrics": [],
+      "library_matches": [
+        {
+          "id": "device_computer",
+          "category": "devices",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "stem:desktop",
+          "recommended_widgets": [
+            "editorialCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Terminal / desktop window UI.",
+          "span": [
+            41,
+            48
+          ],
+          "score": 10,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "analytics",
+          "stem": "analytic",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            24
+          ]
+        },
+        {
+          "token": "OpenAI's",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ]
+        },
+        {
+          "token": "Codex",
+          "stem": "codex",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            40
+          ]
+        },
+        {
+          "token": "app",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            52
+          ]
+        },
+        {
+          "token": "uploaded",
+          "stem": "upload",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            61
+          ]
+        },
+        {
+          "token": "secret",
+          "stem": "secret",
+          "status": "ONLINE / NEW",
+          "span": [
+            67,
+            73
+          ]
+        },
+        {
+          "token": "files",
+          "stem": "file",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            79
+          ]
+        },
+        {
+          "token": "anyway",
+          "stem": "anyway",
+          "status": "ONLINE / NEW",
+          "span": [
+            80,
+            86
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 4.34,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Security firm Mooth and GitHub issue 71902 caught the macOS and Linux app sending uncommitted code through a hidden event called codex_turn_diff_event.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Security",
+          "stem": "security",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "token": "firm",
+          "stem": "firm",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            13
+          ]
+        },
+        {
+          "token": "Mooth",
+          "stem": "mooth",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "token": "GitHub",
+          "stem": "github",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ]
+        },
+        {
+          "token": "issue",
+          "stem": "issue",
+          "status": "ONLINE / NEW",
+          "span": [
+            31,
+            36
+          ]
+        },
+        {
+          "token": "caught",
+          "stem": "caught",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            49
+          ]
+        },
+        {
+          "token": "macOS",
+          "stem": "maco",
+          "status": "ONLINE / NEW",
+          "span": [
+            54,
+            59
+          ]
+        },
+        {
+          "token": "Linux",
+          "stem": "linux",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            69
+          ]
+        },
+        {
+          "token": "app",
+          "stem": "app",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            73
+          ]
+        },
+        {
+          "token": "sending",
+          "stem": "send",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            81
+          ]
+        },
+        {
+          "token": "uncommitted",
+          "stem": "uncommit",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            93
+          ]
+        },
+        {
+          "token": "code",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            98
+          ]
+        },
+        {
+          "token": "hidden",
+          "stem": "hidden",
+          "status": "ONLINE / NEW",
+          "span": [
+            109,
+            115
+          ]
+        },
+        {
+          "token": "event",
+          "stem": "event",
+          "status": "ONLINE / NEW",
+          "span": [
+            116,
+            121
+          ]
+        },
+        {
+          "token": "called",
+          "stem": "cal",
+          "status": "ONLINE / NEW",
+          "span": [
+            122,
+            128
+          ]
+        },
+        {
+          "token": "codex",
+          "stem": "codex",
+          "status": "ONLINE / NEW",
+          "span": [
+            129,
+            134
+          ]
+        },
+        {
+          "token": "turn",
+          "stem": "turn",
+          "status": "ONLINE / NEW",
+          "span": [
+            135,
+            139
+          ]
+        },
+        {
+          "token": "diff",
+          "stem": "diff",
+          "status": "ONLINE / NEW",
+          "span": [
+            140,
+            144
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.96,
+        "end": 14.028,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Inside a Git repo, even typing \"hi\" could push up to one megabyte per turn — including unignored .env keys.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Git",
+          "stem": "git",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            12
+          ]
+        },
+        {
+          "token": "repo",
+          "stem": "repo",
+          "status": "ONLINE / NEW",
+          "span": [
+            13,
+            17
+          ]
+        },
+        {
+          "token": "typing",
+          "stem": "typ",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            30
+          ]
+        },
+        {
+          "token": "push",
+          "stem": "push",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ]
+        },
+        {
+          "token": "megabyte",
+          "stem": "megabyte",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            65
+          ]
+        },
+        {
+          "token": "turn",
+          "stem": "turn",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            74
+          ]
+        },
+        {
+          "token": "including",
+          "stem": "includ",
+          "status": "ONLINE / NEW",
+          "span": [
+            77,
+            86
+          ]
+        },
+        {
+          "token": "unignored",
+          "stem": "unignor",
+          "status": "ONLINE / NEW",
+          "span": [
+            87,
+            96
+          ]
+        },
+        {
+          "token": "env",
+          "stem": "env",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            101
+          ]
+        },
+        {
+          "token": "keys",
+          "stem": "key",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            106
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_04b_wiper_underline",
+          "reason": "stem:one",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 14.34,
+        "end": 19.96,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "And it wasn't caught overnight. This shipped back in June.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "wasn't",
+          "stem": "wasnt",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            13
+          ]
+        },
+        {
+          "token": "caught",
+          "stem": "caught",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            20
+          ]
+        },
+        {
+          "token": "overnight",
+          "stem": "overnight",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            30
+          ]
+        },
+        {
+          "token": "shipped",
+          "stem": "ship",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            44
+          ]
+        },
+        {
+          "token": "June",
+          "stem": "june",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            57
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 20.42,
+        "end": 22.7,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "OpenAI lead Thibault Sottiaux calls it \"a pretty unfortunate mistake\" — saying a separate code path missed the opt-out switch, servers now drop the data, and nothing trained on it.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "lead",
+          "stem": "lead",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            11
+          ]
+        },
+        {
+          "token": "Thibault",
+          "stem": "thibault",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            20
+          ]
+        },
+        {
+          "token": "Sottiaux",
+          "stem": "sottiaux",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            29
+          ]
+        },
+        {
+          "token": "calls",
+          "stem": "call",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ]
+        },
+        {
+          "token": "pretty",
+          "stem": "pretty",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ]
+        },
+        {
+          "token": "unfortunate",
+          "stem": "unfortunate",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            60
+          ]
+        },
+        {
+          "token": "mistake",
+          "stem": "mistake",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            68
+          ]
+        },
+        {
+          "token": "saying",
+          "stem": "say",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            78
+          ]
+        },
+        {
+          "token": "separate",
+          "stem": "separate",
+          "status": "ONLINE / NEW",
+          "span": [
+            81,
+            89
+          ]
+        },
+        {
+          "token": "code",
+          "stem": "code",
+          "status": "ONLINE / NEW",
+          "span": [
+            90,
+            94
+          ]
+        },
+        {
+          "token": "path",
+          "stem": "path",
+          "status": "ONLINE / NEW",
+          "span": [
+            95,
+            99
+          ]
+        },
+        {
+          "token": "missed",
+          "stem": "mis",
+          "status": "ONLINE / NEW",
+          "span": [
+            100,
+            106
+          ]
+        },
+        {
+          "token": "opt",
+          "stem": "opt",
+          "status": "ONLINE / NEW",
+          "span": [
+            111,
+            114
+          ]
+        },
+        {
+          "token": "switch",
+          "stem": "switch",
+          "status": "ONLINE / NEW",
+          "span": [
+            119,
+            125
+          ]
+        },
+        {
+          "token": "servers",
+          "stem": "server",
+          "status": "ONLINE / NEW",
+          "span": [
+            127,
+            134
+          ]
+        },
+        {
+          "token": "data",
+          "stem": "data",
+          "status": "ONLINE / NEW",
+          "span": [
+            148,
+            152
+          ]
+        },
+        {
+          "token": "nothing",
+          "stem": "noth",
+          "status": "ONLINE / NEW",
+          "span": [
+            158,
+            165
+          ]
+        },
+        {
+          "token": "trained",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            166,
+            173
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_baseline_delta_strip",
+          "reason": "action:show change in magnitude",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_03a_strike_replace",
+          "reason": "stem:missing",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [
+        {
+          "token": "drop",
+          "action": "show change in magnitude",
+          "span": [
+            139,
+            143
+          ]
+        }
+      ],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 23.28,
+        "end": 31.38,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "CLI, API, and Zero Data Retention users were safe.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "CLI",
+          "stem": "cli",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            3
+          ]
+        },
+        {
+          "token": "API",
+          "stem": "api",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            8
+          ]
+        },
+        {
+          "token": "Data",
+          "stem": "data",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            23
+          ]
+        },
+        {
+          "token": "Retention",
+          "stem": "retention",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            33
+          ]
+        },
+        {
+          "token": "users",
+          "stem": "user",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            39
+          ]
+        },
+        {
+          "token": "safe",
+          "stem": "safe",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            49
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 31.82,
+        "end": 34.24,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Still — if an opt-out toggle can fail silently for six months, what is \"privacy\" even worth? Rotate your .env keys today.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "six months",
+          "span": [
+            51,
+            61
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "opt",
+          "stem": "opt",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            17
+          ]
+        },
+        {
+          "token": "toggle",
+          "stem": "toggle",
+          "status": "ONLINE / NEW",
+          "span": [
+            22,
+            28
+          ]
+        },
+        {
+          "token": "fail",
+          "stem": "fail",
+          "status": "ONLINE / NEW",
+          "span": [
+            33,
+            37
+          ]
+        },
+        {
+          "token": "silently",
+          "stem": "silently",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            46
+          ]
+        },
+        {
+          "token": "privacy",
+          "stem": "privacy",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            79
+          ]
+        },
+        {
+          "token": "worth",
+          "stem": "worth",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            91
+          ]
+        },
+        {
+          "token": "Rotate",
+          "stem": "rotate",
+          "status": "ONLINE / NEW",
+          "span": [
+            93,
+            99
+          ]
+        },
+        {
+          "token": "env",
+          "stem": "env",
+          "status": "ONLINE / NEW",
+          "span": [
+            106,
+            109
+          ]
+        },
+        {
+          "token": "keys",
+          "stem": "key",
+          "status": "ONLINE / NEW",
+          "span": [
+            110,
+            114
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "stem:worth",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 34.86,
+        "end": 41.18,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 15,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 7,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 3,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

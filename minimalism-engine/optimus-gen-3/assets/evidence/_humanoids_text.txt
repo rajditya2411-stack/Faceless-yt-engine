@@ -1,0 +1,245 @@
+Humanoids Daily
+Daily news on humanoid robotics and physical AI
+NEWS
+/
+COMPANIES
+/
+ROBOTS
+/
+NEWSLETTER
+/
+CHINA
+/
+EUROPE
+/
+US
+/
+MARKET
+/
+INTERVIEWS
+/
+FEATURES
+/
+EVENTS
+Search articles, companies, robots and dictionary terms
+NEWS
++
+ALL NEWS
+MARKET
+CHINA
+EUROPE
+UNITED STATES
+COMPANIES
+ROBOTS
+NEWSLETTER
+DICTIONARY
+INTERVIEWS
+FEATURES
+EVENTS
+ABOUT
+CONTACT
+Published on
+Thursday, December 31, 2026
+Tesla Reveals Optimus Gen 3 With Robots Playing Soccer and Carrying a Sofa
+Written byPontus Armini
+
+SUPPORT FOR HUMANOIDS DAILY COMES FROM ROBOSTRATEGY
+
+SPONSORED
+NASDAQ: BOT
+Leading robotics companies are still private.
+BOT gives you exposure to them.
+LEARN MORE
+BUILT TO COMPOUND EXPOSURE
+FIGURE AI
+
+Investing involves risk, including possible loss of principal. Read the prospectus before investing.
+
+Tesla has shown Optimus Gen 3 for the first time. In a video posted on X on December 31, two of the robots play one-on-one soccer outdoors, and others carry a sofa, pick an apple off the floor and move groceries from shelves into trays. Tesla says all of it is autonomous.
+
+Key Takeaways
+Show all
+Tesla posted the first official Optimus Gen 3 footage on December 31, nine months after missing its own first-quarter target for the reveal.
+The robot has a champagne-colored chest and arms, and a black covering over its waist, legs and neck that hides the joints.
+Tesla says everything in the video runs on the robot's own cameras and onboard AI compute, with no teleoperation. That has not been independently verified.
+The video gives no height, weight, speed, actuator count, price or delivery date, and an on-screen note says the product is not currently for sale.
+Part of the video, from about 0:15 to 0:24, shows earlier gold and white Optimus robots.
+Two Optimus Gen 3 robots compete for the ball on a walled pitch at Tesla's engineering headquarters in Palo Alto. Credit: Tesla.
+
+"Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself," Tesla wrote in the post.
+
+Tesla
+@Tesla
+Optimus Gen 3
+
+Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.
+
+Join us @Tesla_Optimus! pic.twitter.com/vmgDPuHagP
+December 31, 2026
+Read on X →
+Show post
+Loads images and video from X, which may set cookies.
+Soccer as a test of speed and balance
+
+The soccer scenes were filmed at Tesla's engineering headquarters in Palo Alto, California. One robot dribbles while the other defends. They chase the ball at a run, change direction and stay upright through close contact.
+
+An engineer identified on screen as Philip, whose surname is not given, says the team began in a controlled indoor space before moving outside, where the ground has slopes, bumps and sometimes mud. He describes soccer as a way to show "how human-like, how fast the robot can run."
+
+Follow humanoid robotics without following every announcement.
+
+Get the week’s most important launches, funding and research—and why they matter—in one email from Humanoids Daily.
+
+Get the weekly briefing
+
+Once a week. Unsubscribe anytime.
+
+Read recent issues
+→
+
+"Everything you see here is fully autonomous with no teleop," Philip says. "These bots are only using sensors on board, primarily vision, and there are no external sensors or cameras used in this training."
+
+Remote operation has followed Optimus through earlier public appearances, including a fall at a Miami event in December 2025 that prompted questions about whether someone was controlling the robot. The new video is edited, and Tesla does not say how many attempts each scene took.
+
+A sofa, an apple and a missed grasp
+Two robots squat to handle a sofa together. Credit: Tesla.
+
+In a large industrial hall, two robots carry a three-seat sofa, squat to put it down, walk around it to swap ends, then squat and lift it again.
+
+The next scene takes place in a room with "Optimus Academy" on the wall, the name Tesla uses for its robot training program. An engineer identified as Sahil moves an apple away from a robot's hand and puts it on the floor. The robot bends, misses, shifts its feet, squats lower and picks it up, then returns it to the table.
+
+"What we want Optimus to do is be able to recover from all kinds of failures, even things like picking up from the floor," Sahil says.
+
+After a missed first attempt, the robot squats lower to pick up the apple. Credit: Tesla.
+
+A third engineer, Julian, introduces robots that pick items from shelves and put them into trays, which he calls "a very common task for many businesses." There is "still some work to do," he says, and the Academy exists so the robots can try many times and learn from mistakes. On Tesla's October earnings call, CEO Elon Musk said the company wants roughly 10,000 to 20,000 robots practicing tasks this way.
+
+Shorter clips show a robot hand turning a large hex bolt in a perforated plate, robots leaning into the open doors of gold Cybercabs, and a production line.
+
+Close to the render in Tesla's app
+Left: the render labeled gen3 in Tesla's Android app. Right: Optimus Gen 3 in the December 31 video. Images: Tesla. Composite: Humanoids Daily.
+
+In March, a Tesla engineer said the next Optimus would "look like a human in a superhero suit". The robot in the video has a glossy black visor, a covered neck, slim five-fingered hands with a glove-like skin, and black shoes. The mechanisms that were exposed at the hips of the gold Gen 2.5 are out of sight.
+
+In September, we found renders labeled _gen3 in Tesla's Android app and noted that they did not confirm the final hardware. The chest plate, black waist, elbow cuffs and hood in those images closely match the robot Tesla has now shown. The legs differ: the render has gold thighs and separate shin covers, while the robot in the video is black from the waist down.
+
+What Tesla has not said
+
+Tesla originally planned to show Gen 3 in the first quarter of 2026 and missed that date, with Musk saying the robot needed "finishing touches." On the October 21 earnings call, he said a new Optimus video could be ready in a month or two. Our October feature on the next Optimus, Figure and Apollo robots estimated a partial look by the end of 2026 and a full reveal in the first half of 2027.
+
+The video comes without a spec sheet. Tesla does not say how many actuators the new hand has, how long the robot runs on a charge, how much it can lift, or whether the robots shown carry the AI5 chip that Musk says will go into Optimus.
+
+It is also unclear how close this hardware is to what customers will get. The Information reported in September that the V3 robots then being built in Fremont were not the exact version Tesla intends to sell. A note near the end of the video says it shows "a product that is not currently available for sale" and that "features, performance, and appearance may change."
+
+Musk told shareholders on December 3 that he expects a useful robot made at scale in roughly the fourth quarter of 2027.
+
+COMPANY IN THIS STORY
+Tesla
+Tesla, Inc. develops Optimus, a general-purpose humanoid robot built on the company's end-to-end AI stack and intended for high-volume manufacture on a converted vehicle line at its Fremont factory. As of August 2026 the third-generation, production-intent robot had not been publicly unveiled, and Tesla had disclosed no external customers or unit sales.
+SHARE THIS ARTICLE
+Follow humanoid robotics without following every announcement.
+
+Get the week’s most important launches, funding and research—and why they matter—in one email from Humanoids Daily.
+
+Get the weekly briefing
+
+Once a week. Unsubscribe anytime.
+
+Read recent issues
+→
+Read next
+Published on
+October 22, 2026
+·
+Reading time
+6 min read
+Tesla Begins Optimus Production in Fremont, Targets Customer Deliveries in Late 2027
+Published on
+October 19, 2026
+·
+Reading time
+3 min read
+Tesla Makes Its Case for Board Continuity Ahead of December 3 Shareholder Vote
+Published on
+October 13, 2026
+·
+Reading time
+5 min read
+Musk Details Optimus Hand Challenges, Warns of Slow Initial Production Ramp
+Published on
+October 2, 2026
+·
+Reading time
+3 min read
+Musk Says Tesla Halved AI5 RAM to Secure Memory for Optimus Production
+Published on
+September 23, 2026
+·
+Reading time
+5 min read
+Tesla App Contains Optimus Gen 3 Renders—Here’s What They Show
+Published on
+September 7, 2026
+·
+Reading time
+4 min read
+Supply Chain Rumors Hint at Massive Optimus Order as Fremont Production Line Ramps Up
+GET YOUR NEWS FROM
+HUMANOIDS DAILY
+
+One tap, and our reporting appears more often in your Google Top Stories. It makes a real difference to a small newsroom.
+
+TAGS
+Optimus
+Tesla
+US
+Optimus-gen-3
+Autonomy
+Most Read This Week
+1
+AGIBOT Unveils NORA, a Humanoid Performer With Up to 103 Degrees of Freedom
+2
+AGIBOT to Debut NORA, a Lifelike Humanoid It Calls the First ‘Embodied Idol’
+3
+Axibo Unveils Five Humanoids Built on One Platform, With the First Due in January
+4
+1X Starts NEO Deliveries With Friends and Family, Pushes Developers to 2027
+5
+The Year in Humanoids: What Happened in Humanoid Robotics and Physical AI in 2026
+NEXT ARTICLE
+REK Sues Former CTO, Alleging He Used Robot Fight Data for His Own Actuator Venture
+← Explore more articles
+Humanoids Daily
+
+We bring you the latest developments in robotics, with a special focus on humanoid robots and intelligent machines. From groundbreaking research to real-world applications, we cover the people, technologies, and innovations shaping the future of robotics.
+
+mail
+x
+bluesky
+GET YOUR NEWS FROM
+HUMANOIDS DAILY
+The weekly humanoid robotics briefing
+
+One email a week: the launches, funding and research that mattered, with context from Humanoids Daily.
+
+Sign up
+Read recent issues
+→
+COMPANY
+About Us
+Editorial standards
+Contact
+RSS Feed
+REFERENCE
+Physical AI Dictionary
+Company registry
+Robot guides
+LEGAL
+Privacy Policy
+Terms of use
+Cookie Policy
+CONNECT
+X (Twitter)
+Bluesky
+Enable Notifications
+
+© 2027 Humanoids Daily. All rights reserved.

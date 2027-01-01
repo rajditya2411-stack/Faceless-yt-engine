@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "file": "ss-gh-71902.png",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "898e3db6e1155d98ca31fe03f6c8a9629201aee03f58f67db89d85265a9df50f",
+      "source_dims": [2560, 1440],
+      "crop_rect": [20, 290, 2400, 620],
+      "shot": "S01_hook",
+      "purpose": "GitHub Issue #71902 title: Codex Desktop sends raw Git diffs with analytics disabled",
+      "redactions": ["top nav bar cropped out"]
+    },
+    {
+      "file": "ss-mooth-head.png",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "96f4b0d0f6b2bb06187c96d3809d977e00b092e55d7a159c1d669d98116ffba6",
+      "source_dims": [2560, 1440],
+      "crop_rect": [500, 240, 1400, 520],
+      "shot": "S02_github_proof",
+      "purpose": "Mooth Dec 31 disclosure header: ChatGPT Desktop uploads local code with training and analytics off",
+      "redactions": ["side dots/top nav cropped out"]
+    },
+    {
+      "file": "ss-gh-body.png",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "captured_at": "2027-01-01T07:36:00+00:00",
+      "sha256": "a0fc56d8d5d6108695fa1b7c08fe49f50d858bc4a94063242cb6f5bcb1ce3d33",
+      "source_dims": [2560, 1440],
+      "crop_rect": [40, 130, 1860, 960],
+      "shot": "S02_github_proof",
+      "purpose": "GitHub #71902 table showing codex_turn_diff_event HTTP 200 POST with opt-out off",
+      "redactions": ["right sidebar cropped out"]
+    },
+    {
+      "file": "ss-mooth-1mib.png",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "captured_at": "2027-01-01T07:36:00+00:00",
+      "sha256": "11503aa3791bbff5590796f152b357e802ddff41015425a718db2792b4ef3151",
+      "source_dims": [2560, 1440],
+      "crop_rect": [560, 180, 1460, 1080],
+      "shot": "S03_payload",
+      "purpose": "Mooth 1 MiB (1,048,576 bytes) payload + .env.local + hi greeting capture",
+      "redactions": ["top nav & left TOC cropped out"]
+    },
+    {
+      "file": "ss-mooth-safe.png",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "captured_at": "2027-01-01T07:36:00+00:00",
+      "sha256": "0abb008abdb5cc94d78d17bb39636fa3d7098c9c49f9b7c2dde91b5601964aa4",
+      "source_dims": [2560, 1440],
+      "crop_rect": [560, 130, 1450, 560],
+      "shot": "S06_safe_scope",
+      "purpose": "Mooth affected vs unaffected modes table: CLI, API, Enterprise ZDR untouched",
+      "redactions": ["top nav & left TOC cropped out"]
+    }
+  ]
+}

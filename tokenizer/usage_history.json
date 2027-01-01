@@ -1,29 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "ben-franklin-effect",
-      "engine": "echo",
-      "archetypes": [
-        "echo_kinetic_04b_wiper_underline",
-        "echo_kinetic_03b_stamp_reframe",
-        "echo_sheet08_two_thought_reveal_caption",
-        "echo_kinetic_03a_strike_replace"
-      ]
-    },
-    {
-      "video_id": "psychological-reactance",
-      "engine": "echo",
-      "archetypes": [
-        "kineticVelocityPop",
-        "kineticSnapTrail",
-        "kineticContrastSlam",
-        "kineticStrikeReplace",
-        "kineticStampReframe",
-        "kineticMaskedWipe",
-        "kineticOpposingLockup"
-      ]
-    },
-    {
       "video_id": "rejection-sensitivity",
       "engine": "echo",
       "archetypes": [
@@ -202,6 +179,21 @@
       "engine": "minimalism",
       "archetypes": [
         "card"
+      ]
+    },
+    {
+      "video_id": "openai-codex-leak",
+      "engine": "minimalism",
+      "archetypes": [
+        "device_computer",
+        "timeline_span"
+      ]
+    },
+    {
+      "video_id": "optimus-gen-3",
+      "engine": "minimalism",
+      "archetypes": [
+        "timeline_span"
       ]
     }
   ]

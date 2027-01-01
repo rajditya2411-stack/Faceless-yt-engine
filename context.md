@@ -1,5 +1,15 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2027-01-01 (Latest — Pending User `uploaded` Review)
+
+- **Built & staged in `trial vids/` (first production showcases of Stitch Project `13631307084182798015` Sheet A/B components, `0` AI B-roll, `0` engine `.mp4`s):**
+  1. **`openai-codex-leak`** (`render-_hsem3s9`): [trial vids/dexon--openai-codex-leak--render-_hsem3s9.mp4](trial%20vids/dexon--openai-codex-leak--render-_hsem3s9.mp4) (`6,925,734 B`, `41.405 s`, **`1.24×` Habib VO → ~`178 WPM`**, `123` words, `serious` controversial tone, no heavy Claude comparison). SHA-256 `f7f02e7ac6ff30edb004b8a70b5697536d1337b407c1b9e48544d4f1060c93e1` · `sie-feedback.json` SHA-256 `71ef85e9abc461ff97a6b5867af6353edfdb6ea10fa9ab386ae55b4db65fe1f9`. Scores: **`graphics 100.0 (24/24)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, `motion 80.0 (4/5; benign s06_safe_strip bounds dilution verified moving at 34.27 s)`, `rounded_paths_observed: 0`, **`-14.0 LUFS / -1.9 dBFS TP / LRA: 1.4 LU`**, `blackdetect: 0`.
+  2. **`optimus-gen-3`** (`render-35swcjiu`): [trial vids/dexon--optimus-gen-3--render-35swcjiu.mp4](trial%20vids/dexon--optimus-gen-3--render-35swcjiu.mp4) (`8,204,984 B`, `35.133 s`, **`1.14×` Habib VO → ~`172.5 WPM`**, `101` words, `serious` anti-hype tone, 100% real Tesla stills + Teslarati/Humanoids Daily captures, 0 ads). SHA-256 `df07875516f9f5160f522a36326a7422ee6f8e87c9faf965e80d4d9d9e239c31` · `sie-feedback.json` SHA-256 `52e5ac2284f0fccfba62b8497de3a740c48afd7e1c4031103b89eea8a582`. Scores: **`graphics 100.0 (21/21)`**, **`widgets 100.0 (6/6)`**, **`editing 100.0 (4/4)`**, `motion 85.71 (6/7; benign s05_err_audit bounds dilution verified sweeping at 25.20 s)`, `rounded_paths_observed: 0`, **`-13.9 LUFS / -2.6 dBFS TP / LRA: 1.6 LU`**, `blackdetect: 0`.
+- **Core fix shipped:** Fixed centered text alignment bug in `strikeSlash()` (`minimalism-engine/core/dexon-motion.js`) caught during still review.
+- **Rolling 5-project window (`minimalism-engine/`):** Rotated `papercut-ai-chain` and `adalflow-pypi-backdoor` into `ARCHIVE.md` and deleted their subfolders (`google-gemini-breach`, `demon-slayer-ai-movie`, `gods-dont-give-gifts`, `openai-codex-leak`, `optimus-gen-3` remain; `adalflow-pypi-backdoor` MP4 stays intact in `dexon vids/` & pinned in `gateway/lessons.md`).
+- **Pending queue (`3` unapproved in `trial vids/`):** `dexon--openai-codex-leak--render-_hsem3s9.mp4`, `dexon--optimus-gen-3--render-35swcjiu.mp4`, `echo--clip1-blank-page-threat--9x16.mp4`. **`0` `.mp4` files** inside all active engine folders.
+- **Other queued:** NSA/CISA/NIST Post-Quantum Cryptography warning (awaiting Habib VO), Decepticon AI, optional ECHO Video #1 Shorts (Clip 4, Bridge #3). Google Flow trial review due **`2027-01-07`**.
+
 ## 2026-12-31 (End-of-Day Handoff — Start Here Next Chat)
 
 - **Completed & SIE-approved today (2026-12-31, both moved to `dexon vids/`, removed from `trial vids/`):**

@@ -1,0 +1,251 @@
+{
+  "gh_body": {
+    "hit": {
+      "needle": "codex_turn_diff_event",
+      "text": "codex_turn_diff_event",
+      "y": 1435.0625
+    },
+    "rects": {
+      "codex_turn_diff_event": [
+        [
+          287,
+          305,
+          275,
+          28
+        ]
+      ],
+      "analytics-events": [
+        [
+          576,
+          229,
+          209,
+          28
+        ]
+      ],
+      "wham": [
+        [
+          510,
+          229,
+          52,
+          28
+        ]
+      ],
+      "raw diff": [],
+      "HTTP 200": [
+        [
+          744,
+          297,
+          118,
+          38
+        ]
+      ],
+      "enabled = false": [],
+      "untracked": [
+        [
+          1083,
+          581,
+          123,
+          38
+        ],
+        [
+          1083,
+          692,
+          123,
+          38
+        ],
+        [
+          1236,
+          804,
+          123,
+          38
+        ],
+        [
+          1183,
+          978,
+          123,
+          38
+        ]
+      ]
+    }
+  },
+  "mooth_summary": {
+    "hit": {
+      "needle": "Executive summary",
+      "text": "Executive summary",
+      "y": 451.75
+    },
+    "rects": {
+      "1 MiB": [],
+      "256": [],
+      "codex_turn_diff_event": [],
+      "uncommitted": [
+        [
+          986,
+          1265,
+          208,
+          40
+        ]
+      ],
+      ".env": [],
+      "analytics": [
+        [
+          628,
+          1063,
+          145,
+          34
+        ],
+        [
+          600,
+          1377,
+          141,
+          40
+        ]
+      ],
+      "June": [],
+      "Sottiaux": []
+    }
+  },
+  "mooth_1mib": {
+    "hit": {
+      "needle": "1 MiB",
+      "text": "1 MiB (1,048,576 bytes)",
+      "y": 1208.375
+    },
+    "rects": {
+      "1 MiB": [
+        [
+          856,
+          361,
+          85,
+          40
+        ]
+      ],
+      "1,048,576": [
+        [
+          973,
+          367,
+          145,
+          34
+        ]
+      ],
+      "256": [],
+      "untracked": [
+        [
+          1294,
+          1045,
+          145,
+          34
+        ]
+      ],
+      ".env.local": [
+        [
+          612,
+          1101,
+          161,
+          34
+        ]
+      ],
+      "codex_turn_diff_event": [
+        [
+          1453,
+          311,
+          338,
+          34
+        ],
+        [
+          1049,
+          1157,
+          338,
+          34
+        ]
+      ]
+    }
+  },
+  "mooth_safe": {
+    "hit": {
+      "needle": "CLI",
+      "text": "Enterprise ZDR accounts (is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint mode.",
+      "y": 3352.921875
+    },
+    "rects": {
+      "CLI": [
+        [
+          1791,
+          328,
+          47,
+          38
+        ],
+        [
+          897,
+          470,
+          36,
+          38
+        ],
+        [
+          1224,
+          660,
+          47,
+          38
+        ]
+      ],
+      "API": [
+        [
+          1022,
+          376,
+          48,
+          38
+        ],
+        [
+          1442,
+          660,
+          48,
+          38
+        ]
+      ],
+      "Zero Data Retention": [
+        [
+          1712,
+          138,
+          138,
+          38
+        ],
+        [
+          897,
+          186,
+          133,
+          38
+        ]
+      ],
+      "ZDR": [
+        [
+          1102,
+          192,
+          43,
+          30
+        ],
+        [
+          1804,
+          186,
+          60,
+          38
+        ],
+        [
+          1050,
+          328,
+          60,
+          38
+        ],
+        [
+          1319,
+          334,
+          43,
+          30
+        ]
+      ],
+      "rotate": [],
+      "turn-diff-snapshots": [],
+      "Sottiaux": [],
+      "June": []
+    }
+  }
+}

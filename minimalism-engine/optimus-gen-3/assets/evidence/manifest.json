@@ -1,0 +1,81 @@
+{
+  "entries": [
+    {
+      "file": "ss-teslarati-head.png",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "686ba08cee80bf677f02aa1b6be68ba7ea7ebea8157ceb31f4eac01e872c5e7e",
+      "source_dims": [2560, 1440],
+      "crop_rect": [40, 140, 1955, 445],
+      "shot": "S01_hook",
+      "purpose": "Teslarati Dec 31 full unclipped headline + deck",
+      "redactions": ["top nav and sidebar cropped out"]
+    },
+    {
+      "file": "photo-teslarati_head-0.jpg",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "75ac7daf4b6c96a687bf74df0731f532ccadae240778df59f96e48fef742cff2",
+      "source_dims": [2560, 1440],
+      "crop_rect": [0, 0, 2560, 1440],
+      "shot": "S01_hook",
+      "purpose": "Real Tesla Optimus Gen 3 outdoor soccer goal hero still (credit: Tesla)",
+      "redactions": []
+    },
+    {
+      "file": "photo-humanoids_head-3.webp",
+      "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "e89028489341d999c2283828872976eba0ce32ad2e541d09063152eef575ec82",
+      "source_dims": [1920, 1080],
+      "crop_rect": [0, 0, 1920, 1080],
+      "shot": "S02_demos",
+      "purpose": "Real Tesla Optimus Gen 3 1v1 soccer duel still (credit: Tesla)",
+      "redactions": []
+    },
+    {
+      "file": "photo-teslarati_head-2.jpg",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "50012bf5d3ba9b18289e10ac0b37e466c9048ef1d0751c05d1396918ba5c6a57",
+      "source_dims": [1920, 1080],
+      "crop_rect": [0, 0, 1920, 1080],
+      "shot": "S02_demos",
+      "purpose": "Real Tesla Optimus Gen 3 duo carrying blue couch across factory floor (credit: Tesla)",
+      "redactions": []
+    },
+    {
+      "file": "ss-humanoids-tasks.png",
+      "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+      "captured_at": "2027-01-01T07:36:00+00:00",
+      "sha256": "8ea55ba95ecf42f6b8fd2009d0baf3bbfb94f3afb49bacf511b2a64770aae682",
+      "source_dims": [2560, 1440],
+      "crop_rect": [220, 290, 1340, 270],
+      "shot": "S03_recovery",
+      "purpose": "Humanoids Daily paragraph confirming soccer, sofa, apple pickup & grocery sorting",
+      "redactions": ["sponsored ad above & right sidebar cropped out"]
+    },
+    {
+      "file": "photo-teslarati_head-0.jpg",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "captured_at": "2027-01-01T07:33:00+00:00",
+      "sha256": "75ac7daf4b6c96a687bf74df0731f532ccadae240778df59f96e48fef742cff2",
+      "source_dims": [2560, 1440],
+      "crop_rect": [0, 0, 2560, 1440],
+      "shot": "S03_recovery",
+      "purpose": "Real Tesla Optimus Gen 3 pair in front of outdoor soccer goal (credit: Tesla)",
+      "redactions": []
+    },
+    {
+      "file": "ss-teslarati-fremont.png",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "captured_at": "2027-01-01T07:38:00+00:00",
+      "sha256": "c38c2f982d953c212d4bcff4e1f0542c9b3f27442e4cf7bb58c3798eb6b7a94f",
+      "source_dims": [2560, 1440],
+      "crop_rect": [210, 425, 1495, 315],
+      "shot": "S06_fremont_rail",
+      "purpose": "Teslarati paragraph: Fremont line ramp, 20,000/wk target, late 2027, not currently for sale",
+      "redactions": ["Lemonade ad below & sidebar cropped out strictly"]
+    }
+  ]
+}

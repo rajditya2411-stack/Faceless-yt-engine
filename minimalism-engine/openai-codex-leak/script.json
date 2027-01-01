@@ -1,0 +1,53 @@
+{
+  "title": "DEXON | OpenAI Codex Desktop App Uploaded .env Secrets With Opt-Out Off",
+  "voice": "elevenlabs_habib",
+  "audioSource": "../../Dexon vns/ElevenLabs_2027-01-01T07_23_27_Habib - Crisp, Energetic Tech Narrator_pvc_s50_sim75_v4.mp3",
+  "speed": 1.24,
+  "lead": 0.0,
+  "outro": 0.35,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "16:9",
+  "bgm": {
+    "bed": "dexon_signal",
+    "bed_gain_db": -21.5,
+    "start_s": 0.0,
+    "segments": [
+      {
+        "id": "dexon_verdict",
+        "at": 20.4,
+        "end": 43.0,
+        "gain_db": -20.0,
+        "fade": 0.45
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-openai-codex-leak",
+    "revision_id": "v1"
+  },
+  "lines": [
+    {
+      "text": "You turned off analytics. OpenAI's Codex desktop app uploaded your secret files anyway."
+    },
+    {
+      "text": "Security firm Mooth and GitHub issue 71902 caught the macOS and Linux app sending uncommitted code through a hidden event called codex_turn_diff_event."
+    },
+    {
+      "text": "Inside a Git repo, even typing \"hi\" could push up to one megabyte per turn — including unignored .env keys."
+    },
+    {
+      "text": "And it wasn't caught overnight. This shipped back in June."
+    },
+    {
+      "text": "OpenAI lead Thibault Sottiaux calls it \"a pretty unfortunate mistake\" — saying a separate code path missed the opt-out switch, servers now drop the data, and nothing trained on it."
+    },
+    {
+      "text": "CLI, API, and Zero Data Retention users were safe."
+    },
+    {
+      "text": "Still — if an opt-out toggle can fail silently for six months, what is \"privacy\" even worth? Rotate your .env keys today."
+    }
+  ]
+}

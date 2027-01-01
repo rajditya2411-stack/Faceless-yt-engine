@@ -1,0 +1,91 @@
+{
+  "saved": [],
+  "hd_unverified": {
+    "no teleoperation": [
+      [
+        550,
+        493,
+        226,
+        38
+      ]
+    ],
+    "not been independently verified": [
+      [
+        922,
+        493,
+        436,
+        38
+      ]
+    ],
+    "no height": [
+      [
+        569,
+        562,
+        131,
+        38
+      ]
+    ],
+    "not currently for sale": [
+      [
+        830,
+        611,
+        285,
+        38
+      ]
+    ],
+    "Key Takeaways": [
+      [
+        358,
+        103,
+        234,
+        40
+      ]
+    ]
+  },
+  "teslarati_fremont": {
+    "Fremont": [
+      [
+        1237,
+        445,
+        134,
+        46
+      ],
+      [
+        330,
+        554,
+        134,
+        46
+      ],
+      [
+        1992,
+        620,
+        130,
+        38
+      ]
+    ],
+    "late 2027": [
+      [
+        1022,
+        608,
+        139,
+        46
+      ]
+    ],
+    "20,000 robots weekly": [
+      [
+        834,
+        554,
+        326,
+        46
+      ]
+    ],
+    "not currently available for sale": [
+      [
+        1125,
+        663,
+        477,
+        46
+      ]
+    ]
+  }
+}

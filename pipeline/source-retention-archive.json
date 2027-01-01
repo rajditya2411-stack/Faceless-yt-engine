@@ -94,5 +94,19 @@
     "project": "minimalism-engine/obscura",
     "candidate": "",
     "sources": {}
+  },
+  {
+    "engine": "minimalism",
+    "video": "trial vids/minimalism--gpt-6-2-cyber--staging.mp4",
+    "project": "minimalism-engine/gpt-6-2-cyber",
+    "candidate": "",
+    "sources": {}
+  },
+  {
+    "engine": "minimalism",
+    "video": "trial vids/minimalism--adalflow-pypi-backdoor--staging.mp4",
+    "project": "minimalism-engine/adalflow-pypi-backdoor",
+    "candidate": "minimalism-engine/adalflow-pypi-backdoor/renders/gateway/render-jnuz3_9y",
+    "sources": {}
   }
 ]
