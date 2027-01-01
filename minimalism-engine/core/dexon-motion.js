@@ -382,3 +382,449 @@ export function shutterWipe16x9(ctx, bounds, p, drawFrom, drawTo, direction = 1)
   }
   ctx.restore();
 }
+
+// Generic full-frame alias usable in BOTH 16:9 and full 9:16 stories.
+export const shutterWipe = shutterWipe16x9;
+
+// ---------------------------------------------------------------------------
+// 2027-01-01 Reel-2 Editing Craft + Stitch 13228698327301296925 Vertical Kit
+// Strict 0px corners, flat architectural surfaces, WCAG AA surface-locked colors.
+// ---------------------------------------------------------------------------
+
+// 1. Whisper-light architectural blueprint grid (~4-6% opacity, never flat dead white/black).
+export function blueprintGrid(ctx, bounds = { x: 0, y: 0, w: 1080, h: 1920 }, opts = {}) {
+  const { x, y, w, h } = bounds;
+  const dark = opts.dark ?? true;
+  const step = opts.step ?? 60;
+  const alpha = opts.alpha ?? (dark ? 0.08 : 0.06);
+  const color = opts.color ?? (dark ? '#504D48' : '#A8A29A');
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(x, y, w, h);
+  ctx.clip();
+  ctx.globalAlpha = alpha;
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  for (let gx = x; gx <= x + w; gx += step) {
+    const px = Math.round(gx) + 0.5;
+    ctx.moveTo(px, y);
+    ctx.lineTo(px, y + h);
+  }
+  for (let gy = y; gy <= y + h; gy += step) {
+    const py = Math.round(gy) + 0.5;
+    ctx.moveTo(x, py);
+    ctx.lineTo(x + w, py);
+  }
+  ctx.stroke();
+  ctx.restore();
+}
+
+// 2. Accent-flash kinetic word pop (4-6f flash -> crisp sharp text, zero permanent blur).
+export function accentFlashWord(ctx, text, x, y, p = 1, opts = {}) {
+  const k = SNAP_EASE(clamp(p, 0, 1));
+  if (k <= 0.01) return;
+  const font = opts.font ?? `900 76px ${FONT.display}`;
+  const align = opts.align ?? 'center';
+  const color = opts.color ?? PAL.white;
+  const flash = opts.flashColor ?? PAL.beige;
+  const maxW = opts.maxW ?? 900;
+  const dx = (1 - k) * (opts.slideX ?? 0);
+  const dy = (1 - k) * (opts.slideY ?? 18);
+  const scale = 1 + (1 - k) * 0.07;
+
+  ctx.save();
+  ctx.translate(x + dx, y + dy);
+  ctx.scale(scale, scale);
+  ctx.globalAlpha = clamp(k * 1.4, 0, 1);
+  if (k < 0.72) {
+    ctx.save();
+    ctx.globalAlpha = (1 - k / 0.72) * 0.38;
+    fitText(ctx, text, 4, 2, maxW, font, flash, align, 'middle');
+    ctx.restore();
+  }
+  fitText(ctx, text, 0, 0, maxW, font, color, align, 'middle');
+  ctx.restore();
+}
+
+// 3. Dashed crop-marquee zoom indicator locking onto a detail region.
+export function cropMarqueeZoom(ctx, bounds, p = 1, opts = {}) {
+  const { x, y, w, h } = bounds;
+  const k = SNAP_EASE(clamp(p, 0, 1));
+  if (k <= 0.01) return;
+  const pad = (1 - k) * 28;
+  const bx = x - pad, by = y - pad, bw = w + pad * 2, bh = h + pad * 2;
+  const color = opts.color ?? PAL.vermilion;
+  ctx.save();
+  ctx.globalAlpha = clamp(k * 1.5, 0, 1);
+  ctx.strokeStyle = color;
+  ctx.lineWidth = opts.lw ?? 3;
+  ctx.setLineDash([12, 8]);
+  ctx.strokeRect(bx + 1.5, by + 1.5, bw - 3, bh - 3);
+  ctx.setLineDash([]);
+  // Crisp corner bracket ticks
+  const bl = 18;
+  ctx.fillStyle = color;
+  [[bx, by, 1, 1], [bx + bw, by, -1, 1], [bx, by + bh, 1, -1], [bx + bw, by + bh, -1, -1]].forEach(([cx, cy, dx, dy]) => {
+    ctx.fillRect(cx - (dx < 0 ? bl : 0), cy - (dy < 0 ? 5 : 0), bl, 5);
+    ctx.fillRect(cx - (dx < 0 ? 5 : 0), cy - (dy < 0 ? bl : 0), 5, bl);
+  });
+  ctx.restore();
+}
+
+// 4. Dual dramatic micro-pause indicator ('| |') synced to 200-350ms BGM dip before verdict.
+export function pauseBarsOverlay(ctx, pos, p = 1, opts = {}) {
+  const { x, y } = pos;
+  const k = SNAP_EASE(clamp(p, 0, 1));
+  if (k <= 0.01) return;
+  const h = (opts.h ?? 38) * k;
+  const barW = opts.barW ?? 8;
+  const gap = opts.gap ?? 10;
+  const color = opts.color ?? PAL.vermilionTextDark;
+  ctx.save();
+  ctx.fillStyle = color;
+  ctx.fillRect(x - gap / 2 - barW, y - h / 2, barW, h);
+  ctx.fillRect(x + gap / 2, y - h / 2, barW, h);
+  ctx.restore();
+}
+
+// 5. Stitch Frame 03: Vertical X != Y live split equation (monochrome claim vs lit proof).
+export function splitEquation(ctx, bounds, p = 1, opts = {}) {
+  const { x, y, w } = bounds;
+  const dark = opts.dark ?? true;
+  const flipP = clamp(opts.flipProgress ?? p, 0, 1);
+  const isNotEq = flipP >= 0.35;
+  const topH = opts.topH ?? 176;
+  const gapH = opts.gapH ?? 116;
+  const botH = opts.botH ?? 240;
+  const bgCard = dark ? PAL.bgCard : PAL.evidenceSurface;
+  const border = dark ? PAL.border : PAL.evidenceInk;
+  const fg = dark ? PAL.white : PAL.evidenceInk;
+  const muted = dark ? PAL.inkSoft : PAL.mid;
+  const accentCol = dark ? PAL.vermilionTextDark : PAL.vermilionTextWhite;
+
+  ctx.save();
+  // Upper panel (monochrome claim / timeline)
+  ctx.fillStyle = bgCard;
+  ctx.fillRect(x, y, w, topH);
+  ctx.strokeStyle = border;
+  ctx.lineWidth = 2;
+  ctx.strokeRect(x + 1, y + 1, w - 2, topH - 2);
+  if (typeof opts.drawTop === 'function') {
+    opts.drawTop(ctx, { x, y, w, h: topH });
+  } else {
+    fitText(ctx, String(opts.topEyebrow ?? 'WHAT THEY SHOWED').toUpperCase(), x + 24, y + 34, w - 48, `700 16px ${FONT.mono}`, muted, 'left', 'middle');
+    const blocks = opts.topBlocks ?? ['BLOCK 1', 'BLOCK 2', 'BLOCK 3', 'BLOCK 4'];
+    const bx0 = x + 24, bw = (w - 48 - (blocks.length - 1) * 10) / blocks.length;
+    blocks.forEach((lbl, idx) => {
+      const bx = bx0 + idx * (bw + 10);
+      ctx.fillStyle = dark ? '#2A2926' : '#E7E4DD';
+      ctx.fillRect(bx, y + 72, bw, 56);
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(bx + 0.5, y + 72.5, bw - 1, 55);
+      fitText(ctx, lbl, bx + bw / 2, y + 101, bw - 12, `700 14px ${FONT.mono}`, muted, 'center', 'middle');
+    });
+    // Scrubbing playhead across timeline blocks
+    const px = bx0 + (w - 48) * clamp(p, 0, 1);
+    ctx.fillStyle = dark ? PAL.white : PAL.evidenceInk;
+    ctx.fillRect(px - 2, y + 60, 4, 80);
+  }
+
+  // Center pivot badge flipping '=' -> '!='
+  const cy = y + topH + gapH / 2;
+  const cx = x + w / 2;
+  const bSize = 84;
+  ctx.strokeStyle = border;
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(x + 40, cy);
+  ctx.lineTo(cx - bSize / 2 - 20, cy);
+  ctx.moveTo(cx + bSize / 2 + 20, cy);
+  ctx.lineTo(x + w - 40, cy);
+  ctx.stroke();
+
+  ctx.fillStyle = dark ? PAL.bg : PAL.evidenceSurface;
+  ctx.fillRect(cx - bSize / 2, cy - bSize / 2, bSize, bSize);
+  ctx.strokeStyle = isNotEq ? PAL.vermilion : border;
+  ctx.lineWidth = 3;
+  ctx.strokeRect(cx - bSize / 2 + 1.5, cy - bSize / 2 + 1.5, bSize - 3, bSize - 3);
+  fitText(ctx, isNotEq ? '≠' : '=', cx, cy + 2, bSize - 16, `900 54px ${FONT.display}`, isNotEq ? accentCol : fg, 'center', 'middle');
+  registrationTicks(ctx, { x: cx - bSize / 2 - 10, y: cy - bSize / 2 - 10, w: bSize + 20, h: bSize + 20 }, { size: 10, color: isNotEq ? accentCol : fg, alpha: isNotEq ? 0.9 : 0.4 });
+
+  // Lower illuminated proof / missing-specs panel
+  const by = y + topH + gapH;
+  ctx.fillStyle = dark ? PAL.bg : PAL.evidenceSurface;
+  ctx.fillRect(x, by, w, botH);
+  ctx.strokeStyle = dark ? PAL.white : PAL.evidenceInk;
+  ctx.lineWidth = 2;
+  ctx.strokeRect(x + 1, by + 1, w - 2, botH - 2);
+  if (typeof opts.drawBottom === 'function') {
+    opts.drawBottom(ctx, { x, y: by, w, h: botH });
+  } else {
+    const rows = opts.rows ?? [];
+    const rh = rows.length ? Math.floor((botH - 24) / rows.length) : 64;
+    rows.forEach((row, i) => {
+      const ry = by + 12 + i * rh;
+      if (i > 0) {
+        ctx.fillStyle = border;
+        ctx.fillRect(x + 24, ry, w - 48, 1);
+      }
+      fitText(ctx, row.left ?? '', x + 24, ry + rh / 2 + 1, w * 0.56, `700 20px ${FONT.mono}`, fg, 'left', 'middle');
+      const rTxt = String(row.right ?? 'NONE').toUpperCase();
+      ctx.font = `700 18px ${FONT.mono}`;
+      const rtw = Math.min(w * 0.4, ctx.measureText(rTxt).width);
+      ctx.fillStyle = PAL.vermilion;
+      ctx.fillRect(x + w - 24 - rtw - 20, ry + rh / 2 - 5, 10, 10);
+      fitText(ctx, rTxt, x + w - 24, ry + rh / 2 + 1, w * 0.4, `700 18px ${FONT.mono}`, accentCol, 'right', 'middle');
+    });
+  }
+  ctx.restore();
+  return topH + gapH + botH;
+}
+
+// 6. Stitch Frame 04 / Reel-2: Radial icon/task orbit wheel with progress arc (sync to gear_click).
+export function radialOrbitWheel(ctx, center, radius = 155, nodes = [], p = 1, opts = {}) {
+  const { x: cx, y: cy } = center;
+  const k = SNAP_EASE(clamp(p, 0, 1));
+  const dark = opts.dark ?? false;
+  const ringCol = opts.ringColor ?? (dark ? PAL.cobaltTextDark : PAL.cobalt);
+  const trackCol = dark ? PAL.border : '#D3CDC4';
+  const cardBg = dark ? PAL.bgCard : PAL.evidenceSurface;
+  const fg = dark ? PAL.white : PAL.evidenceInk;
+
+  ctx.save();
+  // Outer base ring + progress arc
+  ctx.strokeStyle = trackCol;
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.stroke();
+
+  if (k > 0.01) {
+    ctx.strokeStyle = ringCol;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * k);
+    ctx.stroke();
+  }
+
+  // Central hub circle
+  const hubR = opts.hubRadius ?? radius * 0.56;
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, hubR, 0, Math.PI * 2);
+  ctx.clip();
+  ctx.fillStyle = dark ? PAL.bgCard : '#EFECE6';
+  ctx.fillRect(cx - hubR, cy - hubR, hubR * 2, hubR * 2);
+  if (typeof opts.drawHub === 'function') opts.drawHub(ctx, cx, cy, hubR);
+  ctx.restore();
+  ctx.strokeStyle = dark ? PAL.white : PAL.evidenceInk;
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.arc(cx, cy, hubR, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // Sharp 0px orthogonal callout badges around circumference
+  nodes.forEach((node, idx) => {
+    const startAt = (idx / Math.max(1, nodes.length)) * 0.72;
+    const np = SNAP_EASE(clamp((k - startAt) / 0.28, 0, 1));
+    if (np <= 0.01) return;
+    const angle = node.angle ?? (-Math.PI * 0.75 + (idx * Math.PI * 2) / Math.max(1, nodes.length));
+    const ax = cx + Math.cos(angle) * radius;
+    const ay = cy + Math.sin(angle) * radius;
+    const lx = cx + Math.cos(angle) * (radius + (opts.spoke ?? 92));
+    const ly = cy + Math.sin(angle) * (radius + (opts.spoke ?? 92));
+
+    ctx.strokeStyle = ringCol;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(ax, ay);
+    ctx.lineTo(lerp(ax, lx, np), lerp(ay, ly, np));
+    ctx.stroke();
+
+    const nw = node.w ?? 186, nh = node.h ?? 42;
+    const bx = lx - nw / 2, by = ly - nh / 2;
+    ctx.save();
+    ctx.globalAlpha = np;
+    ctx.fillStyle = cardBg;
+    ctx.fillRect(bx, by, nw, nh);
+    ctx.strokeStyle = dark ? PAL.white : PAL.evidenceInk;
+    ctx.lineWidth = 2;
+    ctx.strokeRect(bx + 1, by + 1, nw - 2, nh - 2);
+    fitText(ctx, String(node.label ?? ''), lx, ly + 1, nw - 16, `700 17px ${FONT.mono}`, fg, 'center', 'middle');
+    ctx.restore();
+  });
+  ctx.restore();
+}
+
+// 7. Reel-2: Absorbing nodes flying along hairlines INTO a central target box.
+export function absorbingNodes(ctx, sources = [], targetRect, p = 1, opts = {}) {
+  const k = SNAP_EASE(clamp(p, 0, 1));
+  const dark = opts.dark ?? false;
+  const lineCol = opts.color ?? (dark ? PAL.cobaltTextDark : PAL.cobalt);
+  const tcx = targetRect.x + targetRect.w / 2;
+  const tcy = targetRect.y + targetRect.h / 2;
+
+  ctx.save();
+  sources.forEach((src, i) => {
+    const delay = i * 0.12;
+    const raw = clamp((k - delay) / (1 - Math.min(0.5, delay)), 0, 1);
+    const np = raw * raw * (3 - 2 * raw); // smoothstep keeps nodes visibly traveling into hub!
+    ctx.strokeStyle = dark ? PAL.border : '#C8C3B9';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(src.x, src.y);
+    ctx.lineTo(tcx, tcy);
+    ctx.stroke();
+    const px = lerp(src.x, tcx, np);
+    const py = lerp(src.y, tcy, np);
+    const fade = 1 - Math.max(0, (np - 0.85) / 0.15);
+    if (fade > 0.02) {
+      ctx.save();
+      ctx.globalAlpha = fade;
+      const bw = src.w ?? 138, bh = 38;
+      ctx.fillStyle = dark ? PAL.bgCard : PAL.evidenceSurface;
+      ctx.fillRect(px - bw / 2, py - bh / 2, bw, bh);
+      ctx.strokeStyle = lineCol;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(px - bw / 2 + 1, py - bh / 2 + 1, bw - 2, bh - 2);
+      fitText(ctx, src.label ?? '', px, py + 1, bw - 14, `700 16px ${FONT.mono}`, dark ? PAL.white : PAL.evidenceInk, 'center', 'middle');
+      ctx.restore();
+    }
+  });
+  ctx.restore();
+}
+
+// 8. Stitch Frame 05 / Reel-2: Flanking equalizer + spike waveform triad.
+export function waveformTriad(ctx, center, p = 1, opts = {}) {
+  const { x: cx, y: cy } = center;
+  const gap = opts.halfGap ?? 185;
+  const barCount = opts.bars ?? 8;
+  const maxH = opts.maxH ?? 68;
+  const barW = opts.barW ?? 6;
+  const step = opts.step ?? 13;
+  const color = opts.color ?? PAL.cobaltTextDark;
+  const phase = opts.phase ?? p * 4;
+  ctx.save();
+  ctx.fillStyle = color;
+  for (const side of [-1, 1]) {
+    for (let i = 0; i < barCount; i++) {
+      const dist = i / Math.max(1, barCount - 1);
+      const env = Math.sin(Math.PI * (0.15 + 0.85 * (1 - dist)));
+      const wave = 0.25 + 0.75 * Math.abs(Math.sin(phase + i * 0.9 + (side < 0 ? 0.4 : 0)));
+      const h = Math.max(8, Math.round(maxH * env * wave * clamp(p * 1.4, 0.2, 1)));
+      const bx = cx + side * (gap + i * step) - barW / 2;
+      ctx.fillRect(bx, cy - h / 2, barW, h);
+    }
+  }
+  ctx.restore();
+}
+
+// 9. Reel-2: Live search-bar typing opener + 3 staggered miniature proof cards (sync to apple_keyboard).
+export function searchBarOpener(ctx, bounds, query, cards = [], p = 1, opts = {}) {
+  const { x, y, w } = bounds;
+  const barH = opts.barH ?? 84;
+  const typeP = clamp(p / 0.65, 0, 1);
+  const shownChars = Math.floor(String(query ?? '').length * typeP);
+  const shown = String(query ?? '').slice(0, shownChars);
+  const showCaret = Math.floor((opts.t ?? p * 4) * 3) % 2 === 0 || typeP < 1;
+
+  ctx.save();
+  // Hard black offset shadow + sharp 0px bar
+  ctx.fillStyle = PAL.evidenceInk;
+  ctx.fillRect(x + 6, y + 6, w, barH);
+  ctx.fillStyle = PAL.evidenceSurface;
+  ctx.fillRect(x, y, w, barH);
+  ctx.strokeStyle = PAL.evidenceInk;
+  ctx.lineWidth = 3;
+  ctx.strokeRect(x + 1.5, y + 1.5, w - 3, barH - 3);
+  fitText(ctx, `${shown}${showCaret ? '|' : ''}`, x + 26, y + barH / 2 + 1, w - barH - 42, `700 30px ${FONT.display}`, PAL.evidenceInk, 'left', 'middle');
+  ctx.fillStyle = PAL.cobalt;
+  ctx.fillRect(x + w - barH, y, barH, barH);
+  fitText(ctx, '⌕', x + w - barH / 2, y + barH / 2 + 2, barH - 16, `700 38px ${FONT.display}`, PAL.white, 'center', 'middle');
+
+  // 3 fanned miniature proof cards below
+  const list = cards.slice(0, 3);
+  const cardGap = 16;
+  const cw = Math.floor((w - cardGap * Math.max(0, list.length - 1)) / Math.max(1, list.length));
+  const cy = y + barH + 30;
+  list.forEach((card, i) => {
+    const cp = SNAP_EASE(clamp((p - 0.55 - i * 0.1) / 0.25, 0, 1));
+    if (cp <= 0.01) return;
+    const cx = x + i * (cw + cardGap);
+    const dy = (1 - cp) * 24;
+    const ch = card.h ?? 112;
+    const bg = card.bg ?? (i === 0 ? PAL.bg : i === 1 ? PAL.cobalt : PAL.evidenceSurface);
+    const fg = i === 2 ? PAL.evidenceInk : PAL.white;
+    ctx.save();
+    ctx.globalAlpha = cp;
+    ctx.fillStyle = bg;
+    ctx.fillRect(cx, cy + dy, cw, ch);
+    ctx.strokeStyle = PAL.evidenceInk;
+    ctx.lineWidth = 2;
+    ctx.strokeRect(cx + 1, cy + dy + 1, cw - 2, ch - 2);
+    fitText(ctx, String(card.tag ?? `0${i + 1}`), cx + 16, cy + dy + 28, cw - 32, `700 14px ${FONT.mono}`, i === 0 ? PAL.beige : fg, 'left', 'middle');
+    fitText(ctx, String(card.title ?? ''), cx + 16, cy + dy + 72, cw - 32, `800 22px ${FONT.display}`, fg, 'left', 'middle');
+    ctx.restore();
+  });
+  ctx.restore();
+}
+
+// 10. Reel-2: Curved-arc text label for host/circular-node beats (use sparingly!).
+export function curvedArcLabel(ctx, text, cx, cy, r, opts = {}) {
+  const str = String(text ?? '');
+  if (!str) return;
+  const font = opts.font ?? `700 24px ${FONT.mono}`;
+  const color = opts.color ?? PAL.evidenceInk;
+  const centerAngle = opts.centerAngle ?? -Math.PI / 2;
+  ctx.save();
+  ctx.font = font;
+  ctx.fillStyle = color;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const charWidths = [...str].map(ch => ctx.measureText(ch).width + (opts.tracking ?? 2));
+  const totalW = charWidths.reduce((a, b) => a + b, 0);
+  const totalArc = totalW / Math.max(1, r);
+  let curA = centerAngle - totalArc / 2;
+  [...str].forEach((ch, i) => {
+    const stepA = charWidths[i] / Math.max(1, r);
+    const a = curA + stepA / 2;
+    ctx.save();
+    ctx.translate(cx + Math.cos(a) * r, cy + Math.sin(a) * r);
+    ctx.rotate(a + Math.PI / 2);
+    ctx.fillText(ch, 0, 0);
+    ctx.restore();
+    curA += stepA;
+  });
+  ctx.restore();
+}
+
+// 11. Reel-2: Monochrome/dim BEFORE -> vibrant polarity breakthrough flip.
+export function monoToColorFlip(ctx, bounds, p = 1, drawMono, drawColor) {
+  const { x, y, w, h } = bounds;
+  const k = SHUTTER_EASE(clamp(p, 0, 1));
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(x, y, w, h);
+  ctx.clip();
+  if (k < 1 && typeof drawMono === 'function') {
+    ctx.save();
+    ctx.filter = 'grayscale(100%) contrast(92%) brightness(88%)';
+    drawMono(ctx);
+    ctx.restore();
+  }
+  if (k > 0.01 && typeof drawColor === 'function') {
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(x, y + h * (1 - k), w, h * k);
+    ctx.clip();
+    drawColor(ctx);
+    ctx.restore();
+    if (k < 1) {
+      ctx.fillStyle = PAL.beige;
+      ctx.fillRect(x, y + h * (1 - k) - 2, w, 4);
+    }
+  }
+  ctx.restore();
+}

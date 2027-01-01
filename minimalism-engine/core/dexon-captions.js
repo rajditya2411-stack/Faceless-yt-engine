@@ -52,7 +52,7 @@ export function drawDexonCaption(ctx, page, t, mode, { x, y, maxW, accent = 'bei
   const paper = mode === 'paper';
   const ac = ['bw', 'beige', 'cobalt', 'vermilion'].includes(accent) ? accent : 'beige';
   const blockFill = ac === 'cobalt' ? PAL.cobalt : ac === 'vermilion' ? PAL.evidenceSurface : ac === 'bw' ? PAL.evidenceSurface : PAL.accent;
-  const blockText = ac === 'cobalt' ? PAL.white : PAL.evidenceInk;
+  const blockText = ac === 'cobalt' ? PAL.white : ac === 'vermilion' ? PAL.vermilionTextWhite : PAL.evidenceInk;
   const blockBorder = ac === 'vermilion' ? PAL.vermilion : PAL.evidenceInk;
   ctx.save();
   ctx.translate(x, y);
@@ -62,6 +62,11 @@ export function drawDexonCaption(ctx, page, t, mode, { x, y, maxW, accent = 'bei
   ctx.textAlign = 'left';
   ctx.fillStyle = paper ? (ac === 'vermilion' ? PAL.beige : blockFill) : PAL.bg;
   ctx.fillRect(-width / 2, -44, width, 88);
+  if (!paper) {
+    // Crisp 6px editorial left bar on dark captions (Stitch 13228698327301296925)
+    ctx.fillStyle = ac === 'cobalt' ? PAL.cobaltTextDark : ac === 'vermilion' ? PAL.vermilionTextDark : ac === 'bw' ? PAL.white : PAL.accent;
+    ctx.fillRect(-width / 2, -44, 6, 88);
+  }
   if (paper) {
     ctx.strokeStyle = ac === 'vermilion' ? PAL.vermilion : PAL.evidenceInk;
     ctx.lineWidth = 2;

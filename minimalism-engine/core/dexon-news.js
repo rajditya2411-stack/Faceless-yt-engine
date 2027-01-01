@@ -1,10 +1,14 @@
 // DEXON Stitch Sheets 02, 03 & 04 — News Labels, Source Tags, Result Type & Presenter Layouts
-import { FONT, PAL, accentColor, fitText } from './draw.js';
+import { FONT, PAL, accentColor, accentOn, fitText } from './draw.js';
 import { smoothstep, seg } from './math.js';
 import { withCamera } from './camera.js';
 import { SNAP_EASE } from './dexon-motion.js';
 
 export const seat = Object.freeze({ x: 355, y: 0, w: 360, h: 480 });
+// Shorts-safe 9:16 portrait bounds (Stitch 13228698327301296925):
+export const VERTICAL_SAFE = Object.freeze({
+  x: 48, y: 220, right: 950, bottom: 1497, w: 902, h: 1277, capX: 495, capY: 1435, capMaxW: 820,
+});
 export const beat = (t, start, d = 0.28) => smoothstep(seg(t, start, start + d));
 
 export function fill(c, x, y, w, h, color) {
@@ -102,11 +106,16 @@ export function newsLabel(c, { text, x = 48, y = 364, maxW = 840, p = 1, tone = 
   c.restore();
 }
 
-// Local wide-shot geometry, with the native camera evaluated on the output canvas.
+// Local wide-shot OR full-9:16 camera helper (auto-detects active canvas offset: 656.25 vs 0).
 export function wideCamera(c, cam, draw) {
+  const oy = Math.abs(c.getTransform().f - 656.25) < 5 ? 656.25 : 0;
+  if (oy === 0) {
+    withCamera(c, cam, 1, draw);
+    return;
+  }
   c.save();
-  c.translate(0, -656.25);
-  withCamera(c, cam, 1, () => { c.translate(0, 656.25); draw(); });
+  c.translate(0, -oy);
+  withCamera(c, cam, 1, () => { c.translate(0, oy); draw(); });
   c.restore();
 }
 

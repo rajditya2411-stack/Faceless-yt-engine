@@ -1,5 +1,5 @@
 // DEXON Stitch Sheets 02, 03 & Sheet A — Editorial Evidence, Benchmark, Diff & Workflow Widgets
-import { FONT, PAL, accentColor, fitText } from './draw.js';
+import { FONT, PAL, accentColor, accentOn, fitText } from './draw.js';
 import { clamp, lerp, smoothstep } from './math.js';
 import { trackedArtifactTransfer } from './evidence_widgets.js';
 import { SNAP_EASE, orthogonalSignalRoute, registrationTicks } from './dexon-motion.js';
@@ -474,7 +474,7 @@ export function versionRail(ctx, bounds, opts = {}) {
 
   // Header metadata row
   if (title) fitText(ctx, title, x + 22, y + 26, w * 0.62, mono(15), dark ? PAL.beige : PAL.evidenceInk, 'left', 'middle');
-  if (status) fitText(ctx, status, x + w - 22, y + 26, w * 0.34, mono(15), accentColor(statusTone), 'right', 'middle');
+  if (status) fitText(ctx, status, x + w - 22, y + 26, w * 0.34, mono(15), accentOn(statusTone, dark ? 'dark' : 'white'), 'right', 'middle');
 
   // Base horizontal rail
   const rx = x + 36;
@@ -496,7 +496,7 @@ export function versionRail(ctx, bounds, opts = {}) {
   for (const node of nodes) {
     const pos = clamp(node.pos ?? 0, 0, 1);
     const nx = rx + rw * pos;
-    const col = node.tone ? accentColor(node.tone) : fg;
+    const col = node.tone ? accentOn(node.tone, dark ? 'dark' : 'white') : fg;
     const showCol = dark && node.tone === 'ink' ? PAL.white : col;
     fill(ctx, nx - 5, ry - 5, 10, 10, showCol);
     fill(ctx, nx - 1, ry + 5, 2, 14, showCol);
@@ -531,7 +531,7 @@ export function evidenceStamp(ctx, pos, opts = {}) {
   const oy = opts.vAnchor === 'bottom' ? y - h : opts.vAnchor === 'middle' ? y - h / 2 : y;
 
   const bg = isVerified ? PAL.cobalt : isRisk ? PAL.evidenceSurface : PAL.beige;
-  const fg = isVerified ? PAL.white : isRisk ? PAL.vermilion : PAL.evidenceInk;
+  const fg = isVerified ? PAL.white : isRisk ? PAL.vermilionTextWhite : PAL.evidenceInk;
   const borderCol = isRisk ? PAL.vermilion : PAL.evidenceInk;
 
   ctx.translate(ox + w / 2, oy + h / 2);
@@ -669,7 +669,9 @@ export function thresholdGate(ctx, bounds, opts = {}) {
   const curVal = actual * p;
   const over = actual > cutoff;
   const isPass = opts.pass !== undefined ? Boolean(opts.pass) : !over;
-  const statusCol = isPass ? PAL.cobalt : PAL.vermilion;
+  const statusCol = isPass
+    ? (dark ? PAL.cobaltTextDark : PAL.cobalt)
+    : (dark ? PAL.vermilionTextDark : PAL.vermilionTextWhite);
   const fg = dark ? PAL.white : PAL.evidenceInk;
 
   ctx.save();
@@ -710,7 +712,9 @@ export function thresholdGate(ctx, bounds, opts = {}) {
 
   // Case marker (12x12px square + 2px keyline) sweeping smoothly to actual value
   const mx = tx + tw * curVal;
-  const mCol = curVal > cutoff ? PAL.vermilion : PAL.cobalt;
+  const mCol = curVal > cutoff
+    ? (dark ? PAL.vermilionTextDark : PAL.vermilionTextWhite)
+    : (dark ? PAL.cobaltTextDark : PAL.cobalt);
   fill(ctx, mx - 6, ty + th + 10, 12, 12, mCol);
   keyline(ctx, mx - 6, ty + th + 10, 12, 12, dark ? PAL.white : PAL.evidenceInk, 2);
   if (opts.actualLabel) {
@@ -720,6 +724,44 @@ export function thresholdGate(ctx, bounds, opts = {}) {
     const lx = placeLeft ? mx - 14 : mx + 14;
     fitText(ctx, opts.actualLabel, lx, ty + th + 17, tw * 0.48, mono(14), mCol, mAlign, 'middle');
   }
+  ctx.restore();
+  return h;
+}
+
+// Stitch 13228698327301296925 Frame 06: TRAP "P" Push-to-Next teaser strip (0px corners, WCAG AA on Dark/White/Beige).
+export function pushToNextBar(ctx, bounds, opts = {}) {
+  const { x, y, w } = bounds;
+  const h = opts.h ?? 94;
+  const surface = opts.surface ?? 'beige';
+  const p = SNAP_EASE(clamp(opts.progress ?? 1, 0, 1));
+  if (p <= 0.01) return h;
+
+  const isDark = surface === 'dark';
+  const isBeige = surface === 'beige';
+  const bg = isDark ? PAL.bgCard : isBeige ? PAL.beige : PAL.evidenceSurface;
+  const border = isDark ? PAL.border : PAL.evidenceInk;
+  const eyebrowCol = isDark ? PAL.inkSoft : PAL.evidenceInk;
+  const linkCol = isDark ? PAL.cobaltTextDark : isBeige ? PAL.cobaltTextBeige : PAL.cobalt;
+  const arrowBg = isDark ? PAL.cobaltTextDark : PAL.cobalt;
+  const arrowFg = isDark ? PAL.evidenceInk : PAL.white;
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(x, y, w * p, h);
+  ctx.clip();
+  fill(ctx, x, y, w, h, bg);
+  keyline(ctx, x, y, w, h, border, 2);
+
+  const eyebrow = String(opts.eyebrow ?? 'NEXT CLAIM TO AUDIT').toUpperCase();
+  const title = String(opts.title ?? 'Next breakdown');
+  fitText(ctx, eyebrow, x + 24, y + 29, w - 110, mono(16), eyebrowCol, 'left', 'middle');
+  fitText(ctx, title, x + 24, y + 64, w - 116, display(34), linkCol, 'left', 'middle');
+
+  const btn = 46;
+  const bx = x + w - btn - 20;
+  const by = y + Math.round((h - btn) / 2);
+  fill(ctx, bx, by, btn, btn, arrowBg);
+  fitText(ctx, '→', bx + btn / 2, by + btn / 2 + 1, btn - 8, mono(24), arrowFg, 'center', 'middle');
   ctx.restore();
   return h;
 }

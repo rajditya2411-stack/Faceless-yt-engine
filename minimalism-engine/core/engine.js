@@ -107,14 +107,17 @@ function checkDexon(ctx, script, story, shots, cues, top, mode, accent) {
       issues.push(`Line ${page.line} at ${page.s.toFixed(2)}s: caption below 40px. Split caps with | before "${page.words.at(-1).txt}" or at a phrase break.`);
     }
   }
-  if (script.picture === '16:9') {
+  if (script.picture === '16:9' || script.picture === '9:16') {
+    const isWide = script.picture === '16:9';
+    const yMin = isWide ? top : 0;
+    const yMax = isWide ? H - top : H;
     if (!Array.isArray(story.qualityCues) || !cues.length || cues.length !== story.qualityCues.length) {
       issues.push('Supply qualityCues with at, by and [x,y,w,h] for the visible change');
     }
     for (const {id, at, by, bounds: [x,y,w,h]} of cues) {
       if (at < 0 || by <= at || by > T.dur || w <= 0 || h <= 0 ||
-          x < 0 || x + w > W || y < top || y + h > H - top) {
-        issues.push(`${id}: check cue timing and output bounds. Add ${top} to local y and keep the region inside the picture.`);
+          x < 0 || x + w > W || y < yMin || y + h > yMax) {
+        issues.push(`${id}: check cue timing and output bounds.${isWide ? ` Add ${top} to local y and` : ''} keep the region inside the picture.`);
       }
     }
   }
@@ -142,8 +145,9 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
     const evidence = await loadScreenshotEvidence(screenshots);
     const story = buildStory(evidence.get);
     // Existing portrait projects retain their coordinates. New DEXON shots
-    // draw in local 1080 × 607.5 units. Gateway always measures output pixels.
+    // support BOTH centered 16:9 (1080×607.5) and full-bleed 9:16 (1080×1920).
     const wide = script.picture === '16:9';
+    const vertical9x16 = script.picture === '9:16';
     const pictureHeight = W * 9 / 16;
     const top = (H - pictureHeight) / 2;
     globalThis.__STATIC_FRAME_MODE__ = story.staticFrameMode === true;
@@ -243,7 +247,7 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
 
     OP.duration = () => T.dur;
     OP.draw = t => draw(t);
-    if (dexon && wide) {
+    if (dexon && (wide || vertical9x16)) {
       OP.previewCaptions = (t, mode) => {
         if (!DEXON_STYLES.includes(mode)) throw new Error('Unknown caption preview style');
         draw(t, mode);
@@ -280,10 +284,12 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
     OP.cues = () => cues;
     OP.foleyTypes = () => (script.foley === true || Boolean(script.bgm)) ? [...new Set(cues.map(cue => cue.type))] : [];
     OP.qualityCues = () => qualityCues;
-    if (dexon && wide) {
+    if (dexon && (wide || vertical9x16)) {
       OP.gatewayTrace = () => {
         const prevSafe = OP.safeZone;
         OP.safeZone = false;
+        const activeTop = wide ? top : 0;
+        const activeH = wide ? pictureHeight : H;
         const shotRows = OP.shots();
         const methods = ['fillText', 'fillRect'];
         const originals = Object.fromEntries(methods.map(m => [m, ctx[m]]));
@@ -295,7 +301,7 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
           const px = m.a * x + m.e, py = m.d * y + m.f;
           const pw = Math.abs(m.a * w), ph = Math.abs(m.d * h);
           // Skip full-bleed background fills and tiny accent rules/dots.
-          if (pw >= 160 && ph >= 70 && !(pw >= W - 20 && ph >= pictureHeight - 20)) {
+          if (pw >= 160 && ph >= 70 && !(pw >= W - 20 && ph >= activeH - 20)) {
             curPanels.push([Math.round(px), Math.round(py), Math.round(pw), Math.round(ph)]);
           }
         };
@@ -313,7 +319,7 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
               const right = m.a * (x + metrics.actualBoundingBoxRight * wScale) + m.e;
               const topY = m.d * (y - metrics.actualBoundingBoxAscent) + m.f;
               const botY = m.d * (y + metrics.actualBoundingBoxDescent) + m.f;
-              if (right - left >= 4 && botY - topY >= 4 && topY < H - top && botY > top) {
+              if (right - left >= 4 && botY - topY >= 4 && topY < H - activeTop && botY > activeTop) {
                 curLabels.push({
                   text: String(text).slice(0, 120),
                   bounds: [Math.round(left), Math.round(topY), Math.round(right - left), Math.round(botY - topY)],
@@ -342,7 +348,8 @@ export async function bootEngine(buildStory, { screenshots = false } = {}) {
         return {
           version: 'dexon-trace-v1',
           renderer: 'canvas2d',
-          active_rect: [0, top, W, pictureHeight],
+          picture: wide ? '16:9' : '9:16',
+          active_rect: [0, activeTop, W, activeH],
           shots: shotRows,
           cameras: OP.gatewayCameras(),
           quality_cues: qualityCues,

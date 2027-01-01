@@ -27,7 +27,12 @@ export function captionProof(times) {
     ctx.fillText(`0${col + 1}  /  ${mode.toUpperCase()}`, x, 44);
     rows.forEach((t, row) => {
       window.OP.previewCaptions(t, mode);
-      ctx.drawImage(canvas, 0, 656.25, 1080, 607.5, x, 70 + row * (height + gap), width, height);
+      const is16x9 = canvas.height > 1000 && Math.abs(window.OP.gatewayTrace?.().active_rect?.[1] ?? 0) > 100;
+      if (is16x9) {
+        ctx.drawImage(canvas, 0, 656.25, 1080, 607.5, x, 70 + row * (height + gap), width, height);
+      } else {
+        ctx.drawImage(canvas, 0, 1280, 1080, 320, x, 70 + row * (height + gap), width, height);
+      }
     });
   });
   return sheet.toDataURL('image/png');

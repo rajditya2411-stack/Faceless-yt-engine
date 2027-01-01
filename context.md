@@ -1,6 +1,24 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2027-01-01 (Latest — 3 Reference Reels Integrated + Deep Brand Psychology, Color Science & 11-Video Audit Complete)
+## 2027-01-01 (Latest — `minimalism-engine` & `gateway/` READY for Full `9:16` + Stitch `13228698327301296925` — **START HERE NEXT CHAT**)
+
+> **NEXT CHAT QUICK-START:** Rebuild **`optimus-gen-3`** full-bleed **`9:16`** (`"picture": "9:16"`, **keeping the exact v2 `0.000 → 4.433 s` Split-Vertical Hook + existing `1.14×` Habib VO — NO VO regeneration!**), restaging `S02+` into full `1080×1920` using **Stitch `13228698327301296925` (`01–06`)** + the new `dexon-motion.js` / `dexon-widgets.js` primitives + **1–2 deliberate `200–350 ms` micro-pauses** + `low_rise` / `inertia_ramp` / `gear_click` / `glass_shine` SFX! Then swap out `dexon vids/optimus-gen-3.mp4` (`9c76dd1f...`) cleanly.
+
+- **Native Full `9:16` Added (while keeping `16:9` 100% intact & tested!):**
+  - **`gateway/refining-tests/check.py`:** Added `DEXON_VERTICAL_PROFILE = "dexon-vertical-v1"` (`[0, 0, 1080, 1920]`) resolved automatically when `script.picture == "9:16"`. Existing `"16:9"` stays `dexon-v1` (`[0, 656.25, 1080, 607.5]`). Unit-tested both + backwards compatibility passed!
+  - **`gateway/review/edit_diagnostics.py`:** Full `9:16` `dexon-vertical-v1` sets `bar_leaks = []`, measures full `1080×1920` active frame, excludes bottom Shorts caption strip (`rows 68..96`).
+  - **`gateway/review/check.py` & `gateway/quality/analysis.py`:** Added `DEXON_VERTICAL_PROFILE`, `DEXON_VERTICAL_ACTIVE_RECT`, `9:16` proof-sheet safe-zone overlay (`x: 48..950, y: 220..1497`), plus all new Stitch/Reel-2 layout & paradigm names.
+  - **`minimalism-engine/core/engine.js` & `dexon-proof.js`:** Enabled `OP.previewCaptions`, `OP.gatewayTrace` (`picture`, `active_rect: [0,0,1080,1920]`), and `qualityCues` bounds checking for BOTH `"16:9"` and `"9:16"`.
+  - **`minimalism-engine/core/draw.js`:** Added `accentOn(tone, surface)` returning exact WCAG AA colors (`cobaltOnDark #6B9BFF` `6.98:1`, `cobaltOnBeige #1443C4` `5.46:1`, `vermilionOnDark #FF644D` `6.46:1`, `vermilionOnWhite #C92A15` `5.49:1`).
+  - **`minimalism-engine/core/dexon-news.js` & `dexon-captions.js`:** Exported `VERTICAL_SAFE`, made `wideCamera` offset-aware (`0` vs `656.25`), added crisp `6px` left bar + WCAG `vermilionTextWhite` on dark/focus captions.
+  - **`minimalism-engine/core/dexon-widgets.js`:** Upgraded `evidenceStamp` & `thresholdGate` to WCAG AA surface colors; added **`pushToNextBar`** (Stitch Frame 06 `TRAP` `P` closer bar, `0px` corners).
+  - **`minimalism-engine/core/dexon-motion.js`:** Exported `shutterWipe` alias + all **11 Reel-2 + Stitch `13228698327301296925` primitives**: `blueprintGrid`, `accentFlashWord`, `cropMarqueeZoom`, `pauseBarsOverlay`, `splitEquation`, `radialOrbitWheel`, `absorbingNodes`, `waveformTriad`, `searchBarOpener`, `curvedArcLabel`, `monoToColorFlip`.
+  - **Stitch note:** Downloaded & inspected **`13228698327301296925`** (*DEXON — YouTube Shorts 9:16 Layout System*, frames `01–06`, `1520×1905`!). Generating a second screen inside that `u/1` Stitch project returned a read-only permission error (`The caller does not have permission`), so all 6 companion frames (`07–12`) were coded straight into `dexon-motion.js` instead.
+  - **ECHO readiness:** `echo-engine/SKILL.md` & `profiles/ECHO.md` updated with Signal-Orange DBA lock, `cortisolOnDark #EB5E57`, regular-width `Commissioner` mixed-case captions, `200–350 ms` micro-pauses, `TRAP` formula, and 5 new `bgm-engine` SFX.
+  - **Updated skills:** `minimalism-engine/SKILL.md`, `echo-engine/SKILL.md`, `profiles/DEXON.md`.
+  - **Active engine MP4s:** `0`. **Unapproved in `trial vids/`:** `1` (`echo--clip1-blank-page-threat--9x16.mp4`).
+
+## 2027-01-01 (Earlier — 3 Reference Reels Integrated + Deep Brand Psychology, Color Science & 11-Video Audit Complete)
 
 - **Part 1 — Three Reference Reels Processed & Deleted from `Downloads`:**
   1. **SFX reel (`@SUBHANGFX82`):** Added **5 genuinely missing** studio SFX to `bgm-engine/` (`low_rise`, `inertia_ramp`, `apple_keyboard`, `glass_shine`, `gear_click`; `riser` already existed as `riser_short`/`riser_tension`). Verified all 5 synthesize & cache cleanly at `48 kHz`, `-1.2 dBFS`, zero NaNs.

@@ -47,10 +47,17 @@ def measure(video, shots, *, sfx=None, profile="default"):
     frames = np.frombuffer(pixels, dtype=np.uint8).reshape(-1, h, w)
     if len(frames) < 2:
         raise ValueError("Too few frames for edit diagnostics")
-    is_wide = profile in {"echo-v1", "echo-landscape-v1", "dexon-v1"}
+    is_vertical_dexon = profile == "dexon-vertical-v1"
+    is_wide = profile in {"echo-v1", "echo-landscape-v1", "dexon-v1", "dexon-vertical-v1"}
     if is_landscape:
         # Native 16:9 frame; exclude bottom ordinary caption strip (rows 46..54) when measuring motion/hold.
         luma = frames[:, :46, :].astype(np.int16)
+        active = frames
+        bar_leaks = []
+        blank_active = np.flatnonzero((active.mean(axis=(1, 2)) < 4.0) & (active.std(axis=(1, 2)) < 1.5)).astype(int).tolist()
+    elif is_vertical_dexon:
+        # Native full-bleed 9:16 DEXON frame; exclude bottom Shorts caption strip (rows 68..96) when measuring hold.
+        luma = frames[:, :68, :].astype(np.int16)
         active = frames
         bar_leaks = []
         blank_active = np.flatnonzero((active.mean(axis=(1, 2)) < 4.0) & (active.std(axis=(1, 2)) < 1.5)).astype(int).tolist()

@@ -31,13 +31,21 @@ DEXON_LAYOUTS = LAYOUTS | {
     "editorial", "release-brief", "full-bleed-evidence", "evidence-zoom",
     "workflow-trace", "benchmark", "kinetic-type", "kinetic-verdict",
     "kinetic-strike", "presenter", "source-verdict",
+    "split-vertical-hook", "evidence-stack", "split-equation",
+    "radial-orbit", "rollout-rail", "search-opener",
+    "waveform-triad", "absorbing-nodes", "mono-color-flip",
 }
 DEXON_PARADIGMS = {
     "hero", "comparison", "living-metric", "sourceTag", "releaseBrief",
     "screenshot", "newsLabel", "workflowTrace", "benchmarkComparison",
-    "resultType", "sourceVerdict", "shutterWipe16x9", "kineticType",
+    "resultType", "sourceVerdict", "shutterWipe16x9", "shutterWipe", "kineticType",
     "kineticVerdictSplit", "kineticStrikeReplace", "editorial-caption",
     "focus-caption", "paper-caption",
+    "ssZoomFrame", "docAuditStrip", "versionRail", "evidenceStamp",
+    "pressQuoteCard", "thresholdGate", "blueprintGrid", "splitEquation",
+    "radialOrbitWheel", "searchBarOpener", "pushToNextBar", "waveformTriad",
+    "absorbingNodes", "pauseBarsOverlay", "cropMarqueeZoom",
+    "monoToColorFlip", "accentFlashWord", "curvedArcLabel",
 }
 CHARACTER_LAYOUTS = LAYOUTS | {"insert", "reaction", "character-action"}
 CHECKS = ("framing", "safe_zones", "story_evidence", "visual_change", "continuity")
@@ -57,7 +65,7 @@ async def inspect_project(page, project, duration, shots, captions, *, trace=Non
     profile = refining.resolve_profile(project, profile)
     cameras = await page.evaluate("OP.gatewayCameras()")
     if profile in refining.WIDE_PROFILES:
-        is_dexon = profile == refining.DEXON_PROFILE
+        is_dexon = profile in refining.DEXON_PROFILES
         if trace is None:
             trace = await page.evaluate("OP.gatewayTrace ? OP.gatewayTrace() : null")
         if not trace or trace.get("renderer") != "canvas2d":
@@ -180,10 +188,14 @@ def proof_sheet(candidate, shots, duration, *, profile="default", wide=False):
                         sheet.paste(image, (x, 26))
                         sheet.paste(image, (x, 540))
                     draw.text((x, 513), f"{number / 30:.2f}s", fill="white")
-                    if profile == refining.ECHO_PROFILE or wide:
+                    if profile == refining.ECHO_PROFILE or (wide and profile != refining.DEXON_VERTICAL_PROFILE):
                         draw.rectangle((x, 540 + 164, x + 270, 540 + 316), outline="#f0784a" if profile == refining.ECHO_PROFILE else "#e6d3b5", width=2)
                         draw.rectangle((x + 12, 540 + 292, x + 258, 540 + 314), outline="#5b8db8", width=2)
                         draw.rectangle((x + 15, 540 + 168, x + 255, 540 + 312), outline="#ff5369", width=1)
+                    elif profile == refining.DEXON_VERTICAL_PROFILE:
+                        # Full 9:16 DEXON safe zone: x 48..950, y 220..1497 (scaled 0.25x on 270x480 sheet)
+                        draw.rectangle((x + 12, 540 + 55, x + 237, 540 + 374), outline="#e6d3b5", width=2)
+                        draw.rectangle((x + 12, 540 + 340, x + 237, 540 + 374), outline="#6b9bff", width=1)
                     else:
                         draw.rectangle((x + 15, 540 + 72, x + 237, 540 + 374), outline="#ff5369", width=2)
             sheet.save(candidate.parent / f"shot-{index:02d}.jpg", quality=92)
@@ -215,7 +227,7 @@ def prepare(candidate, target, project, duration, shots, probe, technical, *, sf
     samples = proof_sheet(candidate, shots, metrics["duration"], profile=profile, wide=wide)
     capture_id = refining.digest(candidate)
     is_echo = profile in refining.ECHO_PROFILES
-    is_dexon = profile == refining.DEXON_PROFILE
+    is_dexon = profile in refining.DEXON_PROFILES
     if is_echo or is_dexon:
         if diagnostics.get("bar_leak_frames"):
             raise refining.GateError(f"{'DEXON' if is_dexon else 'ECHO'} active picture leaked into the black bars")
@@ -302,12 +314,13 @@ def load_capture(folder, *, explicit_path=None):
 def review_checks(review, manifest):
     profile = manifest.get("profile", "default")
     is_echo = profile in refining.ECHO_PROFILES
-    is_dexon = profile == refining.DEXON_PROFILE
+    is_dexon = profile in refining.DEXON_PROFILES
     webgl = manifest.get("technical", {}).get("renderer") == "roblox-webgl"
     allowed_layouts = CHARACTER_LAYOUTS if webgl else {
         refining.ECHO_PROFILE: ECHO_LAYOUTS,
         refining.ECHO_LANDSCAPE_PROFILE: ECHO_LAYOUTS,
         refining.DEXON_PROFILE: DEXON_LAYOUTS,
+        refining.DEXON_VERTICAL_PROFILE: DEXON_LAYOUTS,
         refining.CHARACTER_PROFILE: CHARACTER_LAYOUTS,
     }.get(profile, LAYOUTS)
     allowed_paradigms = DEXON_PARADIGMS if is_dexon else {"hero", "comparison", "living-metric"}
@@ -433,6 +446,7 @@ def release(folder, *, explicit_path=None):
             refining.ECHO_PROFILE: "echo",
             refining.ECHO_LANDSCAPE_PROFILE: "echo",
             refining.DEXON_PROFILE: "minimalism",
+            refining.DEXON_VERTICAL_PROFILE: "minimalism",
             refining.CHARACTER_PROFILE: "character",
         }.get(profile)
         if manifest["technical"].get("renderer") in {"podcast-remotion", "podcast-ffmpeg"}:

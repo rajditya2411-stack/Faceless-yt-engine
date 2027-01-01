@@ -11,12 +11,15 @@ from shared.render_inputs import write_json
 ECHO_PROFILE = "echo-v1"
 ECHO_LANDSCAPE_PROFILE = "echo-landscape-v1"
 DEXON_PROFILE = "dexon-v1"
+DEXON_VERTICAL_PROFILE = "dexon-vertical-v1"
 CHARACTER_PROFILE = "character-stills-v1"
 ECHO_ACTIVE_RECT = [0, 656.25, 1080, 607.5]
 ECHO_LANDSCAPE_ACTIVE_RECT = [0, 0, 1920, 1080]
 DEXON_ACTIVE_RECT = [0, 656.25, 1080, 607.5]
+DEXON_VERTICAL_ACTIVE_RECT = [0, 0, 1080, 1920]
 ECHO_PROFILES = frozenset({ECHO_PROFILE, ECHO_LANDSCAPE_PROFILE})
-WIDE_PROFILES = frozenset({ECHO_PROFILE, ECHO_LANDSCAPE_PROFILE, DEXON_PROFILE})
+DEXON_PROFILES = frozenset({DEXON_PROFILE, DEXON_VERTICAL_PROFILE})
+WIDE_PROFILES = frozenset({ECHO_PROFILE, ECHO_LANDSCAPE_PROFILE, DEXON_PROFILE, DEXON_VERTICAL_PROFILE})
 
 
 class GateError(ValueError):
@@ -24,7 +27,7 @@ class GateError(ValueError):
 
 
 def resolve_profile(project, profile=None):
-    if profile in {"default", ECHO_PROFILE, ECHO_LANDSCAPE_PROFILE, DEXON_PROFILE, CHARACTER_PROFILE}:
+    if profile in {"default", ECHO_PROFILE, ECHO_LANDSCAPE_PROFILE, DEXON_PROFILE, DEXON_VERTICAL_PROFILE, CHARACTER_PROFILE}:
         return profile
     if project is not None:
         p = Path(project).resolve()
@@ -46,6 +49,8 @@ def resolve_profile(project, profile=None):
                 try:
                     sc = read_json(script_path)
                     fmt = (sc.get("quality") or {}).get("format")
+                    if sc.get("picture") == "9:16":
+                        return DEXON_VERTICAL_PROFILE
                     if sc.get("picture") == "16:9" or fmt in {"dexon-editorial-v1", "cypher-editorial-v1"}:
                         return DEXON_PROFILE
                 except (OSError, ValueError, GateError):
@@ -154,10 +159,11 @@ def check_timeline(duration, shots, captions, cameras, *, profile="default", tra
 
     if profile in WIDE_PROFILES:
         expected_rect = (
-            DEXON_ACTIVE_RECT if profile == DEXON_PROFILE
+            DEXON_VERTICAL_ACTIVE_RECT if profile == DEXON_VERTICAL_PROFILE
+            else DEXON_ACTIVE_RECT if profile == DEXON_PROFILE
             else (ECHO_LANDSCAPE_ACTIVE_RECT if profile == ECHO_LANDSCAPE_PROFILE else ECHO_ACTIVE_RECT)
         )
-        label_name = "DEXON" if profile == DEXON_PROFILE else "ECHO"
+        label_name = "DEXON" if profile in DEXON_PROFILES else "ECHO"
         if not isinstance(trace, dict) or trace.get("active_rect") != expected_rect:
             raise GateError(f"{label_name} trace missing or invalid active_rect (expected {expected_rect})")
         own = trace.get("caption_ownership") or {}

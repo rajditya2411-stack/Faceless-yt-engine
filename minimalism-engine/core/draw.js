@@ -57,6 +57,28 @@ export function accentColor(tone = 'beige') {
   return ACCENTS.beige;
 }
 
+// Surface-locked WCAG AA color selector (2027-01-01 brand audit).
+// surface: 'dark' (#111110) | 'white' (#FFFFFF) | 'beige' (#E6D3B5)
+export function accentOn(tone = 'beige', surface = 'dark') {
+  const key = String(tone || 'beige').toLowerCase();
+  const surf = String(surface || 'dark').toLowerCase();
+  const isCobalt = /^(cobalt|verified|win|live|added|ok|safe|patched|confirmed)$/.test(key);
+  const isVerm = /^(vermilion|caveat|gated|breaking|error|removed|failed|disputed|wiped|unverified|risk|blocked)$/.test(key);
+  if (isCobalt) {
+    if (surf === 'dark') return ACCENTS.cobaltOnDark;     // 6.98:1 on #111110
+    if (surf === 'beige') return ACCENTS.cobaltOnBeige;   // 5.46:1 on #E6D3B5
+    return ACCENTS.cobalt;                                // 5.12:1 on #FFFFFF
+  }
+  if (isVerm) {
+    if (surf === 'dark') return ACCENTS.vermilionOnDark;  // 6.46:1 on #111110
+    // On Beige, NEVER emit raw Vermilion text (2.99:1 FAIL!) — callers should box stamp on White first!
+    return ACCENTS.vermilionOnWhite;                      // 5.49:1 on #FFFFFF
+  }
+  if (key === 'bw' || key === 'ink' || key === 'black') return surf === 'dark' ? ACCENTS.white : ACCENTS.bw;
+  if (key === 'white') return surf === 'white' ? ACCENTS.bw : ACCENTS.white;
+  return surf === 'beige' || surf === 'white' ? ACCENTS.bw : ACCENTS.beige;
+}
+
 export let PAL = editorial;
 export function setProjectPalette() {
   PAL = editorial;
