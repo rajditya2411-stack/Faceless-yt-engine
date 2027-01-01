@@ -579,11 +579,14 @@
       "video": "trial vids/dexon--optimus-gen-3--render-xmckztt3--v3-9x16.mp4",
       "sha256": "fd9fb0164bc7f7f22d8e810b8584162cf9ce51233ece383386bd5b0bd7247a05",
       "packet": "minimalism-engine/optimus-gen-3/renders/gateway/render-xmckztt3",
-      "status": "unapproved",
+      "status": "approved",
       "created_at": "2027-01-01T13:28:29+00:00",
       "revision": "v3-vertical-9x16",
-      "sie_feedback_sha256": "6bf62cb2ebc44fdb5cc63288de1f900d1645cf930187df476a62612f1220fe7f",
-      "notes": "First full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars), 2-part spliced Habib VO (Hook v2 1.18x + Body v1 1.14x, 33.967s, 98 Whisper words), Stitch 13228698327301296925 (01-06) + Reel-2 motion kit + WCAG AA + 2 BGM-dip micro-pauses (184ms, 226ms) + 4 new SFX (gear_click, inertia_ramp, low_rise, glass_shine), 0 AI B-roll. graphics/widgets/editing 100.0, motion 87.5 (1 benign wide-bounds s06_err_row advisory), rounded 0, -14.01 LUFS / -1.86 dBFS TP / LRA 1.40 LU, Frame-0 luma 80.1 / 28.6% dark / 30.2% vivid."
+      "sie_feedback_sha256": "af62abac8344cec07240f537b62bab814fd971a3f8b3c885006d3af322d03d98",
+      "notes": "First full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars), 2-part spliced Habib VO (Hook v2 1.18x + Body v1 1.14x, 33.967s, 98 Whisper words), Stitch 13228698327301296925 (01-06) + Reel-2 motion kit + WCAG AA + 2 BGM-dip micro-pauses (184ms, 226ms) + 4 new SFX (gear_click, inertia_ramp, low_rise, glass_shine), 0 AI B-roll. graphics/widgets/editing 100.0, motion 87.5 (1 benign wide-bounds s06_err_row advisory), rounded 0, -14.01 LUFS / -1.86 dBFS TP / LRA 1.40 LU, Frame-0 luma 80.1 / 28.6% dark / 30.2% vivid.",
+      "approved": true,
+      "promoted_path": "dexon vids/optimus-gen-3.mp4",
+      "resolved_at": "2027-01-01T13:37:49.273356+00:00"
     }
   ]
 }
