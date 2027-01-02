@@ -1,0 +1,1640 @@
+{
+  "entries": [
+    {
+      "file": "ss-spacexsi-blog.png",
+      "url": "https://spacexsi.com/news/grok-5",
+      "captured_at": "2027-01-02T07:23:00+00:00",
+      "sha256": "70a706710d3e1d027f7333d14c8024ee2dd946db06444f896c65ed35119d675d",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        20,
+        140,
+        1660,
+        1020
+      ],
+      "shot": "S02_spacexsi_launch",
+      "purpose": "Official SpaceXSI Grok 5 Beta launch announcement (Dec 31, 2026)",
+      "redactions": [
+        "top nav bar cropped out"
+      ]
+    },
+    {
+      "file": "photo-elon-musk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+      "captured_at": "2027-01-02T07:23:00+00:00",
+      "sha256": "456a3df4fceb77a05ce0eba0b1ea645b5f521557018ace4d33087026c472e168",
+      "source_dims": [
+        960,
+        1272
+      ],
+      "crop_rect": [
+        0,
+        0,
+        960,
+        1272
+      ],
+      "shot": "S02_spacexsi_launch",
+      "purpose": "Real portrait of Elon Musk (Wikimedia Commons, CC BY-SA 3.0, Debbie Rowe)",
+      "redactions": []
+    },
+    {
+      "file": "ss-spacexsi-bench.png",
+      "url": "https://spacexsi.com/news/grok-5",
+      "captured_at": "2027-01-02T07:23:00+00:00",
+      "sha256": "62d5b20ab329f9e46a7f514f66dc4a1c7225797ebde01b7bc9e34f9cc32e9a41",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        40,
+        100,
+        1660,
+        910
+      ],
+      "shot": "S03_headline_85",
+      "purpose": "Official SpaceXSI benchmark table showing internal TeslaBench 85.3% and CodeBench 4.1 67.5%",
+      "redactions": [
+        "cookie banner & right TOC cropped out"
+      ]
+    },
+    {
+      "file": "ss-aa-article-chart.png",
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "captured_at": "2027-01-02T07:23:00+00:00",
+      "sha256": "473791db4255e26c412e36fcee2b89d7ca5ebfea06ebf374d0acf2bd18a8ad18",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        320,
+        560,
+        1920,
+        860
+      ],
+      "shot": "S05_aa_rank4",
+      "purpose": "Independent Artificial Analysis Intelligence Index v5.1.1 bar chart ranking Grok 5 #4 (60)",
+      "redactions": [
+        "top nav cropped out"
+      ]
+    },
+    {
+      "file": "ss-aa-grok5.png",
+      "url": "https://artificialanalysis.ai/models/grok-5",
+      "captured_at": "2027-01-02T07:23:00+00:00",
+      "sha256": "89e6d4c8bffb59c9212c6fe204412190b0e7279fb67c333d35410f4d6be6f0d0",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        20,
+        260,
+        2520,
+        830
+      ],
+      "shot": "S06_cost_trap",
+      "purpose": "Artificial Analysis Grok 5 model page showing score 60, $6.97/task cost, $2/$6 list pricing",
+      "redactions": [
+        "top nav cropped out"
+      ]
+    },
+    {
+      "file": "ss-grok5-beta-clean.png",
+      "url": "https://grok.com/grok-5-beta",
+      "captured_at": "2027-01-02T07:23:00+00:00",
+      "sha256": "b3fa7ceea52bedcbc4dc0f9545fe072ba2f242a39bc8b94a3e393a198457a00f",
+      "source_dims": [
+        2560,
+        1440
+      ],
+      "crop_rect": [
+        20,
+        120,
+        1540,
+        720
+      ],
+      "shot": "S07_access_gate",
+      "purpose": "Official grok.com/grok-5-beta closed beta waitlist & Coming soon to Ultra page",
+      "redactions": [
+        "lower decorative wave cropped out"
+      ]
+    },
+    {
+      "file": "hook_frames/f_00.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "9fd18ebd6155e0bce300a7ea5010d7e72e88b6935e7177e4205dee814f9f3f35",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 0/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_01.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "d284154660834a3a5fe837dd03ac66a4683b2dee53bcd1fa4592c82afdb58b7c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 1/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_02.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "6cb84114241ffd0271ea60057601f7b50c80ce9311b93d4b53cc46ea15811c3a",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 2/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_03.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "5b77322d9e5920ee3e49822caf1b89bd1786463dbefe01863a25be99550ffd86",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 3/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_04.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "918df6b32a7c467f0f4b711c590a9a0c0d7f360c721d3419f4703ad3b5fd26b0",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 4/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_05.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "5c1633ffa0086add599fee3c1e54b89de7118626a73ba0cc79f64385e5c888c1",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 5/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_06.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "e2811a9d13545346660f322edaa05f016bf26299e0c193c040654d17ba52d067",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 6/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_07.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "cdb6d6a2b21f6656af52021d2cb5e6873a843ea0a7656db7d5ff4f09746cc4bb",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 7/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_08.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "40215c5e6d1c2a526a25abab38856dff2b67bdc18ad0a61313a08dee8ef0e6d9",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 8/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_09.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "9e0399af75828cee2f4665407daa25bf12e7af950210a03fd96de0c4ec664eb6",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 9/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_10.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "dcb9412e8df803da9a1e27cf0d9494bd290631c8bf5bb5fd56b42b27bb53c74b",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 10/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_11.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "594af59f45e4ac55066ae3310022cc0a1a3404bf05182f049e68d61f2ca5f59f",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 11/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_12.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "78134a11ed0e68cf794666bf13b97af0c4242c199fa8ff4b506224a1f44322fc",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 12/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_13.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "6ec2fc4a9ef3b40b7585248ba5e159c3d6ac1bd9c2a88b42fdfd7a7b63feb97b",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 13/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_14.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "2db12639ced203338d353d6ebdf23e092c8c2d2d685c00d5ccd47eed8566e663",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 14/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_15.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "d22ec46669bf03fbaaffe7f08d6f49590b94dfe90c268aa99a3379c448dea32b",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 15/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_16.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "e85caa867b2813d27cb942ad15ae056b6c2b1e2e5c0065deaae5386923b277df",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 16/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_17.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "ba6b252ef95ab99b7beef7d2d045439cd7091df8fd0b2e8f8fadaf3806323e6c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 17/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_18.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "9ccbb62be8249458dc40303a0f3c4cc3c77222b4ee9fa670dc2db0982377e9a6",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 18/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_19.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "516556a6896d399ee228718fac34d83dacee8cd056c94c57992875820061b22c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 19/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_20.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "9a21a97fd608ea01ad5d40fcdb39c83ba7b1872ba7721de7f48980752885d10d",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 20/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_21.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "b4acfd1b74027de1040a864dae87d5a77c94489273c99a02f71ee98dea5ba625",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 21/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_22.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "0a406dbae4d0519579428918ea9c5d64ce0cd663fa6e6ffa3cdc741026aed521",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 22/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_23.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "69132e19ae01fdfcffdee5b3492403c22dcee09611bb6706b6e06e54b7af5f25",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 23/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_24.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "7ce73c24f520fba3c6e59fc20f3036c02d32e0e5031febe50b345b3262449309",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 24/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_25.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "5691266e0e6322cd9669d4decc76184f1da1260d6b3aa4cc859d43ae898ec673",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 25/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_26.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "731272e94de9d775876904a02f7c09c0ece448366fb7d19518f4097836a0880f",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 26/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_27.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "91db90ad1001698376833304327fb634787fdcd11b3cffe328cec6fe662d05b2",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 27/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_28.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "82b3efffc50c2b8415900e6422e8ed608d0c917d3c478a9667cdb90bc98acb24",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 28/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_29.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "375737d0d11db30bcf2ddefe0e85a22f099f26066845f978e37da3b47e6582e6",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 29/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_30.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "ea0ee7c322698725ee12f028153332ed9eb8f8780b42ae1f3c81a5d3e5438798",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 30/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_31.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "bab06561db73426fe6344d22db1a7657d2e9706bc9bdfca17f5dbb3ff1feaa0c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 31/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_32.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "0dabe8c137fc129f60d3173b057f296e1a7d1cd1ceaa70df9159a678114521ed",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 32/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_33.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "00bfc7b1d86706c4bea0599b2e28d7f24c84cf756db4dac4538a6491db203905",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 33/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_34.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "37a7c60161ea2fc55fa76fa7c0f2ff7a1c31023e9af79c4c18ffbe49f63587f9",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 34/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_35.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "bc4ff32b2b2503ea1a1fd1370a7fb5b5f5aac2a3784a06cc533841a4c61f439c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 35/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_36.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "f3da948dd0fa19e145887d8e210249611c3032a4ce1a9214fcc7f0c5d6f9af76",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 36/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_37.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "f342f066037e8669afd19c2f0c867ba2993793799d9451ff37d1e9a614c8251c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 37/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_38.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "cd0a5f5bc469d24ae1827dfaa5c8c1510eb564b5809b815788e930304eeaf4e8",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 38/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_39.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "e6cb828965cd8639517fc8a3b54cdcac9071a93c1a78c51ec24ae9edd8397984",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 39/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_40.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "e32a84bebdc4fb8fe3b0112abcdc2e41b4af03c8ca87ee057b8c53449b352c35",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 40/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_41.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "38c87d34a58a5bd2aa51f460387205ac12c2d114e44fed339953085db36377a8",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 41/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_42.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "8fe9ca959fd15af25a47039f9dd49ced8a0fa60350ecb62c5d5ac972039ca53e",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 42/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_43.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "9bba480a3b4d5e4607b4c9aedd74774a5f5bbfd5ff70ab000ff4e1cc2906dfdf",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 43/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_44.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "d18f8acb7e5aa68183ec2361a6518e246916c59806b02bb30eda99c283aab51c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 44/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_45.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "eaaa789d4c3a47d91b9099f8da092e3bb4b54673b4db9b3dea3e056895c11d9c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 45/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_46.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "173a2dac2029674626ba96421e45baa8545d527abd09e39e7def10201db33458",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 46/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_47.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "ff42f69d9d8edd45e241af7d62eca8e1f1b994839c07d24e5ca808d62bc9b2f2",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 47/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_48.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "4e6dcd7c2ba43d31657a9aa04c6a1a1a3d7875524daab964f49d5373b7c6ef2a",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 48/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_49.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "17ab801c679dd130e3ecd971df836496f07cc0604871fbed10d2bf4e29b8f82b",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 49/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_50.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "f6108ea257995db3f881b17554a31e36c3868171368406827dfdaf34ad783c12",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 50/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_51.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "8f7c420af82cfd52e548a7af903469704dbabf3128145c041db41703436fe682",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 51/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_52.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "720aa17002785e205f3a2b2a0a31983fe706472bef34c3a7a1d195ff81f17ec1",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 52/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_53.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "3bbfbf71f68cdbf59c40c260deded94cbe97cb0f59ce212a51bbcb9831734e5c",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 53/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_54.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "7d2b44e97a53902ec3458d03f062834cebdd2f1ac2dcabd984cac32f43a5c139",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 54/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_55.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "45016de285e2556f2cb0e1014f2fee16b1370b7fd06c161d87011517389a2ef0",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 55/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_56.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "5fa049338a800d1a9f67221e5b28c0bc6467b25a865147fe8ec6ae5fd8b9f371",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 56/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_57.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "f8c1879ecbe52b979eb57007926755885a796a62f51d53f9af6dce8854a88e31",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 57/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_58.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "10c2223abe1733a7924bac5a8f32f520b80b85113706d7e56915788b3cf47fcb",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 58/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_59.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "58eb4be6b696051280c20066bf30bd93a6b9b3b45fe2a23b23d9c5338efc562b",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 59/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_60.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "ba566ad002f17ef756e5970a88f5971d756c57f3ebc987d9bee5b34177b3ed72",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 60/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_61.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "f583459fdcb9589fcbced80f7cbab6bd02d920dea073d975c14be7a38e8c84c8",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 61/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_62.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "4bcfa94c896ddf115f207db35fd18c237159cf8dfd34dbc59ae95b120d3d8b39",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 62/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_63.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "2fa757ece6a211325434cfe02a19aa04e961ffe769d7eac1bd80c5884a6ec652",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 63/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_64.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "d48530b596fe42d2911cc93f3bf7a56b0b43ed7e264d59f785d7d368a9eb82a8",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 64/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_65.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "d3d6700c452ef825c5258d576a6dac5970762530f01f7ddf5987486dafcb9eab",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 65/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_66.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "3dc3e5563471c371a18a3a9b259fdb9bdc0f74a03a860ccd8bbd73ff49bc3449",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 66/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_67.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "5c75e84942376b57312048a4569b7db01a27e116f94acc8f81a7cff7777d3b58",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 67/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_68.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "76c8e7b1f05b5bd35266ef5b8b13b44031e2efe4ad0d063823b77631219a7ebb",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 68/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_69.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "6bb7cc1dc692bbef7981748af49fc16926d57b4af53f126c1c5e3ccebc9cc370",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 69/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_70.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "1af933b7ad7e2d72f5c0342f9c2233cdd0efc3a95927abff4555160bb126d2cf",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 70/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    },
+    {
+      "file": "hook_frames/f_71.jpg",
+      "url": "https://flow.google (Veo 3.1 user-generated hook)",
+      "captured_at": "2027-01-02T07:14:30+00:00",
+      "sha256": "3ebebe91cde0b50c605366d0c386ce2015a42a89984d1cbbafc0c876b223e5bc",
+      "source_dims": [
+        1080,
+        1920
+      ],
+      "crop_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "shot": "S01_crown_hook",
+      "purpose": "User Veo 3.1 Cracked Gold Crown -> Vermilion 4 hook frame 71/71 (bottom-right sparkle cleaned)",
+      "redactions": [
+        "bottom-right Veo sparkle watermark patched seamlessly against white tabletop"
+      ]
+    }
+  ]
+}

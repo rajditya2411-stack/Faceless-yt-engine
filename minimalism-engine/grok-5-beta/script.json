@@ -1,0 +1,70 @@
+{
+  "title": "DEXON | Grok 5 Beta Benchmarks vs. Reality \u2014 The $200 Access Catch",
+  "voice": "elevenlabs_habib",
+  "audioSource": "assets/audio/grok5-vo-master.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.25,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "9:16",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "dexon_benchmark",
+        "at": 0.0,
+        "end": 15.26,
+        "gain_db": -16.5,
+        "fade": 0.14
+      },
+      {
+        "id": "dexon_verdict",
+        "at": 15.58,
+        "end": 29.77,
+        "gain_db": -17.5,
+        "fade": 0.16
+      },
+      {
+        "id": "dexon_verdict",
+        "at": 30.09,
+        "end": 38.53,
+        "gain_db": -17.0,
+        "fade": 0.14
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-grok-5-beta",
+    "revision_id": "v1-crown-flow"
+  },
+  "lines": [
+    {
+      "text": "Grok 5 claims the engineering crown, yet independent benchmarks rank it fourth overall."
+    },
+    {
+      "text": "SpaceX S.I. trained this 1.8-trillion-parameter looped model on 220,000 GB300 GPUs in 11 days."
+    },
+    {
+      "text": "The headline: 85.3% on TeslaBench, and $1 input API beta pricing."
+    },
+    {
+      "text": "Here's what the launch thread buried."
+    },
+    {
+      "text": "TeslaBench is an internal test. On Artificial Analysis, Grok 5 scores 60 \u2014 fourth behind Claude Opus 5.6 and GPT-6.3 Astra.",
+      "caps": "TeslaBench is an | internal test. | On Artificial Analysis, | Grok 5 scores 60 | fourth behind | Claude Opus 5.6 | and GPT-6.3 Astra."
+    },
+    {
+      "text": "Even weirder: Max effort charges $6.97 for the exact same score High gets at $2.98.",
+      "caps": "Even weirder: | Max effort charges | $6.97 for the | exact same score | High gets at $2.98."
+    },
+    {
+      "text": "And most builders can't touch it \u2014 beta is invite-only, with consumer priority locked behind $200 Ultra."
+    },
+    {
+      "text": "Cheap API weapon, or $200 waitlist hype \u2014 would you actually switch?"
+    }
+  ]
+}

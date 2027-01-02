@@ -1,5 +1,16 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
+## 2027-01-02 (Latest — `grok-5-beta` Full-Bleed `9:16` BUILT & STAGED in `trial vids/` — `render-pslhr90w` — **QUADRUPLE `100.0`, `findings: []`!**)
+
+- **Staged pending approval:** [trial vids/dexon--grok-5-beta--render-pslhr90w--v1-9x16.mp4](trial%20vids/dexon--grok-5-beta--render-pslhr90w--v1-9x16.mp4) (`11,732,854 B`, **`38.534 s`**, `1,156` frames, `1080×1920 @ 30 fps`, H.264 `yuv420p` + `48 kHz` AAC, **`dexon-vertical-v1` `[0,0,1080,1920]` — ZERO black bars!**).
+- **Hashes:** Candidate SHA-256 `62b4b0321e940ae24b05a036789a8b9e2af40f12118d31ce86cf6a3b2e5c9473` · `sie-feedback.json` SHA-256 `7cf1f54b22fb548ee1423a9f76696560b0de88376fb669432efa2e92849bd64b` (`findings: []`!).
+- **Gateway Scores:** **`graphics 100.0 (24/24)`**, **`motion 100.0 (7/7)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, **`rounded_paths_observed: 0`**, **`caption_issues: []`**.
+- **First Hybrid Veo 3.1 + Native Frame-0 Slab Hook (`S01_crown_hook`):** User-generated `3.0 s` Cracked Gold Crown → Vermilion `4` clip (`Gold_crown_dropping_on_podium_1618be35.mp4`, bottom-right `Veo` sparkle cleaned across 72 frames, lifted `155px` w/ seamless tabletop fill) + Frame-0 `GROK 5 BETA` / `CLAIMS #1? → RANKED #4` slabs (**`luma 212.1 / 5.2% dark`** — brightest Frame 0 yet!).
+- **Primary Evidence (`0` extra AI B-roll):** Live 2× retina `spacexsi.com/news/grok-5` (header + `TeslaBench 85.3%` table), `artificialanalysis.ai/articles/grok-5` (`v5.1.1` chart), `artificialanalysis.ai/models/grok-5` (`$6.97` Cost + `73.6k` Verbosity), `grok.com/grok-5-beta` (`closed beta · Coming soon to Ultra`), + Wikimedia Commons **CC BY-SA 3.0** grayscale portrait of **Elon Musk** (Debbie Rowe).
+- **Audio Fix (Hearable BGM!):** ElevenLabs Habib `1.36×` (`106` words, `~171 WPM`, verbatim `"$6.97"` match), **`dexon_benchmark -16.5 dB` / `dexon_verdict -17.5 / -17.0 dB`** (**`~+4.5 dB` louder** → measured **`~-7 dB` post-duck below VO** vs old `-11 dB`!), `26` crisp studio SFX (`gain 0.60–0.86`), **`-14.06 LUFS / -1.50 dBFS TP / LRA: 1.20 LU`**, Pause #1 **`213 ms`** (`15.26–15.47 s`), Pause #2 **`207 ms`** (`29.78–29.98 s`).
+- **Targets All 4 `Optimus Gen 3` Bottlenecks + Queue:** `Grok 5` in first 2 words, early `R` re-hook (`15.26–16.62 s`), fair newsroom debate close (`CHEAP API WEAPON` vs `$200 WAITLIST HYPE` · `WOULD YOU SWITCH?`) + live `OpenAI/math` `TRAP` `P` bar. Rotated `demon-slayer-ai-movie` to `ARCHIVE.md` (5-project window preserved). **Unapproved queue:** `2` (`echo--clip1-blank-page-threat--9x16.mp4` + `grok-5-beta`). **Engine MP4 count:** `0`.
+- **Queued next (when ElevenLabs quota resets):** (1) **Anthropic / Claude → Sift tracker leak** (Part 2 sequel to `86.8% APV` `Umber Finch`!), (2) **Telegram `TinyASR`** (reminder flag still armed right after uploading `TinyASR` → audit PaperCut + 4 Instagram `1K–1.5K` winners!).
+
 ## 2027-01-02 (`dexon_ai` YouTube Studio Snapshot — `Optimus Gen 3` v3 vs `OpenAI Codex Leak` + Pending Reminders)
 
 - **Read-only YouTube Studio check (`2027-01-02 ~11:26 IST`, `UC4AFkqt2I75GWDBpxHF3Y0Q`, verified via `final_step_26.png`):**

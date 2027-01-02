@@ -614,6 +614,18 @@
       "revision": "v2-penrose-9x16",
       "sie_feedback_sha256": "65d93e71a58a77caef539d78a7fba9e40a1105593f089f067ae18c4de93a9de9",
       "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): OpenAI openai/math Family 390 Vacuum Gravitational Collapse + real Sir Roger Penrose CC BY 3.0 grayscale editorial portrait in S04_penrose_split. Light-Mode White Visual 05 Frame 0 (luma 228.8 / 8.3% dark / 1.9% vivid), 5 real 2x GitHub SS + 1 real scientist portrait, 0 AI B-roll, 1.30x Habib VO (35.867s, 98w), -14.03 LUFS / -1.63 dBFS TP / LRA 1.20 LU, Pause #2 189ms @ -38dB. graphics/widgets/editing 100.0, motion 85.71, rounded 0. Promoted to dexon vids/openai-math-390.mp4, deleted from trial vids/, and SIE-approved (resolved_checks: 2, model_eligible: true)."
+    },
+    {
+      "engine": "minimalism",
+      "slug": "grok-5-beta",
+      "video": "trial vids/dexon--grok-5-beta--render-pslhr90w--v1-9x16.mp4",
+      "sha256": "62b4b0321e940ae24b05a036789a8b9e2af40f12118d31ce86cf6a3b2e5c9473",
+      "packet": "minimalism-engine/grok-5-beta/renders/gateway/render-pslhr90w",
+      "status": "unapproved",
+      "created_at": "2027-01-02T07:40:30+00:00",
+      "revision": "v1-crown-flow-9x16",
+      "sie_feedback_sha256": "7cf1f54b22fb548ee1423a9f76696560b0de88376fb669432efa2e92849bd64b",
+      "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): Grok 5 Beta Benchmarks vs Reality. Hybrid Veo 3.1 Cracked Gold Crown -> Vermilion 4 (72 clean 1080x1920 frames) + Frame-0 native GROK 5 BETA / RANKED #4 slab (luma 212.1 / 5.2% dark), 5 real 2x captures + CC BY-SA Elon Musk portrait, 1.36x Habib VO (38.534s, 106w), HEARABLE bgm-engine (-16.5/-17.5/-17.0 dB, ~-7 dB post-duck below VO), -14.06 LUFS / -1.50 dBFS TP / LRA 1.20 LU, Pause #1 213ms & Pause #2 207ms. QUADRUPLE 100.0, findings: [], rounded 0."
     }
   ]
 }

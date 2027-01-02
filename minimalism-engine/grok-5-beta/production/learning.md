@@ -1,0 +1,5 @@
+# Learning — `grok-5-beta` Full-Bleed `9:16` (`render-pslhr90w`)
+
+- **Hybrid Veo 3.1 + Native Frame-0 Slab (`S01_crown_hook`):** First DEXON Short combining a `3.0 s` sparkle-cleaned Veo 3.1 physical-object clip (`72` preloaded `1080×1920` JPG frames in `manifest.json`) with crisp native `0px`-corner `GROK 5 BETA` / `CLAIMS #1? → RANKED #4` slabs at `t = 0.000 s` — achieved **`luma 212.1 / 5.2% dark`** and **Quadruple `100.0` with `findings: []`**.
+- **Measured BGM Audibility Fix:** `dexon_benchmark` (`-15.2 dB` raw) vs `dexon_verdict` (`-10.2 dB` raw) previously landed `-11 dB` below VO after `sidechaincompress`; sweeping actual post-duck RMS confirmed `gain_db: -16.5 / -17.5 / -17.0` puts the bed cleanly `~7 dB` below Habib (`+4.5 dB` richer on mobile speakers).
+- **Still-first catches saved a full encode:** Wrapped `draw(c, _lt, _dur, t, cam)` for global `t`, fixed `rollLockCounter(ctx, {x,y,w}, p, opts)` positional signature, fixed `pushToNextBar` 3-arg signature, stripped standalone `—` from `L4.caps`, and extended bottom tabletop row seamlessly under the `155px`-lifted crown clip.

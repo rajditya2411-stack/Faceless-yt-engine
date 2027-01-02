@@ -1,0 +1,1087 @@
+{
+  "title": "DEXON | Grok 5 Beta Benchmarks vs. Reality — The $200 Access Catch",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "card": [
+      "optimus-gen-3",
+      "openai-math-390"
+    ],
+    "audio": [
+      "optimus-gen-3"
+    ]
+  },
+  "summary": {
+    "total_beats": 8,
+    "library_archetypes_matched": [
+      "timeline_span",
+      "finance_money_kpi",
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "Grok",
+      "claims",
+      "engineering",
+      "crown",
+      "independent",
+      "benchmarks",
+      "rank",
+      "fourth",
+      "overall",
+      "SpaceX",
+      "trained",
+      "trillion",
+      "parameter",
+      "looped",
+      "model",
+      "GB300",
+      "GPUs",
+      "headline",
+      "TeslaBench",
+      "input",
+      "API",
+      "beta",
+      "pricing",
+      "launch",
+      "thread",
+      "buried",
+      "TeslaBench",
+      "internal",
+      "test",
+      "Artificial",
+      "Analysis",
+      "Grok",
+      "scores",
+      "fourth",
+      "behind",
+      "Claude",
+      "Opus",
+      "GPT",
+      "Astra",
+      "weirder",
+      "Max",
+      "effort",
+      "charges",
+      "score",
+      "High",
+      "gets",
+      "builders",
+      "can't",
+      "touch",
+      "beta",
+      "invite",
+      "consumer",
+      "priority",
+      "locked",
+      "behind",
+      "Ultra",
+      "Cheap",
+      "API",
+      "weapon",
+      "waitlist",
+      "hype",
+      "actually",
+      "switch"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Grok 5 claims the engineering crown, yet independent benchmarks rank it fourth overall.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Grok",
+          "stem": "grok",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "token": "claims",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            13
+          ]
+        },
+        {
+          "token": "engineering",
+          "stem": "engineer",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            29
+          ]
+        },
+        {
+          "token": "crown",
+          "stem": "crown",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ]
+        },
+        {
+          "token": "independent",
+          "stem": "independent",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            52
+          ]
+        },
+        {
+          "token": "benchmarks",
+          "stem": "benchmark",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            63
+          ]
+        },
+        {
+          "token": "rank",
+          "stem": "rank",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            68
+          ]
+        },
+        {
+          "token": "fourth",
+          "stem": "fourth",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            78
+          ]
+        },
+        {
+          "token": "overall",
+          "stem": "overall",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            86
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.0,
+        "end": 4.02,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "SpaceX S.I. trained this 1.8-trillion-parameter looped model on 220,000 GB300 GPUs in 11 days.",
+      "metrics": [
+        {
+          "kind": "duration",
+          "value": "11 days",
+          "span": [
+            86,
+            93
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "timeline_span",
+          "category": "time",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:duration",
+          "recommended_widgets": [
+            "swissHudHeader",
+            "activityFeedCard"
+          ],
+          "widget_cooldowns": {},
+          "note": "Chronological span — avoid repeating identical checklist calendars on non-daily stories.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "SpaceX",
+          "stem": "spacex",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "trained",
+          "stem": "train",
+          "status": "ONLINE / NEW",
+          "span": [
+            12,
+            19
+          ]
+        },
+        {
+          "token": "trillion",
+          "stem": "trillion",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            37
+          ]
+        },
+        {
+          "token": "parameter",
+          "stem": "parameter",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            47
+          ]
+        },
+        {
+          "token": "looped",
+          "stem": "loop",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            54
+          ]
+        },
+        {
+          "token": "model",
+          "stem": "model",
+          "status": "ONLINE / NEW",
+          "span": [
+            55,
+            60
+          ]
+        },
+        {
+          "token": "GB300",
+          "stem": "gb300",
+          "status": "ONLINE / NEW",
+          "span": [
+            72,
+            77
+          ]
+        },
+        {
+          "token": "GPUs",
+          "stem": "gpu",
+          "status": "ONLINE / NEW",
+          "span": [
+            78,
+            82
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_sheet03_dual_track_chrono_ruler",
+          "reason": "metric:duration",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 4.32,
+        "end": 10.64,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The headline: 85.3% on TeslaBench, and $1 input API beta pricing.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "85.3%",
+          "span": [
+            14,
+            19
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "$1",
+          "span": [
+            39,
+            41
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        },
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "headline",
+          "stem": "headline",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            12
+          ]
+        },
+        {
+          "token": "TeslaBench",
+          "stem": "teslabench",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            33
+          ]
+        },
+        {
+          "token": "input",
+          "stem": "input",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            47
+          ]
+        },
+        {
+          "token": "API",
+          "stem": "api",
+          "status": "ONLINE / NEW",
+          "span": [
+            48,
+            51
+          ]
+        },
+        {
+          "token": "beta",
+          "stem": "beta",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            56
+          ]
+        },
+        {
+          "token": "pricing",
+          "stem": "pric",
+          "status": "ONLINE / NEW",
+          "span": [
+            57,
+            64
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 10.9,
+        "end": 15.16,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Here's what the launch thread buried.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "launch",
+          "stem": "launch",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            22
+          ]
+        },
+        {
+          "token": "thread",
+          "stem": "thread",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            29
+          ]
+        },
+        {
+          "token": "buried",
+          "stem": "buri",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            36
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.68,
+        "end": 16.64,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "TeslaBench is an internal test. On Artificial Analysis, Grok 5 scores 60 — fourth behind Claude Opus 5.6 and GPT-6.3 Astra.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "TeslaBench",
+          "stem": "teslabench",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            10
+          ]
+        },
+        {
+          "token": "internal",
+          "stem": "internal",
+          "status": "ONLINE / NEW",
+          "span": [
+            17,
+            25
+          ]
+        },
+        {
+          "token": "test",
+          "stem": "test",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            30
+          ]
+        },
+        {
+          "token": "Artificial",
+          "stem": "artificial",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            45
+          ]
+        },
+        {
+          "token": "Analysis",
+          "stem": "analysi",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            54
+          ]
+        },
+        {
+          "token": "Grok",
+          "stem": "grok",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            60
+          ]
+        },
+        {
+          "token": "scores",
+          "stem": "score",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            69
+          ]
+        },
+        {
+          "token": "fourth",
+          "stem": "fourth",
+          "status": "ONLINE / NEW",
+          "span": [
+            75,
+            81
+          ]
+        },
+        {
+          "token": "behind",
+          "stem": "behind",
+          "status": "ONLINE / NEW",
+          "span": [
+            82,
+            88
+          ]
+        },
+        {
+          "token": "Claude",
+          "stem": "claude",
+          "status": "ONLINE / NEW",
+          "span": [
+            89,
+            95
+          ]
+        },
+        {
+          "token": "Opus",
+          "stem": "opu",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            100
+          ]
+        },
+        {
+          "token": "GPT",
+          "stem": "gpt",
+          "status": "ONLINE / NEW",
+          "span": [
+            109,
+            112
+          ]
+        },
+        {
+          "token": "Astra",
+          "stem": "astra",
+          "status": "ONLINE / NEW",
+          "span": [
+            117,
+            122
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 16.64,
+        "end": 23.78,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Even weirder: Max effort charges $6.97 for the exact same score High gets at $2.98.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$6.97",
+          "span": [
+            33,
+            38
+          ]
+        },
+        {
+          "kind": "currency",
+          "value": "$2.98",
+          "span": [
+            77,
+            82
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "weirder",
+          "stem": "weirder",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            12
+          ]
+        },
+        {
+          "token": "Max",
+          "stem": "max",
+          "status": "ONLINE / NEW",
+          "span": [
+            14,
+            17
+          ]
+        },
+        {
+          "token": "effort",
+          "stem": "effort",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            24
+          ]
+        },
+        {
+          "token": "charges",
+          "stem": "charge",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            32
+          ]
+        },
+        {
+          "token": "score",
+          "stem": "score",
+          "status": "ONLINE / NEW",
+          "span": [
+            58,
+            63
+          ]
+        },
+        {
+          "token": "High",
+          "stem": "high",
+          "status": "ONLINE / NEW",
+          "span": [
+            64,
+            68
+          ]
+        },
+        {
+          "token": "gets",
+          "stem": "get",
+          "status": "ONLINE / NEW",
+          "span": [
+            69,
+            73
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 23.92,
+        "end": 30.016,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "And most builders can't touch it — beta is invite-only, with consumer priority locked behind $200 Ultra.",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$200",
+          "span": [
+            93,
+            97
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "builders",
+          "stem": "builder",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            17
+          ]
+        },
+        {
+          "token": "can't",
+          "stem": "cant",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            23
+          ]
+        },
+        {
+          "token": "touch",
+          "stem": "touch",
+          "status": "ONLINE / NEW",
+          "span": [
+            24,
+            29
+          ]
+        },
+        {
+          "token": "beta",
+          "stem": "beta",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            39
+          ]
+        },
+        {
+          "token": "invite",
+          "stem": "invite",
+          "status": "ONLINE / NEW",
+          "span": [
+            43,
+            49
+          ]
+        },
+        {
+          "token": "consumer",
+          "stem": "consumer",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            69
+          ]
+        },
+        {
+          "token": "priority",
+          "stem": "priority",
+          "status": "ONLINE / NEW",
+          "span": [
+            70,
+            78
+          ]
+        },
+        {
+          "token": "locked",
+          "stem": "lock",
+          "status": "ONLINE / NEW",
+          "span": [
+            79,
+            85
+          ]
+        },
+        {
+          "token": "behind",
+          "stem": "behind",
+          "status": "ONLINE / NEW",
+          "span": [
+            86,
+            92
+          ]
+        },
+        {
+          "token": "Ultra",
+          "stem": "ultra",
+          "status": "ONLINE / NEW",
+          "span": [
+            98,
+            103
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.16,
+        "end": 34.86,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Cheap API weapon, or $200 waitlist hype — would you actually switch?",
+      "metrics": [
+        {
+          "kind": "currency",
+          "value": "$200",
+          "span": [
+            21,
+            25
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "finance_money_kpi",
+          "category": "finance",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:currency",
+          "recommended_widgets": [
+            "statCard",
+            "trendPill"
+          ],
+          "widget_cooldowns": {},
+          "note": "Numeric financial KPI — vary between statCard/statBadge, hatchedBarCard, or actionBannerStrip.",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "Cheap",
+          "stem": "cheap",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "API",
+          "stem": "api",
+          "status": "ONLINE / NEW",
+          "span": [
+            6,
+            9
+          ]
+        },
+        {
+          "token": "weapon",
+          "stem": "weapon",
+          "status": "ONLINE / NEW",
+          "span": [
+            10,
+            16
+          ]
+        },
+        {
+          "token": "waitlist",
+          "stem": "waitlist",
+          "status": "ONLINE / NEW",
+          "span": [
+            26,
+            34
+          ]
+        },
+        {
+          "token": "hype",
+          "stem": "hype",
+          "status": "ONLINE / NEW",
+          "span": [
+            35,
+            39
+          ]
+        },
+        {
+          "token": "actually",
+          "stem": "actually",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            60
+          ]
+        },
+        {
+          "token": "switch",
+          "stem": "switch",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_sheet03_paired_valuation_ledger",
+          "reason": "metric:currency",
+          "story_examples": {},
+          "reference_hints": []
+        },
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "reason": "stem:actually",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 35.08,
+        "end": 38.26,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 18,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 10,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      },
+      {
+        "code": "long_low_change_hold",
+        "owner": "engine",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Review long holds and time meaningful state changes to the narration."
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 6,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "long_low_change_hold",
+          "area": "engine",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}
