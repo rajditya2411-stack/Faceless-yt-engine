@@ -606,11 +606,14 @@
       "video": "trial vids/dexon--openai-math-390--render-8yagnslh--v2-penrose-9x16.mp4",
       "sha256": "6fac99b46c2fa56d9a33d1c1f19f147d78f6f7dfaffd99d6e36321d12d5638e0",
       "packet": "minimalism-engine/openai-math-390/renders/gateway/render-8yagnslh",
-      "status": "unapproved",
+      "status": "approved",
+      "approved": true,
+      "promoted_path": "dexon vids/openai-math-390.mp4",
       "created_at": "2027-01-02T05:28:31+00:00",
+      "resolved_at": "2027-01-02T05:52:35+00:00",
       "revision": "v2-penrose-9x16",
-      "sie_feedback_sha256": "4cd39a93d357945b42ab3c1a895d64aecc9991b857d4fe1407da2730dd7458dd",
-      "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): OpenAI openai/math Family 390 Vacuum Gravitational Collapse + real Sir Roger Penrose CC BY 3.0 grayscale editorial portrait in S04_penrose_split. Light-Mode White Visual 05 Frame 0 (luma 228.8 / 8.3% dark / 1.9% vivid), 5 real 2x GitHub SS + 1 real scientist portrait, 0 AI B-roll, 1.30x Habib VO (35.867s, 98w), -14.03 LUFS / -1.63 dBFS TP / LRA 1.20 LU, Pause #2 189ms @ -38dB. graphics/widgets/editing 100.0, motion 85.71, rounded 0."
+      "sie_feedback_sha256": "65d93e71a58a77caef539d78a7fba9e40a1105593f089f067ae18c4de93a9de9",
+      "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): OpenAI openai/math Family 390 Vacuum Gravitational Collapse + real Sir Roger Penrose CC BY 3.0 grayscale editorial portrait in S04_penrose_split. Light-Mode White Visual 05 Frame 0 (luma 228.8 / 8.3% dark / 1.9% vivid), 5 real 2x GitHub SS + 1 real scientist portrait, 0 AI B-roll, 1.30x Habib VO (35.867s, 98w), -14.03 LUFS / -1.63 dBFS TP / LRA 1.20 LU, Pause #2 189ms @ -38dB. graphics/widgets/editing 100.0, motion 85.71, rounded 0. Promoted to dexon vids/openai-math-390.mp4, deleted from trial vids/, and SIE-approved (resolved_checks: 2, model_eligible: true)."
     }
   ]
 }
