@@ -1,0 +1,27 @@
+{
+  "method": "whisper",
+  "estimated_word_indices": [
+    13,
+    16,
+    17,
+    19,
+    68,
+    71,
+    72,
+    79,
+    80,
+    25,
+    27
+  ],
+  "mode": "imported",
+  "voice": "elevenlabs_habib",
+  "speed": 1.0,
+  "source_path": "assets/audio/openai-math-vo-master.wav",
+  "source_sha256": "b11781295a7273073f20ea7327ac30166b5ff3370b3dd96a3882be1b484a42d3",
+  "voice_sha256": "ae73590bfc47e58b6df9b57f77bbd5f62e24f2ea84ece3b377e9c69e53cd0180",
+  "files": {
+    "narration.wav": "31e4dd8430a1fcdc3db2d1b54efdd96288c9951a912c319f0e4129a890f00a77",
+    "lines.json": "3ddabf3dc7e0585630cf5a4b41aa88ade6416ff3b6d37aeec684b87d7e047c20",
+    "words.json": "2930238a202da514bb073b404178cab8aa5dce0d7996df44748df507e0ee2724"
+  }
+}

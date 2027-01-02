@@ -1,0 +1,72 @@
+{
+  "title": "DEXON | OpenAI's openai/math AI Claims Naked Singularities — The Unverified Catch",
+  "voice": "elevenlabs_habib",
+  "audioSource": "assets/audio/openai-math-vo-master.wav",
+  "speed": 1.0,
+  "lead": 0.0,
+  "outro": 0.25,
+  "gap": 0.0,
+  "foley": true,
+  "picture": "9:16",
+  "bgm": {
+    "bed": "none",
+    "segments": [
+      {
+        "id": "dexon_signal",
+        "at": 0.0,
+        "end": 20.76,
+        "gain_db": -21.0,
+        "fade": 0.16
+      },
+      {
+        "id": "dexon_verdict",
+        "at": 21.30,
+        "end": 32.92,
+        "gain_db": -20.0,
+        "fade": 0.18
+      },
+      {
+        "id": "dexon_verdict",
+        "at": 33.36,
+        "end": 35.86,
+        "gain_db": -19.5,
+        "fade": 0.14
+      }
+    ]
+  },
+  "quality": {
+    "format": "dexon-editorial-v1",
+    "story_family_id": "dexon-openai-math-390",
+    "revision_id": "v1-vertical"
+  },
+  "lines": [
+    {
+      "text": "Before you believe AI broke Einstein, check what OpenAI actually uploaded."
+    },
+    {
+      "text": "On December 31, it added Family 390 to openai/math, written by unreleased reasoning models."
+    },
+    {
+      "text": "The claim: pure gravitational waves in empty space collapse into naked singularities without an event horizon.",
+      "caps": "The claim: | pure gravitational | waves in empty space | collapse into | naked singularities | without an | event horizon."
+    },
+    {
+      "text": "If valid, that challenges both of Penrose's Cosmic Censorship Conjectures, letting Einstein's equations predict multiple futures."
+    },
+    {
+      "text": "Then comes the catch."
+    },
+    {
+      "text": "OpenAI labels this raw research data, not peer-reviewed academic papers."
+    },
+    {
+      "text": "Forty-two percent of results include Lean proofs — including Family 390."
+    },
+    {
+      "text": "Yet zero independent physicists have confirmed these proofs."
+    },
+    {
+      "text": "Treat it as an AI hypothesis, not broken physics."
+    }
+  ]
+}

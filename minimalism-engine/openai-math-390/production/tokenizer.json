@@ -1,0 +1,904 @@
+{
+  "title": "DEXON | OpenAI's openai/math AI Claims Naked Singularities — The Unverified Catch",
+  "engine": "minimalism",
+  "cooldown_window": 2,
+  "cooldown_active_archetypes": {
+    "device_computer": [
+      "openai-codex-leak"
+    ],
+    "timeline_span": [
+      "openai-codex-leak"
+    ],
+    "card": [
+      "optimus-gen-3"
+    ],
+    "audio": [
+      "optimus-gen-3"
+    ]
+  },
+  "summary": {
+    "total_beats": 9,
+    "library_archetypes_matched": [
+      "stat_growth_chart"
+    ],
+    "cooldown_warnings": [],
+    "online_new_tokens": [
+      "believe",
+      "Einstein",
+      "check",
+      "OpenAI",
+      "actually",
+      "uploaded",
+      "December",
+      "added",
+      "Family",
+      "openai",
+      "math",
+      "written",
+      "unreleased",
+      "reasoning",
+      "models",
+      "claim",
+      "pure",
+      "gravitational",
+      "waves",
+      "empty",
+      "space",
+      "collapse",
+      "naked",
+      "singularities",
+      "event",
+      "horizon",
+      "valid",
+      "challenges",
+      "Penrose's",
+      "Cosmic",
+      "Censorship",
+      "Conjectures",
+      "Einstein's",
+      "equations",
+      "predict",
+      "multiple",
+      "futures",
+      "comes",
+      "catch",
+      "OpenAI",
+      "labels",
+      "raw",
+      "research",
+      "data",
+      "peer",
+      "reviewed",
+      "academic",
+      "papers",
+      "results",
+      "include",
+      "Lean",
+      "proofs",
+      "including",
+      "Family",
+      "independent",
+      "physicists",
+      "confirmed",
+      "proofs",
+      "Treat",
+      "hypothesis",
+      "broken",
+      "physics"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Before you believe AI broke Einstein, check what OpenAI actually uploaded.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "believe",
+          "stem": "believe",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            18
+          ]
+        },
+        {
+          "token": "Einstein",
+          "stem": "einstein",
+          "status": "ONLINE / NEW",
+          "span": [
+            28,
+            36
+          ]
+        },
+        {
+          "token": "check",
+          "stem": "check",
+          "status": "ONLINE / NEW",
+          "span": [
+            38,
+            43
+          ]
+        },
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            49,
+            55
+          ]
+        },
+        {
+          "token": "actually",
+          "stem": "actually",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            64
+          ]
+        },
+        {
+          "token": "uploaded",
+          "stem": "upload",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            73
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_kinetic_01a_velocity_pop",
+          "reason": "stem:actually",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 0.04,
+        "end": 3.66,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "On December 31, it added Family 390 to openai/math, written by unreleased reasoning models.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "December",
+          "stem": "december",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            11
+          ]
+        },
+        {
+          "token": "added",
+          "stem": "ad",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            24
+          ]
+        },
+        {
+          "token": "Family",
+          "stem": "family",
+          "status": "ONLINE / NEW",
+          "span": [
+            25,
+            31
+          ]
+        },
+        {
+          "token": "openai",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            45
+          ]
+        },
+        {
+          "token": "math",
+          "stem": "math",
+          "status": "ONLINE / NEW",
+          "span": [
+            46,
+            50
+          ]
+        },
+        {
+          "token": "written",
+          "stem": "written",
+          "status": "ONLINE / NEW",
+          "span": [
+            52,
+            59
+          ]
+        },
+        {
+          "token": "unreleased",
+          "stem": "unreleas",
+          "status": "ONLINE / NEW",
+          "span": [
+            63,
+            73
+          ]
+        },
+        {
+          "token": "reasoning",
+          "stem": "reason",
+          "status": "ONLINE / NEW",
+          "span": [
+            74,
+            83
+          ]
+        },
+        {
+          "token": "models",
+          "stem": "model",
+          "status": "ONLINE / NEW",
+          "span": [
+            84,
+            90
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 3.9,
+        "end": 9.5,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "The claim: pure gravitational waves in empty space collapse into naked singularities without an event horizon.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "claim",
+          "stem": "claim",
+          "status": "ONLINE / NEW",
+          "span": [
+            4,
+            9
+          ]
+        },
+        {
+          "token": "pure",
+          "stem": "pure",
+          "status": "ONLINE / NEW",
+          "span": [
+            11,
+            15
+          ]
+        },
+        {
+          "token": "gravitational",
+          "stem": "gravitational",
+          "status": "ONLINE / NEW",
+          "span": [
+            16,
+            29
+          ]
+        },
+        {
+          "token": "waves",
+          "stem": "wave",
+          "status": "ONLINE / NEW",
+          "span": [
+            30,
+            35
+          ]
+        },
+        {
+          "token": "empty",
+          "stem": "empty",
+          "status": "ONLINE / NEW",
+          "span": [
+            39,
+            44
+          ]
+        },
+        {
+          "token": "space",
+          "stem": "space",
+          "status": "ONLINE / NEW",
+          "span": [
+            45,
+            50
+          ]
+        },
+        {
+          "token": "collapse",
+          "stem": "collapse",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            59
+          ]
+        },
+        {
+          "token": "naked",
+          "stem": "nak",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            70
+          ]
+        },
+        {
+          "token": "singularities",
+          "stem": "singularity",
+          "status": "ONLINE / NEW",
+          "span": [
+            71,
+            84
+          ]
+        },
+        {
+          "token": "event",
+          "stem": "event",
+          "status": "ONLINE / NEW",
+          "span": [
+            96,
+            101
+          ]
+        },
+        {
+          "token": "horizon",
+          "stem": "horizon",
+          "status": "ONLINE / NEW",
+          "span": [
+            102,
+            109
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 9.9,
+        "end": 14.62,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "If valid, that challenges both of Penrose's Cosmic Censorship Conjectures, letting Einstein's equations predict multiple futures.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "valid",
+          "stem": "valid",
+          "status": "ONLINE / NEW",
+          "span": [
+            3,
+            8
+          ]
+        },
+        {
+          "token": "challenges",
+          "stem": "challenge",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            25
+          ]
+        },
+        {
+          "token": "Penrose's",
+          "stem": "penrose",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            43
+          ]
+        },
+        {
+          "token": "Cosmic",
+          "stem": "cosmic",
+          "status": "ONLINE / NEW",
+          "span": [
+            44,
+            50
+          ]
+        },
+        {
+          "token": "Censorship",
+          "stem": "censorship",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            61
+          ]
+        },
+        {
+          "token": "Conjectures",
+          "stem": "conjecture",
+          "status": "ONLINE / NEW",
+          "span": [
+            62,
+            73
+          ]
+        },
+        {
+          "token": "Einstein's",
+          "stem": "einstein",
+          "status": "ONLINE / NEW",
+          "span": [
+            83,
+            93
+          ]
+        },
+        {
+          "token": "equations",
+          "stem": "equation",
+          "status": "ONLINE / NEW",
+          "span": [
+            94,
+            103
+          ]
+        },
+        {
+          "token": "predict",
+          "stem": "predict",
+          "status": "ONLINE / NEW",
+          "span": [
+            104,
+            111
+          ]
+        },
+        {
+          "token": "multiple",
+          "stem": "multiple",
+          "status": "ONLINE / NEW",
+          "span": [
+            112,
+            120
+          ]
+        },
+        {
+          "token": "futures",
+          "stem": "future",
+          "status": "ONLINE / NEW",
+          "span": [
+            121,
+            128
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 15.06,
+        "end": 20.68,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Then comes the catch.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "comes",
+          "stem": "come",
+          "status": "ONLINE / NEW",
+          "span": [
+            5,
+            10
+          ]
+        },
+        {
+          "token": "catch",
+          "stem": "catch",
+          "status": "ONLINE / NEW",
+          "span": [
+            15,
+            20
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 21.36,
+        "end": 22.02,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "OpenAI labels this raw research data, not peer-reviewed academic papers.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "OpenAI",
+          "stem": "openai",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "token": "labels",
+          "stem": "label",
+          "status": "ONLINE / NEW",
+          "span": [
+            7,
+            13
+          ]
+        },
+        {
+          "token": "raw",
+          "stem": "raw",
+          "status": "ONLINE / NEW",
+          "span": [
+            19,
+            22
+          ]
+        },
+        {
+          "token": "research",
+          "stem": "research",
+          "status": "ONLINE / NEW",
+          "span": [
+            23,
+            31
+          ]
+        },
+        {
+          "token": "data",
+          "stem": "data",
+          "status": "ONLINE / NEW",
+          "span": [
+            32,
+            36
+          ]
+        },
+        {
+          "token": "peer",
+          "stem": "peer",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            46
+          ]
+        },
+        {
+          "token": "reviewed",
+          "stem": "review",
+          "status": "ONLINE / NEW",
+          "span": [
+            47,
+            55
+          ]
+        },
+        {
+          "token": "academic",
+          "stem": "academic",
+          "status": "ONLINE / NEW",
+          "span": [
+            56,
+            64
+          ]
+        },
+        {
+          "token": "papers",
+          "stem": "paper",
+          "status": "ONLINE / NEW",
+          "span": [
+            65,
+            71
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_interpretation_shift",
+          "reason": "stem:labeled",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 22.48,
+        "end": 25.88,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Forty-two percent of results include Lean proofs — including Family 390.",
+      "metrics": [
+        {
+          "kind": "percentage",
+          "value": "forty-two percent",
+          "span": [
+            0,
+            17
+          ]
+        }
+      ],
+      "library_matches": [
+        {
+          "id": "stat_growth_chart",
+          "category": "charts",
+          "status": "LIBRARY",
+          "cooldown_videos": [],
+          "reason": "metric:percentage",
+          "recommended_widgets": [
+            "lineChartCard",
+            "hatchedBarCard",
+            "arcGaugeCard",
+            "barChart"
+          ],
+          "widget_cooldowns": {},
+          "note": "Select chart variant matching data shape (line for surge over time, hatchedBar for top items, arcGauge for capacity).",
+          "span": null,
+          "score": 20,
+          "role": "support"
+        }
+      ],
+      "online_tokens": [
+        {
+          "token": "results",
+          "stem": "result",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            28
+          ]
+        },
+        {
+          "token": "include",
+          "stem": "include",
+          "status": "ONLINE / NEW",
+          "span": [
+            29,
+            36
+          ]
+        },
+        {
+          "token": "Lean",
+          "stem": "lean",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            41
+          ]
+        },
+        {
+          "token": "proofs",
+          "stem": "proof",
+          "status": "ONLINE / NEW",
+          "span": [
+            42,
+            48
+          ]
+        },
+        {
+          "token": "including",
+          "stem": "includ",
+          "status": "ONLINE / NEW",
+          "span": [
+            51,
+            60
+          ]
+        },
+        {
+          "token": "Family",
+          "stem": "family",
+          "status": "ONLINE / NEW",
+          "span": [
+            61,
+            67
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [
+        {
+          "id": "echo_paired_valuation",
+          "reason": "metric:percentage",
+          "story_examples": {},
+          "reference_hints": []
+        }
+      ],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 25.88,
+        "end": 30.293,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Yet zero independent physicists have confirmed these proofs.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "independent",
+          "stem": "independent",
+          "status": "ONLINE / NEW",
+          "span": [
+            9,
+            20
+          ]
+        },
+        {
+          "token": "physicists",
+          "stem": "physicist",
+          "status": "ONLINE / NEW",
+          "span": [
+            21,
+            31
+          ]
+        },
+        {
+          "token": "confirmed",
+          "stem": "confirm",
+          "status": "ONLINE / NEW",
+          "span": [
+            37,
+            46
+          ]
+        },
+        {
+          "token": "proofs",
+          "stem": "proof",
+          "status": "ONLINE / NEW",
+          "span": [
+            53,
+            59
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 30.34,
+        "end": 32.84,
+        "precision": "line"
+      }
+    },
+    {
+      "text": "Treat it as an AI hypothesis, not broken physics.",
+      "metrics": [],
+      "library_matches": [],
+      "online_tokens": [
+        {
+          "token": "Treat",
+          "stem": "treat",
+          "status": "ONLINE / NEW",
+          "span": [
+            0,
+            5
+          ]
+        },
+        {
+          "token": "hypothesis",
+          "stem": "hypothesi",
+          "status": "ONLINE / NEW",
+          "span": [
+            18,
+            28
+          ]
+        },
+        {
+          "token": "broken",
+          "stem": "broken",
+          "status": "ONLINE / NEW",
+          "span": [
+            34,
+            40
+          ]
+        },
+        {
+          "token": "physics",
+          "stem": "physic",
+          "status": "ONLINE / NEW",
+          "span": [
+            41,
+            48
+          ]
+        }
+      ],
+      "visual_tokens": [],
+      "reference_matches": [],
+      "action_cues": [],
+      "choreography": [],
+      "asset_recommendations": [],
+      "timing": {
+        "start": 33.38,
+        "end": 35.68,
+        "precision": "line"
+      }
+    }
+  ],
+  "agent_hybrid_note": "Deterministic tokenizer handles known library archetypes, quantitative metrics, (Subject+Action) pairs, and recency cooldowns. Antigravity acts as semantic co-tokenizer to verify ONLINE/NEW tokens and design bespoke visuals.",
+  "quality_history": {
+    "status": "scoped",
+    "format": "dexon-editorial-v1",
+    "observed_stories": 17,
+    "reviewed_risks": [
+      {
+        "code": "cue_without_visible_change",
+        "check": "Call out the visible source, change, and destination at the spoken cue.",
+        "at": 22.59,
+        "observation": "effort_shot cue window opened 0.15s ahead of the underline sweep on anthropic-effort.png at 22.59s; align future cue starts onto the sweep onset.",
+        "project": "opus-5-6-launch",
+        "sha256": "efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955",
+        "event": "sie-feedback:efc52e88522139115e23ab9d4aafd160d5b4afa717895ab89db1142a4d6ee955:98348ab591e75e08db06e45ff26f1f9a1b6e6256b11d2cb8bf08911b9016163d"
+      }
+    ],
+    "findings": [
+      {
+        "code": "cue_without_visible_change",
+        "owner": "engine",
+        "stories": 9,
+        "status": "recurring",
+        "guidance": "Call out the visible source, change, and destination at the spoken cue."
+      },
+      {
+        "code": "repeated_panel_placement",
+        "owner": "library",
+        "stories": 2,
+        "status": "recurring",
+        "guidance": "Vary the dominant evidence layout between adjacent beats."
+      }
+    ],
+    "visual_demand": [],
+    "priority_checks": {
+      "mode": "rules",
+      "model_id": null,
+      "checks": [
+        {
+          "code": "cue_without_visible_change",
+          "area": "engine",
+          "reviewed_training_stories": 5,
+          "ranking_basis": "rules"
+        },
+        {
+          "code": "repeated_panel_placement",
+          "area": "library",
+          "reviewed_training_stories": 1,
+          "ranking_basis": "rules"
+        }
+      ]
+    }
+  }
+}

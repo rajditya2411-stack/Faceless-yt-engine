@@ -1,0 +1,59 @@
+{
+ "duration": 35.867,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Before you believe AI broke Einstein, check what OpenAI actually uploaded.",
+   "start": 0.04,
+   "end": 3.66
+  },
+  {
+   "i": 1,
+   "text": "On December 31, it added Family 390 to openai/math, written by unreleased reasoning models.",
+   "start": 3.9,
+   "end": 9.5
+  },
+  {
+   "i": 2,
+   "text": "The claim: pure gravitational waves in empty space collapse into naked singularities without an event horizon.",
+   "start": 9.9,
+   "end": 14.62
+  },
+  {
+   "i": 3,
+   "text": "If valid, that challenges both of Penrose's Cosmic Censorship Conjectures, letting Einstein's equations predict multiple futures.",
+   "start": 15.06,
+   "end": 20.68
+  },
+  {
+   "i": 4,
+   "text": "Then comes the catch.",
+   "start": 21.36,
+   "end": 22.02
+  },
+  {
+   "i": 5,
+   "text": "OpenAI labels this raw research data, not peer-reviewed academic papers.",
+   "start": 22.48,
+   "end": 25.88
+  },
+  {
+   "i": 6,
+   "text": "Forty-two percent of results include Lean proofs \u2014 including Family 390.",
+   "start": 25.88,
+   "end": 30.293
+  },
+  {
+   "i": 7,
+   "text": "Yet zero independent physicists have confirmed these proofs.",
+   "start": 30.34,
+   "end": 32.84
+  },
+  {
+   "i": 8,
+   "text": "Treat it as an AI hypothesis, not broken physics.",
+   "start": 33.38,
+   "end": 35.68
+  }
+ ]
+}

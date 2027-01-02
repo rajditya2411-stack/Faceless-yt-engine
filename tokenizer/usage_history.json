@@ -1,18 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "rejection-sensitivity",
-      "engine": "echo",
-      "archetypes": [
-        "echo_kinetic_04b_wiper_underline",
-        "echo_sheet03_dual_track_chrono_ruler",
-        "echo_kinetic_01b_snap_trail",
-        "echo_kinetic_03b_stamp_reframe",
-        "echo_sheet08_two_thought_reveal_caption",
-        "echo_kinetic_03a_strike_replace"
-      ]
-    },
-    {
       "video_id": "cypher-pilot",
       "engine": "minimalism",
       "archetypes": [
@@ -195,6 +183,13 @@
       "archetypes": [
         "card",
         "audio"
+      ]
+    },
+    {
+      "video_id": "openai-math-390",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
       ]
     }
   ]

@@ -182,3 +182,8 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 38.50s · 110w · voice:elevenlabs_habib (1.14x) · sha:d76ba4dd152d | **Output:** `dexon vids/adalflow-pypi-backdoor.mp4`
 - **Hook:** One line of Python turned AdalFlow into a password stealer (6 real 2× captures, 4-vault drain + `zzzz_adlrt.pth` persistence, 0 generated B-roll).
 - **SIE:** graphics:100.0, editing:100.0, motion:88.89, widgets:87.5 | **Notes:** Approved & pinned active DEXON boundary (`render-jnuz3_9y`, MP4 preserved in `dexon vids/` & `gateway/lessons.md`). Rotated out for rolling 5-project window when `optimus-gen-3` entered.
+
+## `google-gemini-breach` — DEXON | Google Gemini 4 Carbon & Hydrogen Breach (2027-01-02, `rotated`)
+- **Meta:** 39.90s · 120w · voice:elevenlabs_habib (1.08x) · sha:9b5c7482fae8 | **Output:** `dexon vids/google-gemini-breach.mp4`
+- **Hook:** Alphabet SEC Form 8-K + Google Security Blog `CTRL+F` audit (`code`: 3/2, `weights`: 0/0, 4 real 2× SS, 0 generated B-roll).
+- **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-bw_mtp4n`, `findings: []`). Rotated out for rolling 5-project window when `openai-math-390` entered.

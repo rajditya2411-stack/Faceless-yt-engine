@@ -1,6 +1,15 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2027-01-01 (Latest — `optimus-gen-3` v3 Full-Bleed `9:16` UPLOADED, PROMOTED & SIE-APPROVED — `render-xmckztt3`)
+## 2027-01-02 (Latest — `openai-math-390` Full-Bleed `9:16` BUILT & STAGED in `trial vids/` — `render-sgmn7e40`)
+
+- **Staged pending approval:** [trial vids/dexon--openai-math-390--render-sgmn7e40--v1-9x16.mp4](trial%20vids/dexon--openai-math-390--render-sgmn7e40--v1-9x16.mp4) (`14,688,052 B`, **`35.867 s`**, `1,076` frames, `1080×1920 @ 30 fps`, H.264 `yuv420p` + `48 kHz` AAC, **`dexon-vertical-v1` `[0,0,1080,1920]` — ZERO black bars!**).
+- **Hashes:** Candidate SHA-256 `b977ed39694c9a7bc3eee6b1710fc08195dfa1386f7170dc5b134ac12a371a0e` (`2` benign advisories `unresolved` pending approval).
+- **VO & Audio:** ElevenLabs Habib (`1.30×` pitch-preserved, `"Next: Grok 5 Beta."` removed @ `48.55 s` for user travel, `[PAUSE 250ms]` tags cleanly silenced, `98` Whisper words, **`-14.03 LUFS / -1.63 dBFS TP / LRA: 1.20 LU`**, Pause #2 `235 ms` verified @ `32.914–33.149 s`).
+- **Visuals (`0` AI B-roll, 5 real 2× `github.com/openai/math` captures + Neon Visual `05/02/03/04`):** Light-Mode White animated gravity-wave blueprint Frame 0 (**`luma 228.8 / 8.3% dark`**!), real PR #12 repo + `390.md` 6 papers + `390.md Scope` + `README.md` (`"raw research data"` + `"~42%"`) + `CosmicCensorship.lean`, `PENROSE RULE ≠ FAMILY 390` + `1→3` branching fork, `42% LEAN PROOFS` vs `#FFFFFF`-boxed `0 PEER REVIEW`, Warm Beige verdict + live **`OpenAI Codex Leak →`** `TRAP` `P` bar.
+- **Gateway Scores:** **`graphics 100.0 (24/24)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, `motion 85.71 (6/7)`, `rounded_paths_observed: 0`, `caption_issues: []`.
+- **Rolling 5-project window (`minimalism-engine/`):** Rotated `google-gemini-breach` into `ARCHIVE.md` and removed its subfolder. **Unapproved queue:** `2`. **Engine MP4 count:** `0`.
+
+## 2027-01-01 (Earlier — `optimus-gen-3` v3 Full-Bleed `9:16` UPLOADED, PROMOTED & SIE-APPROVED — `render-xmckztt3`)
 
 - **Promoted in `dexon vids/` (removed from `trial vids/`, swapped out v2 `9c76dd1f...`):** [dexon vids/optimus-gen-3.mp4](dexon%20vids/optimus-gen-3.mp4) (`12,906,252 B`, **`33.967 s`**, `1,019` frames, `1080×1920 @ 30 fps`, H.264 `yuv420p` + `48 kHz` AAC, **`dexon-vertical-v1` `[0,0,1080,1920]` — ZERO black bars!**).
 - **Hashes:** Video SHA-256 `fd9fb0164bc7f7f22d8e810b8584162cf9ce51233ece383386bd5b0bd7247a05` (`1` benign wide-bounds `s06_err_row` advisory @ `23.98 s` dismissed & SIE-approved).

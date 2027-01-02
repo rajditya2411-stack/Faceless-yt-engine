@@ -587,6 +587,18 @@
       "approved": true,
       "promoted_path": "dexon vids/optimus-gen-3.mp4",
       "resolved_at": "2027-01-01T13:37:49.273356+00:00"
+    },
+    {
+      "engine": "minimalism",
+      "slug": "openai-math-390",
+      "video": "trial vids/dexon--openai-math-390--render-sgmn7e40--v1-9x16.mp4",
+      "sha256": "b977ed39694c9a7bc3eee6b1710fc08195dfa1386f7170dc5b134ac12a371a0e",
+      "packet": "minimalism-engine/openai-math-390/renders/gateway/render-sgmn7e40",
+      "status": "unapproved",
+      "created_at": "2027-01-02T05:00:05+00:00",
+      "revision": "v1-vertical-9x16",
+      "sie_feedback_sha256": "80750055e7077b004e76088ca7ed4802b9b5bcfcf6e6c755c4905e17b93850a2",
+      "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): OpenAI openai/math Family 390 Vacuum Gravitational Collapse. Light-Mode White animated Visual 05 Frame 0 (luma 228.8 / 8.3% dark), 5 real 2x GitHub SS, Visual 02/03/04, 1.30x Habib VO (Grok outro trimmed, 35.867s, 98w), -14.03 LUFS / -1.63 dBFS TP / LRA 1.20 LU, 235ms Pause #2, 0 AI B-roll. graphics/widgets/editing 100.0, motion 85.71, rounded 0."
     }
   ]
 }
