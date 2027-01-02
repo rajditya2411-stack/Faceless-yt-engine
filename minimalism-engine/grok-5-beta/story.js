@@ -73,40 +73,40 @@ bootEngine((get) => {
   const aaCostSS = get('S06_cost_trap', 'ss-aa-grok5.png');
   const betaGateSS = get('S07_access_gate', 'ss-grok5-beta-clean.png');
 
-  // Exact Whisper-aligned cues (106 words, 38.534s)
-  const crownCue = wordCue('crown', 0, 1.26);
-  const fourth0Cue = wordCue('fourth', 0, 3.30);
-  const spacexCue = wordCue('SpaceX', 1, 4.32);
-  const loopCue = wordCue('looped', 1, 6.78);
-  const gpuCue = wordCue('220,000', 1, 7.34);
-  const daysCue = wordCue('11', 1, 9.90);
-  const s85Cue = wordCue('85.3%', 2, 11.60);
-  const tbCue = wordCue('TeslaBench', 2, 12.40);
-  const d1Cue = wordCue('$1', 2, 13.60);
-  const heresCue = wordCue("Here's", 3, 15.68);
-  const buriedCue = wordCue('buried', 3, 16.32);
-  const intCue = wordCue('internal', 4, 17.40);
-  const aaCue = wordCue('Artificial', 4, 18.50);
-  const s60Cue = wordCue('60', 4, 19.90);
-  const fourth4Cue = wordCue('fourth', 4, 20.62);
-  const opusCue = wordCue('Claude', 4, 21.20);
-  const maxCue = wordCue('Max', 5, 24.60);
-  const d697Cue = wordCue('$6.97', 5, 25.24);
-  const sameCue = wordCue('same', 5, 27.48);
-  const highCue = wordCue('High', 5, 28.04);
-  const d298Cue = wordCue('$2.98', 5, 28.70);
-  const invCue = wordCue('invite-only', 6, 31.80);
-  const ultraCue = wordCue('Ultra', 6, 34.40);
-  const cheapCue = wordCue('Cheap', 7, 35.08);
-  const hypeCue = wordCue('waitlist', 7, 36.50);
-  const switchCue = wordCue('switch', 7, 37.90);
+  // Exact Whisper-aligned cues (106 words, 41.876s @ 1.25x!)
+  const crownCue = wordCue('crown', 0, 1.44);
+  const fourth0Cue = wordCue('fourth', 0, 3.62);
+  const spacexCue = wordCue('SpaceX', 1, 4.74);
+  const loopCue = wordCue('looped', 1, 7.46);
+  const gpuCue = wordCue('220,000', 1, 8.24);
+  const daysCue = wordCue('11', 1, 10.98);
+  const s85Cue = wordCue('85.3%', 2, 12.10);
+  const tbCue = wordCue('TeslaBench', 2, 13.76);
+  const d1Cue = wordCue('$1', 2, 14.64);
+  const heresCue = wordCue("Here's", 3, 17.04);
+  const buriedCue = wordCue('buried', 3, 17.90);
+  const intCue = wordCue('internal', 4, 19.08);
+  const aaCue = wordCue('Artificial', 4, 20.04);
+  const s60Cue = wordCue('60', 4, 21.80);
+  const fourth4Cue = wordCue('fourth', 4, 22.24);
+  const opusCue = wordCue('Claude', 4, 23.04);
+  const maxCue = wordCue('Max', 5, 26.60);
+  const d697Cue = wordCue('$6.97', 5, 27.50);
+  const sameCue = wordCue('same', 5, 29.98);
+  const highCue = wordCue('High', 5, 30.84);
+  const d298Cue = wordCue('$2.98', 5, 31.24);
+  const invCue = wordCue('invite-only', 6, 34.52);
+  const ultraCue = wordCue('Ultra', 6, 37.34);
+  const cheapCue = wordCue('Cheap', 7, 38.12);
+  const hypeCue = wordCue('waitlist', 7, 39.84);
+  const switchCue = wordCue('switch', 7, 41.36);
 
   const scenes = [
-    // S01_crown_hook (0.00 -> 4.12) | Veo 3.1 Cracked Gold Crown -> Vermilion 4 + Frame-0 Semantic Slab!
+    // S01_crown_hook (0.00 -> 4.56) | Veo 3.1 Cracked Gold Crown -> Vermilion 4 + Frame-0 Semantic Slab!
     {
       id: 'S01_crown_hook',
       at: 0.0,
-      end: 4.12,
+      end: 4.56,
       bg: WHITE,
       captionStyle: 'editorial',
       captionAccent: 'vermilion',
@@ -151,22 +151,22 @@ bootEngine((get) => {
 
         // Clean Cobalt progress strip along very top edge
         fill(c, 0, 0, W, 6, 'rgba(17,17,16,0.12)');
-        fill(c, 0, 0, Math.round(W * clamp(t / 4.12)), 6, isFour ? VERM_WHITE : COBALT);
+        fill(c, 0, 0, Math.round(W * clamp(t / 4.56)), 6, isFour ? VERM_WHITE : COBALT);
       },
     },
 
-    // S02_spacexsi_launch (4.12 -> 10.70) | DARK | Real SpaceXSI Blog + CC BY-SA Elon Musk Portrait + Spec Rail!
+    // S02_spacexsi_launch (4.56 -> 11.72) | DARK | Real SpaceXSI Blog + CC BY-SA Elon Musk Portrait + Spec Rail!
     {
       id: 'S02_spacexsi_launch',
-      at: 4.12,
-      end: 10.70,
+      at: 4.56,
+      end: 11.72,
       bg: DARK,
       captionStyle: 'focus',
       captionAccent: 'cobalt',
       captionOwner: 'ordinary',
       cam: move(1.045, 1.0),
       draw(c, t) {
-        shutterWipe(c, { x: 0, y: 0, w: W, h: H }, seg(t, 4.12, 4.30),
+        shutterWipe(c, { x: 0, y: 0, w: W, h: H }, seg(t, 4.56, 4.74),
           () => fill(c, 0, 0, W, H, WHITE),
           () => {
             fill(c, 0, 0, W, H, DARK);
@@ -240,18 +240,18 @@ bootEngine((get) => {
       },
     },
 
-    // S03_headline_85 (10.70 -> 15.26) | BEIGE | Real SpaceXSI TeslaBench 85.3% Table + $1 Beta Promo!
+    // S03_headline_85 (11.72 -> 16.62) | BEIGE | Real SpaceXSI TeslaBench 85.3% Table + $1 Beta Promo!
     {
       id: 'S03_headline_85',
-      at: 10.70,
-      end: 15.26,
+      at: 11.72,
+      end: 16.62,
       bg: BEIGE,
       captionStyle: 'paper',
       captionAccent: 'cobalt',
       captionOwner: 'ordinary',
       cam: move(1.0, 1.045),
       draw(c, t) {
-        polarityCut(c, { x: 0, y: 0, w: W, h: H }, seg(t, 10.70, 10.86), { bg: BEIGE, tickColor: DARK, inset: 24 });
+        polarityCut(c, { x: 0, y: 0, w: W, h: H }, seg(t, 11.72, 11.88), { bg: BEIGE, tickColor: DARK, inset: 24 });
         sourceTag(c, { text: 'THE HEADLINE · VENDOR CLAIMS', x: SX, y: 230, h: 42, maxW: 500, tone: 'bw', size: 17 });
         fitText(c, 'SPACEXSI TABLE', SX + SW, 251, 240, `700 16px ${FONT.mono}`, DARK, 'right', 'middle');
 
@@ -299,11 +299,11 @@ bootEngine((get) => {
       },
     },
 
-    // S04_rehook_pause (15.26 -> 16.62) | DARK (PAUSE #1 + EARLY R RE-HOOK!) | Open Kinetic Type (zero dup captions)
+    // S04_rehook_pause (16.62 -> 18.11) | DARK (PAUSE #1 + EARLY R RE-HOOK!) | Open Kinetic Type (zero dup captions)
     {
       id: 'S04_rehook_pause',
-      at: 15.26,
-      end: 16.62,
+      at: 16.62,
+      end: 18.11,
       bg: DARK,
       captionStyle: 'focus',
       captionAccent: 'vermilion',
@@ -313,8 +313,8 @@ bootEngine((get) => {
         fill(c, 0, 0, W, H, DARK);
         blueprintGrid(c, { x: 0, y: 0, w: W, h: H }, { dark: true, step: 64, alpha: 0.08 });
 
-        // Pulse pause bars across true 320ms silence dip (15.263 -> 15.583s)
-        pauseBarsOverlay(c, CX, 560, seg(t, 15.26, 15.66), {
+        // Pulse pause bars across true 320ms silence dip (16.624 -> 16.944s)
+        pauseBarsOverlay(c, CX, 560, seg(t, 16.62, 17.02), {
           color: BEIGE, barW: 18, barH: 76, gap: 22,
         });
 
@@ -346,18 +346,18 @@ bootEngine((get) => {
       },
     },
 
-    // S05_aa_rank4 (16.62 -> 23.80) | WHITE | Real Artificial Analysis Chart + Crisp 4-Bar Podium Strip!
+    // S05_aa_rank4 (18.11 -> 25.94) | WHITE | Real Artificial Analysis Chart + Crisp 4-Bar Podium Strip!
     {
       id: 'S05_aa_rank4',
-      at: 16.62,
-      end: 23.80,
+      at: 18.11,
+      end: 25.94,
       bg: WHITE,
       captionStyle: 'editorial',
       captionAccent: 'vermilion',
       captionOwner: 'ordinary',
       cam: move(1.0, 1.045),
       draw(c, t) {
-        shutterWipe(c, { x: 0, y: 0, w: W, h: H }, seg(t, 16.62, 16.78),
+        shutterWipe(c, { x: 0, y: 0, w: W, h: H }, seg(t, 18.11, 18.27),
           () => fill(c, 0, 0, W, H, DARK),
           () => {
             fill(c, 0, 0, W, H, WHITE);
@@ -426,18 +426,18 @@ bootEngine((get) => {
       },
     },
 
-    // S06_cost_trap (23.80 -> 29.77) | DARK | Real AA $6.97 Page + Fair Cost-Per-Task Comparison!
+    // S06_cost_trap (25.94 -> 32.68) | DARK | Real AA $6.97 Page + Fair Cost-Per-Task Comparison!
     {
       id: 'S06_cost_trap',
-      at: 23.80,
-      end: 29.77,
+      at: 25.94,
+      end: 32.68,
       bg: DARK,
       captionStyle: 'focus',
       captionAccent: 'vermilion',
       captionOwner: 'ordinary',
       cam: move(1.045, 1.0),
       draw(c, t) {
-        polarityCut(c, { x: 0, y: 0, w: W, h: H }, seg(t, 23.80, 23.96), { bg: DARK, tickColor: BEIGE, inset: 24 });
+        polarityCut(c, { x: 0, y: 0, w: W, h: H }, seg(t, 25.94, 26.10), { bg: DARK, tickColor: BEIGE, inset: 24 });
         blueprintGrid(c, { x: 0, y: 0, w: W, h: H }, { dark: true, step: 64, alpha: 0.08 });
         drawTallHeader(c, { left: 'The Effort Pricing Trap', right: 'SAME SCORE: 60', dark: true, y: 230, tone: 'vermilion' });
 
@@ -484,18 +484,18 @@ bootEngine((get) => {
       },
     },
 
-    // S07_access_gate (29.77 -> 34.92) | BEIGE | PAUSE #2 -> Real grok.com/grok-5-beta Closed Beta + $200 Ultra!
+    // S07_access_gate (32.68 -> 38.00) | BEIGE | PAUSE #2 -> Real grok.com/grok-5-beta Closed Beta + $200 Ultra!
     {
       id: 'S07_access_gate',
-      at: 29.77,
-      end: 34.92,
+      at: 32.68,
+      end: 38.00,
       bg: BEIGE,
       captionStyle: 'paper',
       captionAccent: 'vermilion',
       captionOwner: 'ordinary',
       cam: move(1.0, 1.045),
       draw(c, t) {
-        shutterWipe(c, { x: 0, y: 0, w: W, h: H }, seg(t, 29.77, 29.95),
+        shutterWipe(c, { x: 0, y: 0, w: W, h: H }, seg(t, 32.68, 32.86),
           () => fill(c, 0, 0, W, H, DARK),
           () => {
             fill(c, 0, 0, W, H, BEIGE);
@@ -549,11 +549,11 @@ bootEngine((get) => {
       },
     },
 
-    // S08_debate_verdict (34.92 -> 38.534) | BEIGE | Open Kinetic Debate Close + Live TRAP P Bar!
+    // S08_debate_verdict (38.00 -> 41.876) | BEIGE | Open Kinetic Debate Close + Live TRAP P Bar!
     {
       id: 'S08_debate_verdict',
-      at: 34.92,
-      end: 38.534,
+      at: 38.00,
+      end: 41.876,
       bg: BEIGE,
       captionStyle: 'paper',
       captionAccent: 'vermilion',
@@ -602,7 +602,7 @@ bootEngine((get) => {
           surface: 'beige',
           eyebrow: 'WATCH NEXT · ALREADY LIVE',
           title: 'OpenAI/math Naked Singularity',
-          progress: seg(t, 36.2, 37.5),
+          progress: seg(t, 39.4, 40.8),
         });
       },
     },
@@ -614,40 +614,40 @@ bootEngine((get) => {
     { t: 0.50, type: 'slam_stamp', gain: 0.86 },    // Crown shatters!
     { t: 0.52, type: 'hit_verdict', gain: 0.78 },
     { t: 1.22, type: 'gear_click', gain: 0.72 },    // Vermilion 4 trapdoor locks!
-    { t: 3.30, type: 'glass_shine', gain: 0.66 },   // "fourth overall"
-    { t: 4.14, type: 'wipe_clean', gain: 0.68 },
-    { t: 4.42, type: 'shutter_snap', gain: 0.66 },  // Elon Musk portrait ticks
-    { t: 6.78, type: 'key_tick', gain: 0.60 },
-    { t: 7.34, type: 'data_ping', gain: 0.72 },
-    { t: 9.90, type: 'terminal_lock', gain: 0.68 },
-    { t: 10.72, type: 'wipe_clean', gain: 0.66 },
-    { t: 11.60, type: 'gear_click', gain: 0.70 },   // 85.3% roll
-    { t: 13.60, type: 'shutter_snap', gain: 0.64 },
-    { t: 15.26, type: 'low_rise', gain: 0.78 },     // Pause #1 dip
-    { t: 15.68, type: 'hit_verdict', gain: 0.82 },
-    { t: 16.64, type: 'wipe_clean', gain: 0.68 },
-    { t: 19.90, type: 'inertia_ramp', gain: 0.74 },
-    { t: 20.62, type: 'slam_stamp', gain: 0.76 },
-    { t: 23.82, type: 'wipe_clean', gain: 0.68 },
-    { t: 25.24, type: 'hit_verdict', gain: 0.78 },
-    { t: 28.70, type: 'data_ping', gain: 0.70 },
-    { t: 29.77, type: 'low_rise', gain: 0.74 },     // Pause #2 dip
-    { t: 31.80, type: 'slam_stamp', gain: 0.80 },
-    { t: 33.80, type: 'metal_latch', gain: 0.72 },
-    { t: 35.08, type: 'card_deal', gain: 0.68 },
-    { t: 37.40, type: 'resolve_tone', gain: 0.70 },
+    { t: fourth0Cue, type: 'glass_shine', gain: 0.66 },
+    { t: 4.58, type: 'wipe_clean', gain: 0.68 },
+    { t: spacexCue + 0.10, type: 'shutter_snap', gain: 0.66 },
+    { t: loopCue, type: 'key_tick', gain: 0.60 },
+    { t: gpuCue, type: 'data_ping', gain: 0.72 },
+    { t: daysCue, type: 'terminal_lock', gain: 0.68 },
+    { t: 11.74, type: 'wipe_clean', gain: 0.66 },
+    { t: s85Cue, type: 'gear_click', gain: 0.70 },
+    { t: d1Cue, type: 'shutter_snap', gain: 0.64 },
+    { t: 16.62, type: 'low_rise', gain: 0.78 },     // Pause #1 dip
+    { t: heresCue, type: 'hit_verdict', gain: 0.82 },
+    { t: 18.13, type: 'wipe_clean', gain: 0.68 },
+    { t: s60Cue, type: 'inertia_ramp', gain: 0.74 },
+    { t: fourth4Cue, type: 'slam_stamp', gain: 0.76 },
+    { t: 25.96, type: 'wipe_clean', gain: 0.68 },
+    { t: d697Cue, type: 'hit_verdict', gain: 0.78 },
+    { t: d298Cue, type: 'data_ping', gain: 0.70 },
+    { t: 32.37, type: 'low_rise', gain: 0.74 },     // Pause #2 dip
+    { t: invCue, type: 'slam_stamp', gain: 0.80 },
+    { t: ultraCue - 0.55, type: 'metal_latch', gain: 0.72 },
+    { t: cheapCue, type: 'card_deal', gain: 0.68 },
+    { t: switchCue - 0.45, type: 'resolve_tone', gain: 0.70 },
   ];
 
   // Tightly bounded qualityCues around actual animated pixels
   const qualityCues = [
     { id: 's01_rank4_flip', at: 1.24, by: 1.65, bounds: [240, 294, 510, 86] },
-    { id: 's02_spec_rail', at: 7.34, by: 8.10, bounds: [350, 1000, 300, 260] },
-    { id: 's03_tesla_roll', at: 11.60, by: 12.40, bounds: [68, 920, 400, 150] },
-    { id: 's04_buried_slab', at: 16.20, by: 16.58, bounds: [76, 836, 848, 132] },
-    { id: 's05_grok_bar', at: 19.85, by: 20.55, bounds: [320, 1158, 595, 72] },
-    { id: 's06_cost_sweep', at: 25.24, by: 25.85, bounds: [48, 666, 902, 26] },
-    { id: 's07_invite_stamp', at: 31.80, by: 32.35, bounds: [240, 890, 510, 80] },
-    { id: 's08_switch_slab', at: 37.40, by: 38.20, bounds: [48, 980, 902, 154] },
+    { id: 's02_spec_rail', at: gpuCue, by: gpuCue + 0.76, bounds: [350, 1000, 300, 260] },
+    { id: 's03_tesla_roll', at: s85Cue, by: s85Cue + 0.80, bounds: [68, 920, 400, 150] },
+    { id: 's04_buried_slab', at: buriedCue - 0.25, by: 18.08, bounds: [76, 836, 848, 132] },
+    { id: 's05_grok_bar', at: s60Cue - 0.05, by: s60Cue + 0.65, bounds: [320, 1158, 595, 72] },
+    { id: 's06_cost_sweep', at: d697Cue, by: d697Cue + 0.65, bounds: [48, 666, 902, 26] },
+    { id: 's07_invite_stamp', at: invCue, by: invCue + 0.55, bounds: [240, 890, 510, 80] },
+    { id: 's08_switch_slab', at: switchCue - 0.55, by: switchCue + 0.25, bounds: [48, 980, 902, 154] },
   ];
 
   const wrappedScenes = scenes.map((s) => ({

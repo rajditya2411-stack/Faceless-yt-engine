@@ -621,11 +621,23 @@
       "video": "trial vids/dexon--grok-5-beta--render-pslhr90w--v1-9x16.mp4",
       "sha256": "62b4b0321e940ae24b05a036789a8b9e2af40f12118d31ce86cf6a3b2e5c9473",
       "packet": "minimalism-engine/grok-5-beta/renders/gateway/render-pslhr90w",
-      "status": "unapproved",
+      "status": "superseded",
       "created_at": "2027-01-02T07:40:30+00:00",
       "revision": "v1-crown-flow-9x16",
       "sie_feedback_sha256": "7cf1f54b22fb548ee1423a9f76696560b0de88376fb669432efa2e92849bd64b",
-      "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): Grok 5 Beta Benchmarks vs Reality. Hybrid Veo 3.1 Cracked Gold Crown -> Vermilion 4 (72 clean 1080x1920 frames) + Frame-0 native GROK 5 BETA / RANKED #4 slab (luma 212.1 / 5.2% dark), 5 real 2x captures + CC BY-SA Elon Musk portrait, 1.36x Habib VO (38.534s, 106w), HEARABLE bgm-engine (-16.5/-17.5/-17.0 dB, ~-7 dB post-duck below VO), -14.06 LUFS / -1.50 dBFS TP / LRA 1.20 LU, Pause #1 213ms & Pause #2 207ms. QUADRUPLE 100.0, findings: [], rounded 0."
+      "notes": "Superseded by v2-paced (render-qeqfe9yi): slowed VO 1.36x -> 1.25x (41.876s) and bumped BGM +1.3 dB (-15.2/-16.2/-15.7 dB) per user feedback."
+    },
+    {
+      "engine": "minimalism",
+      "slug": "grok-5-beta",
+      "video": "trial vids/dexon--grok-5-beta--render-qeqfe9yi--v2-paced-9x16.mp4",
+      "sha256": "94917e1860b345a5fd213c47639144d0c42ead2c6fa255f2ed8edafa0d076a81",
+      "packet": "minimalism-engine/grok-5-beta/renders/gateway/render-qeqfe9yi",
+      "status": "unapproved",
+      "created_at": "2027-01-02T08:13:33+00:00",
+      "revision": "v2-paced-9x16",
+      "sie_feedback_sha256": "10eaffec21009d595d5573a87dba804ac8e13ab007264479b803a8b9b762e077",
+      "notes": "Full-bleed 9:16 DEXON Short (dexon-vertical-v1, ZERO black bars): Grok 5 Beta Benchmarks vs Reality. Slowed VO 1.25x (41.876s, 106w, ~152 WPM), BGM +1.3 dB richer (-15.2/-16.2/-15.7 dB, ~-5.1 dB post-duck below VO), -14.03 LUFS / -1.45 dBFS TP / LRA 1.40 LU, Pause #1 218ms & Pause #2 204ms. Hybrid Veo 3.1 Cracked Gold Crown -> Vermilion 4 (luma 212.1 / 5.2% dark), 5 real 2x captures + CC BY-SA Elon Musk portrait. QUADRUPLE 100.0, findings: [], rounded 0."
     }
   ]
 }
