@@ -1,12 +1,12 @@
 # Project Context & Production Diary (`faceless-shorts-skill`)
 
-## 2027-01-02 (Latest — `grok-5-beta` v2-paced Full-Bleed `9:16` BUILT & STAGED in `trial vids/` — `render-qeqfe9yi` — **QUADRUPLE `100.0`, `findings: []`!**)
+## 2027-01-02 (Latest — `grok-5-beta` v2-paced Full-Bleed `9:16` UPLOADED & PROMOTED — `render-qeqfe9yi` — **QUADRUPLE `100.0`, `findings: []`!**)
 
-- **Staged pending approval (supersedes v1 `render-pslhr90w`, old MP4 removed):** [trial vids/dexon--grok-5-beta--render-qeqfe9yi--v2-paced-9x16.mp4](trial%20vids/dexon--grok-5-beta--render-qeqfe9yi--v2-paced-9x16.mp4) (`12,400,620 B`, **`41.876 s`**, `1,256` frames, `1080×1920 @ 30 fps`, H.264 `yuv420p` + `48 kHz` AAC, **`dexon-vertical-v1` `[0,0,1080,1920]` — ZERO black bars!**).
-- **Hashes:** Candidate SHA-256 `94917e1860b345a5fd213c47639144d0c42ead2c6fa255f2ed8edafa0d076a81` · `sie-feedback.json` SHA-256 `10eaffec21009d595d5573a87dba804ac8e13ab007264479b803a8b9b762e077` (`findings: []`!).
+- **Promoted in `dexon vids/` (removed from `trial vids/`, supersedes v1 `render-pslhr90w`):** [dexon vids/grok-5-beta.mp4](dexon%20vids/grok-5-beta.mp4) (`12,400,620 B`, **`41.876 s`**, `1,256` frames, `1080×1920 @ 30 fps`, H.264 `yuv420p` + `48 kHz` AAC, **`dexon-vertical-v1` `[0,0,1080,1920]` — ZERO black bars!**).
+- **Hashes & SIE:** Video SHA-256 `94917e1860b345a5fd213c47639144d0c42ead2c6fa255f2ed8edafa0d076a81` · `sie-feedback.json` SHA-256 `10eaffec21009d595d5573a87dba804ac8e13ab007264479b803a8b9b762e077` · `sie approve`: `no_resolved_checks` (`findings: []`, `0` advisories to resolve).
 - **Gateway Scores:** **`graphics 100.0 (24/24)`**, **`motion 100.0 (7/7)`**, **`widgets 100.0 (7/7)`**, **`editing 100.0 (4/4)`**, **`rounded_paths_observed: 0`**, **`caption_issues: []`**.
 - **Revision (`v2-paced`):** Rebuilt `grok5-vo-master.wav` straight from raw MP3 at **`1.25×`** (down from `1.36×` → **`41.876 s`**, `~152 WPM`, zero double-processing) + nudged BGM **`+1.3 dB` richer** (`dexon_benchmark -15.2 dB`, `dexon_verdict -16.2 / -15.7 dB` → **`~-5.1 dB` post-duck below VO**). Visuals untouched (Veo 3.1 Cracked Gold Crown → Vermilion `4` + Frame-0 `GROK 5 BETA` / `RANKED #4`, `luma 212.1 / 5.2% dark`, 5 real 2× captures + CC BY-SA Elon Musk portrait).
-- **Mastering & Pauses:** **`-14.03 LUFS / -1.45 dBFS TP / LRA: 1.40 LU`**, `hook_lead: 0.00 s`, `loop_silence: 0.296 s`, Pause #1 **`218 ms`** (`16.62–16.83 s`), Pause #2 **`204 ms`** (`32.38–32.58 s`). **Unapproved queue:** `2` (`echo--clip1-blank-page-threat--9x16.mp4` + `grok-5-beta` v2-paced). **Engine MP4 count:** `0`.
+- **Mastering & Pauses:** **`-14.03 LUFS / -1.45 dBFS TP / LRA: 1.40 LU`**, `hook_lead: 0.00 s`, `loop_silence: 0.296 s`, Pause #1 **`218 ms`** (`16.62–16.83 s`), Pause #2 **`204 ms`** (`32.38–32.58 s`). **Unapproved queue:** `1` (`echo--clip1-blank-page-threat--9x16.mp4`). **Engine MP4 count:** `0`.
 - **Queued next (when ElevenLabs quota resets):** (1) **Anthropic / Claude → Sift tracker leak** (Part 2 sequel to `86.8% APV` `Umber Finch`!), (2) **Telegram `TinyASR`** (reminder flag still armed right after uploading `TinyASR` → audit PaperCut + 4 Instagram `1K–1.5K` winners!).
 
 ## 2027-01-02 (`dexon_ai` YouTube Studio Snapshot — `Optimus Gen 3` v3 vs `OpenAI Codex Leak` + Pending Reminders)
