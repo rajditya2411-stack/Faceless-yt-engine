@@ -166,6 +166,7 @@ bootEngine((get) => {
   const repoSS = get('S02_repo_390', 'ss-openai-math-repo.png');
   const md390SS = get('S02_repo_390', 'ss-openai-math-390.png');
   const scopeSS = get('S03_wave_focus', 'ss-openai-math-390-detail.png');
+  const penrosePhoto = get('S04_penrose_split', 'photo-roger-penrose.jpg');
   const readmeSS = get('S06_raw_data', 'ss-openai-math-readme.png');
   const leanSS = get('S07_metric_clash', 'ss-openai-math-lean.png');
 
@@ -447,21 +448,63 @@ bootEngine((get) => {
 
             drawTallHeader(c, { left: 'Cosmic Censorship Test', right: '1969 vs. 2026', dark: false, y: 230, tone: 'vermilion' });
 
-            // Left Column: PENROSE RULE (enclosed circle + center dot)
+            // Left Column: Real B&W portrait of Sir Roger Penrose + PENROSE RULE + Event Horizon circle
             const lx = 268;
             const rx = 728;
-            const sy = 560;
-            fitText(c, 'PENROSE', lx, 336, 360, `900 44px ${FONT.display}`, DARK, 'center', 'middle');
-            fitText(c, 'RULE', lx, 386, 360, `900 44px ${FONT.display}`, DARK, 'center', 'middle');
+            const sy = 594;
+
+            const px = 64;
+            const py = 286;
+            const pw = 148;
+            const ph = 180;
+            const prP = SNAP_EASE(seg(t, 14.92, 15.28));
+            c.save();
+            c.globalAlpha = clamp(prP * 1.6, 0, 1);
+            // Crisp editorial grayscale portrait (0px corners, 3px dark border, subtle hard offset shadow)
+            fill(c, px + 5, py + 5, pw, ph, DARK);
+            c.beginPath();
+            c.rect(px, py, pw, ph);
+            c.clip();
+            c.filter = 'grayscale(100%) contrast(1.08) brightness(1.02)';
+            const img = penrosePhoto.image;
+            const sw = img.naturalWidth;
+            const sh = img.naturalHeight;
+            const tr = pw / ph;
+            const sr = sw / sh;
+            let cw = sw;
+            let ch = sh;
+            if (sr > tr) cw = sh * tr;
+            else ch = sw / tr;
+            const cx0 = (sw - cw) * 0.5;
+            const cy0 = Math.max(0, (sh - ch) * 0.16);
+            c.drawImage(img, cx0, cy0, cw, ch, px, py, pw, ph);
+            c.filter = 'none';
+            c.restore();
+            c.save();
+            c.strokeStyle = t >= penCue - 0.1 ? COBALT : DARK;
+            c.lineWidth = 3;
+            c.strokeRect(px + 1.5, py + 1.5, pw - 3, ph - 3);
+            c.restore();
+            // Corner tick flash when "Penrose's" is spoken!
+            if (t >= penCue - 0.12 && t < penCue + 0.55) {
+              registrationTicks(c, { x: px - 8, y: py - 8, w: pw + 16, h: ph + 16 }, {
+                size: 14, lw: 3, color: COBALT, alpha: 1.0 - seg(t, penCue + 0.18, penCue + 0.55),
+              });
+            }
+
+            fitText(c, 'PENROSE', 228, 336, 250, `900 46px ${FONT.display}`, DARK, 'left', 'middle');
+            fitText(c, 'RULE', 228, 384, 250, `900 46px ${FONT.display}`, DARK, 'left', 'middle');
+            fitText(c, 'SIR ROGER PENROSE', 228, 424, 252, `700 14px ${FONT.mono}`, COBALT_BEIGE, 'left', 'middle');
+            fitText(c, 'PHOTO: B. GANGULY · CC BY', 228, 448, 252, `700 11px ${FONT.mono}`, PAL.border, 'left', 'middle');
 
             c.save();
             c.strokeStyle = DARK;
             c.lineWidth = 14;
-            c.beginPath(); c.arc(lx, sy, 118, 0, Math.PI * 2); c.stroke();
-            fill(c, lx - 14, sy - 14, 28, 28, DARK);
+            c.beginPath(); c.arc(lx, sy, 102, 0, Math.PI * 2); c.stroke();
+            fill(c, lx - 13, sy - 13, 26, 26, DARK);
             c.restore();
-            fitText(c, 'EVENT', lx, 728, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
-            fitText(c, 'HORIZON', lx, 758, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
+            fitText(c, 'EVENT', lx, 734, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
+            fitText(c, 'HORIZON', lx, 764, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
 
             // Center '!=' flip on "challenges"
             const neqP = SNAP_EASE(seg(t, chalCue - 0.14, chalCue + 0.16));
@@ -469,8 +512,9 @@ bootEngine((get) => {
             fitText(c, neqP > 0.25 ? '≠' : '=', 500, sy + 2, 60, `900 56px ${FONT.display}`, neqP > 0.25 ? VERM_DARK : WHITE, 'center', 'middle');
 
             // Right Column: FAMILY 390 (exposed radial starburst, NO horizon ring!)
-            fitText(c, 'FAMILY', rx, 336, 360, `900 44px ${FONT.display}`, DARK, 'center', 'middle');
-            fitText(c, '390', rx, 386, 360, `900 44px ${FONT.display}`, DARK, 'center', 'middle');
+            fitText(c, 'FAMILY', rx, 344, 360, `900 52px ${FONT.display}`, DARK, 'center', 'middle');
+            fitText(c, '390', rx, 402, 360, `900 62px ${FONT.display}`, DARK, 'center', 'middle');
+            fitText(c, 'OPENAI / MATH · DEC 31', rx, 446, 360, `700 13px ${FONT.mono}`, DARK, 'center', 'middle');
 
             const raysP = SNAP_EASE(seg(t, 15.0, penCue + 0.25));
             c.save();
@@ -478,16 +522,16 @@ bootEngine((get) => {
             c.lineWidth = 3;
             for (let k = 0; k < 16; k++) {
               const a = (k * Math.PI * 2) / 16;
-              const rEnd = 36 + 98 * raysP;
+              const rEnd = 36 + 86 * raysP;
               c.beginPath();
               c.moveTo(rx + Math.cos(a) * 18, sy + Math.sin(a) * 18);
               c.lineTo(rx + Math.cos(a) * rEnd, sy + Math.sin(a) * rEnd);
               c.stroke();
             }
-            fill(c, rx - 18, sy - 18, 36, 36, VERM_WHITE);
+            fill(c, rx - 16, sy - 16, 32, 32, VERM_WHITE);
             c.restore();
-            fitText(c, 'EXPOSED', rx, 728, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
-            fitText(c, 'SINGULARITY', rx, 758, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
+            fitText(c, 'EXPOSED', rx, 734, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
+            fitText(c, 'SINGULARITY', rx, 764, 300, `700 22px ${FONT.mono}`, DARK, 'center', 'middle');
 
             // Bold headline + boxed CLAIM ONLY badge
             fitText(c, 'COSMIC CENSORSHIP', CX, 868, SW, `900 72px ${FONT.display}`, DARK, 'center', 'middle');
@@ -817,7 +861,7 @@ bootEngine((get) => {
     { id: 's01_ring_crack', at: brokeCue - 0.15, by: einsteinCue + 0.35, bounds: [320, 560, 440, 440] },
     { id: 's02_unrel_stamp', at: unrelCue - 0.18, by: unrelCue + 0.28, bounds: [SX + SW - 260, 1236, 260, 62] },
     { id: 's03_naked_dot', at: nakedCue - 0.20, by: horizCue + 0.20, bounds: [320, 420, 440, 340] },
-    { id: 's04_neq_flip', at: chalCue - 0.14, by: chalCue + 0.25, bounds: [450, 510, 100, 100] },
+    { id: 's04_neq_flip', at: chalCue - 0.14, by: chalCue + 0.25, bounds: [450, 544, 100, 100] },
     { id: 's05_catch_slab', at: catchCue - 0.28, by: catchCue + 0.20, bounds: [SX, 846, SW, 208] },
     { id: 's06_raw_stamp', at: rawCue - 0.12, by: rawCue + 0.28, bounds: [SX + SW - 240, 1100, 240, 72] },
     { id: 's07_zero_peer', at: zeroCue - 0.16, by: physCue + 0.22, bounds: [SX, 868, SW, 372] },

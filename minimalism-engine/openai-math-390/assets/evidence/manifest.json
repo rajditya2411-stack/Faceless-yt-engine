@@ -54,6 +54,17 @@
       "shot": "S07_metric_clash",
       "purpose": "Real CosmicCensorship.lean source file header confirming formalization module",
       "redactions": ["left file tree & top nav cropped out"]
+    },
+    {
+      "file": "photo-roger-penrose.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Roger_Penrose_9560.JPG",
+      "captured_at": "2027-01-02T05:22:00+00:00",
+      "sha256": "2acc5d8401aac7e8253a3c3e0da4bd60462f923f3cefc1c9190a497e1f931971",
+      "source_dims": [960, 1445],
+      "crop_rect": [0, 0, 960, 1445],
+      "shot": "S04_penrose_split",
+      "purpose": "Real portrait of Sir Roger Penrose (Wikimedia Commons, CC BY 3.0, Biswarup Ganguly)",
+      "redactions": []
     }
   ]
 }

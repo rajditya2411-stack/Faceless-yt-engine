@@ -3,14 +3,9 @@
   "engine": "minimalism",
   "cooldown_window": 2,
   "cooldown_active_archetypes": {
-    "device_computer": [
-      "openai-codex-leak"
-    ],
-    "timeline_span": [
-      "openai-codex-leak"
-    ],
     "card": [
-      "optimus-gen-3"
+      "optimus-gen-3",
+      "openai-math-390"
     ],
     "audio": [
       "optimus-gen-3"
