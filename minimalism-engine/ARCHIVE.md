@@ -187,3 +187,7 @@ Compact log of projects rotated out of the rolling `5`-project window. Permanent
 - **Meta:** 39.90s · 120w · voice:elevenlabs_habib (1.08x) · sha:9b5c7482fae8 | **Output:** `dexon vids/google-gemini-breach.mp4`
 - **Hook:** Alphabet SEC Form 8-K + Google Security Blog `CTRL+F` audit (`code`: 3/2, `weights`: 0/0, 4 real 2× SS, 0 generated B-roll).
 - **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-bw_mtp4n`, `findings: []`). Rotated out for rolling 5-project window when `openai-math-390` entered.
+
+## `demon-slayer-ai-movie` — DEXON | $2,000 AI Demon Slayer Movie — Wiped by Sony (2027-01-02, `rotated`)
+- **Meta:** 39.33s · voice:elevenlabs_habib (1.12x) · sha:affe773907cd | **Output:** `dexon vids/demon-slayer-ai-movie.mp4`
+- **SIE:** graphics:100.0, motion:100.0, widgets:100.0, editing:100.0 | **Notes:** Approved (`render-tpyujalx`). Rotated out for rolling 5-project window when `grok-5-beta` entered.

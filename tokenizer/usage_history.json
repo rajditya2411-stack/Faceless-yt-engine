@@ -1,13 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "cypher-pilot",
-      "engine": "minimalism",
-      "archetypes": [
-        "timeline_span"
-      ]
-    },
-    {
       "video_id": "opus56",
       "engine": "minimalism",
       "archetypes": [
@@ -187,6 +180,13 @@
     },
     {
       "video_id": "openai-math-390",
+      "engine": "minimalism",
+      "archetypes": [
+        "card"
+      ]
+    },
+    {
+      "video_id": "grok-5-beta",
       "engine": "minimalism",
       "archetypes": [
         "card"
